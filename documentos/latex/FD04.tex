@@ -1,0 +1,249 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage[hidelinks,unicode]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setstretch{1.12}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Universidad Privada de Tacna}
+\fancyhead[R]{\small FD04}
+\fancyfoot[C]{\small\thepage}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
+\hypersetup{pdftitle={Dashboard de investigación — Documento de Arquitectura de Software},pdfauthor={Enzo Leonel Laqui Luyo}}
+\begin{document}
+\begin{titlepage}\centering
+\includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
+\vspace{0.5cm}
+{\fontsize{18}{22}\selectfont\bfseries UNIVERSIDAD PRIVADA DE TACNA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries FACULTAD DE INGENIERIA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries Escuela Profesional de Ingeniería de Sistemas\par}
+\vspace{1.1cm}
+{\fontsize{18}{22}\selectfont\bfseries Proyecto\\ Dashboard de investigación\par}
+\vspace{0.8cm}
+{\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Integrantes:\par}
+\vspace{0.25cm}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+\vfill
+{\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
+\end{titlepage}
+\setcounter{page}{1}
+{\Large\bfseries Dashboard de investigación\par}
+\vspace{0.6cm}
+{\Large\bfseries Documento de Arquitectura de Software\par}
+\vspace{0.5cm}
+Versión 1.0\par
+\vspace{1cm}
+\textbf{CONTROL DE VERSIONES}
+\begingroup\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
+\hline
+\textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
+1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+\end{longtable}
+\endgroup
+\vspace{0.4cm}
+Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+\clearpage
+\renewcommand{\contentsname}{ÍNDICE GENERAL}
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{0em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1em}{0em}}
+\makeatother
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+
+
+\section*{1. Introducción}
+\addcontentsline{toc}{section}{1. Introducción}
+
+\subsection*{1.1. Propósito}
+\addcontentsline{toc}{subsection}{1.1. Propósito}
+
+Documentar la arquitectura implementada del Dashboard de investigación mediante las vistas 4+1. Los diagramas describen componentes reales y modelos conceptuales explícitos, sin proponer microservicios ni un motor de base de datos que el sistema no utiliza.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/vistas.png}
+\caption{Organización de las vistas 4+1}\end{figure}
+
+\subsection*{1.2. Alcance}
+\addcontentsline{toc}{subsection}{1.2. Alcance}
+
+Se documentan extracción OAI-PMH, transformación, CSV, Power BI Desktop y dashboard estático en GitHub Pages. La automatización reside en GitHub Actions y el repositorio del curso conserva documentos y PBIX en privado.\par
+
+\subsection*{1.3. Definiciones, siglas y abreviaturas}
+\addcontentsline{toc}{subsection}{1.3. Definiciones, siglas y abreviaturas}
+
+CSV: dataset de intercambio. ETL: proceso de integración. OAI-PMH: recolección de metadatos. PBIX: informe de Power BI. Vista lógica: organización de responsabilidades. Vista física: distribución en plataformas. Señal: coincidencia textual que exige revisión del estudio original.\par
+
+\subsection*{1.4. Organización del documento}
+\addcontentsline{toc}{subsection}{1.4. Organización del documento}
+
+Se presentan requisitos y restricciones, escenarios, vistas arquitectónicas y atributos de calidad. Las imágenes provienen de archivos PlantUML versionados; el PDF las incorpora como PNG.\par
+
+\section*{2. Objetivos y restricciones arquitectónicas}
+\addcontentsline{toc}{section}{2. Objetivos y restricciones arquitectónicas}
+
+\subsection*{2.1. Priorización de requisitos funcionales}
+\addcontentsline{toc}{subsection}{2.1. Priorización de requisitos funcionales}
+
+La prioridad alta corresponde a extraer páginas completas, filtrar Tacna, conservar el esquema, calcular indicadores, buscar y abrir estudios. La conservación del CSV previo ante errores es obligatoria. El PBIX y la documentación son entregables complementarios del curso.\par
+
+\subsection*{2.2. Requisitos no funcionales y atributos de calidad}
+\addcontentsline{toc}{subsection}{2.2. Requisitos no funcionales y atributos de calidad}
+
+Se priorizan integridad, transparencia de límites, contenido seguro y facilidad de mantenimiento. La tabla paginada limita el número de filas renderizadas. La accesibilidad usa etiquetas de formularios, foco visible, navegación por botones y mensajes de estado; no se declara una certificación de cumplimiento.\par
+
+\subsection*{2.3. Restricciones}
+\addcontentsline{toc}{subsection}{2.3. Restricciones}
+
+Se utiliza una sola fuente, sin coordenadas ni distritos estructurados. No hay autenticación propia, servidor de aplicación ni base de datos. El frontend descarga el CSV completo y filtra en el navegador. La clasificación es heurística y la actualización es semanal, no en tiempo real.\par
+
+\section*{3. Representación de la arquitectura del sistema}
+\addcontentsline{toc}{section}{3. Representación de la arquitectura del sistema}
+
+\subsection*{3.1. Vista de casos de uso}
+\addcontentsline{toc}{subsection}{3.1. Vista de casos de uso}
+
+El visitante consulta, filtra, busca y abre el documento. El mantenedor ejecuta y supervisa la actualización. Los escenarios enlazan los módulos de extracción, transformación, almacenamiento y presentación.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/casos_uso.png}
+\caption{Casos de uso}\end{figure}
+
+\subsection*{3.2. Vista lógica}
+\addcontentsline{toc}{subsection}{3.2. Vista lógica}
+
+\subsubsection*{3.2.1. Subsistemas y paquetes}
+\addcontentsline{toc}{subsubsection}{3.2.1. Subsistemas y paquetes}
+
+ETL se compone de extract\_oaipmh.py, transform\_oaipmh.py, load\_oaipmh.py y main\_oaipmh.py. Presentación se compone del PBIX y de index.html, styles.css, core.js y app.js. core.js concentra lectura del CSV, filtros, indicadores y validación de enlaces; app.js controla interfaz y paginación.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/paquetes.png}
+\caption{Paquetes de implementación}\end{figure}
+
+\subsubsection*{3.2.2. Secuencia y colaboración}
+\addcontentsline{toc}{subsubsection}{3.2.2. Secuencia y colaboración}
+
+La interfaz solicita el CSV al origen público, valida su esquema, actualiza indicadores y renderiza la tabla. Los filtros se ejecutan en memoria, sin una solicitud adicional por cada búsqueda.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/secuencia.png}
+\caption{Secuencia de consulta}\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/colaboracion.png}
+\caption{Colaboración entre módulos}\end{figure}
+
+\subsubsection*{3.2.3. Objetos y modelo de clases conceptual}
+\addcontentsline{toc}{subsubsection}{3.2.3. Objetos y modelo de clases conceptual}
+
+Un registro contiene título, autores, año, abstract, enlace, materias, universidad y nivel de madurez. Autores y materias son textos con varios valores, no entidades normalizadas ni claves foráneas. El diagrama de clases es conceptual: el código usa funciones y objetos de datos simples.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/objeto.png}
+\caption{Ejemplo de objeto de investigación}\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
+\caption{Modelo conceptual de investigación}\end{figure}
+
+\subsubsection*{3.2.4. Almacenamiento de datos}
+\addcontentsline{toc}{subsubsection}{3.2.4. Almacenamiento de datos}
+
+La persistencia es data/investigaciones\_tacna.csv, codificado en UTF-8. No existe esquema relacional ni servidor SQL. Los tipos son texto para siete campos y entero para anio. El PBIX importa el CSV; el sitio lo consulta al abrirse. No se inventa un identificador permanente: el conteo corresponde a filas del dataset.\par
+
+\subsection*{3.3. Vista de implementación}
+\addcontentsline{toc}{subsection}{3.3. Vista de implementación}
+
+\subsubsection*{3.3.1. Arquitectura del software}
+\addcontentsline{toc}{subsubsection}{3.3.1. Arquitectura del software}
+
+La orquestación usa configuración JSON y llama extracción, transformación y carga. La transformación aplica Tacna, año válido, limpieza y clasificación. El loader exige columnas completas y rechaza resultados vacíos.\par
+
+\subsubsection*{3.3.2. Componentes}
+\addcontentsline{toc}{subsubsection}{3.3.2. Componentes}
+
+Los componentes de integración y consulta comparten el CSV, sin comunicación directa entre Power BI y el frontend. La versión web pública permite navegar sin Power BI Service.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/componentes.png}
+\caption{Componentes del sistema}\end{figure}
+
+\subsection*{3.4. Vista de procesos}
+\addcontentsline{toc}{subsection}{3.4. Vista de procesos}
+
+GitHub Actions ejecuta pruebas y ETL los domingos a las 00:17 de Perú, ante cambios del código o manualmente. Si falla la extracción, el proceso no publica resultados parciales. Si el dataset no cambia, no crea un commit. El navegador carga el archivo vigente y recalcula localmente los filtros.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/actividad.png}
+\caption{Actividad del ETL y tratamiento de errores}\end{figure}
+
+\subsection*{3.5. Vista de despliegue}
+\addcontentsline{toc}{subsection}{3.5. Vista de despliegue}
+
+UNJBG expone OAI-PMH mediante HTTPS. Un runner de GitHub Actions ejecuta Python y publica el CSV en el repositorio público. GitHub Pages sirve los archivos estáticos. El navegador consulta el CSV Raw; Power BI Desktop usa una consulta M equivalente. El repositorio privado conserva los entregables del curso.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/despliegue.png}
+\caption{Despliegue}\end{figure}
+
+\section*{4. Atributos de calidad del software}
+\addcontentsline{toc}{section}{4. Atributos de calidad del software}
+
+\subsection*{4.1. Escenario de funcionalidad}
+\addcontentsline{toc}{subsection}{4.1. Escenario de funcionalidad}
+
+Al cargar el corte inicial, el panorama muestra 4.016 investigaciones y la selección de producción devuelve 7. El escenario verifica correspondencia entre datos, indicadores y tabla, no exactitud científica del documento.\par
+
+\subsection*{4.2. Escenario de usabilidad}
+\addcontentsline{toc}{subsection}{4.2. Escenario de usabilidad}
+
+El visitante alterna páginas y aplica filtros sin perder su selección. La tabla muestra 25 filas y permite abrir resúmenes. Se verificó ausencia de desbordamiento global a 390 px, manteniendo desplazamiento horizontal dentro de la tabla.\par
+
+\subsection*{4.3. Escenario de confiabilidad}
+\addcontentsline{toc}{subsection}{4.3. Escenario de confiabilidad}
+
+Un error en una página de extracción aborta el ETL. Un fallo de descarga web presenta un mensaje y botón de reintento, sin cifras sin verificar. No se promete disponibilidad continua de los proveedores.\par
+
+\subsection*{4.4. Escenario de rendimiento}
+\addcontentsline{toc}{subsection}{4.4. Escenario de rendimiento}
+
+Las búsquedas se ejecutan en memoria y la tabla se limita a 25 filas. La descarga inicial comprende el CSV completo. No se dispone de benchmark sistemático, percentiles ni SLA; un crecimiento sustancial exigiría evaluar el tamaño de descarga y la estrategia de consulta.\par
+
+\subsection*{4.5. Escenario de mantenibilidad}
+\addcontentsline{toc}{subsection}{4.5. Escenario de mantenibilidad}
+
+Las pruebas Python cubren filtro Tacna, año de publicación, error de paginación y conservación del CSV ante datos vacíos. Las pruebas JavaScript cubren parser, filtros, indicadores, búsqueda con acentos y enlaces. Los archivos de configuración, LaTeX y PlantUML están versionados.\par
+
+\subsection*{4.6. Otros escenarios: seguridad y portabilidad}
+\addcontentsline{toc}{subsection}{4.6. Otros escenarios: seguridad y portabilidad}
+
+El sitio inserta los datos mediante textContent y acepta enlaces HTTP/HTTPS. No contiene tokens. El PBIX no se publica como archivo en el repositorio de datos; permanece en el proyecto privado. La web usa estándares de navegador y no requiere una instalación local para el visitante. No se ha efectuado una auditoría externa de seguridad.\par
+
+\section*{Referencias}
+\addcontentsline{toc}{section}{Referencias}
+
+\noindent\textbullet\enspace OAI-PMH: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+
+\noindent\textbullet\enspace GitHub Actions: \url{https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows}\par
+
+\noindent\textbullet\enspace GitHub Pages: \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}\par
+
+\noindent\textbullet\enspace PlantUML: \url{https://plantuml.com/starting}\par
+
+\end{document}

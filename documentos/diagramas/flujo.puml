@@ -1,0 +1,18 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam backgroundColor white
+rectangle "Repositorio UNJBG\nOAI-PMH / XML" as origen
+rectangle "ETL Python\nExtraer · filtrar · transformar" as etl
+file "investigaciones_tacna.csv\n8 columnas UTF-8" as csv
+rectangle "Power BI Desktop\nInforme PBIX" as pbi
+rectangle "Dashboard web\nPanorama / Explorar" as web
+origen -down-> etl : ListRecords y resumptionToken
+etl -down-> csv : Solo mención de Tacna y año válido
+csv -down-> pbi : Power Query Web
+csv -down-> web : fetch HTTPS
+note right of etl
+  GitHub Actions: actualización semanal
+  Fallo: conservar CSV anterior
+end note
+@enduml

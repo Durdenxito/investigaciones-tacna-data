@@ -1,0 +1,12 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+object "app.js\ncontrol de interfaz" as app
+object "core.js\nfunciones de datos" as core
+object "CSV Raw\norigen público" as csv
+object "DOM\nvista del navegador" as dom
+app --> csv : 1. fetch()
+app --> core : 2. parseCSV()
+app --> core : 3. filterRecords() / stats()
+app --> dom : 4. renderCharts() / renderTable()
+@enduml

@@ -1,0 +1,277 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage[hidelinks,unicode]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setstretch{1.12}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Universidad Privada de Tacna}
+\fancyhead[R]{\small FD02}
+\fancyfoot[C]{\small\thepage}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
+\hypersetup{pdftitle={Dashboard de investigación — Documento de Visión},pdfauthor={Enzo Leonel Laqui Luyo}}
+\begin{document}
+\begin{titlepage}\centering
+\includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
+\vspace{0.5cm}
+{\fontsize{18}{22}\selectfont\bfseries UNIVERSIDAD PRIVADA DE TACNA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries FACULTAD DE INGENIERIA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries Escuela Profesional de Ingeniería de Sistemas\par}
+\vspace{1.1cm}
+{\fontsize{18}{22}\selectfont\bfseries Proyecto\\ Dashboard de investigación\par}
+\vspace{0.8cm}
+{\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Integrantes:\par}
+\vspace{0.25cm}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+\vfill
+{\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
+\end{titlepage}
+\setcounter{page}{1}
+{\Large\bfseries Dashboard de investigación\par}
+\vspace{0.6cm}
+{\Large\bfseries Documento de Visión\par}
+\vspace{0.5cm}
+Versión 1.0\par
+\vspace{1cm}
+\textbf{CONTROL DE VERSIONES}
+\begingroup\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
+\hline
+\textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
+1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+\end{longtable}
+\endgroup
+\vspace{0.4cm}
+Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+\clearpage
+\renewcommand{\contentsname}{ÍNDICE GENERAL}
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{0em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1em}{0em}}
+\makeatother
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+
+
+\section*{1. Introducción}
+\addcontentsline{toc}{section}{1. Introducción}
+
+\subsection*{1.1. Propósito}
+\addcontentsline{toc}{subsection}{1.1. Propósito}
+
+Definir la visión y el alcance del Dashboard de investigación, relacionando las necesidades de consulta con las capacidades entregadas. El documento sirve al estudiante responsable y al docente del curso Inteligencia de negocios.\par
+
+\subsection*{1.2. Alcance}
+\addcontentsline{toc}{subsection}{1.2. Alcance}
+
+La solución abarca extracción OAI-PMH de UNJBG, selección por la palabra Tacna, transformación, CSV, informe Power BI y dashboard web público. No incluye validación científica de las tesis, verificación de despliegues, otras universidades ni consultas a la API de repositorios de software.\par
+
+\subsection*{1.3. Definiciones, siglas y abreviaturas}
+\addcontentsline{toc}{subsection}{1.3. Definiciones, siglas y abreviaturas}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Término} & \textbf{Significado} \\ \hline\endhead
+ETL & Extracción, transformación y carga de datos \\ \hline
+OAI-PMH & Protocolo para recolectar metadatos de repositorios \\ \hline
+CSV & Archivo de valores separados por comas \\ \hline
+PBIX & Archivo del informe de Power BI Desktop \\ \hline
+Madurez estimada & Clasificación textual del resumen, sin confirmar aplicación real \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{1.4. Referencias}
+\addcontentsline{toc}{subsection}{1.4. Referencias}
+
+Los documentos FD01, FD03 y FD04 describen factibilidad, requisitos y arquitectura. La fuente es el repositorio UNJBG y las especificaciones técnicas se enlazan al final de este informe.\par
+
+\subsection*{1.5. Visión general}
+\addcontentsline{toc}{subsection}{1.5. Visión general}
+
+Ofrecer una consulta sencilla y reproducible que permita pasar de un indicador agregado al estudio original, conservando el contexto y las limitaciones de los datos.\par
+
+\section*{2. Posicionamiento}
+\addcontentsline{toc}{section}{2. Posicionamiento}
+
+\subsection*{2.1. Oportunidad de negocio}
+\addcontentsline{toc}{subsection}{2.1. Oportunidad de negocio}
+
+Se identifica una oportunidad de servicio académico: consolidar información ya disponible y facilitar su exploración. No se plantea venta, monetización ni un cliente con contrato.\par
+
+\subsection*{2.2. Definición del problema}
+\addcontentsline{toc}{subsection}{2.2. Definición del problema}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Elemento} & \textbf{Descripción} \\ \hline\endhead
+Problema & Consulta dispersa y análisis manual de metadatos \\ \hline
+Afectados & Estudiantes, docentes e investigadores interesados en Tacna \\ \hline
+Efecto & Dificultad para comparar años y localizar estudios relacionados \\ \hline
+Solución & Dataset estructurado e informe con filtros y enlaces \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{3. Descripción de los interesados y usuarios}
+\addcontentsline{toc}{section}{3. Descripción de los interesados y usuarios}
+
+\subsection*{3.1. Resumen de los interesados}
+\addcontentsline{toc}{subsection}{3.1. Resumen de los interesados}
+
+El estudiante responsable mantiene el proyecto. El docente evalúa los entregables. UNJBG es la fuente documental, sin que ello implique participación formal como cliente.\par
+
+\subsection*{3.2. Resumen de los usuarios}
+\addcontentsline{toc}{subsection}{3.2. Resumen de los usuarios}
+
+El usuario visitante consulta indicadores y estudios desde un navegador. El usuario académico puede abrir el PBIX y revisar el modelo. El mantenedor ejecuta y supervisa el ETL.\par
+
+\subsection*{3.3. Entorno de usuario}
+\addcontentsline{toc}{subsection}{3.3. Entorno de usuario}
+
+El dashboard público se utiliza en navegadores de escritorio o móvil con Internet. Power BI Desktop se utiliza para el informe del curso. La navegación web no requiere una cuenta de Power BI.\par
+
+\subsection*{3.4. Perfiles de los interesados}
+\addcontentsline{toc}{subsection}{3.4. Perfiles de los interesados}
+
+El docente necesita evidencia coherente y reproducible. El estudiante necesita entregar código, diagramas e informes. La fuente académica debe permanecer identificada y sus documentos deben conservar sus derechos originales.\par
+
+\subsection*{3.5. Perfiles de los usuarios}
+\addcontentsline{toc}{subsection}{3.5. Perfiles de los usuarios}
+
+El visitante tiene conocimientos básicos de navegación y lectura de gráficos. El mantenedor requiere manejo elemental de Python y GitHub. Los roles describen el uso del sistema; no existe gestión de cuentas dentro del sitio.\par
+
+\subsection*{3.6. Necesidades de los interesados y usuarios}
+\addcontentsline{toc}{subsection}{3.6. Necesidades de los interesados y usuarios}
+
+\noindent\textbullet\enspace Conocer el volumen de publicaciones y su distribución anual.\par
+
+\noindent\textbullet\enspace Filtrar por año y madurez estimada, buscar texto y consultar resúmenes.\par
+
+\noindent\textbullet\enspace Abrir el documento original para verificar las señales de aplicación.\par
+
+\noindent\textbullet\enspace Conservar un criterio de selección transparente y actualizar sin rehacer manualmente el dataset.\par
+
+\section*{4. Vista general del producto}
+\addcontentsline{toc}{section}{4. Vista general del producto}
+
+\subsection*{4.1. Perspectiva del producto}
+\addcontentsline{toc}{subsection}{4.1. Perspectiva del producto}
+
+El dashboard complementa el repositorio original. El sitio web y el informe PBIX consumen el mismo esquema CSV. La publicación pública utiliza GitHub Pages porque no depende de habilitar Publicar en la web en Power BI Service.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/contexto.png}
+\caption{Contexto del producto}\end{figure}
+
+\subsection*{4.2. Resumen de capacidades}
+\addcontentsline{toc}{subsection}{4.2. Resumen de capacidades}
+
+Dos páginas: Panorama, con indicadores y gráficos, y Explorar investigaciones, con filtros compartidos, tabla paginada, resúmenes y enlaces. Los indicadores son total, señales de aplicación, porcentaje con señales y señales de producción.\par
+
+\subsection*{4.3. Suposiciones y dependencias}
+\addcontentsline{toc}{subsection}{4.3. Suposiciones y dependencias}
+
+Se requiere disponibilidad de UNJBG, Internet y GitHub. Se asume continuidad del esquema OAI Dublin Core. El cron puede demorarse o desactivarse por inactividad; el responsable revisa Actions. El sitio lee el CSV al abrirse o recargarse.\par
+
+\subsection*{4.4. Costos y precios}
+\addcontentsline{toc}{subsection}{4.4. Costos y precios}
+
+El presupuesto académico referencial es S/ 820 valorizados, con S/ 100 operativos y S/ 720 de esfuerzo estimado. No existe precio de venta ni cobro al visitante. Los importes no son gastos comprobados.\par
+
+\subsection*{4.5. Licenciamiento e instalación}
+\addcontentsline{toc}{subsection}{4.5. Licenciamiento e instalación}
+
+La consulta web no requiere instalación. Para el PBIX se utiliza Power BI Desktop y para mantenimiento, Python con las dependencias del proyecto. No se declara una licencia propia del código mientras no sea elegida por su autor; los documentos originales conservan sus derechos.\par
+
+\section*{5. Características del producto}
+\addcontentsline{toc}{section}{5. Características del producto}
+
+\noindent\textbullet\enspace Extracción paginada completa, sin publicar resultados parciales ante un error.\par
+
+\noindent\textbullet\enspace Selección por Tacna en título, resumen o materias, sin distinguir mayúsculas.\par
+
+\noindent\textbullet\enspace Año de publicación separado de la fecha de carga al repositorio.\par
+
+\noindent\textbullet\enspace Clasificación heurística en Teórico, Prototipo / Piloto y En producción.\par
+
+\noindent\textbullet\enspace Lectura de datos públicos, filtros, paginación y enlaces seguros al estudio.\par
+
+\section*{6. Restricciones}
+\addcontentsline{toc}{section}{6. Restricciones}
+
+La cobertura es una universidad. Los registros sin año válido se excluyen. No se dispone de ubicación estructurada por distrito, por lo que no se incluye un mapa. Las señales de madurez pueden contener falsos positivos. No se garantiza actualización en tiempo real.\par
+
+\section*{7. Rangos de calidad}
+\addcontentsline{toc}{section}{7. Rangos de calidad}
+
+Se verifica integridad del esquema de ocho columnas, comportamiento correcto de filtros y mantenimiento del CSV anterior si falla el ETL. La vista móvil fue revisada a 390 píxeles de ancho. No se han realizado pruebas de carga masiva ni una auditoría integral de accesibilidad.\par
+
+\section*{8. Precedencia y prioridad}
+\addcontentsline{toc}{section}{8. Precedencia y prioridad}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Prioridad} & \textbf{Capacidad} & \textbf{Justificación} \\ \hline\endhead
+Alta & ETL y selección Tacna & Define el contenido confiable del informe \\ \hline
+Alta & Indicadores, filtros y enlaces & Resuelve la consulta principal \\ \hline
+Alta & Manejo de errores & Evita mostrar datos incompletos \\ \hline
+Media & PBIX y documentación & Permite evaluar y reproducir la entrega \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{9. Otros requerimientos del producto}
+\addcontentsline{toc}{section}{9. Otros requerimientos del producto}
+
+\subsection*{9.1. Condiciones de reutilización}
+\addcontentsline{toc}{subsection}{9.1. Condiciones de reutilización}
+
+Mantener atribución a UNJBG y no presentar la clasificación como una evaluación institucional. Cualquier reutilización de los documentos originales exige revisar sus condiciones específicas.\par
+
+\subsection*{9.2. Comunicación y plataforma}
+\addcontentsline{toc}{subsection}{9.2. Comunicación y plataforma}
+
+Usar HTTPS para los orígenes públicos, XML OAI-PMH en extracción y CSV UTF-8 en salida. El frontend utiliza HTML, CSS y JavaScript, sin servidor de aplicación propio ni credenciales embebidas.\par
+
+\subsection*{9.3. Calidad y seguridad}
+\addcontentsline{toc}{subsection}{9.3. Calidad y seguridad}
+
+Mostrar errores de descarga y permitir reintentar. Insertar los textos del CSV mediante nodos de texto, no HTML. Aceptar solamente enlaces HTTP o HTTPS. Proteger las credenciales de mantenimiento fuera del sitio.\par
+
+\section*{Conclusiones}
+\addcontentsline{toc}{section}{Conclusiones}
+
+La visión se concreta en una solución pequeña con fuente única y salidas complementarias. La versión web permite la consulta pública y el PBIX conserva el trabajo de inteligencia de negocios.\par
+
+\section*{Recomendaciones}
+\addcontentsline{toc}{section}{Recomendaciones}
+
+Revisar periódicamente la automatización, contrastar los casos clasificados como producción con sus documentos y evitar comparaciones que atribuyan al dataset cobertura regional completa.\par
+
+\section*{Bibliografía y webgrafía}
+\addcontentsline{toc}{section}{Bibliografía y webgrafía}
+
+\noindent\textbullet\enspace UNJBG, repositorio institucional: \url{https://repositorio.unjbg.edu.pe/}\par
+
+\noindent\textbullet\enspace Open Archives Initiative, OAI-PMH 2.0: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+
+\noindent\textbullet\enspace Microsoft, conector Texto/CSV: \url{https://learn.microsoft.com/power-query/connectors/textcsv}\par
+
+\noindent\textbullet\enspace GitHub, GitHub Pages: \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}\par
+
+\end{document}

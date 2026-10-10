@@ -1,0 +1,29 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+start
+:Evento semanal, manual o cambio de código;
+:Ejecutar pruebas;
+if (¿Pruebas correctas?) then (sí)
+  :Extraer todas las páginas OAI-PMH;
+  if (¿Extracción completa?) then (sí)
+    :Filtrar palabra Tacna en título, resumen o materias;
+    :Validar año y clasificar señales del resumen;
+    if (¿Hay registros válidos?) then (sí)
+      :Exportar CSV de ocho columnas;
+      if (¿El CSV cambió?) then (sí)
+        :Commit y push al repositorio;
+      else (no)
+        :Finalizar sin nuevo commit;
+      endif
+    else (no)
+      :Error; conservar CSV anterior;
+    endif
+  else (no)
+    :Error; no publicar datos parciales;
+  endif
+else (no)
+  :Detener actualización;
+endif
+stop
+@enduml

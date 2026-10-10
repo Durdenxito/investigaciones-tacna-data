@@ -1,0 +1,23 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+actor Visitante
+participant "Interfaz\napp.js" as app
+participant "GitHub Raw" as raw
+participant "Funciones\ncore.js" as core
+Visitante -> app : Abrir dashboard
+app -> raw : GET CSV
+alt Descarga correcta
+  raw --> app : CSV UTF-8
+  app -> core : parseCSV(texto)
+  core --> app : Registros validados
+  app --> Visitante : Indicadores y páginas
+  Visitante -> app : Año, madurez o búsqueda
+  app -> core : filterRecords() y stats()
+  core --> app : Selección e indicadores
+  app --> Visitante : Actualizar gráficos y 25 filas
+else Descarga fallida
+  raw --> app : Error HTTP o red
+  app --> Visitante : Mensaje y botón Reintentar
+end
+@enduml

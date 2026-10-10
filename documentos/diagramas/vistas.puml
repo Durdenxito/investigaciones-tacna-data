@@ -1,0 +1,13 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+rectangle "Vista lógica\nFunciones y esquema CSV" as logica
+rectangle "Vista de implementación\nPython, M/DAX y JS" as implementacion
+rectangle "Escenarios (+1)\nConsultar, filtrar, abrir y actualizar" as escenarios
+rectangle "Vista de procesos\nETL y carga en navegador" as procesos
+rectangle "Vista de despliegue\nUNJBG, GitHub y usuario" as despliegue
+escenarios --> logica
+escenarios --> implementacion
+escenarios --> procesos
+escenarios --> despliegue
+@enduml

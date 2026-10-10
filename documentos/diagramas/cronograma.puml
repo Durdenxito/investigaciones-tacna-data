@@ -1,0 +1,14 @@
+@startgantt
+skinparam defaultFontName Arial
+title Plan referencial de cuatro semanas
+Project starts 2026-10-12
+printscale weekly
+[Análisis y requisitos] lasts 7 days
+[ETL y validación] lasts 7 days
+[ETL y validación] starts at [Análisis y requisitos]'s end
+[PBIX y dashboard web] lasts 7 days
+[PBIX y dashboard web] starts at [ETL y validación]'s end
+[Pruebas y documentación] lasts 7 days
+[Pruebas y documentación] starts at [PBIX y dashboard web]'s end
+footer Referencial: no representa fechas reales de ejecución
+@endgantt

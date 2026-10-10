@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+skinparam defaultFontName Arial
+skinparam shadowing false
+actor "Visitante" as lector
+actor "Mantenedor" as autor
+rectangle "Dashboard de investigación" as sistema
+rectangle "UNJBG\nFuente de metadatos" as fuente
+rectangle "GitHub\nDatos y publicación" as git
+lector --> sistema : Consultar estudios
+autor --> git : Mantener ETL y revisar Actions
+fuente --> sistema : Metadatos académicos
+sistema --> git : CSV y sitio público
+note bottom of sistema : Selección por mención de Tacna; madurez estimada
+@enduml

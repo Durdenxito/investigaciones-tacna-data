@@ -1,0 +1,14 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+component "UNJBG\nOAI-PMH" as fuente
+component "GitHub Actions\nPruebas + ETL Python" as etl
+artifact "CSV público" as csv
+component "GitHub Pages\nHTML / CSS / JavaScript" as sitio
+component "Power BI Desktop\nPower Query / DAX / PBIX" as pbi
+fuente --> etl : XML / HTTPS
+etl --> csv : Commit si cambia
+csv --> sitio : Lectura al abrir o recargar
+csv --> pbi : Actualizar desde origen Web
+note bottom of pbi : Power BI Service no está configurado
+@enduml

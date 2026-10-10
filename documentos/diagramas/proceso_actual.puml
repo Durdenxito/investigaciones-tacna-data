@@ -1,0 +1,11 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+start
+:Buscar un tema en el repositorio;
+:Abrir documentos individuales;
+:Anotar autores, año y materias;
+:Construir comparación manual;
+:Volver a recopilar para actualizar;
+stop
+@enduml

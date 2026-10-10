@@ -23,3 +23,9 @@ node tests/test_web.cjs
 
 Para ejecutar el ETL localmente: `python etl/main_oaipmh.py`.
 Para ver el sitio localmente: `python -m http.server 8765 --bind 127.0.0.1` y abrir `http://127.0.0.1:8765/web/`.
+
+## Documentación completada — Dashboard de investigación
+
+Los seis Word FD01 a FD06 están completados con los datos del curso y sus diagramas. Los PDF se encuentran en [documentos/pdf/](documentos/pdf/). Las fuentes XeLaTeX, imágenes PNG, diagramas PlantUML y plantillas originales están en [documentos/](documentos/README.md).
+
+Curso: Inteligencia de negocios. Docente: Patrick Cuadros Quiroga. Integrante: Enzo Leonel Laqui Luyo (2022073907). Las estimaciones de presupuesto y cronograma están identificadas como referenciales, sin atribuir gastos o aprobaciones no documentados.

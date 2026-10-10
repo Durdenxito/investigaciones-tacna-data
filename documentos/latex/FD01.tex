@@ -1,0 +1,253 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage[hidelinks,unicode]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setstretch{1.12}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Universidad Privada de Tacna}
+\fancyhead[R]{\small FD01}
+\fancyfoot[C]{\small\thepage}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
+\hypersetup{pdftitle={Dashboard de investigación — Informe de Factibilidad},pdfauthor={Enzo Leonel Laqui Luyo}}
+\begin{document}
+\begin{titlepage}\centering
+\includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
+\vspace{0.5cm}
+{\fontsize{18}{22}\selectfont\bfseries UNIVERSIDAD PRIVADA DE TACNA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries FACULTAD DE INGENIERIA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries Escuela Profesional de Ingeniería de Sistemas\par}
+\vspace{1.1cm}
+{\fontsize{18}{22}\selectfont\bfseries Proyecto\\ Dashboard de investigación\par}
+\vspace{0.8cm}
+{\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Integrantes:\par}
+\vspace{0.25cm}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+\vfill
+{\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
+\end{titlepage}
+\setcounter{page}{1}
+{\Large\bfseries Dashboard de investigación\par}
+\vspace{0.6cm}
+{\Large\bfseries Informe de Factibilidad\par}
+\vspace{0.5cm}
+Versión 1.0\par
+\vspace{1cm}
+\textbf{CONTROL DE VERSIONES}
+\begingroup\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
+\hline
+\textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
+1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+\end{longtable}
+\endgroup
+\vspace{0.4cm}
+Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+\clearpage
+\renewcommand{\contentsname}{ÍNDICE GENERAL}
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{0em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1em}{0em}}
+\makeatother
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+
+
+\section*{1. Descripción del proyecto}
+\addcontentsline{toc}{section}{1. Descripción del proyecto}
+
+\subsection*{1.1. Nombre del proyecto}
+\addcontentsline{toc}{subsection}{1.1. Nombre del proyecto}
+
+Dashboard de investigación. Proyecto académico de la Escuela Profesional de Ingeniería de Sistemas de la Universidad Privada de Tacna, desarrollado para el curso Inteligencia de negocios.\par
+
+\subsection*{1.2. Duración del proyecto}
+\addcontentsline{toc}{subsection}{1.2. Duración del proyecto}
+
+El plan referencial comprende cuatro semanas: análisis, integración de datos, visualización y validación. La versión descrita en este informe se encuentra implementada al 10 de octubre de 2026. El plazo es una estimación de planificación, no un registro de horas efectivamente trabajadas.\par
+
+\subsection*{1.3. Descripción}
+\addcontentsline{toc}{subsection}{1.3. Descripción}
+
+El proyecto reúne metadatos del repositorio de la Universidad Nacional Jorge Basadre Grohmann (UNJBG) mediante OAI-PMH. Un proceso ETL filtra investigaciones que mencionan la palabra Tacna en título, resumen o materias, normaliza el año y genera un CSV. Power BI utiliza ese archivo para un informe de dos páginas. Una versión web pública permite consultar los indicadores sin una cuenta de Power BI.\par
+
+El alcance geográfico se identifica por mención textual; no demuestra que cada estudio se haya ejecutado en Tacna. La fuente actual es únicamente UNJBG. El sistema no consulta proyectos de software en GitHub; GitHub almacena el código, el dataset y el sitio.\par
+
+\subsection*{1.4. Objetivos}
+\addcontentsline{toc}{subsection}{1.4. Objetivos}
+
+\subsubsection*{1.4.1. Objetivo general}
+\addcontentsline{toc}{subsubsection}{1.4.1. Objetivo general}
+
+Facilitar la consulta y el análisis descriptivo de investigaciones de la UNJBG que mencionan Tacna, mediante indicadores, filtros y acceso al documento original.\par
+
+\subsubsection*{1.4.2. Objetivos específicos}
+\addcontentsline{toc}{subsubsection}{1.4.2. Objetivos específicos}
+
+\noindent\textbullet\enspace Automatizar la extracción paginada de metadatos mediante OAI-PMH.\par
+
+\noindent\textbullet\enspace Generar un dataset de ocho columnas con un criterio de selección reproducible.\par
+
+\noindent\textbullet\enspace Mostrar volumen por año y señales textuales de aplicación, diferenciándolas de implementaciones comprobadas.\par
+
+\noindent\textbullet\enspace Permitir búsquedas por título, autor o tema y abrir los documentos de origen.\par
+
+\noindent\textbullet\enspace Publicar una versión web y actualizar semanalmente el CSV mediante GitHub Actions.\par
+
+\section*{2. Riesgos}
+\addcontentsline{toc}{section}{2. Riesgos}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Riesgo} & \textbf{Efecto} & \textbf{Medida de tratamiento} \\ \hline\endhead
+Indisponibilidad de UNJBG & No se obtienen nuevos registros & El ETL termina con error y conserva el CSV anterior \\ \hline
+Metadatos incompletos & Exclusión de registros sin año válido & Validar el esquema e informar la limitación \\ \hline
+Clasificación por palabras & Posibles falsos positivos de madurez & Mostrar señales y pedir revisión del documento \\ \hline
+Restricción de Power BI Service & No es posible publicar el informe anónimamente & Mantener la versión web en GitHub Pages \\ \hline
+Desactivación del cron & Dataset desactualizado & Revisar Actions y reactivar o ejecutar manualmente \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{3. Análisis de la situación actual}
+\addcontentsline{toc}{section}{3. Análisis de la situación actual}
+
+\subsection*{3.1. Planteamiento del problema}
+\addcontentsline{toc}{subsection}{3.1. Planteamiento del problema}
+
+La búsqueda individual en el repositorio académico permite acceder a documentos, pero no ofrece en este proyecto una vista consolidada del volumen por año, de las materias ni de las posibles señales de aplicación. La revisión manual dificulta encontrar estudios relacionados y repetir el análisis con los mismos criterios.\par
+
+Se necesita integrar esos metadatos en una salida estructurada, conservar el enlace al estudio y presentar resultados interpretables. La solución complementa el repositorio original y no reemplaza su gestión documental.\par
+
+\subsection*{3.2. Consideraciones de hardware y software}
+\addcontentsline{toc}{subsection}{3.2. Consideraciones de hardware y software}
+
+Se utiliza una computadora existente con acceso a Internet, Python con pandas y requests, Power BI Desktop para el PBIX y un navegador para el dashboard web. Como configuración de referencia se propone Windows de 64 bits y 8 GB de RAM; no se presenta como un requisito mínimo medido. No se requiere comprar un servidor ni contratar un dominio.\par
+
+\section*{4. Estudio de factibilidad}
+\addcontentsline{toc}{section}{4. Estudio de factibilidad}
+
+La evaluación se basa en la ejecución del ETL, las pruebas del código, el informe PBIX disponible y la publicación web. La aprobación académica corresponde al docente; no se registra como aprobada en este documento.\par
+
+\subsection*{4.1. Factibilidad técnica}
+\addcontentsline{toc}{subsection}{4.1. Factibilidad técnica}
+
+El ETL y el sitio ya funcionan con el dataset real. La extracción completa comprende 5.867 registros; el filtro conserva 4.016 en el corte del 10/10/2026. La automatización utiliza GitHub Actions y el sitio está publicado en GitHub Pages. La solución es técnicamente viable dentro de este alcance y depende de la disponibilidad de UNJBG y GitHub.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/flujo.png}
+\caption{Flujo de información del proyecto}\end{figure}
+
+\subsection*{4.2. Factibilidad económica}
+\addcontentsline{toc}{subsection}{4.2. Factibilidad económica}
+
+El presupuesto es referencial. Se usa equipo existente y herramientas disponibles; no se afirma que los importes hayan sido pagados. La versión web evita que el acceso público dependa de una licencia de Power BI.\par
+
+\subsubsection*{4.2.1. Costos generales}
+\addcontentsline{toc}{subsubsection}{4.2.1. Costos generales}
+
+Se considera S/ 20 para materiales y preparación de la entrega. La computadora se reutiliza y no se carga como una compra nueva.\par
+
+\subsubsection*{4.2.2. Costos operativos durante el desarrollo}
+\addcontentsline{toc}{subsubsection}{4.2.2. Costos operativos durante el desarrollo}
+
+Se estima S/ 60 de conectividad y S/ 20 de consumo eléctrico durante el periodo de trabajo. Estos importes son asignaciones académicas, no mediciones de consumo incremental.\par
+
+\subsubsection*{4.2.3. Costos del ambiente}
+\addcontentsline{toc}{subsubsection}{4.2.3. Costos del ambiente}
+
+Se considera S/ 0 de desembolso adicional por dominio y servidor propio. La publicación se realiza con las cuentas y servicios disponibles. Los límites, políticas y planes de los proveedores deben revisarse si aumenta el uso.\par
+
+\subsubsection*{4.2.4. Costos de personal}
+\addcontentsline{toc}{subsubsection}{4.2.4. Costos de personal}
+
+Se valora el esfuerzo académico en 48 horas a S/ 15 por hora: S/ 720. No constituye remuneración acordada. El responsable asume análisis, implementación, pruebas y documentación; se plantea una dedicación referencial de 12 horas por semana.\par
+
+\subsubsection*{4.2.5. Costos totales del desarrollo}
+\addcontentsline{toc}{subsubsection}{4.2.5. Costos totales del desarrollo}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Concepto} & \textbf{Base de estimación} & \textbf{Importe referencial} \\ \hline\endhead
+Materiales & Preparación de entrega & S/ 20 \\ \hline
+Conectividad & Asignación para el periodo & S/ 60 \\ \hline
+Electricidad & Asignación para el periodo & S/ 20 \\ \hline
+Trabajo académico & 48 horas por S/ 15 & S/ 720 \\ \hline
+Total valorizado & Sin compra de equipo & S/ 820 \\ \hline
+\end{longtable}
+\endgroup
+
+El desembolso operativo estimado es S/ 100; S/ 720 representa esfuerzo valorizado. No existe contrato ni calendario de pagos. La aprobación del presupuesto está pendiente de evaluación académica.\par
+
+\subsection*{4.3. Factibilidad operativa}
+\addcontentsline{toc}{subsection}{4.3. Factibilidad operativa}
+
+Los visitantes utilizan filtros y enlaces sin instalar software. El responsable revisa las ejecuciones de Actions y puede actualizar el CSV manualmente. Estudiantes, docentes e investigadores son los beneficiarios previstos. No se dispone de una encuesta de aceptación; la facilidad de uso fue revisada mediante pruebas funcionales de navegador.\par
+
+\subsection*{4.4. Factibilidad legal}
+\addcontentsline{toc}{subsection}{4.4. Factibilidad legal}
+
+El sistema consulta metadatos expuestos por la fuente y remite al documento original. Publicar metadatos no transfiere derechos sobre las tesis. Se debe mantener atribución, atender solicitudes de corrección y comprobar las condiciones de reutilización de la fuente. No se afirma una autorización institucional ni una auditoría legal; las cuentas y documentos privados del proyecto no se publican en el sitio.\par
+
+\subsection*{4.5. Factibilidad social}
+\addcontentsline{toc}{subsection}{4.5. Factibilidad social}
+
+El acceso web facilita la exploración académica. Los resultados deben presentarse sin interpretar la madurez estimada como calidad científica ni como impacto demostrado. La cobertura de una sola universidad impide generalizar a toda la investigación regional.\par
+
+\subsection*{4.6. Factibilidad ambiental}
+\addcontentsline{toc}{subsection}{4.6. Factibilidad ambiental}
+
+Se reutiliza equipo, se privilegia la entrega digital y se actualiza con frecuencia semanal. No se cuenta con mediciones de consumo energético o huella de carbono; por tanto, no se atribuyen ahorros ambientales cuantificados.\par
+
+\section*{5. Análisis financiero}
+\addcontentsline{toc}{section}{5. Análisis financiero}
+
+\subsection*{5.1. Justificación de la inversión}
+\addcontentsline{toc}{subsection}{5.1. Justificación de la inversión}
+
+\subsubsection*{5.1.1. Beneficios del proyecto}
+\addcontentsline{toc}{subsubsection}{5.1.1. Beneficios del proyecto}
+
+El beneficio esperado es reducir la búsqueda repetitiva y disponer de datos estructurados. Son resultados tangibles el CSV, el PBIX y el dashboard publicado. Son beneficios intangibles la trazabilidad, la lectura conjunta de los indicadores y el acceso a documentos. No se han medido ahorro de tiempo, ingresos ni retorno monetario.\par
+
+\subsubsection*{5.1.2. Criterios de inversión}
+\addcontentsline{toc}{subsubsection}{5.1.2. Criterios de inversión}
+
+La comparación contempla revisión manual, publicación únicamente en Power BI y ETL con dashboard web. Se selecciona la última alternativa por su acceso público y reutilización de los recursos existentes; se mantiene el PBIX como entregable del curso.\par
+
+\subsubsection*{5.1.2.1. Relación beneficio/costo}
+\addcontentsline{toc}{subsubsection}{5.1.2.1. Relación beneficio/costo}
+
+No se calcula un cociente monetario porque no existe una valoración comprobada de beneficios. La decisión se fundamenta en viabilidad académica, alcance limitado y presupuesto estimado, no en una razón B/C inventada.\par
+
+\subsubsection*{5.1.2.2. Valor actual neto}
+\addcontentsline{toc}{subsubsection}{5.1.2.2. Valor actual neto}
+
+El VAN no se estima: el proyecto no tiene flujos de caja ni tasa de descuento definidos. No corresponde concluir rentabilidad financiera con la información disponible.\par
+
+\subsubsection*{5.1.2.3. Tasa interna de retorno}
+\addcontentsline{toc}{subsubsection}{5.1.2.3. Tasa interna de retorno}
+
+La TIR tampoco se calcula por falta de flujos monetarios. Una implementación comercial requeriría revisar costos de soporte, licenciamiento y beneficios medidos.\par
+
+\section*{6. Conclusiones}
+\addcontentsline{toc}{section}{6. Conclusiones}
+
+El proyecto es viable para el uso académico descrito: integra la fuente real, filtra con un criterio explícito y ofrece visualización pública. Los principales límites son cobertura de UNJBG, selección por mención y clasificación heurística. La evaluación económica es referencial y no acredita rentabilidad comercial.\par
+
+\end{document}

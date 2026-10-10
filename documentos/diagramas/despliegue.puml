@@ -1,0 +1,28 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+node "Fuente académica\nUNJBG" as fuente {
+  component "Endpoint OAI-PMH" as oai
+}
+node "GitHub" {
+  node "Runner de Actions" {
+    component "Python + pandas + requests" as etl
+  }
+  artifact "Repositorio público\ninvestigaciones-tacna-data" as repo
+  node "GitHub Pages" {
+    artifact "Archivos estáticos" as web
+  }
+  artifact "Repositorio privado del curso\nDocumentos y PBIX" as privado
+}
+node "Equipo del usuario" {
+  component "Navegador" as browser
+  component "Power BI Desktop" as desktop
+}
+oai --> etl : HTTPS
+etl --> repo : CSV
+repo --> web : Publicación de docs/
+browser --> web : HTTPS
+browser --> repo : CSV Raw / HTTPS
+desktop --> repo : CSV Raw / HTTPS
+privado .. desktop : Informe PBIX
+@enduml

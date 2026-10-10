@@ -1,0 +1,15 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+object "registro : Investigación" as registro {
+  titulo = "Estudio sobre Tacna"
+  autores = "Autor del estudio"
+  anio = 2025
+  abstract = "Descripción del estudio"
+  enlace = "URL original"
+  materias = "Tacna; tema"
+  universidad = "UNJBG"
+  nivel_madurez = "Teorico"
+}
+note right of registro : Ejemplo ilustrativo de estructura, no registro real
+@enduml

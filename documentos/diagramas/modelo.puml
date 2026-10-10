@@ -1,0 +1,20 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+class "Investigación\n(modelo conceptual)" as investigacion {
+  titulo : texto
+  autores : texto
+  anio : entero
+  abstract : texto
+  enlace : texto
+  materias : texto
+  universidad : texto
+  nivel_madurez : texto
+}
+note right of investigacion
+  Persistencia: CSV
+  Código: diccionarios, DataFrame y objetos JS
+  Autores y materias no están normalizados
+  Sin motor SQL ni clase de dominio implementada
+end note
+@enduml

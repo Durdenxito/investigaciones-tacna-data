@@ -1,0 +1,240 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage[hidelinks,unicode]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setstretch{1.12}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Universidad Privada de Tacna}
+\fancyhead[R]{\small FD05}
+\fancyfoot[C]{\small\thepage}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
+\hypersetup{pdftitle={Dashboard de investigación — Informe Final},pdfauthor={Enzo Leonel Laqui Luyo}}
+\begin{document}
+\begin{titlepage}\centering
+\includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
+\vspace{0.5cm}
+{\fontsize{18}{22}\selectfont\bfseries UNIVERSIDAD PRIVADA DE TACNA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries FACULTAD DE INGENIERIA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries Escuela Profesional de Ingeniería de Sistemas\par}
+\vspace{1.1cm}
+{\fontsize{18}{22}\selectfont\bfseries Proyecto\\ Dashboard de investigación\par}
+\vspace{0.8cm}
+{\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Integrantes:\par}
+\vspace{0.25cm}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+\vfill
+{\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
+\end{titlepage}
+\setcounter{page}{1}
+{\Large\bfseries Dashboard de investigación\par}
+\vspace{0.6cm}
+{\Large\bfseries Informe Final\par}
+\vspace{0.5cm}
+Versión 1.0\par
+\vspace{1cm}
+\textbf{CONTROL DE VERSIONES}
+\begingroup\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
+\hline
+\textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
+1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+\end{longtable}
+\endgroup
+\vspace{0.4cm}
+Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+\clearpage
+\renewcommand{\contentsname}{ÍNDICE GENERAL}
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{0em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1em}{0em}}
+\makeatother
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+
+
+\section*{1. Antecedentes}
+\addcontentsline{toc}{section}{1. Antecedentes}
+
+El proyecto nace de la necesidad académica de consultar investigaciones vinculadas con Tacna mediante una vista agregada. Se adoptó el repositorio UNJBG como fuente real y se separó esa consulta de los repositorios de software usados para almacenar código.\par
+
+\section*{2. Planteamiento del problema}
+\addcontentsline{toc}{section}{2. Planteamiento del problema}
+
+\subsection*{2.1. Problema}
+\addcontentsline{toc}{subsection}{2.1. Problema}
+
+La consulta individual de documentos no produce por sí sola el dataset homogéneo ni los indicadores requeridos por la entrega. La recopilación manual dificulta repetir el análisis.\par
+
+\subsection*{2.2. Justificación}
+\addcontentsline{toc}{subsection}{2.2. Justificación}
+
+Un ETL permite conservar los mismos criterios de selección y preparar una estructura que Power BI y el sitio web consumen. El acceso al estudio original permite revisar la interpretación de los indicadores.\par
+
+\subsection*{2.3. Alcance}
+\addcontentsline{toc}{subsection}{2.3. Alcance}
+
+Se incluyen registros de UNJBG con Tacna en título, resumen o materias y año válido. La fuente única y la mención textual limitan las conclusiones. No se mide impacto económico, calidad científica ni producción real comprobada.\par
+
+\section*{3. Objetivos}
+\addcontentsline{toc}{section}{3. Objetivos}
+
+El objetivo general es facilitar la consulta y el análisis descriptivo de investigaciones que mencionan Tacna. Los objetivos específicos son extraer y transformar metadatos, publicar indicadores y filtros, facilitar el acceso al documento y automatizar la actualización semanal.\par
+
+\section*{4. Marco teórico}
+\addcontentsline{toc}{section}{4. Marco teórico}
+
+La integración ETL separa obtención, preparación y exportación. OAI-PMH permite recolectar registros de metadatos mediante respuestas XML paginadas. CSV es el formato de intercambio del proyecto. La inteligencia de negocios se aplica mediante medidas agregadas y visualización interactiva. Los patrones del resumen generan señales heurísticas, no conclusiones verificadas sobre implementación.\par
+
+Las definiciones se aplican a una solución descriptiva. No se implementan aprendizaje automático, predicción ni minería bibliométrica avanzada.\par
+
+\section*{5. Desarrollo de la solución}
+\addcontentsline{toc}{section}{5. Desarrollo de la solución}
+
+\subsection*{5.1. Análisis de factibilidad}
+\addcontentsline{toc}{subsection}{5.1. Análisis de factibilidad}
+
+La solución es viable con equipo existente y las plataformas utilizadas. La estimación académica es S/ 820 valorizados; no representa desembolso real ni rentabilidad medida. Se describen en FD01 los límites técnicos, operativos, legales, sociales y ambientales.\par
+
+\subsection*{5.2. Tecnología de desarrollo}
+\addcontentsline{toc}{subsection}{5.2. Tecnología de desarrollo}
+
+Python, requests, pandas y ElementTree realizan el ETL. Power BI Desktop contiene el PBIX, medidas DAX y consulta Power Query Web. HTML, CSS y JavaScript implementan el sitio. GitHub Actions automatiza el proceso y GitHub Pages publica la consulta pública.\par
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/componentes.png}
+\caption{Arquitectura de componentes entregada}\end{figure}
+
+\subsection*{5.3. Metodología de implementación}
+\addcontentsline{toc}{subsection}{5.3. Metodología de implementación}
+
+Se siguieron incrementos pequeños: confirmar fuente, extraer y corregir fechas, filtrar Tacna, preparar indicadores, construir las dos páginas y verificar navegación. La documentación FD02, FD03 y FD04 registra visión, requisitos y arquitectura. No se atribuye un proceso Scrum formal ni reuniones que no fueron documentadas.\par
+
+\subsection*{5.4. Resultados del corte inicial}
+\addcontentsline{toc}{subsection}{5.4. Resultados del corte inicial}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Indicador} & \textbf{Resultado al 10/10/2026} & \textbf{Interpretación} \\ \hline\endhead
+Registros de la extracción completa & 5.867 & Metadatos recolectados antes del filtro \\ \hline
+Investigaciones seleccionadas & 4.016 & Filas con mención de Tacna y año válido \\ \hline
+Teórico & 3.985 & Sin patrones de aplicación detectados \\ \hline
+Prototipo / Piloto & 24 & Coincidencias textuales de prototipo o piloto \\ \hline
+En producción & 7 & Coincidencias textuales de producción \\ \hline
+Señales de aplicación & 31 & Suma de prototipo y producción \\ \hline
+Porcentaje con señales & 0,77 \% & 31 dividido por 4.016 \\ \hline
+\end{longtable}
+\endgroup
+
+Los años del dataset abarcan 2003 a 2026. El año en curso está incompleto. Los valores cambiarán con futuras actualizaciones y no deben considerarse cobertura exhaustiva regional.\par
+
+\subsection*{5.5. Verificación realizada}
+\addcontentsline{toc}{subsection}{5.5. Verificación realizada}
+
+Cuatro pruebas Python verifican selección Tacna, fecha de publicación frente a carga, errores de paginación y protección del CSV previo. La prueba JavaScript verifica el CSV real, campos con comillas y saltos de línea, filtros, indicadores, resultados vacíos y enlaces seguros.\par
+
+En el navegador se comprobaron las dos páginas, 25 filas por página, selección de producción con 7 resultados, año 2025 con 527 resultados, lectura de resúmenes y recuperación tras un HTTP 503 simulado. También se revisó la vista de 390 px. No se realizó una prueba de carga masiva, estudio de usuarios ni auditoría integral de accesibilidad. El PBIX fue generado por el estudiante y su contenido binario fue verificado al subirlo; no se presenta como una auditoría automatizada del diseño Power BI.\par
+
+\subsection*{5.6. Publicación y operación}
+\addcontentsline{toc}{subsection}{5.6. Publicación y operación}
+
+Dashboard: \url{https://durdenxito.github.io/investigaciones-tacna-data/}\par
+
+Datos y automatización: \url{https://github.com/Durdenxito/investigaciones-tacna-data}\par
+
+El cron es semanal, domingo 00:17 de Perú. Si la extracción falla, se conserva la última salida; el mantenedor revisa Actions. La web obtiene el CSV al abrirse o recargarse. El PBIX consume el origen Web, pero su publicación y refresco en Power BI Service no están configurados: la versión web resuelve el acceso público.\par
+
+\section*{6. Cronograma}
+\addcontentsline{toc}{section}{6. Cronograma}
+
+El cronograma siguiente es un plan referencial de cuatro semanas, no un registro retrospectivo de fechas reales.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Semana} & \textbf{Actividad} & \textbf{Entregable} \\ \hline\endhead
+1 & Problema, fuente y requisitos & FD01, FD02 y criterios de selección \\ \hline
+2 & ETL y validación & Código Python y CSV \\ \hline
+3 & Visualizaciones & PBIX y dashboard de dos páginas \\ \hline
+4 & Pruebas, publicación y documentación & Sitio público y FD03 a FD06 \\ \hline
+\end{longtable}
+\endgroup
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/cronograma.png}
+\caption{Cronograma referencial}\end{figure}
+
+\section*{7. Presupuesto}
+\addcontentsline{toc}{section}{7. Presupuesto}
+
+S/ 20 de materiales, S/ 60 de conectividad, S/ 20 de energía y 48 horas académicas valorizadas a S/ 15: total S/ 820. El componente operativo estimado es S/ 100. No se realizó un seguimiento contable de gastos reales ni se calcularon VAN o TIR sin flujos de caja.\par
+
+\section*{8. Conclusiones}
+\addcontentsline{toc}{section}{8. Conclusiones}
+
+Se entregó un proceso reproducible que produce el CSV y una consulta pública de 4.016 investigaciones en el corte inicial. Power BI y la web presentan el mismo esquema y medidas equivalentes. La actualización semanal fue ejecutada con éxito. Las etiquetas de madurez requieren contrastarse con los estudios originales.\par
+
+\section*{9. Recomendaciones}
+\addcontentsline{toc}{section}{9. Recomendaciones}
+
+Revisar Actions y vigencia del dataset, mantener atribución a la fuente y evaluar manualmente las señales de producción. Incorporar otras universidades o localización estructurada solo si existe una nueva necesidad y metadatos adecuados. Evitar interpretar el año incompleto como descenso de la actividad investigadora.\par
+
+\section*{10. Bibliografía}
+\addcontentsline{toc}{section}{10. Bibliografía}
+
+\noindent\textbullet\enspace UNJBG. Repositorio institucional. \url{https://repositorio.unjbg.edu.pe/}\par
+
+\noindent\textbullet\enspace Open Archives Initiative. Protocolo OAI-PMH 2.0. \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+
+\noindent\textbullet\enspace Microsoft. Conector Texto/CSV de Power Query. \url{https://learn.microsoft.com/power-query/connectors/textcsv}\par
+
+\noindent\textbullet\enspace GitHub. Eventos que activan workflows. \url{https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows}\par
+
+\noindent\textbullet\enspace GitHub. GitHub Pages. \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}\par
+
+\noindent\textbullet\enspace PlantUML. Guía de inicio. \url{https://plantuml.com/starting}\par
+
+\section*{11. Anexos}
+\addcontentsline{toc}{section}{11. Anexos}
+
+\subsection*{Anexo 01. Informe de factibilidad}
+\addcontentsline{toc}{subsection}{Anexo 01. Informe de factibilidad}
+
+FD01 presenta el análisis de riesgos, costos referenciales y viabilidad.\par
+
+\subsection*{Anexo 02. Documento de visión}
+\addcontentsline{toc}{subsection}{Anexo 02. Documento de visión}
+
+FD02 delimita usuarios, capacidades, restricciones y prioridades.\par
+
+\subsection*{Anexo 03. Requisitos de software}
+\addcontentsline{toc}{subsection}{Anexo 03. Requisitos de software}
+
+FD03 detalla RF01 a RF10, reglas de negocio y criterios de aceptación.\par
+
+\subsection*{Anexo 04. Arquitectura de software}
+\addcontentsline{toc}{subsection}{Anexo 04. Arquitectura de software}
+
+FD04 presenta vistas 4+1 y diagramas PlantUML incorporados como imágenes.\par
+
+\subsection*{Anexo 05. Manual y archivos de entrega}
+\addcontentsline{toc}{subsection}{Anexo 05. Manual y archivos de entrega}
+
+Consultar docs/guia\_powerbi.md, ProyectitoIN.pbix, powerquery/, dax/, etl/ y web/. La carpeta documentos/ contiene fuentes LaTeX, contenidos, diagramas y PDF reproducibles.\par
+
+\end{document}

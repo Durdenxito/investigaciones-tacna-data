@@ -1,0 +1,19 @@
+@startuml
+left to right direction
+skinparam defaultFontName Arial
+skinparam shadowing false
+actor Visitante
+actor Mantenedor
+rectangle "Dashboard de investigación" {
+  usecase "Consultar indicadores" as consultar
+  usecase "Filtrar y buscar" as filtrar
+  usecase "Leer resumen\ny abrir documento" as abrir
+  usecase "Actualizar dataset" as actualizar
+  usecase "Revisar ejecución\ny errores" as revisar
+}
+Visitante --> consultar
+Visitante --> filtrar
+Visitante --> abrir
+Mantenedor --> actualizar
+Mantenedor --> revisar
+@enduml

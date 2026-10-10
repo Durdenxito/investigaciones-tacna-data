@@ -1,0 +1,33 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+package "etl/" {
+  component "main_oaipmh.py" as main
+  component "extract_oaipmh.py" as extraer
+  component "transform_oaipmh.py" as transformar
+  component "load_oaipmh.py" as cargar
+  file "config.json" as config
+}
+package "data/" {
+  file "investigaciones_tacna.csv" as csv
+}
+package "web/" {
+  component "index.html + styles.css" as pagina
+  component "app.js" as app
+  component "core.js" as core
+}
+package "Power BI" {
+  component "Consulta M + DAX" as medidas
+  artifact "ProyectitoIN.pbix" as pbix
+}
+config --> main
+main --> extraer
+main --> transformar
+main --> cargar
+cargar --> csv
+app --> core
+app --> pagina
+app --> csv : HTTPS
+medidas --> csv : HTTPS
+medidas --> pbix
+@enduml

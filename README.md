@@ -1,1 +1,26 @@
 # proyecto-formatos-01
+## Dashboard de investigaciones sobre Tacna
+
+- Dashboard publico: https://durdenxito.github.io/investigaciones-tacna-data/
+- Informe Power BI: [ProyectitoIN.pbix](ProyectitoIN.pbix).
+- Configuracion y propuesta de dashboards: [docs/guia_powerbi.md](docs/guia_powerbi.md).
+- Arquitectura: [docs/arquitectura.md](docs/arquitectura.md).
+- Codigo del sitio web: [web/](web/).
+- ETL de investigaciones: [etl/](etl/).
+- Medidas DAX: [dax/medidas_powerbi.dax](dax/medidas_powerbi.dax).
+- Consulta Power Query para el CSV publico: [powerquery/Investigaciones_web.pq](powerquery/Investigaciones_web.pq).
+
+Solo se incluyen investigaciones de la UNJBG que mencionan la palabra Tacna en el titulo, resumen o materias. La madurez se estima con palabras del resumen y no acredita implementaciones reales.
+
+El CSV publico y el dashboard se mantienen en https://github.com/Durdenxito/investigaciones-tacna-data . Su ETL se ejecuta semanalmente mediante GitHub Actions. Este repositorio conserva el informe Power BI, el codigo y los documentos del proyecto.
+
+### Comprobar el codigo
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+node tests/test_web.cjs
+```
+
+Para ejecutar el ETL localmente: `python etl/main_oaipmh.py`.
+Para ver el sitio localmente: `python -m http.server 8765 --bind 127.0.0.1` y abrir `http://127.0.0.1:8765/web/`.

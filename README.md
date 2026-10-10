@@ -1,4 +1,3 @@
-# proyecto-formatos-01
 ## Dashboard de investigaciones sobre Tacna
 
 - Dashboard publico: https://durdenxito.github.io/investigaciones-tacna-data/

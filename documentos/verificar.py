@@ -5,6 +5,14 @@ import fitz
 from docx import Document
 
 base = Path(__file__).resolve().parent
+# Comprueba el escenario económico hipotético de FD01 con flujos sin redondear.
+factor = sum(1 / 1.10 ** year for year in range(1, 4))
+assert round(-820 + 720 * factor, 2) == 970.53
+assert round(900 * factor / (820 + 180 * factor), 2) == 1.77
+assert abs(-820 + sum(720 / 1.6990198088420858 ** year for year in range(1, 4))) < 0.01
+assert round(-820 + 360 * factor, 2) == 75.27
+assert round(-820 + 180 * factor, 2) == -372.37
+assert round((820 / factor + 180) / (12 * 15), 2) == 2.83
 pdfs = sorted((base / 'pdf').glob('FD*.pdf'))
 words = sorted(base.parent.glob('FD*.docx'))
 assert len(pdfs) == len(words) == 6
@@ -16,6 +24,8 @@ for path in pdfs:
     assert '2022073907' in pdf[0].get_text(), path
     assert len(pdf) >= 4
     assert len(pdf[2].get_text()) > 300
+    if path.stem in {'FD01', 'FD05', 'FD06'}:
+        assert all(value in text for value in ['970,53', '69,90', '75,27']), path
     for page in pdf:
         for block in page.get_text('blocks'):
             assert block[0] >= 0 and block[2] <= page.rect.width + 1 and block[3] <= page.rect.height + 1, (path, block[:4])

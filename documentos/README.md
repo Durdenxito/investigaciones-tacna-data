@@ -21,3 +21,5 @@ python documentos/generar.py
 El generador produce los Word completados en la raíz y compila cada PDF dos veces para resolver el índice. El índice Word lista las secciones sin números de página; el índice PDF tiene enlaces y paginación calculados por LaTeX.
 
 Las cifras corresponden al corte 10/10/2026. Los costos y el cronograma son referenciales; no representan pagos, horas ni fechas reales de ejecución. Las señales de madurez no acreditan despliegues. No se incluyen aprobaciones o firmas inventadas.
+
+El análisis económico de FD01 plantea un escenario académico hipotético de tres años: S/ 820 de inversión, cinco horas mensuales de ahorro valorizadas a S/ 15, una hora mensual de mantenimiento y descuento supuesto del 10% anual. FD05 y FD06 resumen los mismos resultados. VAN, TIR y B/C se calculan sobre tiempo valorizado, no sobre ingresos comprobados. `python documentos/verificar.py` comprueba los cálculos y los documentos generados.

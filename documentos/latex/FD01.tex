@@ -223,7 +223,24 @@ Se reutiliza equipo, se privilegia la entrega digital y se actualiza con frecuen
 \subsubsection*{5.1.1. Beneficios del proyecto}
 \addcontentsline{toc}{subsubsection}{5.1.1. Beneficios del proyecto}
 
-El beneficio esperado es reducir la búsqueda repetitiva y disponer de datos estructurados. Son resultados tangibles el CSV, el PBIX y el dashboard publicado. Son beneficios intangibles la trazabilidad, la lectura conjunta de los indicadores y el acceso a documentos. No se han medido ahorro de tiempo, ingresos ni retorno monetario.\par
+El beneficio esperado es reducir la búsqueda repetitiva y disponer de datos estructurados. Son resultados tangibles el CSV, el PBIX y el dashboard publicado. Son beneficios intangibles la trazabilidad, la lectura conjunta de los indicadores y el acceso a documentos.\par
+
+Para evaluar la inversión se plantea un escenario académico hipotético de tres años. Se supone que cinco usuarios realizan dos consultas al mes y que cada consulta ahorra 30 minutos frente a la búsqueda manual: cinco horas mensuales en conjunto. Valorizadas a S/ 15 por hora, representan S/ 75 al mes y S/ 900 al año. Estos supuestos son estimaciones para el análisis; no proceden de encuestas ni mediciones y no constituyen ingresos por ventas.\par
+
+El mantenimiento se estima en una hora mensual a S/ 15, equivalente a S/ 180 al año, para revisar la actualización y atender ajustes menores. Se conserva la inversión inicial valorizada de S/ 820, que incluye los recursos de desarrollo. Se supone continuidad del equipo y los servicios disponibles, sin compras adicionales ni valor residual. La tasa de descuento del 10\% anual se adopta exclusivamente como supuesto académico, no como una tasa de mercado comprobada.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|}
+\hline
+\textbf{Periodo} & \textbf{Beneficio por tiempo ahorrado} & \textbf{Inversión y mantenimiento} & \textbf{Flujo económico neto} \\ \hline\endhead
+Año 0 & S/ 0 & S/ 820 & S/ -820 \\ \hline
+Año 1 & S/ 900 & S/ 180 & S/ 720 \\ \hline
+Año 2 & S/ 900 & S/ 180 & S/ 720 \\ \hline
+Año 3 & S/ 900 & S/ 180 & S/ 720 \\ \hline
+\end{longtable}
+\endgroup
+
+El flujo es económico: incluye tiempo valorizado, no entradas y salidas de efectivo comprobadas. No se añaden ingresos comerciales, ventas ni beneficios intangibles monetizados.\par
 
 \subsubsection*{5.1.2. Criterios de inversión}
 \addcontentsline{toc}{subsubsection}{5.1.2. Criterios de inversión}
@@ -233,21 +250,23 @@ La comparación contempla revisión manual, publicación únicamente en Power BI
 \subsubsection*{5.1.2.1. Relación beneficio/costo}
 \addcontentsline{toc}{subsubsection}{5.1.2.1. Relación beneficio/costo}
 
-No se calcula un cociente monetario porque no existe una valoración comprobada de beneficios. La decisión se fundamenta en viabilidad académica, alcance limitado y presupuesto estimado, no en una razón B/C inventada.\par
+La relación B/C se calcula dividiendo los beneficios actualizados entre la inversión inicial más el mantenimiento actualizado. Para tres años y una tasa del 10\%, el valor presente de los beneficios es S/ 2.238,17 y el de los costos es S/ 1.267,63. B/C = 2.238,17 / 1.267,63 = 1,77. Bajo los supuestos adoptados, cada sol de costo económico corresponde a S/ 1,77 de beneficio valorizado; no significa dinero cobrado por el proyecto.\par
 
 \subsubsection*{5.1.2.2. Valor actual neto}
 \addcontentsline{toc}{subsubsection}{5.1.2.2. Valor actual neto}
 
-El VAN no se estima: el proyecto no tiene flujos de caja ni tasa de descuento definidos. No corresponde concluir rentabilidad financiera con la información disponible.\par
+VAN = -820 + 720 / 1,10 + 720 / 1,10\textasciicircum{}2 + 720 / 1,10\textasciicircum{}3 = S/ 970,53. El resultado positivo indica que el ahorro de tiempo valorizado cubriría la inversión y el mantenimiento en este escenario. La recuperación simple sería 820 / 720 = 1,14 años, aproximadamente 14 meses; este plazo no considera descuento y supone ahorro uniforme.\par
 
 \subsubsection*{5.1.2.3. Tasa interna de retorno}
 \addcontentsline{toc}{subsubsection}{5.1.2.3. Tasa interna de retorno}
 
-La TIR tampoco se calcula por falta de flujos monetarios. Una implementación comercial requeriría revisar costos de soporte, licenciamiento y beneficios medidos.\par
+La tasa que hace cero el VAN del flujo (-820, 720, 720, 720) es 69,90\% anual. Supera el 10\% supuesto, debido a la inversión pequeña y al uso de equipo existente. Es una TIR económica del escenario, no una rentabilidad observada ni un rendimiento ofrecido a inversionistas.\par
+
+Como sensibilidad, si el ahorro se reduce a tres horas mensuales, el beneficio anual baja a S/ 540 y el flujo neto a S/ 360; el VAN todavía sería S/ 75,27. Con solo dos horas mensuales, el VAN sería S/ -372,37. Para obtener VAN cero se requerirían aproximadamente 2,83 horas de ahorro conjunto al mes, manteniendo el costo de soporte. Antes de decidir una ampliación se debe medir el tiempo real de consulta y el mantenimiento para sustituir estos supuestos.\par
 
 \section*{6. Conclusiones}
 \addcontentsline{toc}{section}{6. Conclusiones}
 
-El proyecto es viable para el uso académico descrito: integra la fuente real, filtra con un criterio explícito y ofrece visualización pública. Los principales límites son cobertura de UNJBG, selección por mención y clasificación heurística. La evaluación económica es referencial y no acredita rentabilidad comercial.\par
+El proyecto es viable para el uso académico descrito: integra la fuente real, filtra con un criterio explícito y ofrece visualización pública. Los principales límites son cobertura de UNJBG, selección por mención y clasificación heurística. El escenario económico estimado presenta VAN de S/ 970,53, B/C de 1,77 y TIR de 69,90\%; su viabilidad depende del ahorro de tiempo supuesto y no acredita rentabilidad comercial ni beneficios medidos.\par
 
 \end{document}

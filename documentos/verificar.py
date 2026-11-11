@@ -24,6 +24,9 @@ for path in pdfs:
     assert '2022073907' in pdf[0].get_text(), path
     assert len(pdf) >= 4
     assert len(pdf[2].get_text()) > 300
+    assert '2.0' in text, path
+    if path.stem == 'FD04':
+        assert all(value in text for value in ['FactRegistro', 'registro_id', 'DimUniversidad', 'Modelo de datos implementado']), path
     if path.stem in {'FD01', 'FD05', 'FD06'}:
         assert all(value in text for value in ['970,53', '69,90', '75,27']), path
     for page in pdf:

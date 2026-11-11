@@ -1,0 +1,65 @@
+name: Generar documentacion
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['documentos/**', 'etl/modelo.py', 'data/manifest.json', 'docs/modelo_datos.md', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
+  pull_request:
+    paths: ['documentos/**', 'etl/**', 'data/manifest.json', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
+  workflow_run:
+    workflows: [Actualizar Investigaciones Tacna]
+    types: [completed]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: documentos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  documentos:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencias de documentos
+        run: |
+          python -m pip install -r requirements.txt -r documentos/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-lang-spanish fonts-liberation plantuml graphviz
+      - name: Actualizar diccionario y diagramas
+        run: |
+          python documentos/actualizar_modelo.py
+          plantuml -charset UTF-8 -tpng -o '../latex/imagenes' documentos/diagramas/*.puml
+      - name: Generar y verificar seis Word y PDF
+        run: |
+          python documentos/generar.py
+          python documentos/verificar.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentos-modelo-estrella
+          path: |
+            FD*.docx
+            documentos/pdf/FD*.pdf
+            docs/modelo_datos.md
+          retention-days: 14
+      - name: Versionar documentos generados
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event.workflow_run.head_branch == 'main')
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add docs/modelo_datos.md documentos/contenido/modelo_datos.md documentos/contenido/resumen_modelo.md documentos/diagramas documentos/latex documentos/pdf/FD*.pdf FD*.docx
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m 'docs: actualizar modelo y entregables [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main

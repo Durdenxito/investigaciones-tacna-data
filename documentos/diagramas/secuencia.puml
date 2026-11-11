@@ -1,23 +1,20 @@
 @startuml
-skinparam defaultFontName Arial
-skinparam shadowing false
 actor Visitante
-participant "Interfaz\napp.js" as app
-participant "GitHub Raw" as raw
-participant "Funciones\ncore.js" as core
+participant "app.js" as app
+participant "Origen publico" as origen
+participant "core.js" as core
 Visitante -> app : Abrir dashboard
-app -> raw : GET CSV
+app -> origen : GET modelo_web.json
 alt Descarga correcta
-  raw --> app : CSV UTF-8
-  app -> core : parseCSV(texto)
-  core --> app : Registros validados
-  app --> Visitante : Indicadores y páginas
-  Visitante -> app : Año, madurez o búsqueda
-  app -> core : filterRecords() y stats()
-  core --> app : Selección e indicadores
-  app --> Visitante : Actualizar gráficos y 25 filas
-else Descarga fallida
-  raw --> app : Error HTTP o red
-  app --> Visitante : Mensaje y botón Reintentar
+ origen --> app : Estrella, catalogo y puentes
+ app -> core : fromStar(modelo)
+ core --> app : Una fila por registro validado
+ app --> Visitante : Indicadores
+ Visitante -> app : Universidad, anio, senal o texto
+ app -> core : filterRecords() y stats()
+ core --> app : Seleccion sin duplicados por autores/materias
+ app --> Visitante : Graficos y 25 filas
+else Error
+ app --> Visitante : Mensaje y Reintentar
 end
 @enduml

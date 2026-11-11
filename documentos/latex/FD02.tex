@@ -1,6 +1,6 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\setmainfont{Arial}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
 \usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Visión\par}
 \vspace{0.5cm}
-Versión 1.0\par
+Versión 2.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -66,6 +66,15 @@ Documento académico basado en la versión implementada al 10/10/2026. La revisi
 {\small\setlength{\parskip}{0pt}\tableofcontents}
 \clearpage
 
+
+\section*{Estado de la implementación vigente}
+\addcontentsline{toc}{section}{Estado de la implementación vigente}
+
+La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
+
+La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
+
+Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
 
 \section*{1. Introducción}
 \addcontentsline{toc}{section}{1. Introducción}

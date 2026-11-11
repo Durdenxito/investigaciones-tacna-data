@@ -1,4 +1,10 @@
-﻿# Documentos académicos — Dashboard de investigación
+# Documentos académicos — Dashboard de investigación
+
+La versión actual integra UNJBG y UPT mediante catálogo normalizado y estrella compartida con la web. FD04 incluye `{{MODELO_DATOS}}`: el generador inserta el diccionario y la cobertura producidos desde `data/manifest.json`.
+
+Antes de regenerar: `python documentos/actualizar_modelo.py`, renderizar PlantUML, `python documentos/generar.py` y `python documentos/verificar.py`. El workflow `.github/workflows/documentacion.yml` instala Python y TeX, genera los seis Word/PDF, los valida y adjunta artefactos. En main crea el commit; en pull requests no escribe en la rama.
+
+Linux usa Liberation Sans si Arial no está instalada. Los cortes del 10/10/2026 conservados en los informes son antecedentes históricos; la cobertura vigente está en FD04 y `docs/modelo_datos.md`.
 
 Los seis Word de la raíz se completaron conservando las portadas de sus plantillas. Los PDF se generan con XeLaTeX: A4, Arial, márgenes laterales de 3 cm y verticales de 2,5 cm, escudo UPT, control de versiones e índice. La composición de Word y LaTeX puede diferir en los saltos de línea y página.
 

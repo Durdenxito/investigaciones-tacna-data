@@ -1,14 +1,19 @@
 @startuml
-skinparam defaultFontName Arial
 skinparam shadowing false
-component "UNJBG\nOAI-PMH" as fuente
-component "GitHub Actions\nPruebas + ETL Python" as etl
-artifact "CSV público" as csv
-component "GitHub Pages\nHTML / CSS / JavaScript" as sitio
-component "Power BI Desktop\nPower Query / DAX / PBIX" as pbi
-fuente --> etl : XML / HTTPS
-etl --> csv : Commit si cambia
-csv --> sitio : Lectura al abrir o recargar
-csv --> pbi : Actualizar desde origen Web
-note bottom of pbi : Power BI Service no está configurado
+component "UNJBG OAI" as u
+component "UPT OAI + HTML" as p
+component "GitHub Actions / ETL" as etl
+artifact "Catalogo normalizado" as c
+artifact "Estrella CSV + JSON" as m
+component "GitHub Pages / web" as w
+component "Power BI Desktop" as b
+component "Documentacion automatica" as d
+u --> etl
+p --> etl
+etl --> c
+c --> m
+m --> w
+m --> b
+m --> d : manifiesto y esquema
+note bottom of b : PBIX anterior compatible; migracion estrella con consultas M
 @enduml

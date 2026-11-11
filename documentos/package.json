@@ -1,0 +1,11 @@
+{
+  "name": "dashboard-documentacion",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "capturas": "node capturar_reportes.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.0"
+  }
+}

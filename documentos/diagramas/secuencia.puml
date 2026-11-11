@@ -9,11 +9,11 @@ alt Descarga correcta
  origen --> app : Estrella, catalogo y puentes
  app -> core : fromStar(modelo)
  core --> app : Una fila por registro validado
- app --> Visitante : Indicadores
- Visitante -> app : Universidad, anio, senal o texto
+ app --> Visitante : Seis reportes con filtros compartidos
+ Visitante -> app : Universidad, año, mes, día, señal o texto
  app -> core : filterRecords() y stats()
  core --> app : Seleccion sin duplicados por autores/materias
- app --> Visitante : Graficos y 25 filas
+ app --> Visitante : Gráficos, tablas y catálogo de 25 filas
 else Error
  app --> Visitante : Mensaje y Reintentar
 end

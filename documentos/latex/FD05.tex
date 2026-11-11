@@ -131,7 +131,7 @@ Python, requests, pandas y ElementTree realizan el ETL. Power BI Desktop contien
 \subsection*{5.3. Metodología de implementación}
 \addcontentsline{toc}{subsection}{5.3. Metodología de implementación}
 
-Se siguieron incrementos pequeños: confirmar fuente, extraer y corregir fechas, filtrar Tacna, preparar indicadores, construir las dos páginas y verificar navegación. La documentación FD02, FD03 y FD04 registra visión, requisitos y arquitectura. No se atribuye un proceso Scrum formal ni reuniones que no fueron documentadas.\par
+Se siguieron incrementos pequeños: confirmar fuentes, extraer y corregir fechas, filtrar Tacna, preparar el modelo estrella y construir seis reportes con filtros compartidos. Se verificaron navegación, fechas parciales y resultados vacíos. La documentación FD02, FD03 y FD04 registra visión, requisitos y arquitectura. No se atribuye un proceso Scrum formal ni reuniones que no fueron documentadas.\par
 
 \subsection*{5.4. Resultados del corte inicial}
 \addcontentsline{toc}{subsection}{5.4. Resultados del corte inicial}
@@ -155,9 +155,9 @@ Los años del dataset abarcan 2003 a 2026. El año en curso está incompleto. Lo
 \subsection*{5.5. Verificación realizada}
 \addcontentsline{toc}{subsection}{5.5. Verificación realizada}
 
-Cuatro pruebas Python verifican selección Tacna, fecha de publicación frente a carga, errores de paginación y protección del CSV previo. La prueba JavaScript verifica el CSV real, campos con comillas y saltos de línea, filtros, indicadores, resultados vacíos y enlaces seguros.\par
+Las 13 pruebas Python verifican extracción y paginación, selección Tacna, fechas, normalización, claves, puentes y conservación de las salidas. Las pruebas JavaScript verifican el CSV real, campos con comillas y saltos de línea, reconstrucción de la estrella, filtros de año/mes/día, años bisiestos, agregaciones, temas sin duplicación de registros y enlaces seguros.\par
 
-En el navegador se comprobaron las dos páginas, 25 filas por página, selección de producción con 7 resultados, año 2025 con 527 resultados, lectura de resúmenes y recuperación tras un HTTP 503 simulado. También se revisó la vista de 390 px. No se realizó una prueba de carga masiva, estudio de usuarios ni auditoría integral de accesibilidad. El PBIX fue generado por el estudiante y su contenido binario fue verificado al subirlo; no se presenta como una auditoría automatizada del diseño Power BI.\par
+En el navegador se comprobaron los seis reportes, persistencia de filtros, 25 filas por página, lectura de resúmenes, resultados vacíos y recuperación tras un HTTP 503 simulado. La selección UPT del modelo revisado contiene 286 registros de 2026, 47 de mayo y 6 del 5 de mayo. También se revisó la vista de 390 px sin desbordamiento de la página. El workflow documental vuelve a comprobar filtros y captura los reportes con los datos de cada generación. No se realizó una prueba de carga masiva, estudio de usuarios ni auditoría integral de accesibilidad. El PBIX conserva su compatibilidad con el CSV y dispone de consultas para incorporar la estrella en Desktop.\par
 
 \subsection*{5.6. Publicación y operación}
 \addcontentsline{toc}{subsection}{5.6. Publicación y operación}
@@ -166,7 +166,77 @@ Dashboard: \url{https://durdenxito.github.io/investigaciones-tacna-data/}\par
 
 Datos y automatización: \url{https://github.com/Durdenxito/investigaciones-tacna-data}\par
 
-El cron es semanal, domingo 00:17 de Perú. Si falla una fuente, no se publica una actualización parcial. La web obtiene el JSON estrella al abrirse y filtra por universidad, año y señales. Power BI recibe consultas para las mismas tablas y conserva el CSV compatible para el PBIX anterior. Power BI Service no está configurado. El workflow documental regenera diccionario, diagramas y seis entregables Word/PDF y ejecuta sus comprobaciones.\par
+El cron es semanal, domingo 00:17 de Perú. Si falla una fuente, no se publica una actualización parcial. La web obtiene el JSON estrella al abrirse y filtra por universidad, año, mes, día, señales y búsqueda. Power BI recibe consultas para las mismas tablas y conserva el CSV compatible para el PBIX anterior. Power BI Service no está configurado. El workflow documental regenera diccionario, diagramas, capturas verificadas de los seis reportes y los seis entregables Word/PDF. FD04 incluye la arquitectura de datos, carga periódica e infraestructura Azure.\par
+
+\subsection*{5.7. Reportes y dashboards con filtros de tiempo}
+\addcontentsline{toc}{subsection}{5.7. Reportes y dashboards con filtros de tiempo}
+
+Los seis reportes comparten filtros de universidad, año, mes, día, madurez y búsqueda. Las capturas corresponden al año 2026: 513 de 7683 registros de la selección web. La presentación de las capturas se adapta al documento; los valores proceden del sitio y de su modelo JSON.\par
+
+Seleccionar año habilita meses disponibles; seleccionar mes habilita días conocidos. Los registros con solo año permanecen en el análisis anual y se excluyen al pedir precisión mensual o diaria. Cambiar año limpia mes y día; cambiar mes limpia día.\par
+
+\subsubsection*{5.7.1. Reporte 1: Panorama general}
+\addcontentsline{toc}{subsubsection}{5.7.1. Reporte 1: Panorama general}
+
+Presenta total, señales de aplicación, porcentaje con señales y señales de producción.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_01_panorama.png}
+\caption{Reporte 1: Panorama general}\end{figure}
+
+\subsubsection*{5.7.2. Reporte 2: Evolución temporal}
+\addcontentsline{toc}{subsubsection}{5.7.2. Reporte 2: Evolución temporal}
+
+Agrupa por mes dentro del año elegido. Informa los registros sin detalle de fecha suficiente; el usuario también puede agrupar por año o día.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_02_tiempo.png}
+\caption{Reporte 2: Evolución temporal}\end{figure}
+
+\subsubsection*{5.7.3. Reporte 3: Investigaciones por universidad}
+\addcontentsline{toc}{subsubsection}{5.7.3. Reporte 3: Investigaciones por universidad}
+
+Muestra distribución, participación y detalle de fechas por universidad. Las coberturas de las fuentes están declaradas y no equivalen a su producción científica total.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_03_universidades.png}
+\caption{Reporte 3: Investigaciones por universidad}\end{figure}
+
+\subsubsection*{5.7.4. Reporte 4: Madurez y señales de aplicación}
+\addcontentsline{toc}{subsubsection}{5.7.4. Reporte 4: Madurez y señales de aplicación}
+
+Cuenta coincidencias textuales del resumen. Las señales no acreditan implementación real.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_04_madurez.png}
+\caption{Reporte 4: Madurez y señales de aplicación}\end{figure}
+
+\subsubsection*{5.7.5. Reporte 5: Temas más frecuentes}
+\addcontentsline{toc}{subsubsection}{5.7.5. Reporte 5: Temas más frecuentes}
+
+Muestra hasta diez temas en el gráfico y veinte en la tabla web. Cada registro cuenta una vez por tema y se excluyen las URI OCDE.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_05_temas.png}
+\caption{Reporte 5: Temas más frecuentes}\end{figure}
+
+\subsubsection*{5.7.6. Reporte 6: Catálogo detallado de estudios}
+\addcontentsline{toc}{subsubsection}{5.7.6. Reporte 6: Catálogo detallado de estudios}
+
+Extracto visual de tres estudios con fecha, universidad, clasificación y enlace. La web también muestra materias, pagina de 25 en 25 y permite abrir el resumen y la evidencia.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_06_explorar.png}
+\caption{Reporte 6: Catálogo detallado de estudios}\end{figure}
+
+\subsubsection*{5.7.7. Evidencia del filtro de año, mes y día}
+\addcontentsline{toc}{subsubsection}{5.7.7. Evidencia del filtro de año, mes y día}
+
+En esta captura, el año 2026 contiene 513 registros; el mes 10, 13; el día 28, 1. El ejemplo se calcula y verifica al generar las imágenes.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_filtro_fecha.png}
+\caption{Filtro temporal aplicado: año, mes y día}\end{figure}
 
 \section*{6. Cronograma}
 \addcontentsline{toc}{section}{6. Cronograma}
@@ -179,7 +249,7 @@ El cronograma siguiente es un plan referencial de cuatro semanas, no un registro
 \textbf{Semana} & \textbf{Actividad} & \textbf{Entregable} \\ \hline\endhead
 1 & Problema, fuente y requisitos & FD01, FD02 y criterios de selección \\ \hline
 2 & ETL y validación & Código Python y CSV \\ \hline
-3 & Visualizaciones & PBIX y dashboard de dos páginas \\ \hline
+3 & Visualizaciones & PBIX y dashboard de seis reportes \\ \hline
 4 & Pruebas, publicación y documentación & Sitio público y FD03 a FD06 \\ \hline
 \end{longtable}
 \endgroup
@@ -198,7 +268,7 @@ FD01 incluye un escenario académico hipotético de tres años: ahorro conjunto 
 \section*{8. Conclusiones}
 \addcontentsline{toc}{section}{8. Conclusiones}
 
-Se entregó un proceso reproducible que produce el CSV y una consulta pública de 4.016 investigaciones en el corte inicial. Power BI y la web presentan el mismo esquema y medidas equivalentes. La actualización semanal fue ejecutada con éxito. Las etiquetas de madurez requieren contrastarse con los estudios originales.\par
+Se dispone de un proceso reproducible con catálogo normalizado, estrella y seis reportes web con filtros temporales. El corte inicial contiene 4.016 investigaciones; el resumen vigente, la cobertura y las capturas del apartado 5.7 se generan desde el modelo actual. Web y Power BI comparten las claves de la estrella. Las etiquetas de madurez requieren contrastarse con los estudios originales.\par
 
 \section*{9. Recomendaciones}
 \addcontentsline{toc}{section}{9. Recomendaciones}

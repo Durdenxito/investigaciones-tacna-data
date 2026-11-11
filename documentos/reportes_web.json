@@ -1,0 +1,60 @@
+{
+  "dataGeneratedAt": "2026-11-11T07:46:31.611022+00:00",
+  "total": 7683,
+  "year": 2026,
+  "selected": 513,
+  "sources": {
+    "data/modelo_web.json": "c487527c3729a04341a2dffc03ecce46648994aa18d1a29169a6b55e66e88cda",
+    "web/index.html": "e7a303cfa909f195e4c4d051377d78410a74af452d167fcb44eaf7f81c462710",
+    "web/styles.css": "6878f47eddef1676a07fa76a64a4f8c9b235c981fb02d78884c77e97bc026de1",
+    "web/core.js": "2fc0b496b05f04dfc0ab939dd6f31da2904028f71c2a21efb11f9a7066ee2896",
+    "web/app.js": "5cd2aec635d3fe7db379a5edd5352e0324aea999213a8eadc93ff108dba0249f",
+    "documentos/capturar_reportes.cjs": "264d02ac8b3bacc291ca8b66b6feb2ba6ed9c85220b0bea99093218b33c02087"
+  },
+  "captures": [
+    {
+      "report": "panorama",
+      "file": "reporte_01_panorama.png",
+      "sha256": "5e690f4f71d927a5705c840d0246276ef864689b2ebbe1e565ea7e750c2ca0e1"
+    },
+    {
+      "report": "tiempo",
+      "file": "reporte_02_tiempo.png",
+      "sha256": "afc19a4fe52b6ba37d30e72b93d3ce4891c60195d2c88f68b0e8c53d58321cc3"
+    },
+    {
+      "report": "universidades",
+      "file": "reporte_03_universidades.png",
+      "sha256": "495219da34d9f3a2151bbf2cc703f21791f090375f5101d62ecab6ec89aba75b"
+    },
+    {
+      "report": "madurez",
+      "file": "reporte_04_madurez.png",
+      "sha256": "1ae89c8ab30ecb3fe3a6182e4bcc9ead56cc4e72057eaf2388a5e03699ec8859"
+    },
+    {
+      "report": "temas",
+      "file": "reporte_05_temas.png",
+      "sha256": "56d9b9f000229b8fd49a62d5af208afcca5e73530975686ec4e0cbe689b85edd"
+    },
+    {
+      "report": "explorar",
+      "file": "reporte_06_explorar.png",
+      "sha256": "9e0cdb53da8d9ebe63b84488060a093306346360f90f41d88f694976c12c5a79"
+    },
+    {
+      "report": "filtro_fecha",
+      "file": "reporte_filtro_fecha.png",
+      "sha256": "95555d7e3747902bf2d63daf1939e94c4c22c8aa5b3306da9c9f1dfde1d6a5ea"
+    }
+  ],
+  "example": {
+    "year": 2026,
+    "month": 10,
+    "day": 28,
+    "yearCount": 513,
+    "monthCount": 13,
+    "dayCount": 1,
+    "file": "reporte_filtro_fecha.png"
+  }
+}

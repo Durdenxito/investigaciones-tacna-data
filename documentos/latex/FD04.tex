@@ -109,7 +109,7 @@ Un identificador es Handle o URL canónica; no el título. La fecha de publicaci
 \subsection*{3.1. Escenarios}
 \addcontentsline{toc}{subsection}{3.1. Escenarios}
 
-El visitante consulta indicadores, selecciona universidad, año y señales, busca texto, lee el resumen completo y abre el documento original. El mantenedor revisa la cobertura y ejecuta la actualización. El docente consulta los entregables reproducibles.\par
+El visitante consulta seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo. Selecciona universidad, año, mes, día y señales, busca texto, lee el resumen completo y abre el documento original. Los filtros mantienen el mismo estado al cambiar de reporte. El mantenedor revisa la cobertura y ejecuta la actualización. El docente consulta los entregables reproducibles.\par
 
 \subsection*{3.2. Vista lógica y datos}
 \addcontentsline{toc}{subsection}{3.2. Vista lógica y datos}
@@ -400,7 +400,7 @@ Se validan identificadores únicos, referencias, pares de los puentes y una fila
 \subsection*{4.2. Usabilidad y seguridad}
 \addcontentsline{toc}{subsection}{4.2. Usabilidad y seguridad}
 
-Se conservan las dos páginas, filtros compartidos, 25 filas por página y resúmenes completos. Se añade universidad y evidencia de clasificación. Se usa textContent para metadatos y solo se permiten enlaces HTTP/HTTPS.\par
+Se presentan seis reportes con filtros compartidos, catálogo de 25 filas por página y resúmenes completos. Mes se habilita al elegir año; día se habilita al elegir mes. Los registros con solo año conservan esa precisión. La interfaz informa exclusiones al pedir detalle mensual o diario. Se usa textContent para metadatos y solo se permiten enlaces HTTP/HTTPS.\par
 
 \subsection*{4.3. Rendimiento}
 \addcontentsline{toc}{subsection}{4.3. Rendimiento}
@@ -410,7 +410,50 @@ La proyección excluye registros sin mención de Tacna y evita campos de auditor
 \subsection*{4.4. Mantenibilidad}
 \addcontentsline{toc}{subsection}{4.4. Mantenibilidad}
 
-Las pruebas cubren fechas incompletas, formato corregible, homónimos, títulos repetidos, relaciones inválidas, CSV compatible, filtros por universidad y conservación de salidas. La generación documental usa las tablas y columnas publicadas para evitar inventarios manuales desactualizados.\par
+Las pruebas cubren fechas incompletas, formato corregible, años bisiestos, homónimos, títulos repetidos, relaciones inválidas, CSV compatible, filtros temporales y conservación de salidas. La generación documental usa las tablas y columnas publicadas. El workflow abre la web local con Chromium, comprueba los filtros y captura los seis reportes antes de compilar los documentos. Se registran hashes del modelo, código e imágenes para detectar capturas desactualizadas.\par
+
+\section*{5. Arquitectura de datos e infraestructura Azure}
+\addcontentsline{toc}{section}{5. Arquitectura de datos e infraestructura Azure}
+
+\subsection*{5.1. Data Lake y Data Mart dimensional}
+\addcontentsline{toc}{subsection}{5.1. Data Lake y Data Mart dimensional}
+
+El diseño Azure conserva las respuestas originales en la capa Bronce de Data Lake Storage Gen2 y el catálogo normalizado en Plata. La tarea Python de Container Apps Jobs extrae y transforma los metadatos y carga la estrella validada en Azure SQL Database, capa Oro. Azure Functions ofrece las consultas y Azure Static Web Apps sirve la interfaz. Power BI importa la misma estrella.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/arquitectura_azure.png}
+\caption{Arquitectura de datos Azure: Data Lake y Data Mart}\end{figure}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Capa o servicio} & \textbf{Responsabilidad} \\ \hline\endhead
+Bronce en Data Lake & Respuestas XML OAI, fichas HTML y JSON, identificados por fuente, fecha y ejecución \\ \hline
+Plata en Data Lake & Catálogo normalizado, fechas y asociaciones con identificadores estables \\ \hline
+Oro en Azure SQL & Dimensiones, hecho y puentes publicados para consulta \\ \hline
+Container Apps Jobs & Extracción, normalización, validación y carga periódica \\ \hline
+Azure Functions y Static Web Apps & API de consulta y presentación web \\ \hline
+Power BI & Modelo semántico e informes sobre la estrella \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.2. Carga periódica automatizada}
+\addcontentsline{toc}{subsection}{5.2. Carga periódica automatizada}
+
+El proceso inicia cada domingo a las 00:17 de Perú y admite ejecución manual. Completa ambas fuentes antes de publicar. Si falla la extracción o la validación, registra el error y conserva la versión válida. En Azure SQL, una carga correcta confirma la transacción; un error la deshace. La web consulta la versión publicada en su siguiente petición y Power BI la incorpora en su próxima actualización programada.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/proceso_carga_periodica.png}
+\caption{Proceso de carga periódica: horario, validación y publicación}\end{figure}
+
+\subsection*{5.3. Infraestructura y conexiones}
+\addcontentsline{toc}{subsection}{5.3. Infraestructura y conexiones}
+
+La infraestructura agrupa sitio, API, tarea Python, almacenamiento y base de datos en recursos Azure. La imagen Python se distribuye mediante Container Registry. Microsoft Entra ID proporciona identidades y permisos; la tarea escribe y la API lee. Azure Monitor centraliza registros, métricas y alertas. El visitante accede al sitio y a la API mediante HTTPS; Power BI establece su conexión de lectura con Azure SQL.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/infraestructura_azure.png}
+\caption{Infraestructura Azure: recursos y conexiones del dashboard}\end{figure}
 
 \section*{Referencias}
 \addcontentsline{toc}{section}{Referencias}

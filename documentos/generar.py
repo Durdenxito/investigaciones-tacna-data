@@ -280,6 +280,8 @@ def main():
         source = (BASE / 'contenido' / f'{code}.md').read_text(encoding='utf-8')
         source = source.replace('{{MODELO_DATOS}}', (BASE / 'contenido/modelo_datos.md').read_text(encoding='utf-8'))
         source = source.replace('{{MODELO_RESUMEN}}', (BASE / 'contenido/resumen_modelo.md').read_text(encoding='utf-8'))
+        if '{{REPORTES_WEB}}' in source:
+            source = source.replace('{{REPORTES_WEB}}', (BASE / 'contenido/reportes_web.md').read_text(encoding='utf-8'))
         content = blocks(source)
         write_latex(code, title, content)
         write_word(next(ROOT.glob(f'{code}*.docx')), title, content)

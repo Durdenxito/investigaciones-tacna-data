@@ -92,9 +92,9 @@ El plan referencial comprende cuatro semanas: análisis, integración de datos, 
 \subsection*{1.3. Descripción}
 \addcontentsline{toc}{subsection}{1.3. Descripción}
 
-El proyecto reúne metadatos del repositorio de la Universidad Nacional Jorge Basadre Grohmann (UNJBG) mediante OAI-PMH. Un proceso ETL filtra investigaciones que mencionan la palabra Tacna en título, resumen o materias, normaliza el año y genera un CSV. Power BI utiliza ese archivo para un informe de dos páginas. Una versión web pública permite consultar los indicadores sin una cuenta de Power BI.\par
+El proyecto reúne metadatos de UNJBG y UPT mediante OAI-PMH y complemento HTML UPT. El ETL conserva un catálogo normalizado, construye una estrella y publica una selección que menciona Tacna en título, resumen o materias. La web ofrece seis reportes con filtros temporales. Power BI dispone de las tablas relacionadas y conserva el CSV compatible para el informe anterior.\par
 
-El alcance geográfico se identifica por mención textual; no demuestra que cada estudio se haya ejecutado en Tacna. La fuente actual es únicamente UNJBG. El sistema no consulta proyectos de software en GitHub; GitHub almacena el código, el dataset y el sitio.\par
+El alcance geográfico se identifica por mención textual; no demuestra que cada estudio se haya ejecutado en Tacna. El manifiesto declara las diferencias de cobertura entre las dos fuentes. El sistema no consulta proyectos de software en GitHub; GitHub almacena el código, el dataset y el sitio.\par
 
 \subsection*{1.4. Objetivos}
 \addcontentsline{toc}{subsection}{1.4. Objetivos}

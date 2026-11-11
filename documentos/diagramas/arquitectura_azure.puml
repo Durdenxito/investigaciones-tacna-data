@@ -1,0 +1,90 @@
+@startuml arquitectura_azure
+title Arquitectura Azure — Data Lake y Data Mart en estrella\nDashboard de investigación UNJBG / UPT
+left to right direction
+skinparam shadowing false
+skinparam backgroundColor #F6F9FC
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 15
+skinparam roundcorner 14
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam linetype polyline
+skinparam ArrowColor #2474B8
+skinparam ArrowFontColor #315F81
+skinparam nodesep 35
+skinparam ranksep 55
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #B9D3E9
+}
+skinparam component {
+  BackgroundColor #FFFFFF
+  BorderColor #0078D4
+}
+skinparam database {
+  BackgroundColor #FFFFFF
+  BorderColor #B9D3E9
+}
+skinparam note {
+  BackgroundColor #FFF8E7
+  BorderColor #D4B76A
+}
+
+rectangle "Fuentes externas" as FUENTES #F0F3F6 {
+  component "UNJBG\nRepositorio DSpace\nOAI-PMH · XML" as UNJBG
+  component "UPT\nRepositorio DSpace\nOAI-PMH + HTML\nListado y fichas completas" as UPT
+}
+
+rectangle "Microsoft Azure" as AZURE #EFF6FD {
+  component "Azure Container Apps Jobs\nETL Python · cron semanal / manual\n\n1. Extraer metadatos y guardar originales\n2. Normalizar y generar asociaciones\n3. Validar y cargar la estrella\n\nPaginación · reintentos · control de cobertura" as ETL
+
+  rectangle "Azure Data Lake Storage Gen2\nHistórico de metadatos · acceso privado" as LAKE #FFFFFF {
+    database "BRONCE · originales\n\nXML OAI, HTML y JSON\nUniversidad / fecha / run_id\nTrazabilidad y reprocesamiento" as BRONCE #FFF2E3
+    database "PLATA · normalizados\n\nCatálogo y asociaciones\nParquet con esquema definido\nIdentificadores Handle / URL" as PLATA #EDF2F6
+    BRONCE -[hidden]down-> PLATA
+  }
+
+  database "Azure SQL Database\nORO · Data Mart dimensional\n\nDimUniversidad · DimAnio · DimMadurez\nDimRegistro · FactRegistro\nPuentes de autores y materias\nVistas Tacna para web y Power BI\nVersión publicada y cobertura" as ORO #FFF8DD
+
+  component "Azure Functions\nAPI HTTP independiente\n\nFiltros · paginación · indicadores\nIdentidad administrada de lectura\nCORS para el dominio de la web" as API
+  component "Azure Static Web Apps\n\nDashboard HTML / CSS / JavaScript\nPublicación desde GitHub" as WEB
+
+  rectangle "Servicios transversales" as TRANSVERSALES #E3EEF8 {
+    component "Microsoft Entra ID\n\nIdentidades administradas\nRBAC del Lake y roles SQL\nETL escritor · API lectora" as IDENTIDAD
+    component "Azure Monitor\nLog Analytics / Application Insights\n\nEjecuciones · errores · cobertura\nAlertas del ETL y la API" as MONITOR
+  }
+}
+
+rectangle "Consumo" as CONSUMO #EDF6F3 {
+  component "Visitante web\nNavegador\n\nUniversidad, año y búsqueda\nTabla, indicadores y resúmenes" as VISITANTE
+  component "Power BI\n\nModelo semántico y DAX\nImportación y actualización programada\nLectura con Microsoft Entra ID" as BI #FFF8DD
+}
+
+UNJBG --> ETL : metadatos XML
+UPT --> ETL : metadatos XML / HTML
+ETL <--> BRONCE : conservar originales\ny leer capturas
+ETL <--> PLATA : guardar normalizados\ny leer para validar
+ETL --> ORO : 3. Staging y commit SQL
+ORO --> API : resultados de consultas SQL
+API --> VISITANTE : JSON / HTTPS
+WEB --> VISITANTE : HTML / CSS / JavaScript
+ORO --> BI : Import · estrella publicada
+ORO -[hidden]right-> WEB
+
+IDENTIDAD ..> ETL : permisos de escritura
+IDENTIDAD ..> API : permisos de lectura
+ETL ..> MONITOR : logs y métricas
+API ..> MONITOR : telemetría
+
+note bottom of ORO
+  Un hecho por registro_id.
+  Autores y materias se relacionan por puentes.
+  Si falla una fuente o la validación,
+  se conserva la última versión válida.
+end note
+
+legend bottom left
+  Flechas continuas: flujo de datos.
+  Flechas discontinuas: identidad y observabilidad.
+endlegend
+@enduml

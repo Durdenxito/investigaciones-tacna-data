@@ -1,0 +1,80 @@
+@startuml infraestructura_azure
+title Infraestructura del dashboard en Azure\nDónde se ejecuta cada parte y cómo se conecta
+top to bottom direction
+skinparam shadowing false
+skinparam backgroundColor #F6F9FC
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 16
+skinparam componentStyle rectangle
+skinparam roundcorner 14
+skinparam linetype polyline
+skinparam ArrowColor #2474B8
+skinparam ArrowFontColor #315F81
+skinparam nodesep 40
+skinparam ranksep 50
+skinparam node {
+  BackgroundColor #FFFFFF
+  BorderColor #0078D4
+}
+skinparam database {
+  BackgroundColor #FFF8DD
+  BorderColor #C89824
+}
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #B9D3E9
+}
+
+actor "Visitante\nNavegador" as VISITANTE
+rectangle "Power BI\nInformes y modelo semántico" as BI #FFF8DD
+
+frame "Suscripción Microsoft Azure" as AZURE #EFF6FD {
+  frame "Grupo de recursos · dashboard-tacna" as RECURSOS {
+    node "Azure Static Web Apps\nSitio web" as WEB {
+      artifact "HTML / CSS / JavaScript" as FRONT
+    }
+    node "Azure Functions\nAPI de consultas" as API {
+      artifact "Filtros, búsqueda, paginación\ne indicadores" as CONSULTAS
+    }
+
+    database "Azure SQL Database\nData Mart en estrella\n\nDatos publicados para web y Power BI" as SQL
+
+    node "Entorno de Azure Container Apps" as ENTORNO {
+      node "Container Apps Job\nTarea Python semanal" as JOB {
+        artifact "Extracción, normalización,\nvalidación y carga" as ETL
+      }
+    }
+
+    node "Cuenta de almacenamiento\nAzure Data Lake Storage Gen2" as STORAGE {
+      folder "BRONCE\nRespuestas originales" as BRONCE
+      folder "PLATA\nCatálogo normalizado" as PLATA
+    }
+
+    rectangle "Azure Container Registry\nImagen del contenedor Python" as ACR
+
+    rectangle "Servicios compartidos" as COMPARTIDOS #E3EEF8 {
+      rectangle "Microsoft Entra ID\nIdentidades y permisos\n\nTarea Python: escritura\nAPI y Power BI: lectura" as IDENTIDAD
+      rectangle "Azure Monitor\nLogs, métricas y alertas\n\nSupervisión de la tarea y de la API" as MONITOR
+    }
+  }
+}
+
+cloud "Repositorios universitarios\nUNJBG y UPT\nAPI OAI-PMH y páginas HTML" as FUENTES #F0F3F6
+
+VISITANTE --> WEB : HTTPS\ncargar el sitio
+VISITANTE --> API : HTTPS\nconsultar datos
+API --> SQL : lectura SQL cifrada
+BI --> SQL : importar datos\ncon Microsoft Entra ID
+JOB --> FUENTES : HTTPS\nobtener metadatos
+JOB --> STORAGE : guardar y leer\narchivos de la carga
+JOB --> SQL : publicar datos validados
+JOB ..> ACR : obtener imagen Python
+
+SQL -[hidden]down-> COMPARTIDOS
+
+legend bottom left
+  Sitio web = presentación · API = consultas · Tarea Python = actualización periódica.
+  Data Lake = archivos históricos · Azure SQL = datos listos para consultar.
+  Las flechas indican conexiones entre recursos; los permisos se asignan con Microsoft Entra ID.
+endlegend
+@enduml

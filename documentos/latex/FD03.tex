@@ -115,7 +115,7 @@ Disponer de una consulta pública, trazable y periódicamente actualizada para u
 \subsection*{3. Objetivos de diseño}
 \addcontentsline{toc}{subsection}{3. Objetivos de diseño}
 
-Usar un contrato común para ambas universidades y un frontend estático. Mantener filtros compartidos por universidad, año y señales; conservar identificadores, enlaces, fechas y evidencia. Los CSV de estrella, SQLite y JSON comparten las mismas claves.\par
+Usar un contrato común para ambas universidades y un frontend estático con seis reportes. Mantener filtros compartidos por universidad, año, mes, día, señales y búsqueda; conservar identificadores, enlaces, fechas y evidencia. Los CSV de estrella, SQLite y JSON comparten las mismas claves.\par
 
 \subsection*{4. Alcance y viabilidad}
 \addcontentsline{toc}{subsection}{4. Alcance y viabilidad}
@@ -164,8 +164,8 @@ RF01 & Extraer OAI-PMH de ambas universidades y completar UPT mediante su listad
 RF02 & Conservar solo menciones completas de Tacna en título, resumen o materias & Alta \\ \hline
 RF03 & Conservar catálogo normalizado, dimensiones, hecho y puentes; mantener CSV compatible & Alta \\ \hline
 RF04 & Clasificar señales de madurez por patrones del resumen & Alta \\ \hline
-RF05 & Mostrar los cuatro indicadores y gráficos por año y madurez & Alta \\ \hline
-RF06 & Filtrar por universidad, año y señales y buscar texto con estado compartido & Alta \\ \hline
+RF05 & Mostrar seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo & Alta \\ \hline
+RF06 & Compartir filtros de universidad, año, mes, día, señales y búsqueda entre los seis reportes & Alta \\ \hline
 RF07 & Paginar 25 registros, leer resúmenes y abrir el enlace original & Alta \\ \hline
 RF08 & Actualizar semanalmente y permitir ejecución manual del ETL & Alta \\ \hline
 RF09 & Mostrar error de descarga y permitir reintentar & Alta \\ \hline
@@ -204,6 +204,10 @@ RNF06 & Rendimiento & Tabla renderiza 25 filas por página; no se fija SLA no me
 
 \noindent\textbullet\enspace RB06: sin registros válidos o ante fallo de extracción se conserva el CSV anterior.\par
 
+\noindent\textbullet\enspace RB07: mes requiere año y día requiere mes. No se completan fechas parciales. Los reportes indican cuántos registros carecen de la precisión solicitada.\par
+
+\noindent\textbullet\enspace RB08: el ranking de materias cuenta una investigación una vez por tema, excluye URI OCDE y no multiplica los hechos por los puentes.\par
+
 \section*{V. Fase de desarrollo}
 \addcontentsline{toc}{section}{V. Fase de desarrollo}
 
@@ -235,8 +239,8 @@ La solución se divide en ETL, dataset y presentación. El caso principal es con
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
 \textbf{Caso} & \textbf{Flujo principal} & \textbf{Alternativa} \\ \hline\endhead
-CU01 Consultar & Abrir sitio, cargar CSV, ver indicadores & Si falla la carga, mostrar error y reintento \\ \hline
-CU02 Filtrar & Seleccionar año/nivel o escribir texto; recalcular & Si no hay resultados, mostrar cero y mensaje \\ \hline
+CU01 Consultar & Abrir sitio, cargar JSON estrella y elegir uno de seis reportes & Si falla la carga, mostrar error y reintento \\ \hline
+CU02 Filtrar & Seleccionar universidad, año/mes/día, señales o texto; recalcular & Si no hay resultados, mostrar cero y mensaje \\ \hline
 CU03 Abrir estudio & Seleccionar enlace HTTP/HTTPS & Si el enlace es inválido, mostrar No disponible \\ \hline
 CU04 Actualizar & Ejecutar pruebas, extraer, transformar y publicar & Si falla una página, terminar sin reemplazar CSV \\ \hline
 \end{longtable}
@@ -259,6 +263,8 @@ El grano es un registro público por Handle o URL canónica. Universidad, reposi
 \addcontentsline{toc}{subsection}{4. Criterios de aceptación}
 
 En el corte del 10/10/2026 se esperan 4.016 registros, 31 señales de aplicación y 7 de producción. Filtrar producción debe mostrar 7 y buscar un término inexistente, cero. El CSV real debe conservar ocho columnas. Se prueba paginación, búsqueda con acentos, enlaces inseguros y error con reintento. Los valores iniciales son evidencia del corte, no constantes exigidas a futuras actualizaciones.\par
+
+La versión de seis reportes debe conservar filtros al cambiar de vista. Cambiar año limpia mes y día; cambiar mes limpia día. Una fecha anual no debe aparecer como enero ni como día 1. El gráfico temporal y el ranking deben conservar el grano del registro. El workflow comprueba los valores del sitio contra su JSON y genera las imágenes incorporadas en FD05.\par
 
 \section*{Conclusiones y recomendaciones}
 \addcontentsline{toc}{section}{Conclusiones y recomendaciones}

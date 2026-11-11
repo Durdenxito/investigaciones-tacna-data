@@ -3,7 +3,7 @@
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -147,7 +147,7 @@ En el corte inicial se obtuvieron 4.016 registros seleccionados, 31 señales de 
 
 Desarrollo incremental: delimitar fuente, preparar ETL, validar esquema y fecha, construir el PBIX y la web, verificar filtros y publicar. Se mantiene código pequeño, sin un framework o servidor innecesario.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/flujo.png}
 \caption{Flujo de información de la propuesta}\end{figure}
 
@@ -180,7 +180,7 @@ Revisar semanalmente el estado del workflow, comprobar que el CSV conserve ocho 
 
 Se propone un mes: semana 1, análisis; semana 2, ETL; semana 3, visualización; semana 4, validación y entrega. El diagrama es referencial y no expresa un cronograma contractual.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/cronograma.png}
 \caption{Plan referencial de cuatro semanas}\end{figure}
 

@@ -1,0 +1,129 @@
+@startuml
+title Dashboard de investigación — Clases de diseño\nResponsabilidades y colaboración de la versión implementada
+top to bottom direction
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam packageStyle rectangle
+skinparam linetype polyline
+skinparam nodesep 35
+skinparam ranksep 45
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #314B55
+  ArrowColor #52666E
+  HeaderBackgroundColor #EDF3F5
+}
+
+package "Presentación · navegador" {
+  class DashboardWeb <<módulo>> {
+    - records : RegistroVista[]
+    - selected : RegistroVista[]
+    - page : Integer
+    - loaded : Boolean
+    + load() : Promise
+    + render() : void
+    + renderCharts() : void
+    + renderTable() : void
+  }
+  class TacnaData <<módulo>> {
+    + fromStar(model) : RegistroVista[]
+    + filterRecords(records, year, level, search, university) : RegistroVista[]
+    + stats(records) : Indicadores
+    + safeLink(value) : URL?
+  }
+  class RegistroVista <<DTO>> {
+    + registro_id : String
+    + titulo : String
+    + abstract : String
+    + anio : Integer?
+    + universidad : String
+    + autores : String
+    + materias : String
+    + madurez_id : String
+    + evidencia : String
+    + enlace : URL
+  }
+  class Indicadores <<DTO>> {
+    + total : Integer
+    + applied : Integer
+    + production : Integer
+    + rate : Decimal
+  }
+  DashboardWeb ..> TacnaData : consulta y filtra
+  DashboardWeb --> "0..*" RegistroVista : conserva en memoria
+  TacnaData ..> RegistroVista : reconstruye
+  TacnaData ..> Indicadores : calcula
+}
+
+package "Contrato compartido · JSON, CSV y SQLite" {
+  class ModeloEstrella <<estructura>> {
+    + schema_version : Integer
+    + generated_at : DateTime
+    + version_reglas : String
+    + cobertura : Object[]
+    + registros : RegistroInvestigacion[]
+    + hechos : HechoRegistro[]
+    + universidades, repositorios, anios, madurez : Object[]
+    + autores, materias, registro_autor, registro_materia : Object[]
+  }
+}
+
+package "Procesamiento ETL · Python" {
+  class EjecutorETL <<módulo>> {
+    + main() : void
+  }
+  class ModeloDatos <<módulo>> {
+    + construir(raw, cobertura) : ModeloEstrella
+    + validar(model) : void
+    + clasificar(resumen) : Object
+    + fecha_publicacion(value) : Object
+    + proyeccion_web(model) : ModeloEstrella
+    + publicar(model, output, raw) : Object
+  }
+  class Recolector <<módulo>> {
+    + recolectar(config) : Tuple
+    + completar_upt(records, get) : Object[]
+    + ficha(content, handle, base) : Object
+  }
+  class OaiPmh <<módulo>> {
+    + extractOaipmhData(config, get) : Object[]
+    + parse_oai(content, name, url) : Tuple
+  }
+  class Cliente <<clase Python>> {
+    - session : requests.Session
+    - last : Float
+    + get(url) : Response
+  }
+  class Pagina <<clase Python>> {
+    + links : String[]
+    + item_links : String[]
+    + rows : String[][]
+    + text : String[]
+    + handle_starttag(tag, attrs) : void
+    + handle_endtag(tag) : void
+    + handle_data(value) : void
+  }
+  class HTMLParser <<biblioteca estándar>>
+  HTMLParser <|-- Pagina
+  EjecutorETL ..> Recolector : recolecta ambas fuentes
+  EjecutorETL ..> ModeloDatos : construye, valida y publica
+  Recolector ..> OaiPmh : extrae páginas XML
+  Recolector ..> Cliente : crea y usa get
+  Recolector ..> Pagina : interpreta HTML UPT
+  OaiPmh ..> Cliente : callback get inyectado
+}
+
+ModeloDatos ..> ModeloEstrella : construye y exporta
+TacnaData ..> ModeloEstrella : valida y lee proyección JSON
+
+legend bottom left
+  <<módulo>> agrupa funciones existentes; no representa una clase OO implementada.
+  <<DTO>> y <<estructura>> describen diccionarios u objetos de datos actuales.
+  + operación o dato expuesto; - estado interno; ? valor opcional.
+  Flecha discontinua: dependencia; línea continua: asociación; triángulo: herencia real.
+  ETL y web se comunican por archivos publicados, sin llamadas Python desde el navegador.
+  El detalle de entidades y cardinalidades está en clases_entidades.puml.
+endlegend
+@enduml

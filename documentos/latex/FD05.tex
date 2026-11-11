@@ -3,7 +3,7 @@
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -124,7 +124,7 @@ La solución es viable con equipo existente y las plataformas utilizadas. La est
 
 Python, requests, pandas y ElementTree realizan el ETL. Power BI Desktop contiene el PBIX, medidas DAX y consulta Power Query Web. HTML, CSS y JavaScript implementan el sitio. GitHub Actions automatiza el proceso y GitHub Pages publica la consulta pública.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/componentes.png}
 \caption{Arquitectura de componentes entregada}\end{figure}
 
@@ -184,7 +184,7 @@ El cronograma siguiente es un plan referencial de cuatro semanas, no un registro
 \end{longtable}
 \endgroup
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/cronograma.png}
 \caption{Cronograma referencial}\end{figure}
 

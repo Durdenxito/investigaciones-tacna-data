@@ -3,7 +3,7 @@
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -135,7 +135,7 @@ Se revisó la estructura OAI-PMH, el orden de las fechas y los ocho campos de sa
 
 El usuario busca en el repositorio, abre documentos y construye comparaciones manualmente. La repetición del análisis requiere volver a reunir la información.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/proceso_actual.png}
 \caption{Proceso de consulta manual}\end{figure}
 
@@ -144,7 +144,7 @@ El usuario busca en el repositorio, abre documentos y construye comparaciones ma
 
 El ETL centraliza la recolección y publica un CSV. El visitante abre el sitio, aplica filtros y consulta el estudio seleccionado. El documento original sigue siendo la fuente para confirmar resultados.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/actividad.png}
 \caption{Proceso automatizado de extracción}\end{figure}
 
@@ -220,11 +220,11 @@ Visitante: explora información pública sin autenticación. Mantenedor: ejecuta
 
 La solución se divide en ETL, dataset y presentación. El caso principal es consultar investigaciones; los casos de soporte son abrir documentos y actualizar datos.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/paquetes.png}
 \caption{Paquetes del proyecto}\end{figure}
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/casos_uso.png}
 \caption{Casos de uso del dashboard}\end{figure}
 
@@ -247,11 +247,11 @@ CU04 Actualizar & Ejecutar pruebas, extraer, transformar y publicar & Si falla u
 
 El grano es un registro público por Handle o URL canónica. Universidad, repositorio, registro, autor y materia se relacionan mediante claves y puentes. La estrella usa dimensiones de universidad, año y madurez y un hecho por registro; la web valida esas referencias y reconstruye el catálogo de consulta.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
 \caption{Modelo de datos conceptual}\end{figure}
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/secuencia.png}
 \caption{Secuencia de consulta web}\end{figure}
 

@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['documentos/**', 'etl/modelo.py', 'data/manifest.json', 'docs/modelo_datos.md', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
+    paths: ['documentos/**', 'etl/modelo.py', 'data/manifest.json', 'docs/modelo_datos.md', 'docs/diagrama_clases_diseno.md', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
   pull_request:
-    paths: ['documentos/**', 'etl/**', 'data/manifest.json', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
+    paths: ['documentos/**', 'etl/**', 'data/manifest.json', 'docs/diagrama_clases_diseno.md', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
   workflow_run:
     workflows: [Actualizar Investigaciones Tacna]
     types: [completed]
@@ -43,6 +43,7 @@ jobs:
         run: |
           python documentos/actualizar_modelo.py
           java -Djava.awt.headless=true -jar "${RUNNER_TEMP}/plantuml.jar" -charset UTF-8 -tpng -o '../latex/imagenes' documentos/diagramas/*.puml
+          java -Djava.awt.headless=true -jar "${RUNNER_TEMP}/plantuml.jar" -charset UTF-8 -tsvg -o '../latex/imagenes' documentos/diagramas/clases_*.puml
       - name: Generar y verificar seis Word y PDF
         run: |
           python documentos/generar.py
@@ -54,6 +55,10 @@ jobs:
             FD*.docx
             documentos/pdf/FD*.pdf
             docs/modelo_datos.md
+            docs/diagrama_clases_diseno.md
+            documentos/diagramas/clases_*.puml
+            documentos/latex/imagenes/clases_*.png
+            documentos/latex/imagenes/clases_*.svg
           retention-days: 14
       - name: Versionar documentos generados
         if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event.workflow_run.head_branch == 'main')

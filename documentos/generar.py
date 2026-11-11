@@ -90,7 +90,7 @@ def write_latex(code, title, content):
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -161,7 +161,7 @@ Documento académico basado en la versión implementada al DATE. La revisión y 
             output.append(tex_table(value))
         elif kind == 'image':
             caption, path = value
-            output.append(r'\begin{figure}[htbp]\centering' + '\n' + r'\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/' + path.name + '}\n' + r'\caption{' + tex(caption) + r'}\end{figure}')
+            output.append(r'\begin{figure}[H]\centering' + '\n' + r'\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/' + path.name + '}\n' + r'\caption{' + tex(caption) + r'}\end{figure}')
         elif kind == 'bullet':
             output.append(r'\noindent\textbullet\enspace ' + tex(value) + r'\par')
         else:

@@ -3,7 +3,7 @@
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -114,6 +114,29 @@ El visitante consulta indicadores, selecciona universidad, año y señales, busc
 \subsection*{3.2. Vista lógica y datos}
 \addcontentsline{toc}{subsection}{3.2. Vista lógica y datos}
 
+\subsubsection*{3.2.1. Clases de diseño: responsabilidades}
+\addcontentsline{toc}{subsubsection}{3.2.1. Clases de diseño: responsabilidades}
+
+El diseño separa presentación web, procesamiento ETL y contrato compartido. Los elementos marcados como módulo agrupan funciones existentes; Cliente y Pagina son clases Python. Los DTO y las entidades describen estructuras de datos. Esta notación no presupone una implementación orientada a objetos ni un MVC estricto.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/clases_diseno.png}
+\caption{Clases de diseño: responsabilidades y colaboración}\end{figure}
+
+DashboardWeb coordina carga y presentación; TacnaData reconstruye los registros, filtra y calcula indicadores. EjecutorETL coordina Recolector y ModeloDatos. Recolector usa OAI-PMH y el complemento HTML UPT con Cliente y Pagina. ModeloDatos valida y publica el modelo; web y ETL se comunican por archivos, sin llamadas directas entre procesos.\par
+
+\subsubsection*{3.2.2. Clases de diseño: entidades}
+\addcontentsline{toc}{subsubsection}{3.2.2. Clases de diseño: entidades}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/clases_entidades.png}
+\caption{Clases de diseño: entidades y cardinalidades}\end{figure}
+
+RegistroInvestigacion conserva el catálogo y HechoRegistro mantiene el grano de un registro. Universidad, Anio y NivelMadurez permiten su análisis. Autoria y AsignacionMateria resuelven las asociaciones sin duplicar hechos. MencionAutor conserva una mención por registro y posición, sin identificar personas por el nombre. Los detalles y el mapeo a código y tablas están en docs/diagrama\_clases\_diseno.md.\par
+
+\subsubsection*{3.2.3. Modelo dimensional y diccionario}
+\addcontentsline{toc}{subsubsection}{3.2.3. Modelo dimensional y diccionario}
+
 \subsection*{Modelo de datos implementado}
 \addcontentsline{toc}{subsection}{Modelo de datos implementado}
 
@@ -135,7 +158,7 @@ La captura histórica UNJBG está filtrada; no se compara su catálogo total con
 \subsubsection*{Estrella compartida}
 \addcontentsline{toc}{subsubsection}{Estrella compartida}
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/estrella.png}
 \caption{Estrella de conteo compartida}\end{figure}
 
@@ -144,7 +167,7 @@ FactRegistro tiene una fila por registro\_id. DimUniversidad, DimAnio y DimMadur
 \subsubsection*{Base normalizada}
 \addcontentsline{toc}{subsubsection}{Base normalizada}
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
 \caption{Modelo normalizado y puentes}\end{figure}
 

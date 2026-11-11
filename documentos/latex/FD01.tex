@@ -3,7 +3,7 @@
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -157,7 +157,7 @@ La evaluación se basa en la ejecución del ETL, las pruebas del código, el inf
 
 El ETL y el sitio ya funcionan con el dataset real. La extracción completa comprende 5.867 registros; el filtro conserva 4.016 en el corte del 10/10/2026. La automatización utiliza GitHub Actions y el sitio está publicado en GitHub Pages. La solución es técnicamente viable dentro de este alcance y depende de la disponibilidad de UNJBG y GitHub.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/flujo.png}
 \caption{Flujo de información del proyecto}\end{figure}
 

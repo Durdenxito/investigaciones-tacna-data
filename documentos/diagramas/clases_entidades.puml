@@ -1,0 +1,102 @@
+@startuml
+title Dashboard de investigación — Entidades de diseño\nDetalle del contrato normalizado y la estrella de conteo
+top to bottom direction
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam linetype polyline
+skinparam nodesep 35
+skinparam ranksep 45
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #314B55
+  HeaderBackgroundColor #EDF3F5
+}
+
+class Universidad <<entidad>> {
+  + universidad_id : String {id}
+  + sigla : String
+  + nombre : String
+}
+class Repositorio <<entidad>> {
+  + repositorio_id : String {id}
+  + universidad_id : String
+  + url : URL
+}
+class RegistroInvestigacion <<entidad>> {
+  + registro_id : String {id}
+  + handle : String
+  + repositorio_id : String
+  + titulo : String
+  + abstract : String
+  + enlace : URL
+  + fecha_original : String
+  + fecha_publicacion : String
+  + precision_fecha : String
+  + metodo : String
+  + fuente : String
+  + evidencia : String
+  + version_reglas : String
+}
+class HechoRegistro <<hecho sin medidas aditivas>> {
+  + registro_id : String {id}
+  + universidad_id : String
+  + anio_id : Integer
+  + madurez_id : String
+  + menciona_tacna : Boolean
+  + coincide_titulo : Boolean
+  + coincide_resumen : Boolean
+  + coincide_materias : Boolean
+}
+class Anio <<dimensión>> {
+  + anio_id : Integer {id}
+  + nombre : String
+}
+class NivelMadurez <<dimensión>> {
+  + madurez_id : String {id}
+  + nombre : String
+  + orden : Integer
+}
+class MencionAutor <<entidad>> {
+  + autor_id : String {id}
+  + nombre : String
+  + nombre_normalizado : String
+  + orcid : String
+}
+class Autoria <<asociación>> {
+  + registro_id : String {id parcial}
+  + autor_id : String {id parcial}
+  + orden : Integer
+}
+class Materia <<entidad>> {
+  + materia_id : String {id}
+  + nombre : String
+  + esquema : String
+  + codigo : String
+}
+class AsignacionMateria <<asociación>> {
+  + registro_id : String {id parcial}
+  + materia_id : String {id parcial}
+}
+
+Universidad "1" -- "0..*" Repositorio : identifica
+Repositorio "1" -- "0..*" RegistroInvestigacion : contiene
+RegistroInvestigacion "1" -- "1" HechoRegistro : representa
+Universidad "1" -- "0..*" HechoRegistro
+Anio "1" -- "0..*" HechoRegistro
+NivelMadurez "1" -- "0..*" HechoRegistro
+RegistroInvestigacion "1" -- "0..*" Autoria
+MencionAutor "1" -- "1" Autoria : mención por registro y posición
+RegistroInvestigacion "1" -- "0..*" AsignacionMateria
+Materia "1" -- "0..*" AsignacionMateria
+
+legend bottom left
+  Tipos de diseño: se materializan como diccionarios, filas CSV/SQLite y objetos JSON.
+  Una fila de HechoRegistro por registro_id; los puentes no multiplican los hechos.
+  MencionAutor no representa una persona deduplicada; ORCID queda vacío sin verificación.
+  anio_id = 0 significa desconocido; una fecha puede conservar precisión de año, mes o día.
+  NivelMadurez expresa indicios textuales, sin certificar un despliegue real.
+  Se muestran atributos relevantes; el diccionario completo está en docs/modelo_datos.md.
+endlegend
+@enduml

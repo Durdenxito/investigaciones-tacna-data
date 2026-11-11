@@ -2,6 +2,8 @@
 
 La implementación actual integra UNJBG y UPT. Conserva un catálogo normalizado y publica una estrella para web y Power BI. `data/manifest.json` declara la cobertura; UNJBG histórica no se presenta como catálogo completo.
 
+La web incluye seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo. Comparten filtros de universidad, año, mes, día, madurez y búsqueda. Mes y día se habilitan con los datos disponibles, sin completar artificialmente las fechas parciales.
+
 - Modelo y diccionario: [docs/modelo_datos.md](docs/modelo_datos.md).
 - Web, consultas M y relaciones: [docs/guia_estrella.md](docs/guia_estrella.md).
 - Reproducción sin red: `python etl/main_oaipmh.py --desde-json data/origen.json`.

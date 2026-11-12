@@ -5,47 +5,47 @@
   "selected": 513,
   "sources": {
     "data/modelo_web.json": "c487527c3729a04341a2dffc03ecce46648994aa18d1a29169a6b55e66e88cda",
-    "web/index.html": "e7a303cfa909f195e4c4d051377d78410a74af452d167fcb44eaf7f81c462710",
-    "web/styles.css": "6878f47eddef1676a07fa76a64a4f8c9b235c981fb02d78884c77e97bc026de1",
+    "web/index.html": "12e05613204bb1ff9b4cf61394ad843b175b8de3c9912d8e2d9c680254d6711f",
+    "web/styles.css": "0b5ff71ef093c9ee6ed880fff19815af10cf781f4f4a8185d5d99289768a538a",
     "web/core.js": "2fc0b496b05f04dfc0ab939dd6f31da2904028f71c2a21efb11f9a7066ee2896",
-    "web/app.js": "5cd2aec635d3fe7db379a5edd5352e0324aea999213a8eadc93ff108dba0249f",
+    "web/app.js": "7b21138e70753e35dab60c95478149182fbdabdc6729a31184162d89488b7423",
     "documentos/capturar_reportes.cjs": "264d02ac8b3bacc291ca8b66b6feb2ba6ed9c85220b0bea99093218b33c02087"
   },
   "captures": [
     {
       "report": "panorama",
       "file": "reporte_01_panorama.png",
-      "sha256": "f1793302eba49ab0363100a1e7bb02ab6675d588da6228ebc2755cdce737e11f"
+      "sha256": "155f58e800f32953cbcb9c067353085951854f0ddcec4a9770cd13ef4e1b7d1b"
     },
     {
       "report": "tiempo",
       "file": "reporte_02_tiempo.png",
-      "sha256": "459996e7f7a595f0d1b3672c825f7951899934e468f7bf8d1bb5e4d82ff01571"
+      "sha256": "7821dad2d3132e354cf9ff91f5336610c754af9aa957146b376fc5aa13ccc5a7"
     },
     {
       "report": "universidades",
       "file": "reporte_03_universidades.png",
-      "sha256": "01275c4dbb46b2f9e167b33bf83078bb7465e9c0616b856a9398972388dfc312"
+      "sha256": "0d7ac0aacbd4e14dc25cadd558a8c61b0c688e546756c28ec2ae78186bd79679"
     },
     {
       "report": "madurez",
       "file": "reporte_04_madurez.png",
-      "sha256": "68bffe47d94001e8800b49bfb884aea65f32face8f9bced1df9a437bcd120999"
+      "sha256": "427b7bfaa49559a91813d5dbe24aed284f39a516b57e1e0f868ee64506af92aa"
     },
     {
       "report": "temas",
       "file": "reporte_05_temas.png",
-      "sha256": "0c2a1305d2f95c9d30071ba13f2eee857b253d7c261ac2e457cdd8b43d6249ac"
+      "sha256": "b06bbb0ed36530d759a39c006046d3bd18fc0d8d7e852e6f81f75017b73c2d00"
     },
     {
       "report": "explorar",
       "file": "reporte_06_explorar.png",
-      "sha256": "d707b31787216d1e7151c0913b06f85208faa4c3122ef21be1430251a14a0760"
+      "sha256": "5533597c1f86473eaf729325513067ee142cd450d0b62ed9200d63228acc529a"
     },
     {
       "report": "filtro_fecha",
       "file": "reporte_filtro_fecha.png",
-      "sha256": "102faf03d470bd7d4f7e57d01c85c7bb0fb363b3982ecca57dd85a986febda5b"
+      "sha256": "8db1087705f5a433566a6709c7697d6e8608d753a17914d31c74b660ec0f120b"
     }
   ],
   "example": {

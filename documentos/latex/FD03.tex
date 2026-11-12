@@ -1,9 +1,9 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\setmainfont{Arial}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Especificación de Requerimientos de Software\par}
 \vspace{0.5cm}
-Versión 1.0\par
+Versión 2.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -67,10 +67,19 @@ Documento académico basado en la versión implementada al 10/10/2026. La revisi
 \clearpage
 
 
+\section*{Estado de la implementación vigente}
+\addcontentsline{toc}{section}{Estado de la implementación vigente}
+
+La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
+
+La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
+
+Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
+
 \section*{Introducción}
 \addcontentsline{toc}{section}{Introducción}
 
-Este documento especifica requisitos verificables del Dashboard de investigación. La versión actual usa metadatos de UNJBG y ofrece un informe PBIX y un sitio web público. No presupone una empresa contratante ni una base de datos transaccional.\par
+Este documento especifica requisitos verificables del Dashboard de investigación. La versión actual integra metadatos de UNJBG y UPT, conserva un catálogo normalizado y ofrece una estrella compartida por web y Power BI. No presupone una empresa contratante.\par
 
 \section*{I. Generalidades de la organización}
 \addcontentsline{toc}{section}{I. Generalidades de la organización}
@@ -106,7 +115,7 @@ Disponer de una consulta pública, trazable y periódicamente actualizada para u
 \subsection*{3. Objetivos de diseño}
 \addcontentsline{toc}{subsection}{3. Objetivos de diseño}
 
-Usar una fuente, un CSV y un frontend estático. Mantener filtros compartidos entre las dos páginas y conservar el enlace original. Evitar cuentas de usuario, servidores propios y funciones innecesarias.\par
+Usar un contrato común para ambas universidades y un frontend estático con seis reportes. Mantener filtros compartidos por universidad, año, mes, día, señales y búsqueda; conservar identificadores, enlaces, fechas y evidencia. Los CSV de estrella, SQLite y JSON comparten las mismas claves.\par
 
 \subsection*{4. Alcance y viabilidad}
 \addcontentsline{toc}{subsection}{4. Alcance y viabilidad}
@@ -126,7 +135,7 @@ Se revisó la estructura OAI-PMH, el orden de las fechas y los ocho campos de sa
 
 El usuario busca en el repositorio, abre documentos y construye comparaciones manualmente. La repetición del análisis requiere volver a reunir la información.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/proceso_actual.png}
 \caption{Proceso de consulta manual}\end{figure}
 
@@ -135,7 +144,7 @@ El usuario busca en el repositorio, abre documentos y construye comparaciones ma
 
 El ETL centraliza la recolección y publica un CSV. El visitante abre el sitio, aplica filtros y consulta el estudio seleccionado. El documento original sigue siendo la fuente para confirmar resultados.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/actividad.png}
 \caption{Proceso automatizado de extracción}\end{figure}
 
@@ -151,12 +160,12 @@ Los requisitos iniciales son los mismos que delimitan la entrega. La publicació
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
 \textbf{ID} & \textbf{Requisito final} & \textbf{Prioridad} \\ \hline\endhead
-RF01 & Extraer todas las páginas OAI-PMH de UNJBG & Alta \\ \hline
+RF01 & Extraer OAI-PMH de ambas universidades y completar UPT mediante su listado HTML & Alta \\ \hline
 RF02 & Conservar solo menciones completas de Tacna en título, resumen o materias & Alta \\ \hline
-RF03 & Exportar ocho columnas y año de publicación válido & Alta \\ \hline
+RF03 & Conservar catálogo normalizado, dimensiones, hecho y puentes; mantener CSV compatible & Alta \\ \hline
 RF04 & Clasificar señales de madurez por patrones del resumen & Alta \\ \hline
-RF05 & Mostrar los cuatro indicadores y gráficos por año y madurez & Alta \\ \hline
-RF06 & Filtrar por año y nivel y buscar texto compartiendo estado entre páginas & Alta \\ \hline
+RF05 & Mostrar seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo & Alta \\ \hline
+RF06 & Compartir filtros de universidad, año, mes, día, señales y búsqueda entre los seis reportes & Alta \\ \hline
 RF07 & Paginar 25 registros, leer resúmenes y abrir el enlace original & Alta \\ \hline
 RF08 & Actualizar semanalmente y permitir ejecución manual del ETL & Alta \\ \hline
 RF09 & Mostrar error de descarga y permitir reintentar & Alta \\ \hline
@@ -183,17 +192,21 @@ RNF06 & Rendimiento & Tabla renderiza 25 filas por página; no se fija SLA no me
 \subsection*{3. Reglas de negocio}
 \addcontentsline{toc}{subsection}{3. Reglas de negocio}
 
-\noindent\textbullet\enspace RB01: el origen de investigación es UNJBG; GitHub no se consulta como fuente de proyectos.\par
+\noindent\textbullet\enspace RB01: los orígenes académicos son UNJBG y UPT. El manifiesto declara cobertura por fuente; no se confunde una captura filtrada con un catálogo completo.\par
 
 \noindent\textbullet\enspace RB02: Tacna debe aparecer como palabra completa en uno de los tres campos; no se usa la universidad como sustituto del filtro.\par
 
-\noindent\textbullet\enspace RB03: el año procede de una fecha de publicación sin hora; si no existe año válido, se excluye el registro.\par
+\noindent\textbullet\enspace RB03: publicación, ingreso y extracción son fechas distintas. Se conservan original y precisión; fechas desconocidas se mantienen en el catálogo y la estrella, y se excluyen solo del CSV compatible que exige año.\par
 
-\noindent\textbullet\enspace RB04: producción se evalúa antes que prototipo; si no hay coincidencias, la etiqueta es Teórico.\par
+\noindent\textbullet\enspace RB04: producción se evalúa antes que prototipo; sin coincidencias se muestra Sin evidencia textual detectada. Resumen ausente es una categoría separada. Patrón, fragmento y versión quedan auditados.\par
 
 \noindent\textbullet\enspace RB05: señales de aplicación suman prototipo/piloto y producción; porcentaje = señales / total, o cero si no hay resultados.\par
 
 \noindent\textbullet\enspace RB06: sin registros válidos o ante fallo de extracción se conserva el CSV anterior.\par
+
+\noindent\textbullet\enspace RB07: mes requiere año y día requiere mes. No se completan fechas parciales. Los reportes indican cuántos registros carecen de la precisión solicitada.\par
+
+\noindent\textbullet\enspace RB08: el ranking de materias cuenta una investigación una vez por tema, excluye URI OCDE y no multiplica los hechos por los puentes.\par
 
 \section*{V. Fase de desarrollo}
 \addcontentsline{toc}{section}{V. Fase de desarrollo}
@@ -211,11 +224,11 @@ Visitante: explora información pública sin autenticación. Mantenedor: ejecuta
 
 La solución se divide en ETL, dataset y presentación. El caso principal es consultar investigaciones; los casos de soporte son abrir documentos y actualizar datos.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/paquetes.png}
 \caption{Paquetes del proyecto}\end{figure}
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/casos_uso.png}
 \caption{Casos de uso del dashboard}\end{figure}
 
@@ -226,8 +239,8 @@ La solución se divide en ETL, dataset y presentación. El caso principal es con
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
 \textbf{Caso} & \textbf{Flujo principal} & \textbf{Alternativa} \\ \hline\endhead
-CU01 Consultar & Abrir sitio, cargar CSV, ver indicadores & Si falla la carga, mostrar error y reintento \\ \hline
-CU02 Filtrar & Seleccionar año/nivel o escribir texto; recalcular & Si no hay resultados, mostrar cero y mensaje \\ \hline
+CU01 Consultar & Abrir sitio, cargar JSON estrella y elegir uno de seis reportes & Si falla la carga, mostrar error y reintento \\ \hline
+CU02 Filtrar & Seleccionar universidad, año/mes/día, señales o texto; recalcular & Si no hay resultados, mostrar cero y mensaje \\ \hline
 CU03 Abrir estudio & Seleccionar enlace HTTP/HTTPS & Si el enlace es inválido, mostrar No disponible \\ \hline
 CU04 Actualizar & Ejecutar pruebas, extraer, transformar y publicar & Si falla una página, terminar sin reemplazar CSV \\ \hline
 \end{longtable}
@@ -236,13 +249,13 @@ CU04 Actualizar & Ejecutar pruebas, extraer, transformar y publicar & Si falla u
 \subsection*{3. Modelo lógico}
 \addcontentsline{toc}{subsection}{3. Modelo lógico}
 
-La entidad de datos es Investigación. El ETL representa los registros como diccionarios y un DataFrame; el navegador usa objetos JavaScript. El diagrama conceptual no implica que se hayan implementado clases de dominio.\par
+El grano es un registro público por Handle o URL canónica. Universidad, repositorio, registro, autor y materia se relacionan mediante claves y puentes. La estrella usa dimensiones de universidad, año y madurez y un hecho por registro; la web valida esas referencias y reconstruye el catálogo de consulta.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
 \caption{Modelo de datos conceptual}\end{figure}
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/secuencia.png}
 \caption{Secuencia de consulta web}\end{figure}
 
@@ -250,6 +263,8 @@ La entidad de datos es Investigación. El ETL representa los registros como dicc
 \addcontentsline{toc}{subsection}{4. Criterios de aceptación}
 
 En el corte del 10/10/2026 se esperan 4.016 registros, 31 señales de aplicación y 7 de producción. Filtrar producción debe mostrar 7 y buscar un término inexistente, cero. El CSV real debe conservar ocho columnas. Se prueba paginación, búsqueda con acentos, enlaces inseguros y error con reintento. Los valores iniciales son evidencia del corte, no constantes exigidas a futuras actualizaciones.\par
+
+La versión de seis reportes debe conservar filtros al cambiar de vista. Cambiar año limpia mes y día; cambiar mes limpia día. Una fecha anual no debe aparecer como enero ni como día 1. El gráfico temporal y el ranking deben conservar el grano del registro. El workflow comprueba los valores del sitio contra su JSON y genera las imágenes incorporadas en FD05.\par
 
 \section*{Conclusiones y recomendaciones}
 \addcontentsline{toc}{section}{Conclusiones y recomendaciones}

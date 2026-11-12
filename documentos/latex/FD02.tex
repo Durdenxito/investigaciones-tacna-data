@@ -1,9 +1,9 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\setmainfont{Arial}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Visión\par}
 \vspace{0.5cm}
-Versión 1.0\par
+Versión 2.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -66,6 +66,15 @@ Documento académico basado en la versión implementada al 10/10/2026. La revisi
 {\small\setlength{\parskip}{0pt}\tableofcontents}
 \clearpage
 
+
+\section*{Estado de la implementación vigente}
+\addcontentsline{toc}{section}{Estado de la implementación vigente}
+
+La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
+
+La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
+
+Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
 
 \section*{1. Introducción}
 \addcontentsline{toc}{section}{1. Introducción}
@@ -78,7 +87,7 @@ Definir la visión y el alcance del Dashboard de investigación, relacionando la
 \subsection*{1.2. Alcance}
 \addcontentsline{toc}{subsection}{1.2. Alcance}
 
-La solución abarca extracción OAI-PMH de UNJBG, selección por la palabra Tacna, transformación, CSV, informe Power BI y dashboard web público. No incluye validación científica de las tesis, verificación de despliegues, otras universidades ni consultas a la API de repositorios de software.\par
+La solución abarca extracción OAI-PMH de UNJBG y UPT, complemento HTML UPT, catálogo normalizado, estrella y selección por la palabra Tacna. Incluye seis reportes web, tablas para Power BI y CSV compatible. No incluye validación científica de las tesis, verificación de implementaciones ni consultas a la API de repositorios de software.\par
 
 \subsection*{1.3. Definiciones, siglas y abreviaturas}
 \addcontentsline{toc}{subsection}{1.3. Definiciones, siglas y abreviaturas}
@@ -98,7 +107,7 @@ Madurez estimada & Clasificación textual del resumen, sin confirmar aplicación
 \subsection*{1.4. Referencias}
 \addcontentsline{toc}{subsection}{1.4. Referencias}
 
-Los documentos FD01, FD03 y FD04 describen factibilidad, requisitos y arquitectura. La fuente es el repositorio UNJBG y las especificaciones técnicas se enlazan al final de este informe.\par
+Los documentos FD01, FD03 y FD04 describen factibilidad, requisitos y arquitectura. Las fuentes son los repositorios UNJBG y UPT; el manifiesto declara la cobertura de cada captura.\par
 
 \subsection*{1.5. Visión general}
 \addcontentsline{toc}{subsection}{1.5. Visión general}
@@ -133,7 +142,7 @@ Solución & Dataset estructurado e informe con filtros y enlaces \\ \hline
 \subsection*{3.1. Resumen de los interesados}
 \addcontentsline{toc}{subsection}{3.1. Resumen de los interesados}
 
-El estudiante responsable mantiene el proyecto. El docente evalúa los entregables. UNJBG es la fuente documental, sin que ello implique participación formal como cliente.\par
+El estudiante responsable mantiene el proyecto. El docente evalúa los entregables. UNJBG y UPT son fuentes documentales, sin que ello implique participación formal como clientes.\par
 
 \subsection*{3.2. Resumen de los usuarios}
 \addcontentsline{toc}{subsection}{3.2. Resumen de los usuarios}
@@ -160,7 +169,7 @@ El visitante tiene conocimientos básicos de navegación y lectura de gráficos.
 
 \noindent\textbullet\enspace Conocer el volumen de publicaciones y su distribución anual.\par
 
-\noindent\textbullet\enspace Filtrar por año y madurez estimada, buscar texto y consultar resúmenes.\par
+\noindent\textbullet\enspace Filtrar por universidad, año, mes, día y señales de madurez; buscar texto y consultar resúmenes.\par
 
 \noindent\textbullet\enspace Abrir el documento original para verificar las señales de aplicación.\par
 
@@ -172,21 +181,21 @@ El visitante tiene conocimientos básicos de navegación y lectura de gráficos.
 \subsection*{4.1. Perspectiva del producto}
 \addcontentsline{toc}{subsection}{4.1. Perspectiva del producto}
 
-El dashboard complementa el repositorio original. El sitio web y el informe PBIX consumen el mismo esquema CSV. La publicación pública utiliza GitHub Pages porque no depende de habilitar Publicar en la web en Power BI Service.\par
+El dashboard complementa los repositorios originales. La web consume JSON estrella y Power BI dispone de los CSV relacionados. El PBIX anterior conserva el CSV compatible de ocho columnas. La publicación pública utiliza GitHub Pages porque no depende de habilitar Publicar en la web en Power BI Service.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/contexto.png}
 \caption{Contexto del producto}\end{figure}
 
 \subsection*{4.2. Resumen de capacidades}
 \addcontentsline{toc}{subsection}{4.2. Resumen de capacidades}
 
-Dos páginas: Panorama, con indicadores y gráficos, y Explorar investigaciones, con filtros compartidos, tabla paginada, resúmenes y enlaces. Los indicadores son total, señales de aplicación, porcentaje con señales y señales de producción.\par
+Seis reportes: Panorama, Evolución temporal, Universidades, Madurez, Temas y Catálogo. Comparten filtros y ofrecen indicadores, gráficos, tablas, resúmenes y enlaces. Los indicadores principales son total, señales de aplicación, porcentaje con señales y señales de producción. Mes y día se habilitan según las fechas conocidas.\par
 
 \subsection*{4.3. Suposiciones y dependencias}
 \addcontentsline{toc}{subsection}{4.3. Suposiciones y dependencias}
 
-Se requiere disponibilidad de UNJBG, Internet y GitHub. Se asume continuidad del esquema OAI Dublin Core. El cron puede demorarse o desactivarse por inactividad; el responsable revisa Actions. El sitio lee el CSV al abrirse o recargarse.\par
+Se requiere disponibilidad de las universidades, Internet y GitHub. Se asume continuidad de los metadatos OAI Dublin Core y del listado HTML UPT. El cron puede demorarse o desactivarse por inactividad; el responsable revisa Actions. El sitio lee el JSON al abrirse o recargarse.\par
 
 \subsection*{4.4. Costos y precios}
 \addcontentsline{toc}{subsection}{4.4. Costos y precios}
@@ -207,14 +216,14 @@ La consulta web no requiere instalación. Para el PBIX se utiliza Power BI Deskt
 
 \noindent\textbullet\enspace Año de publicación separado de la fecha de carga al repositorio.\par
 
-\noindent\textbullet\enspace Clasificación heurística en Teórico, Prototipo / Piloto y En producción.\par
+\noindent\textbullet\enspace Clasificación heurística en ausencia de evidencia textual, indicios de prototipo/piloto, indicios de producción y resumen no disponible.\par
 
 \noindent\textbullet\enspace Lectura de datos públicos, filtros, paginación y enlaces seguros al estudio.\par
 
 \section*{6. Restricciones}
 \addcontentsline{toc}{section}{6. Restricciones}
 
-La cobertura es una universidad. Los registros sin año válido se excluyen. No se dispone de ubicación estructurada por distrito, por lo que no se incluye un mapa. Las señales de madurez pueden contener falsos positivos. No se garantiza actualización en tiempo real.\par
+Las capturas de UNJBG y UPT tienen cobertura y fechas diferentes, declaradas en el manifiesto. Las fechas parciales conservan su precisión y no se completan con un mes o día inventado. No se dispone de ubicación estructurada por distrito, por lo que no se incluye un mapa. Las señales de madurez pueden contener falsos positivos. No se garantiza actualización en tiempo real.\par
 
 \section*{7. Rangos de calidad}
 \addcontentsline{toc}{section}{7. Rangos de calidad}
@@ -241,22 +250,22 @@ Media & PBIX y documentación & Permite evaluar y reproducir la entrega \\ \hlin
 \subsection*{9.1. Condiciones de reutilización}
 \addcontentsline{toc}{subsection}{9.1. Condiciones de reutilización}
 
-Mantener atribución a UNJBG y no presentar la clasificación como una evaluación institucional. Cualquier reutilización de los documentos originales exige revisar sus condiciones específicas.\par
+Mantener atribución a UNJBG y UPT y no presentar la clasificación como una evaluación institucional. Cualquier reutilización de los documentos originales exige revisar sus condiciones específicas.\par
 
 \subsection*{9.2. Comunicación y plataforma}
 \addcontentsline{toc}{subsection}{9.2. Comunicación y plataforma}
 
-Usar HTTPS para los orígenes públicos, XML OAI-PMH en extracción y CSV UTF-8 en salida. El frontend utiliza HTML, CSS y JavaScript, sin servidor de aplicación propio ni credenciales embebidas.\par
+Usar HTTPS para los orígenes públicos, XML OAI-PMH y HTML en extracción y CSV/JSON UTF-8 en salida. El frontend utiliza HTML, CSS y JavaScript, sin servidor de aplicación propio ni credenciales embebidas.\par
 
 \subsection*{9.3. Calidad y seguridad}
 \addcontentsline{toc}{subsection}{9.3. Calidad y seguridad}
 
-Mostrar errores de descarga y permitir reintentar. Insertar los textos del CSV mediante nodos de texto, no HTML. Aceptar solamente enlaces HTTP o HTTPS. Proteger las credenciales de mantenimiento fuera del sitio.\par
+Mostrar errores de descarga y permitir reintentar. Insertar los metadatos mediante nodos de texto, no HTML. Aceptar solamente enlaces HTTP o HTTPS. Proteger las credenciales de mantenimiento fuera del sitio.\par
 
 \section*{Conclusiones}
 \addcontentsline{toc}{section}{Conclusiones}
 
-La visión se concreta en una solución pequeña con fuente única y salidas complementarias. La versión web permite la consulta pública y el PBIX conserva el trabajo de inteligencia de negocios.\par
+La visión se concreta en una solución modular con dos fuentes y salidas complementarias. Los seis reportes web permiten la consulta pública y Power BI reutiliza el modelo analítico.\par
 
 \section*{Recomendaciones}
 \addcontentsline{toc}{section}{Recomendaciones}

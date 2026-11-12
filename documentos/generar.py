@@ -1,8 +1,10 @@
 """Genera Word con sus portadas originales y PDF con XeLaTeX."""
 import json
+import os
 import re
 import shutil
 import subprocess
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from docx import Document
@@ -16,6 +18,9 @@ from PIL import Image
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
 META = json.loads((BASE / 'datos_portada.json').read_text(encoding='utf-8'))
+if (ROOT / 'data/manifest.json').exists():
+    stamp = json.loads((ROOT / 'data/manifest.json').read_text(encoding='utf-8'))['generated_at']
+    META['fecha'] = datetime.fromisoformat(stamp).astimezone(timezone(timedelta(hours=-5))).strftime('%d/%m/%Y')
 TITLES = {
     'FD01': 'Informe de Factibilidad',
     'FD02': 'Documento de Visión',
@@ -79,13 +84,13 @@ def tex_table(rows):
 
 
 def write_latex(code, title, content):
-    version = [['Versión', 'Hecha por', 'Revisada por', 'Aprobada por', 'Fecha', 'Motivo'], ['1.0', 'E. L. Laqui Luyo', 'Pendiente', 'Pendiente', META['fecha'], 'Versión completa del proyecto']]
+    version = [['Versión', 'Hecha por', 'Revisada por', 'Aprobada por', 'Fecha', 'Motivo'], [META.get('version', '1.0'), 'E. L. Laqui Luyo', 'Pendiente', 'Pendiente', META['fecha'], 'Modelo compartido web y Power BI']]
     cover = r'''\documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\setmainfont{Arial}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -126,7 +131,7 @@ def write_latex(code, title, content):
 \vspace{0.6cm}
 {\Large\bfseries TITLE\par}
 \vspace{0.5cm}
-Versión 1.0\par
+Versión DOCVERSION\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 VERSIONTABLE
@@ -143,6 +148,7 @@ Documento académico basado en la versión implementada al DATE. La revisión y 
 \clearpage
 '''
     values = {'CODE': code, 'PROJECT': tex(META['proyecto']), 'TITLE': tex(title), 'COURSE': tex(META['curso']), 'TEACHER': tex(META['docente']), 'STUDENT': tex(META['integrante']), 'YEAR': META['anio'], 'VERSIONTABLE': tex_table(version), 'DATE': META['fecha']}
+    values['DOCVERSION'] = tex(META.get('version', '1.0'))
     for key, value in values.items():
         cover = cover.replace(key, value)
     output = [cover]
@@ -155,7 +161,7 @@ Documento académico basado en la versión implementada al DATE. La revisión y 
             output.append(tex_table(value))
         elif kind == 'image':
             caption, path = value
-            output.append(r'\begin{figure}[htbp]\centering' + '\n' + r'\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/' + path.name + '}\n' + r'\caption{' + tex(caption) + r'}\end{figure}')
+            output.append(r'\begin{figure}[H]\centering' + '\n' + r'\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/' + path.name + '}\n' + r'\caption{' + tex(caption) + r'}\end{figure}')
         elif kind == 'bullet':
             output.append(r'\noindent\textbullet\enspace ' + tex(value) + r'\par')
         else:
@@ -215,9 +221,9 @@ def write_word(path, title, content):
     doc.add_page_break()
     doc.add_paragraph(META['proyecto'], 'Title')
     doc.add_paragraph(title, 'Title')
-    doc.add_paragraph('Versión 1.0')
+    doc.add_paragraph('Versión ' + META.get('version', '1.0'))
     doc.add_paragraph('CONTROL DE VERSIONES')
-    version = [['Versión', 'Hecha por', 'Revisada por', 'Aprobada por', 'Fecha', 'Motivo'], ['1.0', 'E. L. Laqui Luyo', 'Pendiente', 'Pendiente', META['fecha'], 'Versión completa del proyecto']]
+    version = [['Versión', 'Hecha por', 'Revisada por', 'Aprobada por', 'Fecha', 'Motivo'], [META.get('version', '1.0'), 'E. L. Laqui Luyo', 'Pendiente', 'Pendiente', META['fecha'], 'Modelo compartido web y Power BI']]
     add_word_table(doc, version)
     doc.add_paragraph('Documento académico basado en la versión implementada. La revisión y aprobación corresponde al docente del curso.')
     doc.add_page_break()
@@ -271,11 +277,16 @@ def main():
     assert blocks('# Título\nTexto\n- punto')[0] == ('heading', (1, 'Título'))
     (BASE / 'pdf').mkdir(exist_ok=True)
     for code, title in TITLES.items():
-        content = blocks((BASE / 'contenido' / f'{code}.md').read_text(encoding='utf-8'))
+        source = (BASE / 'contenido' / f'{code}.md').read_text(encoding='utf-8')
+        source = source.replace('{{MODELO_DATOS}}', (BASE / 'contenido/modelo_datos.md').read_text(encoding='utf-8'))
+        source = source.replace('{{MODELO_RESUMEN}}', (BASE / 'contenido/resumen_modelo.md').read_text(encoding='utf-8'))
+        if '{{REPORTES_WEB}}' in source:
+            source = source.replace('{{REPORTES_WEB}}', (BASE / 'contenido/reportes_web.md').read_text(encoding='utf-8'))
+        content = blocks(source)
         write_latex(code, title, content)
         write_word(next(ROOT.glob(f'{code}*.docx')), title, content)
         for _ in range(2):
-            run = subprocess.run(['xelatex', '--disable-installer', '-interaction=nonstopmode', '-halt-on-error', '-output-directory=../pdf', f'{code}.tex'], cwd=BASE / 'latex', capture_output=True)
+            run = subprocess.run(['xelatex'] + (['--disable-installer'] if os.name == 'nt' else []) + ['-interaction=nonstopmode', '-halt-on-error', '-output-directory=../pdf', f'{code}.tex'], cwd=BASE / 'latex', capture_output=True)
             if run.returncode:
                 raise RuntimeError(run.stdout.decode('utf-8', errors='replace')[-3500:])
         print(f'{code}: Word, LaTeX y PDF generados.', flush=True)

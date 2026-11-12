@@ -1,0 +1,82 @@
+@startuml proceso_carga_periodica
+title Carga automática de datos\nDashboard UNJBG / UPT · Azure
+skinparam shadowing false
+skinparam backgroundColor #F6F9FC
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 16
+skinparam ArrowColor #2474B8
+skinparam activity {
+  BackgroundColor #FFFFFF
+  BorderColor #0078D4
+  DiamondBackgroundColor #FFF3D5
+  DiamondBorderColor #C89824
+  StartColor #237F72
+  EndColor #237F72
+}
+skinparam swimlane {
+  BorderColor #B9D3E9
+  TitleBackgroundColor #E3EEF8
+  TitleFontColor #18364E
+}
+
+partition "Programación" {
+start
+:Cada domingo, 00:17 (hora Perú)\nEl programador inicia la tarea Python;
+note right
+  Azure Container Apps Jobs
+  Cron UTC: 17 5 * * 0
+  También admite inicio manual.
+end note
+}
+
+partition "Obtención de datos" {
+:Consultar los repositorios\nUNJBG: API OAI-PMH\nUPT: API OAI-PMH + listado y fichas HTML;
+:Guardar las respuestas recibidas\nen Data Lake · BRONCE;
+if (¿Se completaron ambas fuentes?) then (Sí)
+else (No)
+  :Registrar el error y enviar una alerta\nMantener los datos publicados anteriormente;
+  stop
+endif
+}
+
+partition "Preparación y control" {
+:Normalizar identificadores y fechas\nOrdenar autores y materias\nCalcular clasificación y evidencia;
+:Guardar el catálogo normalizado\nen Data Lake · PLATA;
+if (¿Los datos pasan las validaciones?) then (Sí)
+  note right
+    Identificadores únicos.
+    Referencias y puentes válidos.
+    Una fila por registro.
+  end note
+else (No)
+  :Registrar las inconsistencias y alertar\nMantener los datos publicados anteriormente;
+  stop
+endif
+}
+
+partition "Publicación" {
+:Preparar las tablas de la estrella\nen una transacción de Azure SQL;
+if (¿La carga terminó correctamente?) then (Sí)
+  :Confirmar la transacción\nPublicar la nueva versión en ORO;
+else (No)
+  :Deshacer la transacción y alertar\nConservar la última versión válida;
+  stop
+endif
+:Registrar fecha, cantidad de registros\ny cobertura por universidad;
+}
+
+partition "Consulta" {
+fork
+  :Web: consultar la nueva versión\nen la siguiente petición a la API;
+fork again
+  :Power BI: importar la nueva versión\nen su próxima actualización programada;
+end merge
+stop
+}
+
+legend bottom
+  BRONCE = respuestas originales · PLATA = datos normalizados · ORO = estrella lista para consultar.
+  La publicación termina antes del consumo: web y Power BI consultan de forma independiente.
+  El programador inicia una nueva ejecución cada semana.
+endlegend
+@enduml

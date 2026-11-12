@@ -1,8 +1,8 @@
 @startuml
 skinparam defaultFontName Arial
 skinparam shadowing false
-node "Fuente académica\nUNJBG" as fuente {
-  component "Endpoint OAI-PMH" as oai
+node "Fuentes académicas\nUNJBG y UPT" as fuente {
+  component "OAI-PMH + HTML UPT" as oai
 }
 node "GitHub" {
   node "Runner de Actions" {
@@ -19,10 +19,10 @@ node "Equipo del usuario" {
   component "Power BI Desktop" as desktop
 }
 oai --> etl : HTTPS
-etl --> repo : CSV
+etl --> repo : JSON estrella y tablas CSV
 repo --> web : Publicación de docs/
 browser --> web : HTTPS
-browser --> repo : CSV Raw / HTTPS
-desktop --> repo : CSV Raw / HTTPS
+browser --> repo : JSON Raw / HTTPS
+desktop --> repo : Tablas CSV / HTTPS
 privado .. desktop : Informe PBIX
 @enduml

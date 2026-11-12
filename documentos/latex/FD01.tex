@@ -1,9 +1,9 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\setmainfont{Arial}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Informe de Factibilidad\par}
 \vspace{0.5cm}
-Versión 1.0\par
+Versión 2.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -66,6 +66,15 @@ Documento académico basado en la versión implementada al 10/10/2026. La revisi
 {\small\setlength{\parskip}{0pt}\tableofcontents}
 \clearpage
 
+
+\section*{Estado de la implementación vigente}
+\addcontentsline{toc}{section}{Estado de la implementación vigente}
+
+La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
+
+La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
+
+Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
 
 \section*{1. Descripción del proyecto}
 \addcontentsline{toc}{section}{1. Descripción del proyecto}
@@ -83,9 +92,9 @@ El plan referencial comprende cuatro semanas: análisis, integración de datos, 
 \subsection*{1.3. Descripción}
 \addcontentsline{toc}{subsection}{1.3. Descripción}
 
-El proyecto reúne metadatos del repositorio de la Universidad Nacional Jorge Basadre Grohmann (UNJBG) mediante OAI-PMH. Un proceso ETL filtra investigaciones que mencionan la palabra Tacna en título, resumen o materias, normaliza el año y genera un CSV. Power BI utiliza ese archivo para un informe de dos páginas. Una versión web pública permite consultar los indicadores sin una cuenta de Power BI.\par
+El proyecto reúne metadatos de UNJBG y UPT mediante OAI-PMH y complemento HTML UPT. El ETL conserva un catálogo normalizado, construye una estrella y publica una selección que menciona Tacna en título, resumen o materias. La web ofrece seis reportes con filtros temporales. Power BI dispone de las tablas relacionadas y conserva el CSV compatible para el informe anterior.\par
 
-El alcance geográfico se identifica por mención textual; no demuestra que cada estudio se haya ejecutado en Tacna. La fuente actual es únicamente UNJBG. El sistema no consulta proyectos de software en GitHub; GitHub almacena el código, el dataset y el sitio.\par
+El alcance geográfico se identifica por mención textual; no demuestra que cada estudio se haya ejecutado en Tacna. El manifiesto declara las diferencias de cobertura entre las dos fuentes. El sistema no consulta proyectos de software en GitHub; GitHub almacena el código, el dataset y el sitio.\par
 
 \subsection*{1.4. Objetivos}
 \addcontentsline{toc}{subsection}{1.4. Objetivos}
@@ -148,7 +157,7 @@ La evaluación se basa en la ejecución del ETL, las pruebas del código, el inf
 
 El ETL y el sitio ya funcionan con el dataset real. La extracción completa comprende 5.867 registros; el filtro conserva 4.016 en el corte del 10/10/2026. La automatización utiliza GitHub Actions y el sitio está publicado en GitHub Pages. La solución es técnicamente viable dentro de este alcance y depende de la disponibilidad de UNJBG y GitHub.\par
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/flujo.png}
 \caption{Flujo de información del proyecto}\end{figure}
 

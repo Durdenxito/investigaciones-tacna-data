@@ -1,9 +1,9 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
-\setmainfont{Arial}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
 \usepackage[spanish,es-noquoting]{babel}
 \usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
-\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
 \usepackage[hidelinks,unicode]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Arquitectura de Software\par}
 \vspace{0.5cm}
-Versión 1.0\par
+Versión 2.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-1.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 10/10/2026 & Versión completa del proyecto \\ \hline
+2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 10/10/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -73,177 +73,397 @@ Documento académico basado en la versión implementada al 10/10/2026. La revisi
 \subsection*{1.1. Propósito}
 \addcontentsline{toc}{subsection}{1.1. Propósito}
 
-Documentar la arquitectura implementada del Dashboard de investigación mediante las vistas 4+1. Los diagramas describen componentes reales y modelos conceptuales explícitos, sin proponer microservicios ni un motor de base de datos que el sistema no utiliza.\par
-
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/vistas.png}
-\caption{Organización de las vistas 4+1}\end{figure}
+Documentar la arquitectura implementada mediante vistas 4+1 y distinguirla del modelo de datos. La interfaz web tiene prioridad; Power BI consume las mismas claves y tablas.\par
 
 \subsection*{1.2. Alcance}
 \addcontentsline{toc}{subsection}{1.2. Alcance}
 
-Se documentan extracción OAI-PMH, transformación, CSV, Power BI Desktop y dashboard estático en GitHub Pages. La automatización reside en GitHub Actions y el repositorio del curso conserva documentos y PBIX en privado.\par
+Se integran los repositorios de UNJBG y UPT. OAI-PMH se complementa con el listado y las fichas HTML de UPT. El catálogo completo disponible se conserva y la selección Tacna se publica como una proyección.\par
 
-\subsection*{1.3. Definiciones, siglas y abreviaturas}
-\addcontentsline{toc}{subsection}{1.3. Definiciones, siglas y abreviaturas}
+\subsection*{1.3. Restricciones y cobertura}
+\addcontentsline{toc}{subsection}{1.3. Restricciones y cobertura}
 
-CSV: dataset de intercambio. ETL: proceso de integración. OAI-PMH: recolección de metadatos. PBIX: informe de Power BI. Vista lógica: organización de responsabilidades. Vista física: distribución en plataformas. Señal: coincidencia textual que exige revisión del estudio original.\par
+Las fuentes externas pueden fallar. La captura inicial integrada conserva UNJBG histórica filtrada por Tacna y UPT completa; el manifiesto declara esa diferencia. La actualización en vivo exige completar ambas fuentes antes de publicar. La institución del repositorio no prueba ubicación del estudio ni afiliación de cada autor.\par
 
-\subsection*{1.4. Organización del documento}
-\addcontentsline{toc}{subsection}{1.4. Organización del documento}
+\section*{2. Decisiones arquitectónicas}
+\addcontentsline{toc}{section}{2. Decisiones arquitectónicas}
 
-Se presentan requisitos y restricciones, escenarios, vistas arquitectónicas y atributos de calidad. Las imágenes provienen de archivos PlantUML versionados; el PDF las incorpora como PNG.\par
+\subsection*{2.1. Subsistemas}
+\addcontentsline{toc}{subsection}{2.1. Subsistemas}
 
-\section*{2. Objetivos y restricciones arquitectónicas}
-\addcontentsline{toc}{section}{2. Objetivos y restricciones arquitectónicas}
+El ETL usa extracción compartida OAI-PMH, complemento HTML UPT, normalización, validación y publicación. La web estática consume modelo\_web.json y reconstruye una fila por hecho. Power BI importa los CSV relacionados de data/estrella. No hay servidor de aplicación propio.\par
 
-\subsection*{2.1. Priorización de requisitos funcionales}
-\addcontentsline{toc}{subsection}{2.1. Priorización de requisitos funcionales}
+\subsection*{2.2. Contrato compartido}
+\addcontentsline{toc}{subsection}{2.2. Contrato compartido}
 
-La prioridad alta corresponde a extraer páginas completas, filtrar Tacna, conservar el esquema, calcular indicadores, buscar y abrir estudios. La conservación del CSV previo ante errores es obligatoria. El PBIX y la documentación son entregables complementarios del curso.\par
+Las claves de universidad, año, madurez y registro son comunes a SQLite, CSV y JSON. Los puentes de autores y materias no expanden la tabla central. El CSV antiguo conserva ocho columnas para compatibilidad.\par
 
-\subsection*{2.2. Requisitos no funcionales y atributos de calidad}
-\addcontentsline{toc}{subsection}{2.2. Requisitos no funcionales y atributos de calidad}
+\subsection*{2.3. Reglas verificables}
+\addcontentsline{toc}{subsection}{2.3. Reglas verificables}
 
-Se priorizan integridad, transparencia de límites, contenido seguro y facilidad de mantenimiento. La tabla paginada limita el número de filas renderizadas. La accesibilidad usa etiquetas de formularios, foco visible, navegación por botones y mensajes de estado; no se declara una certificación de cumplimiento.\par
+Un identificador es Handle o URL canónica; no el título. La fecha de publicación conserva su precisión y valor original. La clasificación indica evidencia textual, no implementación real. Una ausencia de coincidencias no se denomina teoría en la web.\par
 
-\subsection*{2.3. Restricciones}
-\addcontentsline{toc}{subsection}{2.3. Restricciones}
+\section*{3. Representación mediante vistas 4+1}
+\addcontentsline{toc}{section}{3. Representación mediante vistas 4+1}
 
-Se utiliza una sola fuente, sin coordenadas ni distritos estructurados. No hay autenticación propia, servidor de aplicación ni base de datos. El frontend descarga el CSV completo y filtra en el navegador. La clasificación es heurística y la actualización es semanal, no en tiempo real.\par
+\subsection*{3.1. Escenarios}
+\addcontentsline{toc}{subsection}{3.1. Escenarios}
 
-\section*{3. Representación de la arquitectura del sistema}
-\addcontentsline{toc}{section}{3. Representación de la arquitectura del sistema}
+El visitante consulta seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo. Selecciona universidad, año, mes, día y señales, busca texto, lee el resumen completo y abre el documento original. Los filtros mantienen el mismo estado al cambiar de reporte. El mantenedor revisa la cobertura y ejecuta la actualización. El docente consulta los entregables reproducibles.\par
 
-\subsection*{3.1. Vista de casos de uso}
-\addcontentsline{toc}{subsection}{3.1. Vista de casos de uso}
+\subsection*{3.2. Vista lógica y datos}
+\addcontentsline{toc}{subsection}{3.2. Vista lógica y datos}
 
-El visitante consulta, filtra, busca y abre el documento. El mantenedor ejecuta y supervisa la actualización. Los escenarios enlazan los módulos de extracción, transformación, almacenamiento y presentación.\par
+\subsubsection*{3.2.1. Clases de diseño: responsabilidades}
+\addcontentsline{toc}{subsubsection}{3.2.1. Clases de diseño: responsabilidades}
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/casos_uso.png}
-\caption{Casos de uso}\end{figure}
+El diseño separa presentación web, procesamiento ETL y contrato compartido. Los elementos marcados como módulo agrupan funciones existentes; Cliente y Pagina son clases Python. Los DTO y las entidades describen estructuras de datos. Esta notación no presupone una implementación orientada a objetos ni un MVC estricto.\par
 
-\subsection*{3.2. Vista lógica}
-\addcontentsline{toc}{subsection}{3.2. Vista lógica}
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/clases_diseno.png}
+\caption{Clases de diseño: responsabilidades y colaboración}\end{figure}
 
-\subsubsection*{3.2.1. Subsistemas y paquetes}
-\addcontentsline{toc}{subsubsection}{3.2.1. Subsistemas y paquetes}
+DashboardWeb coordina carga y presentación; TacnaData reconstruye los registros, filtra y calcula indicadores. EjecutorETL coordina Recolector y ModeloDatos. Recolector usa OAI-PMH y el complemento HTML UPT con Cliente y Pagina. ModeloDatos valida y publica el modelo; web y ETL se comunican por archivos, sin llamadas directas entre procesos.\par
 
-ETL se compone de extract\_oaipmh.py, transform\_oaipmh.py, load\_oaipmh.py y main\_oaipmh.py. Presentación se compone del PBIX y de index.html, styles.css, core.js y app.js. core.js concentra lectura del CSV, filtros, indicadores y validación de enlaces; app.js controla interfaz y paginación.\par
+\subsubsection*{3.2.2. Clases de diseño: entidades}
+\addcontentsline{toc}{subsubsection}{3.2.2. Clases de diseño: entidades}
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/paquetes.png}
-\caption{Paquetes de implementación}\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/clases_entidades.png}
+\caption{Clases de diseño: entidades y cardinalidades}\end{figure}
 
-\subsubsection*{3.2.2. Secuencia y colaboración}
-\addcontentsline{toc}{subsubsection}{3.2.2. Secuencia y colaboración}
+RegistroInvestigacion conserva el catálogo y HechoRegistro mantiene el grano de un registro. Universidad, Anio y NivelMadurez permiten su análisis. Autoria y AsignacionMateria resuelven las asociaciones sin duplicar hechos. MencionAutor conserva una mención por registro y posición, sin identificar personas por el nombre. Los detalles y el mapeo a código y tablas están en docs/diagrama\_clases\_diseno.md.\par
 
-La interfaz solicita el CSV al origen público, valida su esquema, actualiza indicadores y renderiza la tabla. Los filtros se ejecutan en memoria, sin una solicitud adicional por cada búsqueda.\par
+\subsubsection*{3.2.3. Modelo dimensional y diccionario}
+\addcontentsline{toc}{subsubsection}{3.2.3. Modelo dimensional y diccionario}
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/secuencia.png}
-\caption{Secuencia de consulta}\end{figure}
+\subsection*{Modelo de datos implementado}
+\addcontentsline{toc}{subsection}{Modelo de datos implementado}
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/colaboracion.png}
-\caption{Colaboración entre módulos}\end{figure}
+El catálogo normalizado alimenta una estrella de conteo. El grano es un registro público identificado por Handle o URL canónica cuando no hay Handle. Autores son menciones conservadas; sus nombres no prueban identidad personal.\par
 
-\subsubsection*{3.2.3. Objetos y modelo de clases conceptual}
-\addcontentsline{toc}{subsubsection}{3.2.3. Objetos y modelo de clases conceptual}
+El modelo conserva 9312 registros y publica 7683 menciones de Tacna. Generación del modelo: 2026-11-11T07:46:31.611022+00:00. Este momento no sustituye la fecha de publicación ni de extracción de cada fuente.\par
 
-Un registro contiene título, autores, año, abstract, enlace, materias, universidad y nivel de madurez. Autores y materias son textos con varios valores, no entidades normalizadas ni claves foráneas. El diagrama de clases es conceptual: el código usa funciones y objetos de datos simples.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|}
+\hline
+\textbf{Universidad} & \textbf{Catálogo conservado} & \textbf{Selección Tacna} & \textbf{Cobertura declarada} \\ \hline\endhead
+UNJBG & 4016 & 4016 & captura\_historica\_filtrada\_tacna \\ \hline
+UPT & 5296 & 3667 & catalogo\_completo\_captura \\ \hline
+\end{longtable}
+\endgroup
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/objeto.png}
-\caption{Ejemplo de objeto de investigación}\end{figure}
+La captura histórica UNJBG está filtrada; no se compara su catálogo total con el catálogo completo UPT. Ambas selecciones web usan la misma regla de mención de Tacna.\par
 
-\begin{figure}[htbp]\centering
+\subsubsection*{Estrella compartida}
+\addcontentsline{toc}{subsubsection}{Estrella compartida}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/estrella.png}
+\caption{Estrella de conteo compartida}\end{figure}
+
+FactRegistro tiene una fila por registro\_id. DimUniversidad, DimAnio y DimMadurez filtran el hecho mediante claves. El catálogo DimRegistro aporta título, resumen, fechas y procedencia. Los puentes conservan autores y materias sin multiplicar las filas del hecho.\par
+
+\subsubsection*{Base normalizada}
+\addcontentsline{toc}{subsubsection}{Base normalizada}
+
+\begin{figure}[H]\centering
 \includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
-\caption{Modelo conceptual de investigación}\end{figure}
+\caption{Modelo normalizado y puentes}\end{figure}
 
-\subsubsection*{3.2.4. Almacenamiento de datos}
-\addcontentsline{toc}{subsubsection}{3.2.4. Almacenamiento de datos}
+Repositorio pertenece a universidad; registro pertenece a repositorio. Las asociaciones de autor y materia usan claves compuestas. SQLite valida claves foráneas; los CSV relacionados y el JSON conservan los mismos identificadores.\par
 
-La persistencia es data/investigaciones\_tacna.csv, codificado en UTF-8. No existe esquema relacional ni servidor SQL. Los tipos son texto para siete campos y entero para anio. El PBIX importa el CSV; el sitio lo consulta al abrirse. No se inventa un identificador permanente: el conteo corresponde a filas del dataset.\par
+\subsubsection*{Diccionario generado}
+\addcontentsline{toc}{subsubsection}{Diccionario generado}
+
+\subsubsection*{dim\_universidad}
+\addcontentsline{toc}{subsubsection}{dim\_universidad}
+
+Filas: 2.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+universidad\_id & texto \\ \hline
+sigla & texto \\ \hline
+nombre & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{repositorio}
+\addcontentsline{toc}{subsubsection}{repositorio}
+
+Filas: 2.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+repositorio\_id & texto \\ \hline
+universidad\_id & texto \\ \hline
+url & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{dim\_anio}
+\addcontentsline{toc}{subsubsection}{dim\_anio}
+
+Filas: 24.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+anio\_id & entero \\ \hline
+nombre & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{dim\_madurez}
+\addcontentsline{toc}{subsubsection}{dim\_madurez}
+
+Filas: 4.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+madurez\_id & texto \\ \hline
+nombre & texto \\ \hline
+orden & entero \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{dim\_registro}
+\addcontentsline{toc}{subsubsection}{dim\_registro}
+
+Filas: 9312.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+registro\_id & texto \\ \hline
+handle & texto \\ \hline
+repositorio\_id & texto \\ \hline
+titulo & texto \\ \hline
+abstract & texto \\ \hline
+enlace & texto \\ \hline
+fecha\_original & texto \\ \hline
+fecha\_publicacion & texto \\ \hline
+anio\_id & entero \\ \hline
+precision\_fecha & texto \\ \hline
+estado\_fecha & texto \\ \hline
+fecha\_ingreso\_repositorio & texto \\ \hline
+fecha\_extraccion & texto \\ \hline
+metodo & texto \\ \hline
+fuente & texto \\ \hline
+madurez\_id & texto \\ \hline
+regla & texto \\ \hline
+evidencia & texto \\ \hline
+version\_reglas & texto \\ \hline
+fecha\_clasificacion & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{fact\_registro}
+\addcontentsline{toc}{subsubsection}{fact\_registro}
+
+Filas: 9312.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+registro\_id & texto \\ \hline
+universidad\_id & texto \\ \hline
+anio\_id & entero \\ \hline
+madurez\_id & texto \\ \hline
+menciona\_tacna & booleano \\ \hline
+coincide\_titulo & booleano \\ \hline
+coincide\_resumen & booleano \\ \hline
+coincide\_materias & booleano \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{dim\_autor}
+\addcontentsline{toc}{subsubsection}{dim\_autor}
+
+Filas: 10100.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+autor\_id & texto \\ \hline
+nombre & texto \\ \hline
+nombre\_normalizado & texto \\ \hline
+orcid & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{dim\_materia}
+\addcontentsline{toc}{subsubsection}{dim\_materia}
+
+Filas: 15504.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+materia\_id & texto \\ \hline
+nombre & texto \\ \hline
+esquema & texto \\ \hline
+codigo & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{puente\_registro\_autor}
+\addcontentsline{toc}{subsubsection}{puente\_registro\_autor}
+
+Filas: 10100.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+registro\_id & texto \\ \hline
+autor\_id & texto \\ \hline
+orden & entero \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{puente\_registro\_materia}
+\addcontentsline{toc}{subsubsection}{puente\_registro\_materia}
+
+Filas: 44485.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
+registro\_id & texto \\ \hline
+materia\_id & texto \\ \hline
+\end{longtable}
+\endgroup
+
+\subsubsection*{Reglas y calidad}
+\addcontentsline{toc}{subsubsection}{Reglas y calidad}
+
+Las fechas originales se conservan junto a su precisión. Un año sin mes ni día permanece como año; las fechas inválidas usan el miembro desconocido. La fecha 2026-05-8 se normaliza a 2026-05-08 sin perder su valor original.\par
+
+Reglas de clasificación: versión 2.0. Cada coincidencia conserva patrón y fragmento normalizado. Sin coincidencias significa Sin evidencia textual detectada; un resumen ausente se distingue expresamente. No se verifica implementación real.\par
+
+Se conservan datos completos y se filtra solamente la proyección web. Esta descarga modelo\_web.json, valida claves y referencias, y reconstruye una fila por hecho. Power BI importa los CSV de estrella. El CSV antiguo conserva ocho columnas para compatibilidad; su etiqueta Teorico es heredada y no debe interpretarse como resultado verificado.\par
+
+Las tablas puente requieren conteos distintos y recorridos de filtros definidos. Dos autores y tres materias no representan seis investigaciones. No se fusionan registros por título ni autores por nombre.\par
+
+\subsubsection*{Ejecución y automatización}
+\addcontentsline{toc}{subsubsection}{Ejecución y automatización}
+
+etl/main\_oaipmh.py recolecta ambas fuentes y completa UPT con HTML. Ante fallo de una fuente no publica resultados parciales. Para reproducir el modelo sin red se usa python etl/main\_oaipmh.py --desde-json data/origen.json.\par
+
+El workflow de documentación genera este diccionario desde manifest.json, renderiza PlantUML, produce los seis Word y PDF y ejecuta su verificador. En pull requests valida y adjunta artefactos; los commits automáticos se restringen a main.\par
+
+El PBIX binario anterior se mantiene como entregable compatible; sus relaciones no se modifican automáticamente. La migración a la estrella se reproduce con powerquery/ModeloEstrella.pq, las consultas de referencia, el DAX y la guía de relaciones.\par
 
 \subsection*{3.3. Vista de implementación}
 \addcontentsline{toc}{subsection}{3.3. Vista de implementación}
 
-\subsubsection*{3.3.1. Arquitectura del software}
-\addcontentsline{toc}{subsubsection}{3.3.1. Arquitectura del software}
+etl/extract\_oaipmh.py interpreta XML y pagina con resumptionToken. etl/fuentes.py valida el listado UPT y recupera sus fichas ausentes. etl/modelo.py construye entidades, puentes, dimensiones y hecho, comprueba integridad y prepara todos los archivos antes de reemplazarlos.\par
 
-La orquestación usa configuración JSON y llama extracción, transformación y carga. La transformación aplica Tacna, año válido, limpieza y clasificación. El loader exige columnas completas y rechaza resultados vacíos.\par
-
-\subsubsection*{3.3.2. Componentes}
-\addcontentsline{toc}{subsubsection}{3.3.2. Componentes}
-
-Los componentes de integración y consulta comparten el CSV, sin comunicación directa entre Power BI y el frontend. La versión web pública permite navegar sin Power BI Service.\par
-
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/componentes.png}
-\caption{Componentes del sistema}\end{figure}
+web/core.js valida el JSON y sus referencias y calcula filtros e indicadores. web/app.js coordina carga, eventos y renderizado seguro. index.html y styles.css definen la presentación. La separación actual es modular; no se declara una implementación MVC estricta.\par
 
 \subsection*{3.4. Vista de procesos}
 \addcontentsline{toc}{subsection}{3.4. Vista de procesos}
 
-GitHub Actions ejecuta pruebas y ETL los domingos a las 00:17 de Perú, ante cambios del código o manualmente. Si falla la extracción, el proceso no publica resultados parciales. Si el dataset no cambia, no crea un commit. El navegador carga el archivo vigente y recalcula localmente los filtros.\par
+La extracción completa ocurre antes de generar salidas. Los errores de red, paginación o claves abortan la publicación. Los workflows ejecutan pruebas Python y JavaScript. Un commit Git agrupa las salidas validadas; no se publica una universidad nueva junto a la extracción parcial de la otra.\par
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/actividad.png}
-\caption{Actividad del ETL y tratamiento de errores}\end{figure}
+La documentación se actualiza desde el manifiesto: genera diccionario y diagramas, compila Word y PDF, comprueba metadatos y límites de página y adjunta artefactos. Los commits automáticos de documentos se restringen a main.\par
 
 \subsection*{3.5. Vista de despliegue}
 \addcontentsline{toc}{subsection}{3.5. Vista de despliegue}
 
-UNJBG expone OAI-PMH mediante HTTPS. Un runner de GitHub Actions ejecuta Python y publica el CSV en el repositorio público. GitHub Pages sirve los archivos estáticos. El navegador consulta el CSV Raw; Power BI Desktop usa una consulta M equivalente. El repositorio privado conserva los entregables del curso.\par
+El repositorio público Durdenxito/investigaciones-tacna-data aloja datos, tablas y el sitio en docs/. GitHub Pages sirve esa carpeta y el navegador consulta los datos públicos. El repositorio privado UPT-FAING-EPIS/si885-2026-ii-si885-2026-ii-proyecto-group-9 conserva código académico, PBIX y documentación.\par
 
-\begin{figure}[htbp]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/despliegue.png}
-\caption{Despliegue}\end{figure}
+Power BI Service no está configurado. El PBIX anterior se mantiene compatible mediante el CSV antiguo; el modelo estrella nuevo se incorpora con las consultas M y relaciones documentadas.\par
 
-\section*{4. Atributos de calidad del software}
-\addcontentsline{toc}{section}{4. Atributos de calidad del software}
+\section*{4. Atributos de calidad}
+\addcontentsline{toc}{section}{4. Atributos de calidad}
 
-\subsection*{4.1. Escenario de funcionalidad}
-\addcontentsline{toc}{subsection}{4.1. Escenario de funcionalidad}
+\subsection*{4.1. Integridad}
+\addcontentsline{toc}{subsection}{4.1. Integridad}
 
-Al cargar el corte inicial, el panorama muestra 4.016 investigaciones y la selección de producción devuelve 7. El escenario verifica correspondencia entre datos, indicadores y tabla, no exactitud científica del documento.\par
+Se validan identificadores únicos, referencias, pares de los puentes y una fila por registro. SQLite usa claves foráneas. Las pruebas verifican que un modelo inválido no sustituya el JSON previo.\par
 
-\subsection*{4.2. Escenario de usabilidad}
-\addcontentsline{toc}{subsection}{4.2. Escenario de usabilidad}
+\subsection*{4.2. Usabilidad y seguridad}
+\addcontentsline{toc}{subsection}{4.2. Usabilidad y seguridad}
 
-El visitante alterna páginas y aplica filtros sin perder su selección. La tabla muestra 25 filas y permite abrir resúmenes. Se verificó ausencia de desbordamiento global a 390 px, manteniendo desplazamiento horizontal dentro de la tabla.\par
+Se presentan seis reportes con filtros compartidos, catálogo de 25 filas por página y resúmenes completos. Mes se habilita al elegir año; día se habilita al elegir mes. Los registros con solo año conservan esa precisión. La interfaz informa exclusiones al pedir detalle mensual o diario. Se usa textContent para metadatos y solo se permiten enlaces HTTP/HTTPS.\par
 
-\subsection*{4.3. Escenario de confiabilidad}
-\addcontentsline{toc}{subsection}{4.3. Escenario de confiabilidad}
+\subsection*{4.3. Rendimiento}
+\addcontentsline{toc}{subsection}{4.3. Rendimiento}
 
-Un error en una página de extracción aborta el ETL. Un fallo de descarga web presenta un mensaje y botón de reintento, sin cifras sin verificar. No se promete disponibilidad continua de los proveedores.\par
+La proyección excluye registros sin mención de Tacna y evita campos de auditoría redundantes en el JSON web. Los resúmenes permanecen disponibles para búsqueda. La tabla renderiza 25 filas. No se declara un SLA ni disponibilidad garantizada de los proveedores.\par
 
-\subsection*{4.4. Escenario de rendimiento}
-\addcontentsline{toc}{subsection}{4.4. Escenario de rendimiento}
+\subsection*{4.4. Mantenibilidad}
+\addcontentsline{toc}{subsection}{4.4. Mantenibilidad}
 
-Las búsquedas se ejecutan en memoria y la tabla se limita a 25 filas. La descarga inicial comprende el CSV completo. No se dispone de benchmark sistemático, percentiles ni SLA; un crecimiento sustancial exigiría evaluar el tamaño de descarga y la estrategia de consulta.\par
+Las pruebas cubren fechas incompletas, formato corregible, años bisiestos, homónimos, títulos repetidos, relaciones inválidas, CSV compatible, filtros temporales y conservación de salidas. La generación documental usa las tablas y columnas publicadas. El workflow abre la web local con Chromium, comprueba los filtros y captura los seis reportes antes de compilar los documentos. Se registran hashes del modelo, código e imágenes para detectar capturas desactualizadas.\par
 
-\subsection*{4.5. Escenario de mantenibilidad}
-\addcontentsline{toc}{subsection}{4.5. Escenario de mantenibilidad}
+\section*{5. Arquitectura de datos e infraestructura Azure}
+\addcontentsline{toc}{section}{5. Arquitectura de datos e infraestructura Azure}
 
-Las pruebas Python cubren filtro Tacna, año de publicación, error de paginación y conservación del CSV ante datos vacíos. Las pruebas JavaScript cubren parser, filtros, indicadores, búsqueda con acentos y enlaces. Los archivos de configuración, LaTeX y PlantUML están versionados.\par
+\subsection*{5.1. Data Lake y Data Mart dimensional}
+\addcontentsline{toc}{subsection}{5.1. Data Lake y Data Mart dimensional}
 
-\subsection*{4.6. Otros escenarios: seguridad y portabilidad}
-\addcontentsline{toc}{subsection}{4.6. Otros escenarios: seguridad y portabilidad}
+El diseño Azure conserva las respuestas originales en la capa Bronce de Data Lake Storage Gen2 y el catálogo normalizado en Plata. La tarea Python de Container Apps Jobs extrae y transforma los metadatos y carga la estrella validada en Azure SQL Database, capa Oro. Azure Functions ofrece las consultas y Azure Static Web Apps sirve la interfaz. Power BI importa la misma estrella.\par
 
-El sitio inserta los datos mediante textContent y acepta enlaces HTTP/HTTPS. No contiene tokens. El PBIX no se publica como archivo en el repositorio de datos; permanece en el proyecto privado. La web usa estándares de navegador y no requiere una instalación local para el visitante. No se ha efectuado una auditoría externa de seguridad.\par
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/arquitectura_azure.png}
+\caption{Arquitectura de datos Azure: Data Lake y Data Mart}\end{figure}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Capa o servicio} & \textbf{Responsabilidad} \\ \hline\endhead
+Bronce en Data Lake & Respuestas XML OAI, fichas HTML y JSON, identificados por fuente, fecha y ejecución \\ \hline
+Plata en Data Lake & Catálogo normalizado, fechas y asociaciones con identificadores estables \\ \hline
+Oro en Azure SQL & Dimensiones, hecho y puentes publicados para consulta \\ \hline
+Container Apps Jobs & Extracción, normalización, validación y carga periódica \\ \hline
+Azure Functions y Static Web Apps & API de consulta y presentación web \\ \hline
+Power BI & Modelo semántico e informes sobre la estrella \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.2. Carga periódica automatizada}
+\addcontentsline{toc}{subsection}{5.2. Carga periódica automatizada}
+
+El proceso inicia cada domingo a las 00:17 de Perú y admite ejecución manual. Completa ambas fuentes antes de publicar. Si falla la extracción o la validación, registra el error y conserva la versión válida. En Azure SQL, una carga correcta confirma la transacción; un error la deshace. La web consulta la versión publicada en su siguiente petición y Power BI la incorpora en su próxima actualización programada.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/proceso_carga_periodica.png}
+\caption{Proceso de carga periódica: horario, validación y publicación}\end{figure}
+
+\subsection*{5.3. Infraestructura y conexiones}
+\addcontentsline{toc}{subsection}{5.3. Infraestructura y conexiones}
+
+La infraestructura agrupa sitio, API, tarea Python, almacenamiento y base de datos en recursos Azure. La imagen Python se distribuye mediante Container Registry. Microsoft Entra ID proporciona identidades y permisos; la tarea escribe y la API lee. Azure Monitor centraliza registros, métricas y alertas. El visitante accede al sitio y a la API mediante HTTPS; Power BI establece su conexión de lectura con Azure SQL.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/infraestructura_azure.png}
+\caption{Infraestructura Azure: recursos y conexiones del dashboard}\end{figure}
 
 \section*{Referencias}
 \addcontentsline{toc}{section}{Referencias}
 
-\noindent\textbullet\enspace OAI-PMH: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+\noindent\textbullet\enspace Microsoft. Esquema estrella: \url{https://learn.microsoft.com/power-bi/guidance/star-schema}\par
 
-\noindent\textbullet\enspace GitHub Actions: \url{https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows}\par
+\noindent\textbullet\enspace Kimball. Grano: \url{https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/}\par
 
-\noindent\textbullet\enspace GitHub Pages: \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}\par
+\noindent\textbullet\enspace Open Archives Initiative. OAI-PMH: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
 
-\noindent\textbullet\enspace PlantUML: \url{https://plantuml.com/starting}\par
+\noindent\textbullet\enspace GitHub. Pages: \url{https://docs.github.com/pages}\par
 
 \end{document}

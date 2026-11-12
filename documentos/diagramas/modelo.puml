@@ -1,20 +1,17 @@
 @startuml
-skinparam defaultFontName Arial
-skinparam shadowing false
-class "Investigación\n(modelo conceptual)" as investigacion {
-  titulo : texto
-  autores : texto
-  anio : entero
-  abstract : texto
-  enlace : texto
-  materias : texto
-  universidad : texto
-  nivel_madurez : texto
-}
-note right of investigacion
-  Persistencia: CSV
-  Código: diccionarios, DataFrame y objetos JS
-  Autores y materias no están normalizados
-  Sin motor SQL ni clase de dominio implementada
-end note
+skinparam monochrome true
+left to right direction
+entity Universidad as U
+entity Repositorio as P
+entity Registro as R
+entity "Autor (mencion)" as A
+entity RegistroAutor as RA
+entity Materia as M
+entity RegistroMateria as RM
+U ||--o{ P
+P ||--o{ R
+R ||--o{ RA
+A ||--o{ RA
+R ||--o{ RM
+M ||--o{ RM
 @enduml

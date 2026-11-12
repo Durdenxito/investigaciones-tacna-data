@@ -1,0 +1,27 @@
+@startuml
+skinparam monochrome true
+left to right direction
+entity "DimUniversidad" as U {
+universidad_id <<PK>>
+}
+entity "DimAnio" as A {
+anio_id <<PK>>
+}
+entity "DimMadurez" as M {
+madurez_id <<PK>>
+}
+entity "FactRegistro" as F {
+registro_id <<PK,FK>>
+universidad_id <<FK>>
+anio_id <<FK>>
+madurez_id <<FK>>
+menciona_tacna
+}
+entity "DimRegistro" as R {
+registro_id <<PK>>
+}
+U ||--o{ F
+A ||--o{ F
+M ||--o{ F
+R ||--|| F
+@enduml

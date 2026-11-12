@@ -15,37 +15,37 @@
     {
       "report": "panorama",
       "file": "reporte_01_panorama.png",
-      "sha256": "155f58e800f32953cbcb9c067353085951854f0ddcec4a9770cd13ef4e1b7d1b"
+      "sha256": "84cf71aec4f35fcdff857c8bb5756b27b9197f9521a93d7e448563ebb0932c01"
     },
     {
       "report": "tiempo",
       "file": "reporte_02_tiempo.png",
-      "sha256": "7821dad2d3132e354cf9ff91f5336610c754af9aa957146b376fc5aa13ccc5a7"
+      "sha256": "b92c36ab0e535c5d4c9a75cae5afc5281201c13d4d835ba6c3941f8a0593f065"
     },
     {
       "report": "universidades",
       "file": "reporte_03_universidades.png",
-      "sha256": "0d7ac0aacbd4e14dc25cadd558a8c61b0c688e546756c28ec2ae78186bd79679"
+      "sha256": "59c64cdc08722384ab21527f56d0f95d761f01195738813b16bd215d1a69a279"
     },
     {
       "report": "madurez",
       "file": "reporte_04_madurez.png",
-      "sha256": "427b7bfaa49559a91813d5dbe24aed284f39a516b57e1e0f868ee64506af92aa"
+      "sha256": "c630b4e64df48862fc31db08321cc8b194dc4d7b2e0f8b087887becc304f4f49"
     },
     {
       "report": "temas",
       "file": "reporte_05_temas.png",
-      "sha256": "b06bbb0ed36530d759a39c006046d3bd18fc0d8d7e852e6f81f75017b73c2d00"
+      "sha256": "67df25ab263334544df36828eeeac8b07075a4533784954c57544e91719c2424"
     },
     {
       "report": "explorar",
       "file": "reporte_06_explorar.png",
-      "sha256": "5533597c1f86473eaf729325513067ee142cd450d0b62ed9200d63228acc529a"
+      "sha256": "fe609ac8ee1f9df2f4b9674896fc1a3b2cc6d0c7b871904b15722714860a4a6d"
     },
     {
       "report": "filtro_fecha",
       "file": "reporte_filtro_fecha.png",
-      "sha256": "8db1087705f5a433566a6709c7697d6e8608d753a17914d31c74b660ec0f120b"
+      "sha256": "72afd86e3b439b23071c9c8d00f17beb40674cdd0eeb21732e209093228c8785"
     }
   ],
   "example": {

@@ -218,6 +218,10 @@ def publish_research_model(model, output, raw=None, academic_mappings=(), analys
         raise ValueError('Seleccion Tacna vacia; se conserva la publicacion anterior.')
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
+    previous_academics = {}
+    if raw is not None and (output / 'research_features.csv').exists():
+        with (output / 'research_features.csv').open(encoding='utf-8', newline='') as stream:
+            previous_academics = {r['record_id']: r for r in csv.DictReader(stream) if r.get('academic_source')}
     with tempfile.TemporaryDirectory(dir=output, prefix='.modelo-') as temp:
         stage = Path(temp)
         (stage / 'estrella').mkdir()
@@ -237,7 +241,14 @@ def publish_research_model(model, output, raw=None, academic_mappings=(), analys
             for record in model['registros']:
                 row = source_by_id[record['registro_id']]
                 analysis = (analyses or {}).get(record['registro_id'])
-                features.append(build_features(row, record, academic_mappings, analysis))
+                feature = build_features(row, record, academic_mappings, analysis)
+                previous = previous_academics.get(record['registro_id'])
+                if previous and not row.get('academic_metadata'):
+                    for key in ('faculty', 'school', 'program', 'degree_level', 'degree_level_raw', 'degree_name',
+                                'degree_grantor', 'academic_source', 'academic_mapping_source'):
+                        feature[key] = previous.get(key, '')
+                    feature['academic_status'] = 'cached_metadata'
+                features.append(feature)
                 for subject in read_metadata_list(row, 'materias_lista', 'materias'):
                     match = re.search(r'purl\.org/pe-repo/ocde/ford#([\d.]+)', subject)
                     if match:

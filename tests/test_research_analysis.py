@@ -211,6 +211,27 @@ class ResearchAnalysisTest(unittest.TestCase):
             with (Path(directory) / 'investigaciones_tacna.csv').open(encoding='utf8') as stream:
                 self.assertEqual(next(csv.DictReader(stream))['nivel_madurez'], 'En Produccion')
 
+    def test_refresh_keeps_sourced_academic_metadata_and_prefers_new_explicit_fields(self):
+        row=record()
+        enriched={**row,'academic_source':'https://repositorio.upt.edu.pe/handle/20.500.12969/1?show=full',
+                  'academic_metadata':{'thesis.degree.discipline':['Ingeniería de Sistemas'],
+                                       'thesis.degree.level':['Pregrado'],
+                                       'thesis.degree.grantor':['Facultad de Ingeniería']}}
+        with tempfile.TemporaryDirectory() as directory:
+            publish_research_model(build_research_model([enriched]),directory,raw=[enriched])
+            publish_research_model(build_research_model([row]),directory,raw=[row])
+            def read():
+                with (Path(directory)/'research_features.csv').open(encoding='utf-8',newline='') as stream:
+                    return next(csv.DictReader(stream))
+            cached=read()
+            self.assertEqual(cached['faculty'],'Facultad de Ingeniería')
+            self.assertEqual(cached['academic_source'],enriched['academic_source'])
+            self.assertEqual(cached['academic_status'],'cached_metadata')
+            fresh={**enriched,'academic_metadata':{'thesis.degree.discipline':['Administración'], 'thesis.degree.level':['Doctorado']}}
+            publish_research_model(build_research_model([fresh]),directory,raw=[fresh])
+            self.assertEqual(read()['program'],'Administración')
+            self.assertEqual(read()['faculty'],'')
+
     def test_saved_analysis_is_revalidated_before_join_and_tampering_fails(self):
         doc = document()
         report = analyze_document(doc, 'hdl:1', 'test', lambda p: {'claims': []})

@@ -72,7 +72,7 @@ class GitHubPublisher:
                 current = records.get(rid)
                 if rid in accepted:
                     proof = accepted[rid]
-                    if row.get('analyzed_at') == proof['analyzed_at']:
+                    if row.get('analyzed_at') == proof['analyzed_at'] and (row.get('categorized_at') or '') == (proof.get('categorized_at') or ''):
                         if current and current.get('catalog_revision') and current['catalog_revision'] != row.get('catalog_revision'):
                             continue
                         if current != row: changed = True

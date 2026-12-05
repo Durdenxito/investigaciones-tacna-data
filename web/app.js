@@ -5,7 +5,7 @@ const localPreview=['localhost','127.0.0.1'].includes(location.hostname);
 const DATA_BASE=localPreview?'/data/':'https://raw.githubusercontent.com/Durdenxito/investigaciones-tacna-data/main/data/';
 const PAGE_SIZE=12;
 const reports={panorama:'Vista general',temas:'Categorías',universidades:'Procedencia académica',tiempo:'Evolución',madurez:'Aplicación',explorar:'Catálogo'};
-const filterKeys=['university','area','faculty','school','subarea','program','degree_level','document_type','year','publication_from','publication_to','month','day','level','purpose','approach','contribution','execution_from','execution_to','processing_status','review_status','topic','search'];
+const filterKeys=['university','area','faculty','school','subarea','program','degree_level','document_type','year','publication_from','publication_to','month','day','level','purpose','approach','contribution','execution_from','execution_to','processing_status','review_status','categorization_status','topic','search'];
 const months=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
 const outcomeLabels={real_application_documented:'Aplicación documentada',no_real_application_documented:'Sin aplicación documentada',insufficient_evidence:'Evidencia insuficiente',not_analyzed:'Pendiente',error:'Error de procesamiento'};
 const outcomeColors={real_application_documented:'#1ca8a0',no_real_application_documented:'#5884d7',insufficient_evidence:'#efb352',not_analyzed:'#d4dce8',error:'#df7b78'};
@@ -112,7 +112,7 @@ async function refreshAnalysis(){
   }catch(error){$('analysis-updated').textContent=analysisRevision?'Últimos datos conservados':'Sin resultados del análisis';console.warn(error.message);}finally{analysisBusy=false;}
 }
 function downloadCSV(){const fields=['registro_id','titulo','autores','universidad','faculty','school','program','degree_level','areas','subareas','fecha_publicacion','purpose','approach','contribution','application_status','processing_status','execution_start_year','execution_end_year','enlace','academic_source','academic_mapping_source'];const quote=value=>{const text=String(value??'');return '"'+(/^[=+@-]/.test(text)?"'"+text:text).replace(/"/g,'""')+'"';};const csv=[fields.map(quote).join(','),...selected.map(row=>fields.map(key=>quote(key==='areas'?(row.area_codes||[]).map(code=>ResearchCategories.areas[code]).join('; '):key==='subareas'?(row.subarea_codes||[]).map(code=>ResearchCategories.subareas[code]).join('; '):row[key])).join(','))].join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const link=element('a');link.href=url;link.download='investigaciones_tacna_filtradas.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-for(const name of Object.keys(reports))$('nav-'+name).addEventListener('click',()=>showView(name));
+for(const name of Object.keys(reports)){$('nav-'+name).title=reports[name];$('nav-'+name).addEventListener('click',()=>{showView(name);if(mobileSidebar.matches)closeSidebar();});}
 document.querySelectorAll('[data-view]').forEach(button=>button.addEventListener('click',()=>showView(button.dataset.view)));
 $('filters').addEventListener('submit',event=>event.preventDefault());
 $('filters').addEventListener('input',event=>{if(!loaded)return;const key=event.target.id;if(key==='year'){$('month').value='';$('day').value='';}if(key==='month')$('day').value='';if(['year','month'].includes(key))syncDateFilters();if(key==='university'){$('faculty').value='';$('school').value='';}if(key==='faculty')$('school').value='';if(key==='area')$('subarea').value='';if(['university','faculty','school','area'].includes(key))syncFilterOptions();if(key==='topic')suggestTopics();page=0;render();});
@@ -122,5 +122,15 @@ $('previous').addEventListener('click',()=>{page--;renderCatalog();});$('next').
 $('retry').addEventListener('click',load);$('refresh').addEventListener('click',refreshAnalysis);$('download').addEventListener('click',downloadCSV);
 $('open-info').addEventListener('click',()=>$('info-dialog').showModal());$('close-info').addEventListener('click',()=>$('info-dialog').close());
 $('footer-info').addEventListener('click',()=>$('info-dialog').showModal());
+const mobileSidebar=matchMedia('(max-width:620px)');
+let sidebarCollapsed=false,sidebarMobileOpen=false;
+try{sidebarCollapsed=localStorage.getItem('research-sidebar-collapsed')==='true';}catch{}
+function syncSidebar(){const mobile=mobileSidebar.matches;document.body.classList.toggle('sidebar-collapsed',!mobile&&sidebarCollapsed);document.body.classList.toggle('sidebar-open',mobile&&sidebarMobileOpen);$('sidebar-overlay').hidden=!mobile||!sidebarMobileOpen;$('sidebar').inert=mobile&&!sidebarMobileOpen;$('content').inert=mobile&&sidebarMobileOpen;if(mobile)$('sidebar').setAttribute('aria-hidden',String(!sidebarMobileOpen));else $('sidebar').removeAttribute('aria-hidden');const expanded=mobile?sidebarMobileOpen:!sidebarCollapsed;$('toggle-sidebar').setAttribute('aria-expanded',String(expanded));$('toggle-sidebar').setAttribute('aria-label',expanded?'Contraer navegación':'Abrir navegación');}
+function closeSidebar(){sidebarMobileOpen=false;syncSidebar();$('toggle-sidebar').focus();}
+$('toggle-sidebar').addEventListener('click',()=>{if(mobileSidebar.matches){sidebarMobileOpen=!sidebarMobileOpen;syncSidebar();if(sidebarMobileOpen)$('sidebar-close').focus();}else{sidebarCollapsed=!sidebarCollapsed;try{localStorage.setItem('research-sidebar-collapsed',String(sidebarCollapsed));}catch{}syncSidebar();}});
+$('sidebar-close').addEventListener('click',closeSidebar);$('sidebar-overlay').addEventListener('click',closeSidebar);
+mobileSidebar.addEventListener('change',()=>{sidebarMobileOpen=false;syncSidebar();});
+document.addEventListener('keydown',event=>{if($('info-dialog').open)return;if(event.key==='Escape'&&sidebarMobileOpen){event.preventDefault();closeSidebar();}if(event.key==='Tab'&&sidebarMobileOpen){const items=[...$('sidebar').querySelectorAll('a,button')].filter(el=>el.getClientRects().length&&!el.disabled),first=items[0],last=items.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}}});
+syncSidebar();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshAnalysis();});setInterval(refreshAnalysis,120000);
 load();

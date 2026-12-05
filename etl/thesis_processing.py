@@ -14,6 +14,7 @@ from thesis_ocr import recover_document_text
 from thesis_retrieval import retrieve_evidence, EMBEDDING_MODEL
 from application_assessment import audit_delivery, BODY, REAL_STAGES
 from progressive_analysis import policy_code_hash
+from research_dimensions import categorization_signature, classify_dimensions, select_methodology_passages
 
 
 def analysis_policy_signature(model=None):
@@ -43,16 +44,46 @@ def processing_signature(model=None):
     return digest.hexdigest()
 
 
+def complete_categorization(result, document, folder, result_path, model, signature, policy, passages=()):
+    started=time.monotonic()
+    try:
+        if document.get('text_quality_version') != 2:
+            document=recover_document_text(document, folder/'document.pdf')
+            write_json(folder/'document.pages.json',document)
+        fallback=passages or [p for p in annotate_sections(document) if p['section'] in ('results','conclusions')]
+        selected=select_methodology_passages(document,fallback)
+        dimensions,claims=classify_dimensions(selected,model)
+        for claim in claims:
+            source=next((p for p in document['pages'] if p['page']==claim['page']),{})
+            claim.update(text_method=source.get('text_status','pdf_text_layer'),ocr_confidence=source.get('ocr_confidence'))
+        dimension_keys={'purpose','approach','contribution','execution_start','execution_end'}
+        result['claims']=[c for c in result['claims'] if c['dimension'] not in dimension_keys]+claims
+        result.update(research_dimensions=dimensions,categorization_status='completed',
+                      categorization_signature=categorization_signature(model,policy),
+                      categorization_processing_signature=signature,categorization_model=model)
+        result.pop('categorization_error',None)
+    except Exception as error:
+        result.update(categorization_status='error',categorization_error=f'{type(error).__name__}: {error}'[:300])
+        print('CATEGORY ERROR',result['record_id'],result['categorization_error'],flush=True)
+    result['categorized_at']=datetime.now(timezone.utc).isoformat()
+    result.setdefault('timings',{})['categorization_seconds']=round(time.monotonic()-started,3)
+    write_json(result_path,result)
+    return result
+
+
 def process_document(record_id, title, store=STORE, model=None, signature=None, client=None, source_revision=None, policy=None):
     model = model or MODEL_CONFIG.get('application_model', MODEL_CONFIG['model'])
     signature = signature or processing_signature(model)
+    category_version=categorization_signature(model,policy)
     folder = Path(store) / record_key(record_id)
     result_path = folder / 'assessment.json'
     saved = None
     if result_path.exists():
         saved = json.loads(result_path.read_text(encoding='utf-8'))
         compatible = saved.get('processing_signature') == signature or (policy and saved.get('analysis_policy') == policy)
-        if compatible and (source_revision is None or saved.get('source_revision') == source_revision):
+        same_source=source_revision is None or saved.get('source_revision') == source_revision
+        categories_current=saved.get('categorization_status')=='completed' and saved.get('categorization_signature')==category_version
+        if compatible and same_source and categories_current:
             if policy and saved.get('analysis_policy') != policy:
                 saved['analysis_policy'] = policy
                 write_json(result_path, saved)
@@ -65,7 +96,8 @@ def process_document(record_id, title, store=STORE, model=None, signature=None, 
         saved['source_revision'] = source_revision
         if policy: saved['analysis_policy'] = policy
         write_json(result_path, saved)
-        return saved
+        if categories_current: return saved
+        return complete_categorization(saved,document,folder,result_path,model,signature,policy)
     started = time.monotonic()
     if document.get('text_quality_version') != 2:
         document = recover_document_text(document, folder / 'document.pdf')
@@ -109,12 +141,4 @@ def process_document(record_id, title, store=STORE, model=None, signature=None, 
               'generative_model_reads_every_page': False,
               'analyzed_at': datetime.now(timezone.utc).isoformat()}
     write_json(result_path, result)
-    try:
-        from research_dimensions import classify_dimensions
-        dimensions, category_claims = classify_dimensions(passages, model)
-        result.update(research_dimensions=dimensions, categorization_status='completed')
-        result['claims'].extend(category_claims)
-    except Exception as error:
-        result.update(categorization_status='error', categorization_error=type(error).__name__)
-    write_json(result_path, result)
-    return result
+    return complete_categorization(result,document,folder,result_path,model,signature,policy,passages)

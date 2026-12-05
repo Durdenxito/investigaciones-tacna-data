@@ -85,7 +85,7 @@ def page_chunks(document, max_chars=MODEL_CONFIG['chunk_characters']):
         yield batch
 
 
-def ollama_claims(pages, model, correction=None, dimensions=None):
+def ollama_claims(pages, model, correction=None, dimensions=None, system_prompt=None):
     if not model or not isinstance(model, str):
         raise ValueError('A local Ollama model name is required')
     passages = evidence_passages(pages)
@@ -110,10 +110,11 @@ def ollama_claims(pages, model, correction=None, dimensions=None):
             'required': ['label', 'source_id', 'section']}]}
     schema = {'type': 'object', 'additionalProperties': False, 'properties': properties, 'required': list(properties)}
     response = requests.post('http://127.0.0.1:11434/api/chat', json={
-        'model': model, 'stream': False, 'think': False, 'format': schema,
+        'model': model, 'stream': False, 'format': schema,
+        **({'think':False} if model.startswith('qwen3') else {}),
         'options': {'temperature': 0, 'num_ctx': MODEL_CONFIG['context_size'], 'num_predict': 1000,
                     'num_gpu':int(os.environ.get('THESIS_NUM_GPU','0')), 'num_thread':int(os.environ.get('THESIS_NUM_THREADS','6'))},
-        'messages': [{'role': 'system', 'content': SYSTEM_PROMPT + ('\nCorrige este error de validacion anterior: ' + correction if correction else '')},
+        'messages': [{'role': 'system', 'content': (system_prompt or SYSTEM_PROMPT) + ('\nCorrige este error de validacion anterior: ' + correction if correction else '')},
                      {'role': 'user', 'content': json.dumps({'passages': passages}, ensure_ascii=False)}]}, timeout=(10, MODEL_CONFIG['request_timeout_seconds']))
     response.raise_for_status()
     result = response.json()
@@ -131,6 +132,8 @@ def ollama_claims(pages, model, correction=None, dimensions=None):
         if claim['source_id'] not in passages:
             raise ValueError('Model selected an unknown source fragment')
         source = passages[claim['source_id']]
+        if dimensions is not None and source['section'] != 'other' and claim['section'] != source['section']:
+            raise ValueError('Evidence section differs from the selected source')
         claims.append({k: v for k, v in claim.items() if k != 'source_id'} | {'dimension': dimension, 'page': source['page'], 'quote': source['text']})
     return {'claims': claims}
 

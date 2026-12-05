@@ -8,11 +8,11 @@
       if (!row || typeof row.record_id !== 'string' || index.has(row.record_id) || !['pending','completed','error'].includes(row.processing_status) || !Object.hasOwn(labels, row.application_status) || (row.processing_status !== 'completed' ? row.application_status !== 'not_analyzed' : !['real_application_documented','no_real_application_documented','insufficient_evidence'].includes(row.application_status))) throw new Error('Invalid analysis record');
       index.set(row.record_id, row);
     }
-    const fields = ['record_id','processing_status','application_status','faculty','school','program','degree_level','purpose','approach','contribution','execution_start_year','execution_end_year','academic_status','academic_source','academic_mapping_source','review_status','model','analyzed_at','pdf_sha256','analysis_policy','stale','evidence_shard','catalog_revision'];
-    return records.map(record => ({...record, processing_status:'pending', application_status:'not_analyzed', ...Object.fromEntries(Object.entries(index.get(record.registro_id) || {}).filter(([key]) => fields.includes(key)))}));
+    const fields = ['record_id','processing_status','application_status','faculty','school','program','degree_level','purpose','approach','contribution','execution_start_year','execution_end_year','academic_status','academic_source','academic_mapping_source','review_status','model','analyzed_at','pdf_sha256','analysis_policy','stale','evidence_shard','catalog_revision','categorization_status','categorized_at','categorization_signature'];
+    return records.map(record => ({...record, processing_status:'pending', application_status:'not_analyzed', categorization_status:'not_attempted', ...Object.fromEntries(Object.entries(index.get(record.registro_id) || {}).filter(([key]) => fields.includes(key)))}));
   }
   function filter(records, criteria) {
-    const textKeys = ['faculty','school','program','degree_level','purpose','approach','contribution','processing_status','review_status'];
+    const textKeys = ['faculty','school','program','degree_level','purpose','approach','contribution','processing_status','review_status','categorization_status'];
     return records.filter(r => {
       if (criteria.application && (criteria.application === 'error' ? r.processing_status !== 'error' : r.application_status !== criteria.application || r.processing_status === 'error')) return false;
       if (textKeys.some(k => criteria[k] && (criteria[k] === '__unknown' ? !!r[k] && r[k] !== 'not_identified' : r[k] !== criteria[k]))) return false;

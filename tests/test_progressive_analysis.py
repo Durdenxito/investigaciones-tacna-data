@@ -18,6 +18,7 @@ from thesis_catalog import write_json
 from github_publisher import GitHubPublisher
 from checkpoint_compatibility import migrate_legacy
 from session_runner import run_session, save_checkpoint
+from research_dimensions import categorization_signature
 
 
 def result(rid='hdl:20.500.12969/1'):
@@ -86,6 +87,7 @@ class ProgressiveTest(unittest.TestCase):
 
     def test_same_pdf_with_changed_metadata_keeps_compatible_analysis(self):
         row=result();row['source_revision']='old'
+        row.update(categorization_status='completed',categorization_signature=categorization_signature(row['model'],'policy'))
         with tempfile.TemporaryDirectory() as folder:
             from thesis_catalog import record_key
             write_json(Path(folder)/record_key(row['record_id'])/'assessment.json',row)
@@ -96,6 +98,7 @@ class ProgressiveTest(unittest.TestCase):
 
     def test_validated_runtime_cache_gets_policy_without_reclassification(self):
         row=result();row.pop('analysis_policy');row['source_revision']='current'
+        row.update(categorization_status='completed',categorization_signature=categorization_signature(row['model'],'policy'))
         from thesis_catalog import record_key
         with tempfile.TemporaryDirectory() as folder:
             path=Path(folder)/record_key(row['record_id'])/'assessment.json';write_json(path,row)
@@ -104,6 +107,69 @@ class ProgressiveTest(unittest.TestCase):
             acquire.assert_not_called()
             self.assertEqual(updated['analysis_policy'],'policy')
             self.assertEqual(json.loads(path.read_text())['processing_signature'],'runtime')
+
+    def test_missing_methodology_is_backfilled_without_repeating_application_analysis(self):
+        from thesis_catalog import record_key
+        row=result();row['source_revision']='current'
+        row['claims']=[{'dimension':'application_stage','label':row['application_status'],'page':1,'quote':'The work proposes a future improvement.','section':'conclusions'}]
+        text='La investigación fue aplicada y de enfoque cuantitativo según el diseño metodológico.'
+        document={'sha256':'a'*64,'page_count':3,'text_quality_version':2,'pages':[{'page':1,'text':'CONCLUSIONES\nThe work proposes a future improvement.'},{'page':2,'text':'METODOLOGÍA\n'+text}]}
+        claims=[{'dimension':dimension,'label':label,'page':2,'quote':text,'section':'methodology'} for dimension,label in [('purpose','applied'),('approach','quantitative')]]
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/record_key(row['record_id'])/'assessment.json';write_json(path,row)
+            with patch('thesis_processing.acquire',return_value=document),patch('thesis_processing.audit_delivery') as application,patch('thesis_processing.retrieve_evidence') as retrieval,patch('thesis_processing.classify_dimensions',return_value=({'purpose':'applied','approach':'quantitative'},claims)):
+                updated=process_document(row['record_id'],'Study',folder,signature='new-runtime',source_revision='current',policy='policy')
+            application.assert_not_called();retrieval.assert_not_called()
+            self.assertEqual(updated['application_status'],row['application_status'])
+            self.assertEqual(updated['processing_signature'],'runtime');self.assertEqual(updated['analyzed_at'],row['analyzed_at'])
+            self.assertEqual(updated['categorization_processing_signature'],'new-runtime')
+            self.assertEqual(public_result(updated)['research_dimensions']['approach'],'quantitative')
+            self.assertEqual(updated['claims'][0],row['claims'][0])
+            with patch('thesis_processing.acquire') as acquire:
+                again=process_document(row['record_id'],'Study',folder,signature='another-runtime',source_revision='current',policy='policy')
+            acquire.assert_not_called();self.assertEqual(again['categorized_at'],updated['categorized_at'])
+
+    def test_methodology_failure_is_persisted_without_discarding_application(self):
+        from thesis_processing import complete_categorization
+        row=result();document={'sha256':'a'*64,'text_quality_version':2,'pages':[]}
+        with tempfile.TemporaryDirectory() as folder,patch('thesis_processing.classify_dimensions',side_effect=ValueError('Invalid model schema')):
+            value=complete_categorization(row,document,Path(folder),Path(folder)/'assessment.json',row['model'],'runtime','policy')
+        self.assertEqual(value['application_status'],'no_real_application_documented')
+        public=public_result(value);self.assertEqual(public['categorization_status'],'error')
+        self.assertEqual(public['categorization_error_type'],'ValueError')
+
+    def test_older_batch_cannot_remove_newer_methodology_enrichment(self):
+        old=result();new=copy.deepcopy(old);new.update(categorized_at='2026-12-05T12:00:00+00:00',categorization_status='completed')
+        merged=merge_results({new['record_id']:public_result(new)},[old])
+        self.assertEqual(merged[new['record_id']]['categorization_status'],'completed')
+
+    def test_source_change_keeps_checkpoint_available_for_pdf_verification(self):
+        from session_runner import restore_checkpoints
+        from thesis_catalog import record_key
+        row=result();row['source_revision']='old';key=record_key(row['record_id'])
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);save_checkpoint(root/'drive'/key[:2]/(key+'.json'),row)
+            count=restore_checkpoints(root/'drive',root/'cache','another-runtime','policy',{row['record_id']:'new'})
+            self.assertEqual(count,1)
+            restored=json.loads((root/'cache'/key/'assessment.json').read_text())
+            self.assertEqual(restored['source_revision'],'old')
+            m=model();self.assertEqual(snapshot(m,{row['record_id']:restored})['records'][0]['processing_status'],'pending')
+
+    def test_older_snapshot_cannot_remove_newer_methodology(self):
+        old=result();new=copy.deepcopy(old);new.update(categorized_at='2026-12-05T12:00:00+00:00',categorization_status='completed')
+        remote=snapshot(model(),{new['record_id']:public_result(new)})
+        publisher=GitHubPublisher('test-token',session=Mock(headers={}))
+        def read(path,commit):
+            if path=='data/analysis_snapshot.json':return remote
+            if path=='data/analysis_manifest.json':return {'analysis_policy':'policy'}
+            if path.startswith('data/analysis/records/'):return {new['record_id']:public_result(new)}
+            return None
+        def request(method,path,**kwargs):
+            if path.startswith('/git/ref/'):return {'object':{'sha':'head'}}
+            if path=='/git/commits/head':return {'tree':{'sha':'tree'}}
+            raise AssertionError('An older category snapshot must not be published')
+        publisher.read=Mock(side_effect=read);publisher.request=Mock(side_effect=request)
+        self.assertEqual(publisher.publish([old],'policy',snapshot(model(),{old['record_id']:old})['records'])['status'],'no_changes')
 
     def test_legacy_migration_requires_exact_prior_runtime_policy_and_source(self):
         from progressive_analysis import POLICY_FILES

@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'etl'))
 from academic_metadata import parse_academic_page
 from research_features import academic_dimensions
-from research_dimensions import classify_dimensions, DIMENSIONS
+from research_dimensions import classify_dimensions, DIMENSIONS, select_methodology_passages
 from thesis_analysis import ollama_claims
 from progressive_analysis import public_result
 
@@ -59,11 +59,18 @@ class CategoriesTest(unittest.TestCase):
         payload=dict.fromkeys(DIMENSIONS);payload['approach']={'label':'quantitative','source_id':'p2_1','section':'methodology'}
         response=Mock();response.json.return_value={'message':{'content':json.dumps(payload)}}
         with patch('thesis_analysis.requests.post',return_value=response) as post,patch.dict('os.environ',{'THESIS_NUM_GPU':'999'}):
-            report=ollama_claims([{'page':2,'text':text,'section':'methodology'}],'test-model',dimensions=DIMENSIONS)
+            report=ollama_claims([{'page':2,'text':text,'section':'methodology'}],'qwen2.5:7b-instruct',dimensions=DIMENSIONS)
         sent=post.call_args.kwargs['json']
         self.assertEqual(set(sent['format']['properties']),set(DIMENSIONS))
         self.assertEqual(sent['options']['num_gpu'],999)
         self.assertEqual(report['claims'][0]['quote'],text)
+        self.assertNotIn('think',sent)
+
+    def test_methodology_context_is_taken_from_document_even_if_application_retrieval_misses_it(self):
+        document={'pages':[{'page':1,'text':'MARCO TEÓRICO\nAntecedentes que no describen el trabajo propio.'},{'page':2,'text':'METODOLOGÍA\nLa presente investigación es de tipo básica y enfoque cualitativo.'},{'page':3,'text':'RESULTADOS\nSe identificaron varias categorías de percepción.'}]}
+        selected=select_methodology_passages(document,[{'page':3,'text':'Solo resultados de entrevistas anteriores.','section':'results'}])
+        self.assertEqual(selected[0]['page'],2);self.assertEqual(selected[0]['section'],'methodology')
+        self.assertFalse(any(p['page']==1 for p in selected))
 
 
 if __name__=='__main__':unittest.main()

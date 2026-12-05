@@ -95,6 +95,18 @@ class ModeloTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Cobertura'):
             complete_upt_catalog([], lambda url: Response())
 
+    def test_upt_heading_titles_are_counted_once_and_pagination_is_verified(self):
+        from repository_metadata import MetadataPageParser
+        html='<p>Mostrando ítems 1-1 de 2</p><div class="artifact-preview"><a href="/handle/20.500.12969/1">Miniatura</a></div><h4 class="artifact-title"><a href="/handle/20.500.12969/1">Uno</a></h4><a href="/handle/20.500.12969/999">Enlace ajeno al listado</a><a href="/browse?type=dateissued&amp;offset=1">Siguiente</a>'
+        self.assertEqual(MetadataPageParser(html).item_links,['/handle/20.500.12969/1'])
+        def get(url):
+            from unittest.mock import Mock
+            if 'offset=1' in url:
+                return Mock(text='<p>Mostrando ítems 2-2 de 2</p><h4 class="artifact-title"><a href="/handle/20.500.12969/2">Dos</a></h4>')
+            return Mock(text=html)
+        records=[{'handle':'20.500.12969/1'},{'handle':'20.500.12969/2'}]
+        self.assertEqual(len(complete_upt_catalog(records,get)),2)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -17,6 +17,7 @@ assert.equal(analysis.filter(rows,{faculty:'__unknown'}).length,4);
 assert.equal(analysis.filter(rows,{publication_from:2025}).length,0);
 assert.equal(analysis.filter(rows,{application:'error'}).length,1);
 assert.equal(analysis.filter(rows,{application:'not_analyzed'}).length,1);
+assert.equal(analysis.filter(rows,{categorization_status:'not_attempted'}).length,5);
 assert.throws(()=>analysis.join(base,{...snapshot,records:[...snapshot.records,snapshot.records[0]]}));
 assert.throws(()=>analysis.join(base,{schema_version:1,records:[{record_id:'1',processing_status:'completed',application_status:'not_analyzed'}]}));
 assert.equal(analysis.join(base,{schema_version:1,records:[{...snapshot.records[0],titulo:'Overwritten',enlace:'bad-link'}]})[0].titulo,undefined);

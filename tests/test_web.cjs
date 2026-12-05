@@ -69,6 +69,6 @@ for (const unit of ['anio','mes','dia']) {
   assert.equal(series.rows.reduce((n,r)=>n+r.count,0)+series.omitted,hydrated.length);
 }
 assert.ok(data.subjectRanking(hydrated).every(r=>r.count<=hydrated.length));
-assert.ok(data.filterRecords(hydrated,'','','','UNJBG').every(r=>data.publicationDate(r).month===null));
+assert.ok(hydrated.filter(r=>r.precision_fecha==='anio').every(r=>data.publicationDate(r).month===null));
 assert.ok(data.filterRecords(hydrated,'2026','','','UPT','5').every(r=>r.fecha_publicacion.startsWith('2026-05')));
 console.log('OK: filtros de año/mes/día, fechas parciales y bisiestas, series y conteos sin duplicados.');

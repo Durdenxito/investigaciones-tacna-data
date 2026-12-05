@@ -13,7 +13,7 @@ SNAPSHOT_FIELDS = ['record_id', 'processing_status', 'application_status', 'revi
                    'faculty', 'school', 'program', 'degree_level', 'purpose', 'approach', 'contribution',
                    'execution_start_year', 'execution_end_year', 'academic_status', 'academic_source',
                    'academic_mapping_source', 'model', 'analyzed_at', 'pdf_sha256', 'analysis_policy',
-                   'stale', 'evidence_shard']
+                   'stale', 'evidence_shard', 'categorization_status', 'categorized_at', 'categorization_signature']
 
 
 def source_revision(record):
@@ -50,6 +50,16 @@ def public_result(result):
             'model', 'analyzed_at', 'processing_signature', 'analysis_policy', 'source_revision')
     row = {k: result.get(k, '') for k in keys}
     row['review_status'] = 'pending'
+    row['categorization_status'] = result.get('categorization_status') or 'not_attempted'
+    if row['categorization_status'] not in ('not_attempted','completed','error'):
+        raise ValueError('Invalid methodology processing status')
+    for key in ('categorized_at','categorization_signature','categorization_processing_signature','categorization_model'):
+        if result.get(key): row[key]=result[key]
+    if row.get('categorized_at'):
+        stamp=datetime.fromisoformat(row['categorized_at'].replace('Z','+00:00'))
+        if stamp.tzinfo is None: raise ValueError('Categorization date must have a timezone')
+    if result.get('categorization_error'):
+        row['categorization_error_type']=str(result['categorization_error']).split(':',1)[0][:80]
     row['academic'] = {k: v for k, v in result.get('academic', {}).items() if k in (
         'faculty', 'school', 'program', 'degree_level', 'academic_status', 'academic_source', 'academic_mapping_source') and isinstance(v, str)}
     claims = result.get('claims', [])
@@ -88,7 +98,9 @@ def merge_results(existing, incoming):
     for result in incoming:
         row = public_result(result)
         old = merged.get(row['record_id'])
-        if old is None or datetime.fromisoformat(row['analyzed_at'].replace('Z', '+00:00')) >= datetime.fromisoformat(old['analyzed_at'].replace('Z', '+00:00')):
+        def revision(value):
+            return tuple(datetime.fromisoformat((value.get(key) or value['analyzed_at']).replace('Z','+00:00')) for key in ('analyzed_at','categorized_at'))
+        if old is None or revision(row) >= revision(old):
             merged[row['record_id']] = row
     return merged
 
@@ -111,13 +123,16 @@ def snapshot(model, rows, academics=None, errors=None, policy=None):
     for rid in sorted(selected):
         raw = rows.get(rid)
         item = {'record_id': rid, 'processing_status': 'pending', 'application_status': 'not_analyzed',
-                'catalog_revision': source_revision(records[rid])}
+                'categorization_status':'not_attempted', 'catalog_revision': source_revision(records[rid])}
         if raw:
             stale = (raw.get('source_revision') and raw['source_revision'] != source_revision(records[rid])) or (policy and raw.get('analysis_policy') != policy)
             item.update({k: raw.get(k, '') for k in ('model', 'analyzed_at', 'pdf_sha256', 'review_status', 'analysis_policy')})
             item.update(processing_status='pending' if stale else 'completed',
                         application_status='not_analyzed' if stale else raw['application_status'],
                         stale=bool(stale), evidence_shard=shard_key(rid))
+            if not stale:
+                item.update({key:raw.get(key,'') for key in ('categorized_at','categorization_signature')})
+                item['categorization_status']=raw.get('categorization_status','not_attempted')
         elif rid in (errors or {}):
             item.update(processing_status='error')
         item.update({k: v for k, v in (academics or {}).get(rid, {}).items() if k in ('faculty', 'school', 'program', 'degree_level', 'purpose', 'approach', 'contribution', 'execution_start_year', 'execution_end_year', 'academic_status', 'academic_source', 'academic_mapping_source')})

@@ -34,6 +34,7 @@ class MetadataPageParser(HTMLParser):
         self.links, self.item_links, self.cells, self.rows, self.text = [], [], [], [], []
         self.pdf_links = []
         self.title_depth = 0
+        self.title_tag = None
         self.cell = None
         self.feed(content)
 
@@ -43,7 +44,10 @@ class MetadataPageParser(HTMLParser):
             self.pdf_links.append(attrs['content'])
         if tag == 'link' and attrs.get('type') == 'application/pdf' and attrs.get('href'):
             self.pdf_links.append(attrs['href'])
-        if tag == 'div' and (self.title_depth or 'artifact-title' in attrs.get('class', '').split()):
+        if not self.title_depth and 'artifact-title' in attrs.get('class', '').split():
+            self.title_tag = tag
+            self.title_depth = 1
+        elif self.title_depth and tag == self.title_tag:
             self.title_depth += 1
         if tag == 'a' and attrs.get('href'):
             self.links.append(attrs['href'])
@@ -55,8 +59,10 @@ class MetadataPageParser(HTMLParser):
             self.cell = []
 
     def handle_endtag(self, tag):
-        if tag == 'div' and self.title_depth:
+        if tag == self.title_tag and self.title_depth:
             self.title_depth -= 1
+            if not self.title_depth:
+                self.title_tag = None
         if tag == 'td' and self.cell is not None:
             self.cells.append(''.join(self.cell).strip())
             self.cell = None

@@ -73,6 +73,11 @@ with zipfile.ZipFile(bundle) as archive:
         if not destination.is_relative_to(PROJECT.resolve()):
             raise ValueError('Ruta no permitida en el ZIP')
     archive.extractall(PROJECT)
+# Reload project imports when reusing a Python session after updating the bundle.
+for module_name, module in list(sys.modules.items()):
+    module_path = getattr(module, '__file__', None)
+    if module_path and Path(module_path).resolve().is_relative_to(PROJECT.resolve()):
+        sys.modules.pop(module_name, None)
 os.chdir(PROJECT)
 for name in ('modelo_web.json', 'research_features.csv'):
     try:

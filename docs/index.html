@@ -5,27 +5,28 @@
   <meta name="description" content="Panel de investigaciones sobre Tacna: áreas, facultades, escuelas y aplicación documentada.">
   <title>Dashboard de investigación</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b73ed'/%3E%3Cpath d='M8 23V15h4v8m2 0V9h4v14m2 0V5h4v18' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=operations2">
-  <script src="core.js?v=operations2" defer></script><script src="analysis.js?v=operations2" defer></script>
-  <script src="categories.js?v=operations2" defer></script><script src="charts.js?v=operations2" defer></script><script src="app.js?v=operations2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=operations3">
+  <script src="core.js?v=operations3" defer></script><script src="analysis.js?v=operations3" defer></script>
+  <script src="categories.js?v=operations3" defer></script><script src="charts.js?v=operations3" defer></script><script src="app.js?v=operations3" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Ir al contenido</a>
-  <aside class="sidebar">
-    <a class="brand" href="#"><span class="brand-symbol" aria-hidden="true">▥</span><span>Investigación<strong>TACNA</strong></span></a>
+  <button id="sidebar-overlay" class="sidebar-overlay" type="button" aria-label="Cerrar navegación" tabindex="-1" hidden></button>
+  <aside id="sidebar" class="sidebar" aria-label="Navegación principal">
+    <div class="sidebar-heading"><a class="brand" href="#" aria-label="Dashboard de investigación"><span class="brand-symbol" aria-hidden="true">▥</span><span class="brand-name">Investigación<strong>TACNA</strong></span></a><button id="sidebar-close" type="button" class="icon-button" aria-label="Cerrar navegación">×</button></div>
     <span class="nav-label">PANEL DE CONTROL</span>
     <nav aria-label="Secciones del panel">
-      <button id="nav-panorama" type="button" aria-pressed="true"><span aria-hidden="true">◫</span>Vista general</button>
-      <button id="nav-temas" type="button" aria-pressed="false"><span aria-hidden="true">▦</span>Categorías</button>
-      <button id="nav-universidades" type="button" aria-pressed="false"><span aria-hidden="true">▥</span>Procedencia</button>
-      <button id="nav-tiempo" type="button" aria-pressed="false"><span aria-hidden="true">⌁</span>Evolución</button>
-      <button id="nav-madurez" type="button" aria-pressed="false"><span aria-hidden="true">◉</span>Aplicación</button>
-      <button id="nav-explorar" type="button" aria-pressed="false"><span aria-hidden="true">≡</span>Catálogo</button>
+      <button id="nav-panorama" type="button" aria-pressed="true" aria-label="Vista general"><span aria-hidden="true">◫</span><span class="nav-text">Vista general</span></button>
+      <button id="nav-temas" type="button" aria-pressed="false" aria-label="Categorías"><span aria-hidden="true">▦</span><span class="nav-text">Categorías</span></button>
+      <button id="nav-universidades" type="button" aria-pressed="false" aria-label="Procedencia"><span aria-hidden="true">▥</span><span class="nav-text">Procedencia</span></button>
+      <button id="nav-tiempo" type="button" aria-pressed="false" aria-label="Evolución"><span aria-hidden="true">⌁</span><span class="nav-text">Evolución</span></button>
+      <button id="nav-madurez" type="button" aria-pressed="false" aria-label="Aplicación"><span aria-hidden="true">◉</span><span class="nav-text">Aplicación</span></button>
+      <button id="nav-explorar" type="button" aria-pressed="false" aria-label="Catálogo"><span aria-hidden="true">≡</span><span class="nav-text">Catálogo</span></button>
     </nav>
     <div class="sidebar-bottom"><div class="source-pills"><span>UNJBG</span><span>UPT</span></div><a href="https://github.com/Durdenxito/investigaciones-tacna-data" target="_blank" rel="noopener noreferrer">Repositorio de datos</a><button id="open-info" type="button">Metodología y fuentes</button></div>
   </aside>
   <main id="content">
-    <header class="topbar"><div><p class="breadcrumb">Dashboard de investigación <span>/</span> <span id="view-breadcrumb">Vista general</span></p><h1 id="view-title">Vista general</h1></div><div class="header-actions"><span id="analysis-updated" class="update-status" role="status">Cargando datos</span><button id="refresh" type="button" class="icon-button" aria-label="Actualizar datos">↻</button><button id="download" type="button" class="primary-button">Exportar CSV</button></div></header>
+    <header class="topbar"><div class="page-heading"><button id="toggle-sidebar" type="button" class="icon-button" aria-label="Contraer navegación" aria-controls="sidebar" aria-expanded="true">☰</button><div><p class="breadcrumb">Dashboard de investigación <span>/</span> <span id="view-breadcrumb">Vista general</span></p><h1 id="view-title">Vista general</h1></div></div><div class="header-actions"><span id="analysis-updated" class="update-status" role="status">Cargando datos</span><button id="refresh" type="button" class="icon-button" aria-label="Actualizar datos">↻</button><button id="download" type="button" class="primary-button">Exportar CSV</button></div></header>
     <form id="filters" class="filter-panel" aria-label="Filtros de investigaciones">
       <div class="filter-main">
         <label class="search-box"><span class="visually-hidden">Buscar investigación</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar investigación, autor o tema"></label>
@@ -48,6 +49,7 @@
         <label>Día<select id="day" disabled><option value="">Todos</option></select></label>
         <label>Resultado del análisis<select id="level"><option value="">Todos</option><option value="real_application_documented">Aplicación documentada</option><option value="no_real_application_documented">Sin aplicación documentada</option><option value="insufficient_evidence">Evidencia insuficiente</option><option value="not_analyzed">Pendiente de análisis</option><option value="error">Error de procesamiento</option></select></label>
         <label>Finalidad<select id="purpose"><option value="">Todas</option></select></label>
+        <label>Metodología<select id="categorization_status"><option value="">Todas</option><option value="not_attempted">Pendiente</option><option value="completed">Procesada</option><option value="error">Error</option></select></label>
         <label>Enfoque<select id="approach"><option value="">Todos</option></select></label>
         <label>Tipo de aporte<select id="contribution"><option value="">Todos</option></select></label>
         <label>Ejecución desde<input id="execution_from" type="number" min="1900" max="2100" placeholder="Año"></label>

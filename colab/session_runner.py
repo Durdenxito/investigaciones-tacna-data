@@ -22,8 +22,8 @@ def restore_checkpoints(destination, store, signature, policy=None, revisions=No
         if record_key(result.get('record_id', '')) != path.stem:
             raise ValueError('Checkpoint identifier does not match its filename')
         compatible = result.get('processing_signature') == signature or (policy and result.get('analysis_policy') == policy)
-        same_source = revisions is None or result.get('source_revision') == revisions.get(result['record_id'])
-        if compatible and same_source and result.get('analysis_status') in ('completed', 'partial_ocr'):
+        # A changed source must still be available for PDF-fingerprint verification before reuse.
+        if compatible and result.get('analysis_status') in ('completed', 'partial_ocr'):
             write_json(Path(store) / path.stem / 'assessment.json', result)
             count += 1
     return count
@@ -36,9 +36,11 @@ def run_session(project, persistent, hours=4, publisher=None, priority_universit
     from thesis_processing import process_document, analysis_policy_signature
     from quality_gate import require_gate
     from progressive_analysis import write_snapshot, public_result, shard_key, merge_results
+    from research_dimensions import categorization_signature
     project, persistent = Path(project), Path(persistent)
     gate = require_gate(project / 'evaluation/quality_gate.json')
     policy = analysis_policy_signature(gate['model'])
+    category_version=categorization_signature(gate['model'],policy)
     records = json.loads((project / 'data/catalog_queue.json').read_text(encoding='utf-8'))
     records.sort(key=lambda r: (bool(priority_university and r['university'] != priority_university),
                                 (r.get('publication_year') or 0) < priority_from, -(r.get('publication_year') or 0)))
@@ -82,10 +84,10 @@ def run_session(project, persistent, hours=4, publisher=None, priority_universit
                 print('Dashboard publication failed; results are safe in Drive. Will retry on the next batch.', flush=True)
 
     def reusable(row):
-        path = checkpoints / record_key(row['record_id'])[:2] / (record_key(row['record_id']) + '.json')
+        path = STORE / record_key(row['record_id']) / 'assessment.json'
         if not path.exists(): return False
         previous = json.loads(path.read_text(encoding='utf-8'))
-        return previous.get('analysis_policy') == policy and previous.get('source_revision') == revisions[row['record_id']] and previous.get('analysis_status') in ('completed', 'partial_ocr')
+        return previous.get('analysis_policy') == policy and previous.get('source_revision') == revisions[row['record_id']] and previous.get('analysis_status') in ('completed', 'partial_ocr') and previous.get('categorization_status')=='completed' and previous.get('categorization_signature')==category_version
 
     pending = [r for r in records if not reusable(r)]
     executor = ThreadPoolExecutor(max_workers=1) if prefetch else None
@@ -107,7 +109,7 @@ def run_session(project, persistent, hours=4, publisher=None, priority_universit
                                           client=client, source_revision=revisions[row['record_id']], policy=policy)
                 save_checkpoint(checkpoints / key[:2] / (key + '.json'), result)
                 errors.pop(row['record_id'], None); (persistent / 'errors' / (key + '.json')).unlink(missing_ok=True)
-                print(index + 1, '/', len(pending), row['record_id'], result['application_status'], result.get('timings', {}), flush=True)
+                print(index + 1, '/', len(pending), row['record_id'], result['application_status'], 'categories='+result.get('categorization_status','not_attempted'), result.get('timings', {}), flush=True)
                 folder = STORE / key
                 if folder.resolve().is_relative_to(Path('/content').resolve()):
                     for name in ('document.pdf','document.pages.json','review_packet.txt','semantic_index.json','semantic_index.npz'):

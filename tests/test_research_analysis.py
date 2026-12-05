@@ -164,7 +164,7 @@ class ResearchAnalysisTest(unittest.TestCase):
         response = Mock()
         response.json.return_value = {'message': {'content': json.dumps(dict.fromkeys(LABELS))}}
         with patch('thesis_analysis.requests.post', return_value=response) as post:
-            self.assertEqual(ollama_claims(document()['pages'], 'local-test'), {'claims': []})
+            self.assertEqual(ollama_claims(document()['pages'], 'qwen3:1.7b'), {'claims': []})
         self.assertEqual(post.call_args.args[0], 'http://127.0.0.1:11434/api/chat')
         self.assertIn('format', post.call_args.kwargs['json'])
         self.assertFalse(post.call_args.kwargs['json']['think'])

@@ -1,0 +1,5 @@
+{
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "references_sha256": "07e10f1ea992aa4046614b88eee3bbc4bf8463dda5a2cccb3ea77440907a05da",
+  "model": "qwen2.5:7b-instruct"
+}

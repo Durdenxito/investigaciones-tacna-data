@@ -1,0 +1,104 @@
+{
+  "tp": 4,
+  "tn": 5,
+  "fp": 0,
+  "fn": 1,
+  "abstentions": 0,
+  "abstained_positive": 0,
+  "abstained_negative": 0,
+  "errors": 0,
+  "scored": 10,
+  "ambiguous_references": 0,
+  "precision_real": 1.0,
+  "recall_real": 0.8,
+  "binary_accuracy": 0.9,
+  "coverage": 1.0,
+  "stage_accuracy": 0.9,
+  "cases": [
+    {
+      "record_id": "hdl:20.500.12969/1084",
+      "expected_real": true,
+      "predicted_stage": "real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/933",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/5074",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/4483",
+      "expected_real": true,
+      "predicted_stage": "real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/542",
+      "expected_real": true,
+      "predicted_stage": "real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/1261",
+      "expected_real": true,
+      "predicted_stage": "real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/4891",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/4781",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/3084",
+      "expected_real": true,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/607",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    }
+  ],
+  "scope": "full_document_pipeline",
+  "completed_cases": 10,
+  "citation_validation_rate": 1.0,
+  "published_labels_are_coarse": true,
+  "reference_reviewer": "assistant; no independent external reviewer"
+}

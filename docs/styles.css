@@ -154,3 +154,10 @@ footer a:hover { text-decoration: underline; }
   .grouping { width: 100%; justify-content: space-between; }
   footer { font-size: 11px; }
 }
+
+.badge { white-space: normal; }
+blockquote { margin: 10px 0; padding: 8px 12px; border-left: 3px solid var(--line); font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.advanced-filters { grid-column: 1 / -1; margin: 0; }
+.advanced-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; padding-top: 16px; }
+@media(max-width:600px) { .advanced-grid {grid-template-columns:repeat(2,minmax(0,1fr));} }

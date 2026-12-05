@@ -8,7 +8,7 @@ const labels = {sin_evidencia: 'Sin evidencia textual detectada', piloto: 'Indic
 const colors = {sin_evidencia: 'var(--gray)', piloto: 'var(--blue)', produccion: 'var(--green)', sin_resumen: 'var(--gray)'};
 const reports = ['panorama', 'tiempo', 'universidades', 'madurez', 'temas', 'explorar'];
 const months = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
-let records = [], selected = [], page = 0, view = 'panorama', loaded = false;
+let records = [], catalog = [], selected = [], page = 0, view = 'panorama', loaded = false, analysisRevision = '', analysisBusy = false, topicValues = [];
 const PAGE_SIZE = 25;
 
 function element(tag, text, className) {
@@ -86,7 +86,10 @@ function drawTable(id, rows) {
 }
 
 function maturityRows() {
-  return Object.entries(labels).map(([id, label]) => ({label, count: selected.filter(r => r.madurez_id === id).length, color: colors[id]}));
+  const stats = ResearchAnalysis.stats(selected);
+  return Object.entries(ResearchAnalysis.labels).map(([id, label]) => ({label,
+    count: id === 'error' ? stats.errors : selected.filter(r => r.application_status === id && r.processing_status !== 'error').length,
+    color: id === 'real_application_documented' ? 'var(--green)' : id === 'error' ? '#a84735' : 'var(--gray)'}));
 }
 
 function percentage(count) {
@@ -107,11 +110,16 @@ function renderTime() {
 }
 
 function renderUniversities() {
-  const rows = TacnaData.countBy(selected, 'universidad');
+  const group = $('academic-group').value;
+  const label = r => !r[group] || r[group] === 'not_identified' ? 'Sin dato documentado' : ({undergraduate:'Pregrado',masters:'Maestría',doctorate:'Doctorado'})[r[group]] || r[group];
+  const grouped = selected.map(r => ({...r, academic_label:label(r)}));
+  const rows = TacnaData.countBy(grouped, 'academic_label');
+  $('academic-column').textContent = $('academic-group').selectedOptions[0].textContent;
+  $('university-chart').setAttribute('aria-label', 'Cantidad por ' + $('academic-column').textContent.toLowerCase());
   drawBars('university-chart', rows);
   drawTable('university-table', rows.map(row => {
-    const values = selected.filter(r => r.universidad === row.label);
-    return [row.label, number.format(row.count), percentage(row.count), number.format(TacnaData.stats(values).applied), number.format(values.filter(r => TacnaData.publicationDate(r).day !== null).length)];
+    const values = selected.filter(r => label(r) === row.label);
+    return [row.label, number.format(row.count), percentage(row.count), number.format(ResearchAnalysis.stats(values).applied), number.format(values.filter(r => TacnaData.publicationDate(r).day !== null).length)];
   }));
 }
 
@@ -144,8 +152,8 @@ function renderTable() {
     if (r.abstract) {
       const details = element('details'); details.append(element('summary', 'Leer resumen'), element('p', r.abstract)); titleCell.append(details);
     }
-    if (r.evidencia) { const proof = element('details'); proof.append(element('summary', 'Ver señal textual'), element('p', r.evidencia)); titleCell.append(proof); }
-    const levelCell = element('td'); levelCell.append(element('span', labels[r.madurez_id], 'badge' + (r.madurez_id === 'produccion' ? ' production' : r.madurez_id === 'piloto' ? ' pilot' : '')));
+    if (r.evidencia) { const proof = element('details'); proof.append(element('summary', 'Indicio del resumen (clasificación anterior)'), element('p', r.evidencia)); titleCell.append(proof); }
+    const levelCell = element('td'); const state = r.processing_status === 'error' ? 'error' : r.application_status; levelCell.append(element('span', ResearchAnalysis.labels[state], 'badge' + (state === 'real_application_documented' ? ' production' : ''))); if (r.stale) levelCell.append(element('p', 'Pendiente de reanálisis')); if (r.processing_status === 'completed') { levelCell.append(element('p', 'Resultado automático pendiente de revisión')); addEvidence(levelCell, r); }
     const linkCell = element('td'), url = TacnaData.safeLink(r.enlace);
     if (url) { const link = element('a', 'Abrir estudio ↗'); link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.setAttribute('aria-label', 'Abrir estudio: ' + r.titulo); linkCell.append(link); }
     else linkCell.textContent = 'No disponible';
@@ -172,11 +180,15 @@ function syncDateFilters() {
 }
 
 function render() {
-  const base = TacnaData.filterRecords(records, $('year').value, $('level').value, $('search').value, $('university').value);
-  selected = TacnaData.filterRecords(base, '', '', '', '', $('month').value, $('day').value).sort((a,b) => b.anio - a.anio || String(b.fecha_publicacion).localeCompare(String(a.fecha_publicacion)) || a.titulo.localeCompare(b.titulo, 'es'));
-  const stats = TacnaData.stats(selected);
-  ['total', 'applied', 'production'].forEach(key => $(key).textContent = number.format(stats[key]));
-  $('rate').textContent = stats.rate.toLocaleString('es-PE', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' %';
+  const base = TacnaData.filterRecords(records, $('year').value, '', $('search').value, $('university').value);
+  const criteria = Object.fromEntries(['faculty','school','program','degree_level','topic','purpose','approach','contribution','processing_status','review_status','publication_from','publication_to','execution_from','execution_to'].map(k => [k, $(k).value])); criteria.application = $('level').value;
+  selected = ResearchAnalysis.filter(TacnaData.filterRecords(base, '', '', '', '', $('month').value, $('day').value), criteria).sort((a,b) => b.anio - a.anio || String(b.fecha_publicacion).localeCompare(String(a.fecha_publicacion)) || a.titulo.localeCompare(b.titulo, 'es'));
+  page = Math.min(page, Math.max(0, Math.ceil(selected.length / PAGE_SIZE)-1));
+  const stats = ResearchAnalysis.stats(selected);
+  ['total','applied','pending','errors','insufficient'].forEach(key => $(key).textContent = number.format(stats[key]));
+  $('production').textContent = number.format(stats.analyzed);
+  $('rate').textContent = stats.rate === null ? '—' : stats.rate.toLocaleString('es-PE', {maximumFractionDigits: 1}) + ' %';
+  $('analysis-coverage').textContent = `${number.format(stats.analyzed)} analizadas de ${number.format(stats.total)} en la selección (${stats.coverage.toFixed(1)} %). La proporción de aplicaciones usa ${number.format(stats.applied + stats.negative)} análisis concluyentes; excluye pendientes, errores y evidencia insuficiente.`;
   $('status').textContent = selected.length === records.length
     ? `${number.format(records.length)} investigaciones`
     : `${number.format(selected.length)} de ${number.format(records.length)} investigaciones`;
@@ -202,14 +214,14 @@ async function load() {
     const model = JSON.parse(json);
     const data = TacnaData.fromStar(model);
     if (!data.length) throw new Error('El dataset está vacío.');
-    records = data; loaded = true;
+    catalog = data; records = ResearchAnalysis.join(catalog, {schema_version:1, records:[]}); loaded = true;
     $('year').replaceChildren(new Option('Todos los años', ''));
     [...new Set(records.map(r => r.anio).filter(Boolean))].sort((a,b) => b - a).forEach(year => $('year').add(new Option(year, year)));
     if (records.some(r => r.anio === null)) $('year').add(new Option('Sin año conocido', 'desconocido'));
     $('university').replaceChildren(new Option('Todas las universidades', ''));
     [...new Set(records.map(r => r.universidad))].sort((a,b) => a.localeCompare(b, 'es')).forEach(u => $('university').add(new Option(u, u)));
     $('coverage').textContent = model.cobertura.map(c => c.universidad + ': ' + (c.alcance.includes('historica') ? 'selección histórica disponible' : 'catálogo recolectado')).join(' · ');
-    syncDateFilters(); render();
+    syncDateFilters(); render(); await refreshAnalysis();
   } catch (error) {
     $('status').textContent = 'No pudimos descargar los datos. Comprueba tu conexión e intenta de nuevo. No se muestran cifras sin verificar.';
     $('retry').hidden = false; console.error(error);
@@ -218,16 +230,90 @@ async function load() {
 
 reports.forEach(name => $('nav-' + name).addEventListener('click', () => showView(name)));
 $('time-unit').addEventListener('change', () => { if (loaded) renderTime(); });
+$('academic-group').addEventListener('change', () => { if (loaded) renderUniversities(); });
 $('filters').addEventListener('submit', event => event.preventDefault());
 $('filters').addEventListener('input', event => {
   if (!loaded) return;
+  if (event.target.id === 'topic') suggestTopics();
   if (event.target.id === 'year') { $('month').value = ''; $('day').value = ''; }
   if (event.target.id === 'month') $('day').value = '';
   if (['year', 'month'].includes(event.target.id)) syncDateFilters();
+  if (event.target.id === 'university') { $('faculty').value = ''; $('school').value = ''; }
+  if (event.target.id === 'faculty') $('school').value = '';
+  if (['university','faculty'].includes(event.target.id)) syncAcademicFilters();
   page = 0; render();
 });
-$('filters').addEventListener('reset', () => { setTimeout(() => { if (loaded) { page = 0; syncDateFilters(); render(); } }, 0); });
+$('filters').addEventListener('reset', () => { setTimeout(() => { if (loaded) { page = 0; syncDateFilters(); syncAcademicFilters(); render(); } }, 0); });
 $('previous').addEventListener('click', () => { page--; renderTable(); });
 $('next').addEventListener('click', () => { page++; renderTable(); });
 $('retry').addEventListener('click', load);
 load();
+
+const ANALYSIS_BASE = localPreview ? '/data/' : PUBLIC_MODEL.slice(0, PUBLIC_MODEL.lastIndexOf('/') + 1);
+function suggestTopics() {
+  const term = $('topic').value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  $('topic-options').replaceChildren();
+  topicValues.filter(v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().includes(term)).slice(0,50).forEach(v=>$('topic-options').append(new Option(v,v)));
+}
+function options(id, values) {
+  if (id === 'topic') { topicValues = [...new Set(values)].sort((a,b)=>a.localeCompare(b,'es')); suggestTopics(); return; }
+  const select = $(id), current = select.value;
+  select.replaceChildren(new Option('Todos', ''));
+  [...new Set(values.filter(v => v && v !== 'not_identified'))].sort((a,b) => a.localeCompare(b,'es')).forEach(value => select.add(new Option(({applied:'Aplicada (finalidad informada)',basic:'Básica',undergraduate:'Pregrado',masters:'Maestría',doctorate:'Doctorado',quantitative:'Cuantitativo',qualitative:'Cualitativo',mixed:'Mixto',pending:'Pendiente de revisión'})[value] || value, value)));
+  if (id !== 'topic') select.add(new Option('Sin dato documentado', '__unknown'));
+  if ([...select.options].some(o => o.value === current)) select.value = current;
+}
+function syncAcademicFilters() {
+  const scoped = records.filter(r => !$('university').value || r.universidad === $('university').value);
+  options('faculty', scoped.map(r => r.faculty));
+  options('school', scoped.filter(r => !$('faculty').value || r.faculty === $('faculty').value).map(r => r.school));
+}
+async function refreshAnalysis() {
+  if (!loaded || analysisBusy || document.hidden) return;
+  analysisBusy = true;
+  try {
+    const response = await fetch(ANALYSIS_BASE + 'analysis_manifest.json?t=' + Math.floor(Date.now()/120000), {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(30000)});
+    if (!response.ok) throw new Error('Analysis publication unavailable');
+    const manifest = await response.json();
+    if (manifest.schema_version !== 1 || !/^[a-f0-9]{64}$/.test(manifest.revision)) throw new Error('Invalid manifest');
+    if (manifest.revision !== analysisRevision) {
+      const data = await fetch(ANALYSIS_BASE + 'analysis_snapshot.json?v=' + manifest.revision, {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(30000)});
+      if (!data.ok) throw new Error('Snapshot unavailable');
+      const bytes = await data.arrayBuffer();
+      const digest = [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map(v=>v.toString(16).padStart(2,'0')).join('');
+      if (digest !== manifest.revision) throw new Error('Publication is updating; keeping last snapshot');
+      const updated = ResearchAnalysis.join(catalog, JSON.parse(new TextDecoder().decode(bytes)));
+      records = updated; analysisRevision = manifest.revision;
+      syncAcademicFilters();
+      ['program','degree_level','purpose','approach','contribution','review_status'].forEach(k => options(k, records.map(r=>r[k])));
+      options('topic', records.flatMap(r=>r.materias_lista || []));
+      page = Math.min(page, Math.max(0, Math.ceil(records.length / PAGE_SIZE)-1)); render();
+    }
+    $('analysis-updated').textContent = 'Resultados publicados: ' + new Date(manifest.generated_at).toLocaleString('es-PE') + '. Se comprueban actualizaciones cada dos minutos.';
+  } catch (error) {
+    $('analysis-updated').textContent = analysisRevision ? 'No se pudo comprobar la actualización. Se conserva la última versión recibida.' : 'Todavía no se recibieron resultados del análisis. El catálogo permanece disponible y sus registros figuran como pendientes.';
+    console.warn(error.message);
+  } finally { analysisBusy = false; }
+}
+function addEvidence(target, record) {
+  const details = element('details'), content = element('div');
+  details.append(element('summary','Ver evidencia del PDF'), content);
+  let fetched = false;
+  details.addEventListener('toggle', async () => {
+    if (!details.open || fetched) return;
+    content.textContent = 'Cargando evidencia…';
+    try {
+      if (!/^[a-f0-9]{2}$/.test(record.evidence_shard)) throw new Error('No evidence shard');
+      const response = await fetch(ANALYSIS_BASE + 'analysis/records/' + record.evidence_shard + '.json?v=' + analysisRevision, {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(30000)});
+      if (!response.ok) throw new Error('Evidence unavailable');
+      const rows = await response.json(), evidence = rows[record.registro_id];
+      if (!evidence || evidence.pdf_sha256 !== record.pdf_sha256 || !Array.isArray(evidence.claims)) throw new Error('Evidence version mismatch');
+      content.replaceChildren(element('p', 'Analizado: ' + evidence.analyzed_at + ' · ' + evidence.model));
+      for (const claim of evidence.claims) content.append(element('p', 'Página PDF ' + claim.page + ' · ' + claim.section), element('blockquote', claim.quote));
+      fetched = true;
+    } catch { content.textContent = 'No se pudo cargar la evidencia. Cierra y vuelve a abrir este detalle para reintentar.'; }
+  });
+  target.append(details);
+}
+setInterval(refreshAnalysis, 120000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshAnalysis(); });

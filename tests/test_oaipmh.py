@@ -8,7 +8,7 @@ import pandas as pd
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'etl'))
-from extract_oaipmh import extractOaipmhData
+from oai_metadata import collect_oai_records
 from load_oaipmh import loadOaipmhToCsv
 from transform_oaipmh import transformOaipmhData
 
@@ -35,15 +35,15 @@ class InvestigacionesTest(unittest.TestCase):
               <d:date>2024-01-29T06:25:22Z</d:date><d:date>2019</d:date>
             </dc>
           </metadata></record></ListRecords></OAI-PMH>''')
-        with patch('extract_oaipmh.requests.get', return_value=response):
-            records = extractOaipmhData({'oaipmh_endpoints': [{'name': 'UNJBG', 'url': 'https://example.test/oai'}]})
+        with patch('oai_metadata.requests.get', return_value=response):
+            records = collect_oai_records({'oaipmh_endpoints': [{'name': 'UNJBG', 'url': 'https://example.test/oai'}]})
         self.assertEqual(records[0]['anio'], '2019')
 
     def test_failed_page_does_not_return_partial_data(self):
         response = Mock(content=b'<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"><ListRecords><resumptionToken>a+b/=</resumptionToken></ListRecords></OAI-PMH>')
-        with patch('extract_oaipmh.requests.get', side_effect=[response, requests.Timeout('timeout')]) as get, patch('extract_oaipmh.time.sleep'):
+        with patch('oai_metadata.requests.get', side_effect=[response, requests.Timeout('timeout')]) as get, patch('oai_metadata.time.sleep'):
             with self.assertRaises(RuntimeError):
-                extractOaipmhData({'oaipmh_endpoints': [{'name': 'UNJBG', 'url': 'https://example.test/oai?verb=ListRecords'}]})
+                collect_oai_records({'oaipmh_endpoints': [{'name': 'UNJBG', 'url': 'https://example.test/oai?verb=ListRecords'}]})
             self.assertIn('resumptionToken=a%2Bb%2F%3D', get.call_args.args[0])
 
     def test_csv_is_ready_for_powerbi_and_empty_data_preserves_it(self):

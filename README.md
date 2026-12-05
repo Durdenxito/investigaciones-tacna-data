@@ -1,6 +1,6 @@
 # Investigaciones sobre Tacna: UNJBG y UPT
 
-El sitio de GitHub Pages consume una estrella JSON validada y muestra una fila por registro. Incluye seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo. Comparten filtros de universidad, año, mes, día, señales textuales y búsqueda. Los metadatos originales son de los repositorios universitarios; no se descargan PDF.
+El sitio de GitHub Pages consume una estrella JSON validada y muestra una fila por investigación que menciona Tacna. Incluye panorama, evolución temporal, procedencia académica, aplicación documentada, temas y catálogo. Comparte filtros de universidad, facultad, escuela, programa, temas, publicación, ejecución documentada y estados del análisis. Colab analiza los PDF y publica resultados progresivamente, sin activar el modelo del PC.
 
 Mes se habilita al elegir año y día al elegir mes, usando únicamente fechas con esa precisión. Las fechas parciales no se completan artificialmente. El reporte temporal informa cuántos registros quedan fuera por falta de detalle. La captura histórica UNJBG solo conserva año.
 
@@ -12,12 +12,15 @@ Mes se habilita al elegir año y día al elegir mes, usando únicamente fechas c
 - Esquema, conteos y cobertura: data/manifest.json.
 - Diccionario: [docs/modelo_datos.md](docs/modelo_datos.md).
 - Consultas y relaciones Power BI: [docs/guia_estrella.md](docs/guia_estrella.md).
+- Filtros, resultados y actualización progresiva: [docs/progressive_dashboard.md](docs/progressive_dashboard.md).
+- Notebook GPU y configuración del secreto de publicación: [colab/README.md](colab/README.md).
+- Evaluación y límites del clasificador: [evaluation/README.md](evaluation/README.md).
 
 ## Cobertura y límites
 
 La captura integrada conserva 4016 registros de la selección histórica UNJBG y 5296 del catálogo UPT. De UPT, 3667 mencionan Tacna. El manifiesto conserva el alcance por fuente: los dos catálogos totales no son directamente comparables. La web compara selecciones bajo la misma regla de mención de Tacna, con fechas de captura distintas.
 
-El modelo no fusiona autores por nombre ni registros por título. La ausencia de patrones se denomina Sin evidencia textual detectada. Los indicios de prototipo o producción no acreditan implementación real.
+El modelo no fusiona autores por nombre ni registros por título. La aplicación documentada se determina mediante evidencia del PDF con citas y páginas, y queda pendiente de revisión. Los trabajos pendientes, con evidencia insuficiente y con errores se cuentan por separado. La clasificación anterior por palabras del resumen se conserva como indicio heredado y no alimenta los nuevos indicadores de aplicación.
 
 ## Actualización
 
@@ -25,15 +28,17 @@ GitHub Actions intenta actualizar ambas fuentes los domingos a las 05:17 UTC, an
 
 Las pruebas de pull request y de rama reconstruyen la captura guardada sin depender de las universidades. SQLite se genera localmente y se adjunta como artefacto de CI; no se versiona su binario.
 
+Para analizar y publicar tesis nuevas, abre el [notebook de Colab](https://colab.research.google.com/github/Durdenxito/investigaciones-tacna-data/blob/main/colab/Investigaciones_Tacna_GPU.ipynb), configura el secreto `GITHUB_TOKEN` con Contents: Read and write para este repositorio y ejecuta las celdas. Drive conserva los checkpoints; los lotes se publican aproximadamente cada cinco minutos y al finalizar. La web comprueba resultados cada dos minutos mientras está visible. Sin ese secreto, Colab guarda en Drive pero no publica. La actualización semanal conserva los análisis ya publicados.
+
 ## Reproducir
 
 ```sh
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python etl/main_oaipmh.py --desde-json data/origen.json
+python etl/research_pipeline.py --desde-json data/origen.json
 node tests/test_web.cjs
 ```
 
-Para recolectar en vivo: python etl/main_oaipmh.py.
+Para recolectar en vivo: `python etl/research_pipeline.py`. Para previsualizar: `python -m http.server 8765 --bind 127.0.0.1` y abrir `http://127.0.0.1:8765/web/`. Las fuentes del sitio se editan en `web/` y su copia publicada está en `docs/`.
 
 El CSV antiguo data/investigaciones_tacna.csv conserva ocho columnas y las etiquetas heredadas para el PBIX anterior. El sitio nuevo consume JSON y los modelos nuevos de Power BI deben usar la estrella y dax/medidas_estrella.dax. El PBIX binario y la documentación académica se mantienen en el repositorio académico; no se publica aquí información de portadas.

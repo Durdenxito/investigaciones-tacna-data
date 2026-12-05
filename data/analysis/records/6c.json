@@ -1,0 +1,114 @@
+{
+  "hdl:20.500.12969/1084": {
+    "record_id": "hdl:20.500.12969/1084",
+    "application_status": "real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "7ea17c72e48866b3c3f2c416cff1aa5c910b77794455b0252819bc158af5b0cb",
+    "pdf_pages": 268,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:20:51.804171+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "7eca00279eb5c52afd4581b5dea131bc36d7206e035c903a2ec49ddcdfd90af3",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "real_application_documented",
+        "page": 103,
+        "quote": "os en el presente estudio \nde investigación.  \n \nHaciendo una comparación objetiva  entre las evaluaciones de entrada con \nlas de salida al grupo  experimental, se evidencia que hay prog resos en el nivel de \nrazonamiento lógico matemático ; un 58% de estudiantes se encontraban en el \nnivel de inicio antes de la aplicación del Módulo Autoinstructivo, este porcentaje \ndisminuye hasta un 0% de estudiantes , mientras que los estudiantes que se \nencontraban en el nivel de proceso aumentó de  42% a 86% . Con lo que se \nconcluye que aplicando el Módulo Autoinstructivo Arquímedes, hay tendencias \nen el incremento  del aprendizaje de los alumnos del Instituto Superior \nTecnológico Público Francisco de Paula Gonzales Vigil de la ciudad de Tacna. \n \nComparando los resultados de la evaluación de entrada y salida del grupo de \ncontrol, se evidencia que no hay progresos en el nivel de razonamiento ló",
+        "section": "results",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 85,
+        "quote": " \n75 \n \n \n \n \n \n \nCAPÍTULO IV \n \n \n4.1 DESCRIPCIÓN DEL TRABAJO DE CAMPO \n \nSe ha considerado como grupo control a los estudiantes del II semestre de la \ncarrera de Contabilidad del turno noche, mientras el grupo experimental estuvo \nrepresentado por los estudiantes del II semestre del turno diurno. Los criterios de \ninclusión establecidos en la clasificación de los datos de la muestra f ueron los \nestudiantes regulares, matriculados en el II semestre, el estudio se desarrolló entre \nel mes de agosto a diciembre del año 2016. \n \n4.2 DISEÑO DE LA PRESENTACIÓN DE LOS RESULTADOS \n \nPara una mejor comprensión de los resultados obtenidos se ha considerado cuatro \nmomentos: \n \nEl primero , se refiere al análisis e interpretación de la clasificación de las \nnotas de entrada y salida del grupo control y el grupo experimental. \n \nEl segundo, se refiere a la verificación de la distribución de norma",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 107,
+        "quote": " \n97 \n \n \n \nCuarta: El aprendizaje mediante el módulo autoinstructivo “Arquímedes”, \nda la oportunidad al estudiante para generar el análisis acerca de la nueva \ninformación que le brinda el docente, subsanando ellos mismos sus propios \nerrores. A su vez, es de gran importancia pa ra que el estudiante aprenda \nanalizando el procedimiento que lo llevó a alcanzar un resultado.   \n \nQuinta: En la última evaluación que se hace a ambos grupos de estudio, se \nverificó un incremento significativo en el aprendizaje de los estudiantes del grupo \nexperimental con una media de 12,17 a 14, 31. En  general, los  estudiantes del \ngrupo experimental demostraron un mejor nivel de razonamiento lógico \nmatemático que el de los estudiantes del grupo de control , después de la \naplicación del módulo  autoinstructivo  “Arquímedes”. \n \n \n ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 108,
+        "quote": "rno a los elementos influyentes en el rendimiento  académico de los \nestudiantes, particularmente se brinda la presente investigación a modo de aporte \nsobre el empleo d el módulo autoinstructivo “Arquímedes”, para mejorar \nsignificativamente el nivel de razonamiento lógico de los estudiantes ; existen \nmuchos factores más, y sólo con una mayor cantidad de investigaciones se podrá \nestar en  condiciones de ampliar el conocimiento de las personas responsables del \nbuen rendimiento estudiantil.  \n \nCuarta: Se sugiere ajustar el modelo propuesto en esta  investigación, para \nimplementarlo en la educación secundaria , todo ello a fin de generar una mejor \nbase en el área lógico – matemática, de modo que los estudiantes al momento de \ncomenzar sus estudios superiores, no tengan dificultades. \n  ",
+        "section": "conclusions",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  },
+  "hdl:20.500.12969/681": {
+    "record_id": "hdl:20.500.12969/681",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "b0b55479fc93e656a90fc8546a977a0db404acc93f4cf4f20927d9d803a304b9",
+    "pdf_pages": 68,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T11:05:43.916619+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "53dba55f837993bf2b82aab5ee7a113ff60780acc4213633eceaef7366baac5d",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 57,
+        "quote": "56 \n \n \n5. Se encontró una relación estadísticamente significativa entre el tiempo  de \nconsumo de tabaco con la presencia de disfunción eréctil. Para el tiempo de \nenfermedad de diabetes mellitus y de hiperplasia benigna de próstata, no se \nencontró relación estadísticamente significativa. \n  ",
+        "section": "conclusions",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 34,
+        "quote": "33 \n \n4.3. POBLACIÓN Y MUESTRA \n \n4.3.1. Población \nLa población est uvo compuesta por los pacientes atendidos en el \nconsultorio externo de urología del hospital III Daniel Alcides \nCarrión de Tacna del 1 de marzo hasta el 18 de marzo del 2019. \nSe usó un muestreo no probabilístico por conveniencia, dando un \ntotal de 104 pacientes que cumplían los criterios de inclusión. \n \n4.3.1.1. Criterios de Inclusión \na. Pacientes masculinos. \nb. Pacientes comprendidos entre las edades de 40 a 70 años. \nc. Pacientes atendidos en el consultorio externo de \nurología. \n \n4.3.1.2. Criterios de Exclusión \na. Pacientes que se nieguen a participar de la investigación. \nb. Pacientes con encuestas incompletas y/o sin los datos \nnecesarios para la investigación. \nc. Paciente con antecedente de  accidente cerebro vascular \ny/o lesión medular. \n \n4.4. INSTRUMENTOS DE RECOLECCIÓN DE DATOS \nPara el desarrollo d",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 49,
+        "quote": "48 \n \nTabla Nro. 05 \nDISTRIBUCIÓN POR FRECUENCIA DEL GRADO DE DISFUNCIÓN \nERÉCTIL EN LOS PACIENTES ATENDIDOS EN EL CONSULTORIO \nEXTERNO DE UROLOGÍA DEL HOSPITAL DANIEL ALCIDES \nCARRION – TACNA, MARZO 2019 \nFUNCIÓN ERÉCTIL n % \nDISFUNCIÓN ERÉCTIL SEVERA 8 7,7 \nDISFUNCIÓN ERÉCTIL MODERADA 3 2,9 \nDISFUNCIÓN ERÉCTIL LEVE A MODERADA 20 19,2 \nDISFUNCIÓN ERÉCTIL LEVE 37 35,6 \nNO DISFUNCIÓN ERÉCTIL 36 34,6 \nTOTAL 104 100.0 \nFuente: Cuestionario IIEF adaptado para el Perú. \nMediana: 22 (18-27) puntos \n \nINTERPRETACIÓN \nEn la presenta tabla se observa la distribución de la esfera de función eréctil del \ncuestionario IIEF, donde el 34,6% de los pacientes no presenta n disfunción eréctil \ny el 65,4% si presentan algún grado de disfunción eréctil, de estos, el 35,6% de los \npacientes presentan disfunción eréctil leve, el 19,2% los pacientes presentan \ndisfunción eréctil de leve a moderada, el 2,9% de",
+        "section": "results",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 56,
+        "quote": "nte de no cirugía prostática y la presencia de sobrepeso \ny obesidad fueron los antecedentes más frecuentes y dentro de las \ncomorbilidades las más frecuentes fueron la hiperplasia benigna de próstata, \nseguido de la diabetes mellitus y la dislipidemia.  \n \n3. La incidencia de disfunción eréctil en los pacientes  atendidos en el \nconsultorio externo de urología del hospital III Daniel Alcides Carrión de \nTacna, durante el periodo del 1 de marzo al 18 de marzo  del 2019 fue del \n65,4%. \n \n4. De los pacientes atendidos con disfunción eréctil, la mayor frecuencia de \npacientes presentaba  disfunción eréctil leve  en un 35,6% , seguido de  \ndisfunción eréctil leve-moderada con un 19,2%. ",
+        "section": "conclusions",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

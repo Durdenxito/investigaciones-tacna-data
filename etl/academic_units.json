@@ -1,0 +1,86 @@
+[
+  {
+    "university": "UPT",
+    "program": "Ingeniería de Sistemas",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería de Sistemas",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://portal.upt.edu.pe/site/web/contenido/facultad-de-ingenieria",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UPT",
+    "program": "Ingeniería Industrial",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Industrial",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://portal.upt.edu.pe/site/web/contenido/facultad-de-ingenieria",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UPT",
+    "program": "Ingeniería Agroindustrial",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Agroindustrial",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://portal.upt.edu.pe/site/web/contenido/facultad-de-ingenieria",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UPT",
+    "program": "Ingeniería Civil",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Civil",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://portal.upt.edu.pe/site/web/contenido/facultad-de-ingenieria",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UPT",
+    "program": "Ingeniería Ambiental",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Ambiental",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://portal.upt.edu.pe/site/web/contenido/facultad-de-ingenieria",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UPT",
+    "program": "Ingeniería Electrónica",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Electrónica",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://portal.upt.edu.pe/site/web/contenido/facultad-de-ingenieria",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería en Informática y Sistemas",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería en Informática y Sistemas",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://www.gob.pe/institucion/unjbg/normas-legales/8119759-5746-2026-un-jbg",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  }
+]

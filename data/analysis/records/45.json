@@ -1,0 +1,114 @@
+{
+  "hdl:20.500.12969/5208": {
+    "record_id": "hdl:20.500.12969/5208",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "ece8248b6c248fc1427a767e4b3fdfcb5f402427e22b0911bc9d85d28548210b",
+    "pdf_pages": 99,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:44:17.214655+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "d2469cf143f1e28bbe363f500599121336e85629323b8985bae5a33d2445ed6b",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 59,
+        "quote": "METODOLOGÍA DE LA INVESTIGACIÓN \n4.1 Diseño de investigación \nEs un estudio observacional analítico longitudinal prospectivo. \n4.2 Tipo de investigación \nEl presente estudio es de tipo no experimental, debido a que no se realizó \nun control directo sobre las variables, por lo cual no hubo manipulación de \nlas mismas. Los hechos se desarrollarán de manera natural, sin intervención \nintencional por parte del investigador. \nDentro de las primeras 48 horas tras el ingreso hospitalario, los pacientes \nserán evaluados por la investigadora principal y el neurólogo de turno para \ndeterminar la puntuación NIHSS y el puntaje ASPECTS en su tomografía. \nA los 90 días, se realizará una llamada telefónica al paciente o al familiar \nque haya brindado su consentimiento informado para evaluar la \ndiscapacidad física mediante la escala de Rankin.  La recolección de datos \nse llevará a cabo de manera prosp",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 83,
+        "quote": "DISCUSION \n \nEl presente estudio tuvo como objetivo principal explorar la asociación entre la severidad \nclínico-tomográfica y la discapacidad física en pacientes con ictus isquémico agudo. Los \nhallazgos evidencian de manera consistente que tanto la severidad neurológica inicial \ncomo la extensión del daño isquémico constituyen determinantes clave del pronóstico \nfuncional a los 90 días, medido mediante la escala modificada de Rankin (mRS). \nEn relación con el primer objetivo específico, se demostró que la severidad clínica inicial, \nevaluada mediante la escala NIHSS, se asocia de forma significativa con el desenlace \nfuncional. En nuestra población predominó el ictus de severidad moderada (67,74%), \nseguido del leve (25,81%), observándose una clara gradiente pronóstica: a mayor puntaje \nNIHSS, mayor discapacidad y mortalidad. Esta relación fue estadísticamente significativa \n(p = 0,007",
+        "section": "results",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 87,
+        "quote": "CONCLUSIONES \n \n• En el presente estudio se evidenció que existe una asociación significativa entre \nla severidad clíni co-tomográfica del ictus isquémico agudo y la discapacidad \nfísica a los 90 días, confirmando que un mayor compromiso inicial se relaciona \ncon peores desenlaces funcionales. \n• La severidad clínica evaluada mediante la NIHSS al ingreso mostró una relación \ndirecta y estadísticamente significativa con la discapacidad física medida por la \nmRS a los 90 días, con una correlación positiva moderada, lo que respalda su \nutilidad como predictor pronóstico temprano en pacientes con ictus isquémico \nagudo. \n• La extensión tomográfica del ictus, evaluada a través del ASPECTS y la extensión \ndel área vascular afectada, mostró una tendencia a peores desenlaces funcionales \nen los pacientes con mayor compromiso isquémico; sin embargo, la fuerza de esta \nrelación fue menor en compar",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 88,
+        "quote": "LIMITACIONES \n \n• El tamaño muestral reducido (n = 31) limita la potencia estadística del análisis, lo \nque podría haber influido en la detección de asociaciones significativas, \nparticularmente en la evaluación de variables tomográficas como el puntaje \nASPECTS. Asimismo, este aspecto restringe  la posibilidad de realizar análisis \nmultivariados que permitan un adecuado control de variables de confusión. \n \n• La posible presencia de sesgo de información, debido a la naturaleza de las \nvariables evaluadas. Las escalas clínicas como la NIHSS y la escala modificada \nde Rankin (mRS), así como la valoración tomográfica mediante el puntaje \nASPECTS, pueden estar sujetas a variabilidad interobservador, lo que podría \nafectar la precisión de las mediciones y, en consecuencia, la estimación de las \nasociaciones. \n \n• Asimismo, no se incluyeron variables potencialmente relevantes que podrían \nact",
+        "section": "conclusions",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  },
+  "hdl:20.500.12510/3955": {
+    "record_id": "hdl:20.500.12510/3955",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "b475c90546fff5f64ada08ff47fbe5b760e4b1f9fdc5c36430ff0bb6b34abb18",
+    "pdf_pages": 102,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:49:34.867337+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "9e5d257e8f0da2403e34d81a12629f8a5e155d532de6b7d57b3104da99f61534",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 54,
+        "quote": "41 \n \nTABLA N°02 \nESTADO NUTRICIONAL DURANTE EL SEGUNDO TRIMESTRE \nDE GESTACIÓN EN PACIENTES QUE ACUDEN AL CENTRO DE \nSALUD VIÑANI, MICRORED CONO SUR – TACNA 2022 \n \n \n \n \n \n \nINTERPRETACIÓN \nEn la tabla y gráfico N°02 , se puede  observar que el 40,49% de las \ngestantes evaluadas presentaron sobrepeso, el 31,22% se encontró con \nobesidad, el 26,34% de ellas presentó un estado nutricional normal y el \n1,95% bajo peso. \n \n \n \n \n \n \n \nESTADO \nNUTRICIONAL \nGESTANTES QUE ACUDEN AL \nC.S. VIÑANI \nFrecuencia (N) Porcentaje (%) \nBajo peso 4 1,95 \nNormal 54 26,34 \nSobrepeso 83 40,49 \nObesidad 64 31,22 \nTotal 205 100,00 \nFuente: Matriz de datos del investigador \n \n ",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 53,
+        "quote": "40 \n \nGRÁFICO N°01 \n \nRELACIÓN ENTRE EL ESTADO NUTRICIONAL CON EL NIVEL DE \nGINGIVITIS DURANTE EL SEGUNDO TRIMESTRE DE GESTACIÓN \nEN PACIENTES QUE ACUDEN AL CENTRO DE SALUD VIÑANI, \nMICRORED CONO SUR – TACNA 2022 \n \n \n \nFuente: Tabla N°01 \n  \n \n \n \n \n",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 57,
+        "quote": "44 \n \nGRÁFICO N°03 \n \nNIVEL DE GINGIVITIS DURANTE EL SEGUNDO TRIMESTRE DE \nGESTACIÓN EN PACIENTES QUE ACUDEN AL CENTRO \nDE SALUD VIÑANI, MICRORED CONO SUR – TACNA 2022 \n \n \n \n \n \n \n \n \n \n \n              Fuente: Tabla N°03 \n \n \n \n \n \n \n \n \n \n \n \n",
+        "section": "methodology",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 65,
+        "quote": "4.2.  DISCUSIÓN \n \nDe acuerdo a los resultados encontrados en la presente investigación, no \nexiste relación entre el estado nutricional y el nivel de gingivitis durante el \nsegundo trimestre de gestación en pacientes que acuden al Centro de Salud \nViñani Microred Cono Sur Tacna 2022. \n \nRespecto a la relación entre el estado nutricional con el nivel de \ngingivitis durante el segundo trimestre de gestación en pacientes que acuden \nal Centro de Salud Viñani, Microred Cono Sur – Tacna 2022, las gestantes \nque presentaron bajo peso el 7 5% tuvo inflamación leve, de aquellas que \ntenían un estado nutricional normal, el 37,04% presentó inflamación \nmoderada y el 33,33% inflamación leve y poco menos de la tercera parte \ncon el 29,63% inflamación severa; de las gestantes con sobrepeso el 44,58% \nde ellas presentaron inflamación leve y el 31,33% inflamación moderada; \nde las gestantes con obesid",
+        "section": "results",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

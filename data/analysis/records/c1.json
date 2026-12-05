@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/2300": {
+    "record_id": "hdl:20.500.12510/2300",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "9998c5a3a373e69460a24c23cf9251771928575675fd6d5dd36eec21d971d15b",
+    "pdf_pages": 102,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T11:02:57.068542+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "f030deeea6ffe4c96dfc5f6fd00eb1239b82232cfb8c79366d69876fc0eaca0b",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 47,
+        "quote": "datos  \n \nCuestionarios \nEl instrumento utilizado fue el cuestionario dirigido a los a bogados \nespecialistas en derecho ci vil inscritos en el Colegio de Abogados de Tacna, \npara evaluar Argumentación Jurídica y la pertinencia de las decisiones \nadoptadas por los Jueces de Paz Letrado.  \n ",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 51,
+        "quote": "dológicos que se considere pertinente. Desde la dimensión ontológ ica el \nproblema existe en la realidad con respecto la argumentación jurídica y la \npertinencia de las decisiones adoptadas por los Jueces de Paz Letrado. La \nunidad de análisis son los Jueces de Paz Letrado del Distrito Judicial de Tacna. \n \nDesde la perspecti va axiológica se sostiene la importancia de demostrar \nla práctica de los valores que tiene que tener el juez en el momento de la toma \nde decisiones, como la probidad, la transparencia, el respeto, sobre todo la \nequidad. Asimismo, desde la perspectiva socio lógica, el presente estudio hará \nnotar el impacto en la sociedad, ya que si las decisiones judiciales son producto \nsobre todo de una sólida argumentación jurídica, entonces, se beneficiará en \nalguna medida la comunidad en general.  \n \n \n \n ",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 52,
+        "quote": "RESULTADOS \n \n5.1 Presentación \nEn el presente capitulo se consideran los resultados a nivel de variables, \ndimensiones e indicadores, que se han obtenido después haber procesado los \ndatos provenientes de la recolección de información, mediante la estadística \ndescriptiva, con el objetivo de contrastar las hipótesis  \n \n5.2  Presentación, análisis e interpretación de resultados \n \n5.2.1  Análisis descriptivo de  la variable independiente:  \nVariable Independiente: Argumentación Jurídica \n \nTabla 7    \nArgumentación jurídica \nCategoría Frecuencia Porcentaje \nPorcentaje \nacumulado \nInadecuada 10 14,7 14,7 \nRegularmente \nadecuada 46 67,6 82,4 \nAdecuada 12 17,6 100,0 \nTotal 68 100,0   \nFuente: Matriz de Sistematización de Datos \n \nInterpretación  \nComo se observa en la Tabla 7, los Ab ogados especialistas en derecho \ncivil inscritos en el Colegio de Abogados de Tacna, el 14,7  % manifiestan",
+        "section": "results",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 41,
+        "quote": "MARCO METODOLÓGICO \n \n3.1 Tipo y diseño de la investigación \n \n3.1.1 Tipo del diseño \nEl tipo de investigación es básica o fundamental, porque está orientada a \nprofundizar las variables de estudio sobre la argumentación Jurídica y la \npertinencia de las decisiones adoptadas por los Jueces de Paz Letrado del \nDistrito Judicial de Tacna.   \n \n3.1.2 Diseño de investigación \nLa presente investigación es de diseño no experimental. \nAsimismo, el nivel de investigación es explicativo; porque estudia la \nrelación entre las variables 1 y 2, es decir,  que indica porqu é la variable \nindependiente influye en la dependiente, en este caso la  argumentación \njurídica y la pertinencia de las decisiones adoptadas por los Jueces de Paz \nLetrado.  \nX \nM                    \nY \n \nDonde:  \nM : Muestra  \nX : Variable: Argumentación jurídica \nY : Variable: Pertinencia de las decisiones adoptadas por los Juec",
+        "section": "methodology",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

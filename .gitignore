@@ -6,3 +6,4 @@ __pycache__/
 Thumbs.db
 data/catalogo.sqlite
 data/.modelo-*/
+data/thesis_analysis/

@@ -1,0 +1,8 @@
+{
+  "model": "qwen3:1.7b",
+  "application_model": "qwen2.5:7b-instruct",
+  "embedding_model": "embeddinggemma:latest",
+  "context_size": 8192,
+  "chunk_characters": 3500,
+  "request_timeout_seconds": 300
+}

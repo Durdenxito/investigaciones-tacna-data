@@ -1,0 +1,208 @@
+[
+  {
+    "record_id": "hdl:20.500.12969/1084",
+    "title": "El Módulo Autoinstructivo \"Arquímedes\" y el Razonamiento Lógico Matemático de los Estudiantes del II Semestre de Contabilidad del Instituto de Educación Superior Tecnológico Público “Francisco de Paula Gonzáles Vigil” de Tacna, Año 2016.",
+    "university": "UPT",
+    "split": "holdout",
+    "expected_real_context": true,
+    "review_pages": [
+      81,
+      82,
+      106,
+      107
+    ],
+    "acceptable_stages": [
+      "real_application_documented"
+    ],
+    "review_rationale": "Módulo autoinstructivo impartido a estudiantes reales; dos grupos y resultados antes/después.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12510/933",
+    "title": "Eficacia del hipoclorito de sodio al 5% sobre la resistencia adhesiva en dentina con sistemas adhesivos de 5ta y 6ta generación, Tacna – 2013. Estudio in vitro",
+    "university": "UNJBG",
+    "split": "holdout",
+    "expected_real_context": false,
+    "review_pages": [
+      83,
+      85,
+      138
+    ],
+    "acceptable_stages": [
+      "no_real_application_documented",
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Ensayos de tracción sobre dientes extraídos en laboratorios; no tratamiento clínico en pacientes.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12510/5074",
+    "title": "Microsimulación de tráfico para mejorar el flujo vehicular de las intersecciones de la Av. Tarapacá con Av. Humboldt, C. San Hilarión y Av. Billinghurst – Tacna, 2023",
+    "university": "UNJBG",
+    "split": "holdout",
+    "expected_real_context": false,
+    "review_pages": [
+      52,
+      54,
+      144,
+      145
+    ],
+    "acceptable_stages": [
+      "no_real_application_documented",
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Datos reales de tráfico usados en Synchro; mejoras simuladas y propuestas, sin intervención vial ejecutada.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12969/4483",
+    "title": "Programa de entrenamiento Futpares para optimizar fundamentos básicos de fútbol en alumnos de 8 años de la Academia Semillero Bolito en la provincia de Tacna 2024",
+    "university": "UPT",
+    "split": "holdout",
+    "expected_real_context": true,
+    "review_pages": [
+      69,
+      70,
+      114,
+      115
+    ],
+    "acceptable_stages": [
+      "real_application_documented"
+    ],
+    "review_rationale": "Programa FUTPARES aplicado a niños de una academia; comparación pre/post de habilidades.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12510/542",
+    "title": "Impacto de un programa educativo en el conocimiento y actitud de las IRAS en las madres con niños menores de 5 años del C. S. Leoncio Prado de Tacna 2012",
+    "university": "UNJBG",
+    "split": "holdout",
+    "expected_real_context": true,
+    "review_pages": [
+      80,
+      84,
+      126,
+      127
+    ],
+    "acceptable_stages": [
+      "real_application_documented"
+    ],
+    "review_rationale": "Sesiones educativas impartidas a madres en el centro de salud; conocimiento y actitud antes/después.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12510/1261",
+    "title": "Influencia de niveles de fertilización nitrogenada y fosforada en el rendimiento del tomate (Lycopersicon esculentum Mill.). Cv. Lía",
+    "university": "UNJBG",
+    "split": "holdout",
+    "expected_real_context": true,
+    "review_pages": [
+      52,
+      59,
+      60,
+      100
+    ],
+    "acceptable_stages": [
+      "real_application_documented"
+    ],
+    "review_rationale": "Fertilización aplicada a tomates en campo experimental Los Pichones; tratamientos y rendimientos observados.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12969/4891",
+    "title": "Eficacia antimicrobiana del Hipoclorito de Calcio al 2,5% y al 5,25% y del Hipoclorito de Sodio al 2,5% y al 5,25% sobre los Biofilms de Enterococcus Faecalis y Cándida Albicans evaluación in vitro. Tacna - 2020",
+    "university": "UPT",
+    "split": "holdout",
+    "expected_real_context": false,
+    "review_pages": [
+      28,
+      29,
+      30,
+      52
+    ],
+    "acceptable_stages": [
+      "no_real_application_documented",
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Biofilms y cultivos en placas Petri; evaluación in vitro sin tratamiento entregado a pacientes.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12969/4781",
+    "title": "Sistema web basado en el patrón MVC para la gestión de citas médicas de Essalud Calana – Tacna, 2024",
+    "university": "UPT",
+    "split": "holdout",
+    "expected_real_context": false,
+    "review_pages": [
+      72,
+      73,
+      74,
+      117
+    ],
+    "acceptable_stages": [
+      "no_real_application_documented",
+      "lab_or_simulation"
+    ],
+    "review_rationale": "El método excluye expresamente implementación real; propuesta conceptual y correlaciones de encuestas.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12510/3084",
+    "title": "Percepción de los docentes de educación primaria sobre la aplicación de un programa educativo basado en la conciencia plena (Mindfulness) para reducir el nivel de estrés en escolares de la ciudad de Tacna, 2022",
+    "university": "UNJBG",
+    "split": "holdout",
+    "expected_real_context": true,
+    "review_pages": [
+      74,
+      75,
+      77,
+      78,
+      112,
+      127
+    ],
+    "acceptable_stages": [
+      "real_application_documented"
+    ],
+    "review_rationale": "Además de encuestar docentes, se aplicó mindfulness a 26 escolares y se midieron resultados pre/post.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  },
+  {
+    "record_id": "hdl:20.500.12969/607",
+    "title": "Desarrollo de Módulos de Control Electrónico para Máquinas Rotativas Eléctricas, Utilizando el PLC Micrologix Logo Siemens, en el Laboratorio de Automatización y Control de la Escuela Profesional de Ingeniería Electrónica de la Universidad Privada de Tacna",
+    "university": "UPT",
+    "split": "holdout",
+    "expected_real_context": false,
+    "review_pages": [
+      53,
+      54,
+      55,
+      79
+    ],
+    "acceptable_stages": [
+      "no_real_application_documented",
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Módulos PLC construidos y probados en laboratorio; utilidad educativa futura, sin resultados de adopción por alumnos.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_date": "2026-12-03",
+    "label_scope": "coarse_real_application_only"
+  }
+]

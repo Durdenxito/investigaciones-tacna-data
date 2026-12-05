@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/2383": {
+    "record_id": "hdl:20.500.12510/2383",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "04900ab37a9510ebdc2ad1b5b7dd5d1f27672fa91b80ed983813e77c7c05eb9e",
+    "pdf_pages": 173,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:52:46.294324+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "b0d81a53db75cf3d5b8096478b76e3ce106b7dff556c7a6a622c9160a2480a43",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 100,
+        "quote": "MARCO METODOLÓGICO \n \n3.1.  TIPO Y DISEÑO DE LA INVESTIGACIÓN \n \n3.1.1. Tipo de investigación  \nEl estudio se identifica como investigación básica, debido a que el \npresente estudio busca ampliar y profundizar los conocimientos existentes \nacerca de la cultura tributaria. Asimismo, por el fin que persigue, ofrecer \ninformación que resulte útil para elevar la cultura tributaria y promover el \ncumplimiento de obligaciones tributarias formales en los comerciantes del \ncentro comercial Coronel Mendoza de la ciudad de Tacna. \n \n3.1.2. Diseño de investigación \nEl presente estudio de acuerdo a la naturaleza o materia de \ninvestigación, responde a una investigación no  experimental transversal. \nResponde a los diseños no experimentales, porque no recurre a la \nmanipulación de alguna de las variables en estudio, sino que éstas se \nanalizan tal y como suceden en la realidad. Responde a los estudio",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 159,
+        "quote": "CONCLUSIONES \n \n1.      El nivel de cultura tributaria influye significativamente en el \ncumplimiento de obligaciones tributarias formales en los comerciantes \ndel centro comercial Coronel Mendoza de la ciudad de Tacna, año \n2015, en lo referente a que la mayoría de los comerciantes no tienen \nuna actitud favorable hacia el cumplimiento de las obligaciones \ntributarias, así como no tienen una sólida formación en valores.  \n \n2.      La actitud influye significativamente en el cumplimiento de \nobligaciones tributarias formales en los comerciantes del Centro \ncomercial coronel Mendoza de la ciudad de Tacna, año 2015, ya qu e \nno tienen una total predisposición para cumplir con las normas \ntributarias, debido a que no valoran la importancia de la recaudación \nfiscal.  \n \n3.      El cumplimiento voluntario influye significativamente en el \ncumplimiento de obligaciones tributarias form ales e",
+        "section": "conclusions",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 160,
+        "quote": "147 \n \n2015, ya que los comerciantes no sienten que tienen algún beneficio \ncon el pago de sus tributos.  \n \n4.      La educación tributaria influye significativamente en el cumplimiento \nde obligaciones tributarias formales en los comerciantes del Centro \ncomercial coronel Mendoza de la ciudad de Tacna, año 2015, ya que \nno están informados sólidamente sobre temas tributarios.  \n \n5.      La formación en valores influye significativamente en el \ncumplimiento de obligaciones tributarias formales en los comerciantes \ndel centro comercial Coronel Mendoza de la ciudad de Tacna, año \n2015, ya  que no demuestran una óptima conducta en lo referente al \ncumplimiento de las obligaciones fiscales.  \n \n \n \n \n \n \n \n \n \n \n ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 116,
+        "quote": "merciantes del centro \ncomercial Coronel Mendoza, algunas veces buscan informarse sobre \ntemas tributarios; sin embargo, no desarrollan buenas prácticas de cultura \ntributaria.    \n ",
+        "section": "results",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

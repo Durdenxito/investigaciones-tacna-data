@@ -1,0 +1,62 @@
+[
+  {
+    "record_id": "hdl:20.500.12969/374",
+    "title": "Efecto del Peróxido de Hidrógeno al 40% Sobre la Fuerza de Adhesión de Brackets en Diferentes Intervalos de Tiempo. Estudio In Vitro. Tacna, 2016.",
+    "university": "UPT",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12969/1076",
+    "title": "Diseño e Implementación de un Módulo de Entrenamiento de una Red de Comunicación Industrial Mediante Controladores Lógicos Programables (Plc’s) y Variadores de Velocidad, Utilizando el Estándar Profinet",
+    "university": "UPT",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12969/2509",
+    "title": "Aplicación web basada en el patrón modelo-vista-controlador para mejorar la gestión de almacén en las empresas de ferretería de Tacna. Caso: Ferretería Brenis E.I.R.L.",
+    "university": "UPT",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12969/1907",
+    "title": "La productividad como efecto de la motivación en los trabajadores de la empresa Boutique Celular SRL – sede Tacna 2019",
+    "university": "UPT",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12969/2449",
+    "title": "Efecto del Flipped Learning en el desarrollo del pensamiento crítico en estudiantes de una institución educativa privada del nivel secundario de Tacna, 2018",
+    "university": "UPT",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12510/1333",
+    "title": "Efecto de niveles de nitrógeno y distanciamientos de plantación en el rendimiento de Chia (Salvia hispánica L.) en el centro experimental agrícola III, Los Pichones – Tacna",
+    "university": "UNJBG",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12510/6183",
+    "title": "Efecto del IGF-I y beta-mercaptoethanol en la maduracion in vitro en ovocitos de porcino, Tacna – 2024",
+    "university": "UNJBG",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12510/2109",
+    "title": "Efecto del aula virtual “Geclass” en el nivel de acceso a los medios audiovisuales informáticos en el proceso de aprendizaje de los maestrantes de la ESPG de la UNJBG – 2013",
+    "university": "UNJBG",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12510/1935",
+    "title": "Efecto del planeamiento tributario en la rentabilidad de las empresas comerciales de la ciudad de Tacna, en el año 2014",
+    "university": "UNJBG",
+    "split": "holdout"
+  },
+  {
+    "record_id": "hdl:20.500.12510/2844",
+    "title": "Eficacia de un programa personalizado de lactancia materna en relación a los reingresos de neonatos por deshidratación e ictericia en el Hospital Daniel Alcides Carrión ESSALUD. Tacna – 2010",
+    "university": "UNJBG",
+    "split": "holdout"
+  }
+]

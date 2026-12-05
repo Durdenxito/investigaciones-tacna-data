@@ -1,0 +1,94 @@
+{
+  "tp": 0,
+  "tn": 3,
+  "fp": 0,
+  "fn": 1,
+  "abstentions": 5,
+  "abstained_positive": 1,
+  "abstained_negative": 4,
+  "errors": 5,
+  "scored": 9,
+  "ambiguous_references": 1,
+  "precision_real": null,
+  "recall_real": 0.0,
+  "coverage": 0.4444444444444444,
+  "stage_accuracy": 0.0,
+  "cases": [
+    {
+      "record_id": "hdl:20.500.12969/48",
+      "expected_real": false,
+      "predicted_stage": "model_error",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": true
+    },
+    {
+      "record_id": "hdl:20.500.12969/348",
+      "expected_real": false,
+      "predicted_stage": "development_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/362",
+      "expected_real": true,
+      "predicted_stage": "model_error",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": true
+    },
+    {
+      "record_id": "hdl:20.500.12969/2525",
+      "expected_real": false,
+      "predicted_stage": "development_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/296",
+      "expected_real": false,
+      "predicted_stage": "development_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/4475",
+      "expected_real": false,
+      "predicted_stage": "model_error",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": true
+    },
+    {
+      "record_id": "hdl:20.500.12510/2509",
+      "expected_real": false,
+      "predicted_stage": "model_error",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": true
+    },
+    {
+      "record_id": "hdl:20.500.12510/3521",
+      "expected_real": true,
+      "predicted_stage": "development_documented",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/3274",
+      "expected_real": false,
+      "predicted_stage": "model_error",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": true
+    }
+  ],
+  "scope": "review_packet_not_full_document",
+  "completed_cases": 10,
+  "citation_validation_rate": 1.0,
+  "reference_reviewer": "assistant, not an independent external reviewer"
+}

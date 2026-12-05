@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/252": {
+    "record_id": "hdl:20.500.12510/252",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "0a55722154865a71ea2bbaeb1bbdb4867ddef97f59deb6c273b1b07af3d5ec33",
+    "pdf_pages": 90,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:54:12.318304+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "25d41760999c880d67deb5a7e62de02eb0642b2ff2f848355667301806dac930",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 34,
+        "quote": " \n26 \n \nSe definió como control a toda gestante a término con una \nganancia adecuada de peso durante el embarazo de acuerdo al \nIMC pregestacional cuyo parto se atendió en el servicio de \nObstetricia del Hospital Hipólito Unanue de Tacna  en el periodo \nenero - junio del 2018.  \n \n3.2.2 MUESTRA \n \nLa muestra está constituida por las madres gestantes  a término \nque tuvieron su parto en el Hospital Hipólito Unanue Tacna y  \ncumplen los criterios de inclusión y exclusión.  De acuerdo a la \nrevisión de los datos consignados en las historias clínicas con \nlos criterios de inclusión y exclusión, se obtuvieron 703 casos \naptos para el estudio. \n \n \nA. CRITERIOS DE INCLUSIÓN: \n Gestantes a término con una ganancia de peso  en el \nembarazo, según su IMC pregestacional  cuyo parto haya \nsido atendido en el Hospital Hipólito Unanue Tacna en el \nperiodo enero-junio del 2018  \n \n Primer control pr",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 33,
+        "quote": "DISEÑO METODOLÓGICO \n \n3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN \n \nEl diseño de investigación es un  estudio retrospectivo, transversal, \nanalítico, de casos y controles. \n \n3.2 POBLACIÓN Y MUESTRA \n \n     3.2.1 POBLACIÓN \n \nLa población de estudios serán las madres gestantes a término \ncuyo parto se atendieron  en el servicio de Obstetricia d el \nHospital Hipólito Unanue de Tacna en el periodo enero - junio del \n2018. Durante el periodo del estudio se registraron un total de \n1186 partos en gestantes a término. \n \nSe definió como caso a toda gestante a término con una \nganancia de peso  durante el embarazo , en déficit o en exceso, \nde acuerdo al IMC pregestacional  cuyo parto que se atendió en \nel servicio de Obstetricia del Hospital Hipólito Unanue de Tacna  \nen el periodo enero - junio del 2018.  \n ",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 81,
+        "quote": "CONCLUSIONES \n \n1. La ganancia inadecuada de peso en el embarazo a término se asocia \ncon IMC pregestacional , y  no está asociado con edad  materna, talla  \nmaterna, peso pregestacional, N° CPN y edad gestacional \n \n2. La baja ganancia peso en el embarazo a término se asocia  \nnegativamente con  desproporción céfalo pélvica , y no está asociado \ncon tipo de parto, desgarro perineal, hemorragia pos parto, hipertensión \ninducida por el embarazo y diabetes gestacional.  \n \n \n3. La baja ganancia peso en el embarazo a término no está asocia con \ncomplicaciones perinatales. \n \n \n4. La excesiva ganancia peso en el embarazo a término se asocia \npositivamente con parto por cesárea, hemorragia pos parto y \ndesproporción céfalo pélvica, y no está asociado con desgarro perineal, \nhipertensión inducida por el embarazo y diabetes gestacional.  \n \n \n5. La excesiva ganancia peso en el embarazo a términ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 43,
+        "quote": " \n35 \n \nGRÁFICO N°1 \n \nINCIDENCIA DE GANANCIA DE PESO EN GESTANTES A TÉRMINO \nEN EL HOSPITAL HIPÓLITO UNANUE DE TACNA EN EL  \nPERIODO ENERO – JUNIO DEL 2018 \n \n \n \nFuente: Historias clínicas del archivo del Hospital Hipólito Unanue de Tacna  \n \n \n \n \n \n \n \n",
+        "section": "results",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

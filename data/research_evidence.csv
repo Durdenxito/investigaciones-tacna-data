@@ -1,0 +1,1388 @@
+record_id,dimension,label,page,quote,section,pdf_sha256,review_status,model,evidence_role,text_method,ocr_confidence
+hdl:20.500.12510/542,application_stage,real_application_documented,127,"las madres con actitud negativa hacia las IRAs son: amas de casa 
+(p=0,031 ), edad ::;; 30 años, casadas y/o convivientes, educación 
+secundaria o superior, con hijo único (p>O, 05). 
+5. Las madres con niños menores de 5 años incrementan 
+significativamente su nivel de conocimientos sobre las IRAs 
+después de aplicar el programa educativo, que logró incrementar 
+la frecuencia de madres con alto nivel de conocimientos sobre las 
+IRAs de 7,4% hasta 77,9% (p=O,OOO) 
+6. Las madres con niños menores de 5 años mejoran 
+significativamente su actitud hacia las IRAs después de aplicar el 
+programa educativo, que logró incrementar la frecuencia de 
+madres con actitud positiva de hacia las IRAs de 92,6% hasta 
+100,0% (p=O,OOO). 
+119 ",conclusions,88dec3c5b3868e35236dc5a2283c4b3d652ff54c92f4cff759df78d174030508,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/542,context,context_documented,100,"TABLAS 
+TIPO DE ACTITUD MATERNA HACIA LAS IRAS ANTES DEL 
+PROGRAMA EDUCATIVO EN EL C.S. LEONCIO PRADO 
+NOVIEMBRE 2012 
+ACTITUD FRENTE LAS FRECUENCIA 
+!RASANTES DEL 
+PROGRAMA EDUCATIVO N % 
+NEGATIVA 7 7,4 
+POSITIVA 88 92,6 
+Total 95 100,0 
+Fuente: Fichas de datos. C.S. Leoncio Prado Noviembre 2012 
+En la tabla observamos que la mayoría de las madres (92,6%) 
+tenía actitud positiva frente a las IRAS (voluntad de actuar ante un 
+caso de IRAs en su menor hijo) desde antes de implementar el 
+programa educativo, sin embargo, había 7,4% de madres con actitud 
+negativa hacia las IRAs. 
+92 ",results,88dec3c5b3868e35236dc5a2283c4b3d652ff54c92f4cff759df78d174030508,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/542,outcome,outcome_documented,122,"antes de participar en el programa educativo disminuyeron a 0% 
+luego .de participar en las sesiones del programa educativo. Estos 
+resultados evidencian el impacto favorable sobre el nivel de 
+conocimientos de las IRAs en las madres con hijos menores de 
+cinco años, pues tal como se ha explicado, el programa educativo 
+incrementa significativamente los conocimientos de las madres. 
+En la tabla 16, se da a conocer el incremento promedio en el en 
+el cuestionario tipo Likert evaluar la actitud hacia las IRAs. Las 
+madres evidenciaron un incremento promedio de 16 puntos después 
+de participar en el programa educativo, este resultado· resultó 
+altamente significativo (p=O,OOO). En la tabla 17 se observa que 
+antes del programa educativo, la frecuencia de actitud negativa 
+hacia las IRAs en las madres de familia representaba el 7.4%, y que 
+después de participar en el programa educativo la t",results,88dec3c5b3868e35236dc5a2283c4b3d652ff54c92f4cff759df78d174030508,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/542,assessment_limitation,limitation_documented,113,"ipar en 
+el estudio con más frecuencia que las madres adultas. Cabe 
+recordar que la principal limitación de nuestro estudio es que la 
+muestra no fue probabilística, y esto se debe principalmente a la 
+negativa de las madres a participar en el estudio, sin embargo 
+105 ",results,88dec3c5b3868e35236dc5a2283c4b3d652ff54c92f4cff759df78d174030508,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/3726,application_stage,no_real_application_documented,58,"III. MATERIAL Y MÉTODOS 
+ 
+3.1. Tipo de estudio 
+El presente trabajo de tesis es de tipo descriptivo y observacional 
+porque describe situaciones y eventos observados, es decir dirigida  a 
+determinar “como es” y “como está” la situación de las variables que se 
+estudian en una población. 
+ 
+3.2. Lugar de estudio 
+Se obtuvieron las muestras serológicas de los pacientes recurrentes  
+a los puestos de salud de la Provincia de Tarata (Tarata, Ticaco, Tarucachi, 
+Estique Pampa, Estique Pueblo), del departamento de Tacna, y se procesó 
+en el Laboratorio de Referencia Regional de Salud Pública de la Dirección 
+Regional de Salud – Tacna. 
+ 
+3.3.  Población de estudio 
+La población comprendió a los pacientes atendidos en el Centro de 
+Salud– Tarata. Durante el mes de Setiembre del 2 019. 
+ ",methodology,2a66fa969be67bb220153c9da5b2db7fd626a2ca3ea1f345eda5c8914f60b0cf,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/3726,context,context_documented,103,"CONCLUSIONES 
+ 
+1. Tras analizar las muestras de suero sanguíneo de los pacientes 
+procedentes de los Distritos de Tarata se determinó la presencia de 
+leptospirosis humana con Elisa indirect a en los pobladores de la 
+Provincia de Tarata – 2019 con un 28% (33/118) de seropositividad a 
+Leptospira sp. con la prueba de Elisa indirecta Ig M.  
+ 
+ 
+2. Se detectó la presencia de Anticuerpos Ig  M como indicador de 
+infección aguda para casos de leptospirosis  en la población 
+procedentes de la Provincia de Tarata – 2 019, y s e observ ó 
+seropositividad a 07 serogrupos ( Varillal, Panama, 
+Icterohaemorrhagiae, hurstbridge, Djasiman, Cynopteri, 
+Copenhageni) con la prueba de Microaglutinacion MAT. El estudio 
+realizado remarca el serogrupo de mayor frecuencia (30) Varillal pero 
+se evidenciaron en titulaciones bajas (1/200; 1/400) en la población 
+seropositiva para Ig M, lo cual indicaría que",conclusions,2a66fa969be67bb220153c9da5b2db7fd626a2ca3ea1f345eda5c8914f60b0cf,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/3726,outcome,outcome_documented,78,"64 
+ 
+INTERPRETACIÓN 
+ 
+Al evaluar las 118 muestras de suero sanguíneo de pacientes 
+procedentes de los distintos Distritos de Tarata, el porcentaje  de 
+seropositividad a Leptospira sp. con la prueba de Elisa indirecta IgM, 
+se observ ó que hubo un mayor porcentaje de pacientes 
+seronegativos de 72% sin embargo se detect ó la presencia de un 
+28% de los pacientes seropositivos a Leptospira sp.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",results,2a66fa969be67bb220153c9da5b2db7fd626a2ca3ea1f345eda5c8914f60b0cf,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/3726,assessment_limitation,limitation_documented,69,"55 
+ 
+ligeros golpecitos a la placa de micro titulación sobre una 
+toalla de papel. 
+ 
+- Seguidamente se agregó 100 µl del conjugado APC a cada 
+uno de los pocillos, excepto al sustrato blanco y se incubó 
+a 37ºC por 30 minutos en cámara húmeda. 
+ 
+ 
+- Se realizó nuevamente 4 lavados con 300 µl de DIL WASH, 
+al final del lavado se realizó ligeros golpecitos sobre una 
+toalla de papel. 
+ 
+- Se agregó 100 µl del sustrato pNPP a todos los pocillos 
+incluyendo el sustrato en blanco, y se incubó a 37ºC por 30 
+minutos en cámara húmeda. 
+ 
+- Finalmente se adici onó 100 µl de la sol ución de parada 
+STOP, se agit ó suavemente la placa de micro titulación 
+para mezclar. 
+ 
+- Se realizó la lectura fotométrica dentro de los 60 minutos a 
+405 nm. 
+ ",methodology,2a66fa969be67bb220153c9da5b2db7fd626a2ca3ea1f345eda5c8914f60b0cf,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/3083,application_stage,real_application_documented,84,"67 
+ 
+  
+ 
+4.2 Diseño de la Presentación de los Resultados 
+ 
+Los resultados se presentaron de manera resumida en cada una de las 
+dimensiones de las dos variables, además para cada pregunta que conforma la 
+dimensión se presentaron los resultados descriptivos; después se efectuó el 
+contraste de las hipótesis , que han servido de base para el desarrollo de las 
+discusiones respectivas. 
+ 
+ 
+4.3 Resultados 
+ 
+4.3.1 Resultados de la variable “Marketing Relacional” 
+ 
+En la Tabla 4 y Figura  7 se presentan los resultados afines con la 
+dimensión “Necesidades del cliente”, de donde el 73,2% de los clientes del BCP – 
+Agencia Tacna consideran de nivel regular la atención de sus necesidades por 
+parte de la entidad, el 15,7% de nivel adecuado y el 11,0 % de nivel inadecuado; 
+por tanto la mayoría considera que tiene cierta incomodidad con el servicio 
+financiero prestado, pues sus expectativa",results,a8eb86f85803353d504804335d3e8e04fcb6df9ff29e76a7f65f7ae7db731a79,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/3083,context,context_documented,128,"111 
+ 
+  
+ 
+Tabla 34 
+Contraste de hipótesis general 
+Ajuste del modelo 
+Modelo 
+Logaritmo de la 
+verosimilitud -2 Chi-cuadrado gl Sig. 
+Sólo intersección 66,521    
+Final 11,077 55,444 1 0,000 
+ 
+Pseudo R cuadrado 
+Cox y Snell 0,135 
+Nagelkerke 0,181 
+McFadden 0,105 
+Nota: Ambos cuestionarios 
+ 
+ 
+4.6 Discusión de Resultados 
+ 
+Considerando el análisis del trabajo de campo efectuado, se encontró que 
+existe influencia del marketing relacional  sobre la imagen corporativa del Banco 
+de Crédito  del Perú – Agencia Tacna, puesto que se obtuvo un valor de chi -
+cuadrado = 55,444 (p = 0,000), y un valor de R 2 de Nagelkerke = 0,181, que 
+implica que en un 18,1% los cambi os en la imagen de la entidad se generan por 
+las variaciones de las estrategias de marketing relacional; por tanto, si la entidad 
+desea priorizar la mejora de su imagen como entidad frente a sus clientes y a la 
+comunidad,",results,a8eb86f85803353d504804335d3e8e04fcb6df9ff29e76a7f65f7ae7db731a79,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/3083,outcome,outcome_documented,131,"CONCLUSIONES 
+ 
+ 
+Primera 
+ 
+Existe influencia del marketing relacional  sobre la imagen corporativa del 
+Banco de Crédito  del Perú – Agencia Tacna, 2022, dado qu e se obtuvo un chi -
+cuadrado = 55,444 (p = 0,000) y un R2 de Nagelkerke = 0,181, que implica que en 
+un 18,1% los cambios en la imagen de la entidad se generan por las variaciones de 
+las estrategias de marketing relacional; además el 57,0% de los clientes 
+consideran de nivel regular la aplicación de estrategias de marketing relacional de 
+parte de la entidad, siendo la dimensión más destacada la “Gestión de la base de 
+datos”; el 52,8% considera de nivel regular la imagen corporativa de la entidad, y 
+la dimensión más destacada los “Servicios ofertados”. 
+ 
+Segunda 
+ 
+Existe influencia de las necesidades del cliente sobre la imagen corporativa 
+del Banco de Crédito del Perú – Agencia Tacna, 2022, dado que se obtuvo un chi-
+",conclusions,a8eb86f85803353d504804335d3e8e04fcb6df9ff29e76a7f65f7ae7db731a79,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/3083,assessment_limitation,limitation_documented,73,"MARCO METODOLÓGICO 
+ 
+ 
+3.1 Hipótesis  
+ 
+3.1.1 Hipótesis General 
+ 
+El marketing relacional i nfluye en la imagen corporativa del Banco de 
+Crédito del Perú – Agencia Tacna, 2022. 
+ 
+3.1.2 Hipótesis Específicas 
+ 
+a) Las necesidades del cliente influyen en la imagen corporativa del Banco de 
+Crédito del Perú – Agencia Tacna, 2022. 
+b) La gestión de la base de cliente s in fluye en la imagen corporativa del 
+Banco de Crédito del Perú – Agencia Tacna, 2022. 
+c) La satisfacción del cliente influye en la imagen corporativa del Banco de 
+Crédito del Perú – Agencia Tacna, 2022. 
+d) La retención del cliente influye en la imagen corporat iva del Banco de 
+Crédito del Perú – Agencia Tacna, 2022. ",methodology,a8eb86f85803353d504804335d3e8e04fcb6df9ff29e76a7f65f7ae7db731a79,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/5074,application_stage,no_real_application_documented,52,"MARCO METODOLÓGICO 
+3.1 TIPO Y DISEÑO DE INVESTIGACIÓN 
+3.1.1 Tipo de investigación 
+Aplicada, se orienta a la solución de problemas concretos y prácticos, en 
+este caso, la optimización del flujo vehicular en intersecciones clave de Tacna. 
+Según Hernández  et al. (2014), la investigación aplicada busca generar 
+conocimientos que pueden ser utilizados de manera inmediata para resolver 
+situaciones específicas. Este estudio, al centrarse en la mejora del tráfico mediante 
+simulaciones, tiene un objetivo práctico: implementar estrategias que mejoren la 
+movilidad vehicular, lo que lo encuadra en este tipo de investigación (Maldonado, 
+2015). 
+3.1.2 Diseño de la investigación 
+El diseño de investigación fue no experimental con enfoque cuantitativo, 
+donde: El diseño no experimental se caracteriza por la observación de variables en 
+su estado natural, sin intervención directa o manipulación",methodology,a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/5074,context,context_documented,144,"CONCLUSIONES 
+Primera.  La simulación de tráfico, utilizando el Synchro Trafficware, es 
+fundamental para evaluar y proponer mejoras en el flujo vehicular en 
+las intersecciones críticas de la Av. Tarapacá, con Av. Antúnez de 
+Mayolo, Av. Humboldt, Pasaje San Hilarión y Av. Billinghurst. Este 
+enfoque permite identificar problemas específicos y diseñar soluciones 
+efectivas que optimizan el nivel de servicio en estas áreas. 
+Segunda.  Existen múltiples factores que afectan el flujo vehicular, incluyendo el 
+aumento del volumen de tráfico, la falta de infraestructura adecuada y 
+la escasa cultura vial entre los conductores. Estos elementos son 
+cruciales para entender las dinámicas del tráfico y pa ra implementar 
+medidas correctivas efectivas. 
+Tercera.  Los niveles de servicio en las intersecciones estudiadas son 
+inadecuados, nivel F en situación actual y nivel F en situación a largo 
+",conclusions,a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/5074,outcome,outcome_documented,145,"125 
+ 
+Cuarta.  La implementación de medidas de optimización basadas en 
+simulaciones, incremento de carril, incremento de carril de giro 
+exclusivo, optimización de tiempos semafóricos e instalación de 
+semáforos podría no solo mejorar el flujo vehicular, sino también 
+reducir las emisiones contaminantes y el consumo de combustible. Esto 
+representa una oportunidad para contribuir a un entorno urbano más 
+sostenible y eficiente en toda la Av. Tarapacá. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/5074,assessment_limitation,limitation_documented,53,"e la Av. 
+Tarapacá con Av. Humboldt, C. San Hilarión y Av. Billinghurst en Tacna. 
+3.2.2 Muestra 
+El tránsito vehicular durante horas punta en un período de observación de 
+tres días en una semana. 
+ 
+ 
+ ",methodology,a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/1899,application_stage,no_real_application_documented,86,"MARCO METODOLÓGICO 
+ 
+3.1 Tipo y diseño de investigación 
+3.1.1 Tipo de investigación  
+El presente trabajo de investigación es de tipo básico, debido a 
+que es una investigación que se dirige para someter a prueba la 
+teoría, para estudiar relaciones entre fenómenos, para poder 
+comprenderlos, pensando poco  o nada sobre las aplicaciones 
+que lo s resultados de la investigación puedan tener para los 
+problemas prácticos y específicos.   
+3.1.2 Diseño de investigación 
+El  presente estudio se considera de diseño no experimental, 
+transversal, descriptivo- explicativo. 
+ 
+ 
+ 
+ ",methodology,cad935aede34c86dbbde5fc8a7f8bf105a315873a324f379d4c299cfd8062f32,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/1899,context,context_documented,132,"CONCLUSIONES 
+ 
+PRIMERA  
+La influencia de la gestión financiera en la rentabilidad de las MYPES, en el 
+sector hotelero en la ciudad de Tacna, año 2014, es significativa, debido a 
+que la gestión financiera en relación con los clientes es poco eficiente en un 
+67,8 %; asimismo, la gestión financiera en relación con las entidades 
+financieras es poco eficiente en un 72,7 % y la gestión financiera con relación 
+a los proveedores en un 65,7 %; siendo las dimensiones de la  rentabilidad 
+poco eficiente. 
+ 
+El impacto de la gestión financiera en la rentabilidad de las MYPES, en el 
+sector hotelero en la ciudad de Tacna, año 2014, es sign ificativa, debido a 
+que el coeficiente de Spearman Rho, es 0,640 y el p-valor es 0,00 menor que 
+el nivel de significancia 0,05.  
+ 
+ 
+ 
+ ",conclusions,cad935aede34c86dbbde5fc8a7f8bf105a315873a324f379d4c299cfd8062f32,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/1899,outcome,outcome_documented,135," 
+ 
+121 
+ 
+ejecución financiera con las entidades financieras en un 66,4 % y el control 
+financiero con las entidades financieras en un 82,5 %; afectando la 
+rentabilidad, siendo poco favorable. 
+ 
+La gestión financiera en relación con las entidades financieras en la 
+rentabilidad de las MYPES,  en el sector hotelero en la ciudad de Tacna, año 
+2014, es muy significativa, debido a que el coeficiente de Spearman Rho, es 
+0,465 y el p-valor es 0,00 menor que el nivel de significancia 0,05.  
+. 
+ 
+ ",conclusions,cad935aede34c86dbbde5fc8a7f8bf105a315873a324f379d4c299cfd8062f32,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/1899,assessment_limitation,limitation_documented,134," 
+ 
+120 
+ 
+TERCERA  
+La gestión financiera en relación con los clientes en la rentabilidad de las 
+MYPES es significativa, debido a que la planificación financiera en relación 
+con los clientes es poco eficiente en un 67,1 %; asimismo, la ejecución 
+financiera en relación con los  clientes es poco eficiente en un 74,8 % y el 
+control financiero en relación con los clientes es poco eficiente en un       
+76,90 %; repercutiendo en las  dimensiones de la rentabilidad; siendo poco 
+favorable.  
+   
+La gestión financiera en relación con los clientes en la rentabilidad de las 
+MYPES, en el sector hotelero en la ciudad de Tacna, año 2014, es  
+significativa, debido a que el coeficiente de Spearman Rho, es 0,511 y el p -
+valor es 0,00 menor que el nivel de significancia 0,05.  
+ 
+CUARTA  
+La gestión financiera en relación con las entidades financieras en la 
+rentabilidad de las MYPES,  en el sec",conclusions,cad935aede34c86dbbde5fc8a7f8bf105a315873a324f379d4c299cfd8062f32,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/3470,application_stage,no_real_application_documented,141,"126 
+4. El cumplimiento de las obligaciones tributarias  sustanciales influyen
+disminuyendo las acciones que trasgreden las normas tributarias de las
+empresas industriales de Tacna.
+5. Las recomendaciones que surgen de la auditoría tributaria preventiva
+influyen en las omisiones que transgreden las normas trib utarias de las
+empresas industriales de Tacna.",conclusions,274c458756b8f568d354ee3dd8e9e466c96305df35530c71bc125d7d9e5c7d12,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/3470,context,context_documented,139,"de las empresas industriales medianas de la ciudad de Tacna. 
+En el ámbito local, Vargas (2019)  indicó que mediante las 
+recomendaciones basadas en la auditoría tributaria preventiva se 
+contribuye al cumplimiento de la s obligaciones tributarias evitando as í 
+incurrir en infracciones y sanciones tributarias  y Apaza (2019), indica que 
+existe una alta relación significativa entre la fiscalización y las infracciones 
+tributarias; lo que concuerda con el resultado de la presente investigación. ",results,274c458756b8f568d354ee3dd8e9e466c96305df35530c71bc125d7d9e5c7d12,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/3470,outcome,outcome_documented,140,"CONCLUSIONES 
+1. La auditoría tributaria preventiva tiene un efecto positivo en el
+cumplimiento de las obligaciones tributarias por parte de la empresa, lo
+que significa que quienes la adoptan para sus empresas,  cometerán
+menos infraccione s y por consiguiente disminuirán las sanciones
+impuestas por la administración tributaria a las empresas industriales
+de la ciudad de Tacna.
+2. Los resultados de la auditoría tributaria preventiva traducidos a
+recomendaciones relacionadas a las obligaciones tributarias formales,
+emitidas por el auditor, inciden directamente en la tributación de lo s
+contribuyentes, disminuyendo los actos que transgreden las normas
+tributarias de las empresas industriales de Tacna.
+3. Las recomendaciones que surgen como result ado de la aplicación de
+una auditoría tributaria independiente referentes a las obligaciones
+formales disminuyen las omisiones que transgreden l",conclusions,274c458756b8f568d354ee3dd8e9e466c96305df35530c71bc125d7d9e5c7d12,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/3470,assessment_limitation,limitation_documented,72,"l análisis de los resultados de las tablas.  
+Finalmente, se contrastará la hipótesis y se elaborarán las conclusiones y 
+recomendaciones. ",methodology,274c458756b8f568d354ee3dd8e9e466c96305df35530c71bc125d7d9e5c7d12,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/1261,application_stage,real_application_documented,101,"94 
+de 4, 71 frutos por racimo, con una dosis óptima de 281,756 kg/ha y la 
+mejor cantidad para el factor fósforo fue de 1 00 kg/ha. 
+4. En lo referente al peso de frutos por planta, el nivel óptimo para el factor 
+nitrógeno fue de 303,925 kglha y para el factor fósforo la mejor cantidad 
+fue de 100kg/ha, con lo que se logró alcanzar un promedio de 6,31 kg de 
+frutos por planta. ",conclusions,e05f439014ca439175e0be58a965de37788ecda4bc3c60c2fee38f16dd4b34f5,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/1261,context,context_documented,52,"IL MATERIALES Y MÉTODOS 
+3.1. UBICACIÓN DEL CAMPO EXPERIMENTAL 
+El presente trabajo de investigación se ejecutó en el Centro 
+Experimental Agrícola 111 ""Los Pichones"" de propiedad de la Universidad 
+Nacional ""Jorge Basadre Grohmann"" y que se encuentra ubicada en la parte 
+Sur-Este de la ciudad de Tacna. 
+Políticamente se encuentra ubicada en el departamento de Tacna; 
+provincia de Tacna y distrito de Tacna. El cual geográficamente está a 17° 
+59' 38"" de latitud sur y 70° 14'22"" de longitud oeste; con una altitud de 508 
+m.s.n.m. 
+3.1.1. Características edáficas. 
+Para la determinación de las características físico-químicas se realizó el ",methodology,e05f439014ca439175e0be58a965de37788ecda4bc3c60c2fee38f16dd4b34f5,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/1261,outcome,outcome_documented,100,"V. CONCLUSIONES 
+En base a los objetivos planteados en el experimento se llegó a las 
+siguientes conclusiones: 
+1. Se concluye que bajo las condiciones climáticas y edáficas del lugar del 
+experimento, el nivel óptimo de fertilización para el factor nitrógeno fue de 
+334,279 kg/ha y en el factor fósforo la mejor cantidad fue de 1 00 kg/ha 
+con lo que se logró alcanzar un rendimiento de 73,99 tlha. 
+2. Respecto a la variable evaluada de peso unitario de fruto, el nivel de 
+fertilización óptima para el factor nitrógeno fue de 306,51 kglha y la 
+cantidad más adecuada para el factor fósforo fue de 1 00 kg/ha con lo que 
+se logró alcanzar un peso de 175,45 g por fruto. 
+3. En la variable evaluada de número de frutos por racimo se encontraron 
+diferencias estadísticas para el factor nitrógeno, resultando un promedio ",conclusions,e05f439014ca439175e0be58a965de37788ecda4bc3c60c2fee38f16dd4b34f5,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/1261,assessment_limitation,limitation_documented,61,"54 
+3.3. MÉTODOS. 
+3.3.1. Diseño experimental. 
+El diseño experimental utilizado en el presente trabajo de investigación 
+es el diseño completamente aleatorizado, con un arreglo factorial de 9 
+tratamientos correspondientes a las dosis de nitrógeno y fosforo, con 3 
+repeticiones. 
+3.3.2. Análisis estadístico. 
+Para el análisis de los factores en estudio se utilizó la técnica del 
+análisis de varianza, usando la prueba Fa un nivel de significación de 0,05 y 
+0,01. Asimismo se utilizó la técnica de polinomios ortogonales para el factor 
+A (Nitrógeno) y el factor B (fosforo), ajustando a una función de respuesta 
+para hallar el óptimo. ",methodology,e05f439014ca439175e0be58a965de37788ecda4bc3c60c2fee38f16dd4b34f5,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5208,application_stage,no_real_application_documented,59,"METODOLOGÍA DE LA INVESTIGACIÓN 
+4.1 Diseño de investigación 
+Es un estudio observacional analítico longitudinal prospectivo. 
+4.2 Tipo de investigación 
+El presente estudio es de tipo no experimental, debido a que no se realizó 
+un control directo sobre las variables, por lo cual no hubo manipulación de 
+las mismas. Los hechos se desarrollarán de manera natural, sin intervención 
+intencional por parte del investigador. 
+Dentro de las primeras 48 horas tras el ingreso hospitalario, los pacientes 
+serán evaluados por la investigadora principal y el neurólogo de turno para 
+determinar la puntuación NIHSS y el puntaje ASPECTS en su tomografía. 
+A los 90 días, se realizará una llamada telefónica al paciente o al familiar 
+que haya brindado su consentimiento informado para evaluar la 
+discapacidad física mediante la escala de Rankin.  La recolección de datos 
+se llevará a cabo de manera prosp",methodology,ece8248b6c248fc1427a767e4b3fdfcb5f402427e22b0911bc9d85d28548210b,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5208,context,context_documented,83,"DISCUSION 
+ 
+El presente estudio tuvo como objetivo principal explorar la asociación entre la severidad 
+clínico-tomográfica y la discapacidad física en pacientes con ictus isquémico agudo. Los 
+hallazgos evidencian de manera consistente que tanto la severidad neurológica inicial 
+como la extensión del daño isquémico constituyen determinantes clave del pronóstico 
+funcional a los 90 días, medido mediante la escala modificada de Rankin (mRS). 
+En relación con el primer objetivo específico, se demostró que la severidad clínica inicial, 
+evaluada mediante la escala NIHSS, se asocia de forma significativa con el desenlace 
+funcional. En nuestra población predominó el ictus de severidad moderada (67,74%), 
+seguido del leve (25,81%), observándose una clara gradiente pronóstica: a mayor puntaje 
+NIHSS, mayor discapacidad y mortalidad. Esta relación fue estadísticamente significativa 
+(p = 0,007",results,ece8248b6c248fc1427a767e4b3fdfcb5f402427e22b0911bc9d85d28548210b,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5208,outcome,outcome_documented,87,"CONCLUSIONES 
+ 
+• En el presente estudio se evidenció que existe una asociación significativa entre 
+la severidad clíni co-tomográfica del ictus isquémico agudo y la discapacidad 
+física a los 90 días, confirmando que un mayor compromiso inicial se relaciona 
+con peores desenlaces funcionales. 
+• La severidad clínica evaluada mediante la NIHSS al ingreso mostró una relación 
+directa y estadísticamente significativa con la discapacidad física medida por la 
+mRS a los 90 días, con una correlación positiva moderada, lo que respalda su 
+utilidad como predictor pronóstico temprano en pacientes con ictus isquémico 
+agudo. 
+• La extensión tomográfica del ictus, evaluada a través del ASPECTS y la extensión 
+del área vascular afectada, mostró una tendencia a peores desenlaces funcionales 
+en los pacientes con mayor compromiso isquémico; sin embargo, la fuerza de esta 
+relación fue menor en compar",conclusions,ece8248b6c248fc1427a767e4b3fdfcb5f402427e22b0911bc9d85d28548210b,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5208,assessment_limitation,limitation_documented,88,"LIMITACIONES 
+ 
+• El tamaño muestral reducido (n = 31) limita la potencia estadística del análisis, lo 
+que podría haber influido en la detección de asociaciones significativas, 
+particularmente en la evaluación de variables tomográficas como el puntaje 
+ASPECTS. Asimismo, este aspecto restringe  la posibilidad de realizar análisis 
+multivariados que permitan un adecuado control de variables de confusión. 
+ 
+• La posible presencia de sesgo de información, debido a la naturaleza de las 
+variables evaluadas. Las escalas clínicas como la NIHSS y la escala modificada 
+de Rankin (mRS), así como la valoración tomográfica mediante el puntaje 
+ASPECTS, pueden estar sujetas a variabilidad interobservador, lo que podría 
+afectar la precisión de las mediciones y, en consecuencia, la estimación de las 
+asociaciones. 
+ 
+• Asimismo, no se incluyeron variables potencialmente relevantes que podrían 
+act",conclusions,ece8248b6c248fc1427a767e4b3fdfcb5f402427e22b0911bc9d85d28548210b,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/3955,application_stage,no_real_application_documented,54,"41 
+ 
+TABLA N°02 
+ESTADO NUTRICIONAL DURANTE EL SEGUNDO TRIMESTRE 
+DE GESTACIÓN EN PACIENTES QUE ACUDEN AL CENTRO DE 
+SALUD VIÑANI, MICRORED CONO SUR – TACNA 2022 
+ 
+ 
+ 
+ 
+ 
+ 
+INTERPRETACIÓN 
+En la tabla y gráfico N°02 , se puede  observar que el 40,49% de las 
+gestantes evaluadas presentaron sobrepeso, el 31,22% se encontró con 
+obesidad, el 26,34% de ellas presentó un estado nutricional normal y el 
+1,95% bajo peso. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO 
+NUTRICIONAL 
+GESTANTES QUE ACUDEN AL 
+C.S. VIÑANI 
+Frecuencia (N) Porcentaje (%) 
+Bajo peso 4 1,95 
+Normal 54 26,34 
+Sobrepeso 83 40,49 
+Obesidad 64 31,22 
+Total 205 100,00 
+Fuente: Matriz de datos del investigador 
+ 
+ ",methodology,b475c90546fff5f64ada08ff47fbe5b760e4b1f9fdc5c36430ff0bb6b34abb18,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/3955,context,context_documented,53,"40 
+ 
+GRÁFICO N°01 
+ 
+RELACIÓN ENTRE EL ESTADO NUTRICIONAL CON EL NIVEL DE 
+GINGIVITIS DURANTE EL SEGUNDO TRIMESTRE DE GESTACIÓN 
+EN PACIENTES QUE ACUDEN AL CENTRO DE SALUD VIÑANI, 
+MICRORED CONO SUR – TACNA 2022 
+ 
+ 
+ 
+Fuente: Tabla N°01 
+  
+ 
+ 
+ 
+ 
+",methodology,b475c90546fff5f64ada08ff47fbe5b760e4b1f9fdc5c36430ff0bb6b34abb18,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/3955,outcome,outcome_documented,57,"44 
+ 
+GRÁFICO N°03 
+ 
+NIVEL DE GINGIVITIS DURANTE EL SEGUNDO TRIMESTRE DE 
+GESTACIÓN EN PACIENTES QUE ACUDEN AL CENTRO 
+DE SALUD VIÑANI, MICRORED CONO SUR – TACNA 2022 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+              Fuente: Tabla N°03 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+",methodology,b475c90546fff5f64ada08ff47fbe5b760e4b1f9fdc5c36430ff0bb6b34abb18,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/3955,assessment_limitation,limitation_documented,65,"4.2.  DISCUSIÓN 
+ 
+De acuerdo a los resultados encontrados en la presente investigación, no 
+existe relación entre el estado nutricional y el nivel de gingivitis durante el 
+segundo trimestre de gestación en pacientes que acuden al Centro de Salud 
+Viñani Microred Cono Sur Tacna 2022. 
+ 
+Respecto a la relación entre el estado nutricional con el nivel de 
+gingivitis durante el segundo trimestre de gestación en pacientes que acuden 
+al Centro de Salud Viñani, Microred Cono Sur – Tacna 2022, las gestantes 
+que presentaron bajo peso el 7 5% tuvo inflamación leve, de aquellas que 
+tenían un estado nutricional normal, el 37,04% presentó inflamación 
+moderada y el 33,33% inflamación leve y poco menos de la tercera parte 
+con el 29,63% inflamación severa; de las gestantes con sobrepeso el 44,58% 
+de ellas presentaron inflamación leve y el 31,33% inflamación moderada; 
+de las gestantes con obesid",results,b475c90546fff5f64ada08ff47fbe5b760e4b1f9fdc5c36430ff0bb6b34abb18,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/3084,application_stage,no_real_application_documented,32,"Metodología 
+del programa 
+ Sesiones 
+ Materiales 
+ Duración 
+ Modalidad 
+ 
+11-24 
+",methodology,17dc6b93e0620d2cbab1a37aaf9c37da9cafa41249affdd4d133da123a678826,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/3084,context,context_documented,126,"CONCLUSIONES Y RECOMENDACIONES 
+5.1. CONCLUSIONES 
+ La percepción que los docentes del nivel primario presentan
+sobre el empleo de un programa educativo basado en la
+conciencia plena (mindfulness) para reducir el nivel de estrés es
+positiva (87,62 %).
+ La percepción de los docentes del nivel primario sobre los
+conceptos del programa educativo para reducir el nivel de estrés
+es positiva (89,52 %).
+ La percepción de los docentes del nivel primario sobre la
+estructura del programa educativo para reducir el nivel de estrés
+es positiva (88,57 %).
+ La percep ción de los docentes del nivel primario sobre la
+metodología del programa educativo para reducir el nivel de
+estrés es positiva (78,10 %).
+ La percepción de los docentes del nivel primario sobre los
+resultados del programa educativo para reducir el nivel de estrés
+es positiva (80,95 %).",conclusions,17dc6b93e0620d2cbab1a37aaf9c37da9cafa41249affdd4d133da123a678826,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/3084,outcome,outcome_documented,127,"114 
+ 
+ La apreciación personal de los docentes del nivel primario sobre 
+el programa educativo para reducir el nivel de estrés es positiva 
+(85,71 %). 
+ 
+ El empleo del programa educativo en escolares, basado en la 
+conciencia plena (mindfulness) para reducir el nivel de estrés, es 
+positiva, (p = 0,008 < 0,05). 
+ 
+ 
+ 
+  ",conclusions,17dc6b93e0620d2cbab1a37aaf9c37da9cafa41249affdd4d133da123a678826,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/3084,assessment_limitation,limitation_documented,119,"106 
+ 
+autoridades de cada institución de manera presencial y virtual con el fin 
+de facilitar el llenado de los instrumentos. 
+ 
+- Tabla N° 0 5, en relación a la percepción de los docentes sobre la 
+aplicación del programa educativo basado en la conciencia plena 
+(Mindfulness) para reducir el estrés en los escolares, se observa que el 
+87,62% de docentes presentó una percepción positiva, mientras que la 
+percepción negativa fue repr esentando por el 12,38% del total de 
+encuestados. 
+ 
+Estos datos son reforzados en diferentes investigaciones como la de 
+Candel L.; (51), Las técnicas de relajación y meditación, su aplicación 
+en el aula y sus beneficios en el alumnado de educación primaria . Un 
+estudio de enfoque mixto de España (2020), da como Resultados, que 
+la aplicación de técnicas de relajación y meditación en el aula mejora 
+la atmósfera del aula, los niveles de concentración de ",results,17dc6b93e0620d2cbab1a37aaf9c37da9cafa41249affdd4d133da123a678826,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/4483,application_stage,real_application_documented,74,"alizó bajo la supervisión de docentes y monitores de
+la Academia Semillero Bolito, así como también se contó con los materiales
+consignados para la ejecución de cada prueba o test motriz, en relación a las
+sesiones de aplicación se cuenta con las 15 sesiones planificadas para solucionar las
+deficiencias observadas en el pre test, no existió ningún incidente que se tenga de
+declarar o precisar al momento de realizar la sesiones, y se contó siempre con la
+asistencia de los niños en las diferentes sesiones realizadas; la aplicación de las
+sesiones generó valores positivos en el grupo experimental y se evidencia que el
+programa FUTPARES, cumple con los objetivos de la presente",methodology,66bb74789d4093c29a296a055ccd8615a1d63802942e53a77f39f625cfc03b70,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/4483,context,context_documented,66,"Metodología
+4.1. Enunciado de la Hipótesis.
+4.1.1. Hipótesis General
+Con la aplicación del Programa FUTPARES se eleva el nivel de los
+fundamentos básicos del futbol en los niños de 8 años de la Academia Semillero
+Bolito en Tacna, 2024.
+4.1.2. Hipótesis específicas
+Con la aplicación del programa FUTPARES mejora significativamente los
+fundamentos básicos medidos, respecto a los momentos antes y después, en la
+prueba de conducción del balón en fútbol en los niños de 8 años de la Academia
+Semillero Bolito de Tacna, 2024
+Con la aplicación del programa FUTPARES mejora significativamente los
+fundamentos básicos medidos, respecto a los momentos antes y después, en la
+prueba de ejecución de pases del balón en fútbol en los niños de 8 años de la
+Academia Semillero Bolito de Tacna, 2024
+Con de la aplicación del programa FUTPARES mejora significativamente
+los fundamentos básicos medidos, respecto a ",methodology,66bb74789d4093c29a296a055ccd8615a1d63802942e53a77f39f625cfc03b70,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/4483,outcome,outcome_documented,100,"upo experimental son
+significativamente superiores a los obtenidos por el grupo de control.
+El grado de cambio ocurrido en el grupo experimental con la aplicación del
+programa FUTPARES, se muestra a continuación en los resultados logrados en los
+momentos antes y después.",methodology,66bb74789d4093c29a296a055ccd8615a1d63802942e53a77f39f625cfc03b70,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/4483,assessment_limitation,limitation_documented,114,"6.1 Conclusiones
+Primera
+Se determinó que el programa de entrenamiento FUTPARES mejora los
+fundamentos básicos del futbol en los niños de 8 años de la Academia Semillero
+Bolito en Tacna, 2024 con un valor sig. de 0,00 de probabilidad calculada lo que
+demuestra que los resultados son significativamente superiores al concluir el
+programa.
+Segunda
+Se determinó que la conducción del balón mejoró significativamente luego
+de haber aplicado el programa de entrenamiento FUTPARES mejora los
+fundamentos básicos del futbol en los niños de 8 años de la Academia Semillero
+Bolito en Tacna, 2024.
+Tercera
+Se determinó que la precisión de pases cortos mejoró significativamente
+luego de haber aplicado el programa de entrenamiento FUTPARES mejora los",conclusions,66bb74789d4093c29a296a055ccd8615a1d63802942e53a77f39f625cfc03b70,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/607,application_stage,no_real_application_documented,53,"ologix 1200 . Estos si 
+cuentan con puertos de salida para el control de máquinas eléctricas 
+con tensión y corriente alterna. M ás su cantidad es insuficiente para 
+atender los cursos de especialidad de la carrera.  
+ El laboratorio de Automatización y Control de la Escuela Profesional 
+de Ingeniería Electrónica cuenta con módulos de entrenamiento para 
+el control automático eléctrico de máquinas eléctricas. 
+ El laboratorio de Automatización y Control de la Escuela Profesional 
+de Ingeniería Electrónica no cuenta con módulos de entrenamiento 
+para el control electrónico de máquinas eléctricas rotativas. 
+ Del análisis, se prop uso implementar e instalar  04 módulos de 
+entrenamiento para el control automático electrónico de máquinas 
+eléctricas rotativas con características de accionamiento de tensión y 
+corriente alterna.  
+ Diseñar e implementar 04 módulos de entrenamiento con 
+c",methodology,cd5cf19ea6e2751eb1f51759d019f5fc35ce9c1ec1a9090e0979584302c6d90b,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/607,context,context_documented,79,"CONCLUSIONES 
+ 
+ Se concretó el diseño e implementación de los módulos con PLC  
+LOGO! Siemens, de acuerdo al objetivo propuesto. 
+ Se verificó la operatividad de los  04 módulos de entrenamiento para 
+el control automático ele ctrónico de máquinas eléctricas, lo que 
+permitirá que la carrera de ingeniería electrónica de la Universidad 
+Privada de Tacna esté en condiciones de complementar la formación 
+teórico práctico de los alumnos de pregrado  en la especialidad de 
+automatización y control de procesos industriales. 
+ Se ha mejorado las prestaciones del laboratorio de máquinas 
+eléctricas de la  carrera de ingeniería electrónica, mediante la 
+integración de módulos de entrenamiento para el control de máquinas 
+eléctricas con características de alimentación alterna. 
+ El desarrollo de experiencias de laboratorio con los módulos de 
+entrenamiento, permitió verificar la facilidad en ",conclusions,cd5cf19ea6e2751eb1f51759d019f5fc35ce9c1ec1a9090e0979584302c6d90b,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/607,outcome,outcome_documented,79,"la configuración, 
+programación y la operación  de procesos de planteados. 
+ Se implementó el arranque delta estrella, ampliamente utilizado en la 
+industria, como ejemplo principal demostrando la versatilidad de los 
+dispositivos. Al utilizar e l programa de la aplicación en lenguaje 
+LADDER se pudo modificar cualquier instrucción al instante, ya que el 
+PLC LOGO lo compila como formato FUP el cual podrá ser modificado 
+en pantalla con la botonera. 
+ 
+ 
+ 
+  ",conclusions,cd5cf19ea6e2751eb1f51759d019f5fc35ce9c1ec1a9090e0979584302c6d90b,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/607,assessment_limitation,limitation_documented,78,"64 
+ 
+4.4.1 Evaluación de la operatividad de los módulos de entrenamiento 
+ Al momento de implementar el módulo hemos podido darnos cuenta 
+que nos faltaban elementos de conexión por lo que hemos tenido que 
+complementar con ciertos dispositivos. 
+ El modo de alimentación de los LOGO!  en la presente investigación 
+es de 230 voltios, no se hizo énfasis en la alimentación de 12v DC y 
+24v DC. 
+ Al armar el módulo de inversión de giro nos damos cuenta que  si 
+conectamos el relé térmico tendríam os mucha cantidad de 
+conexiones. Por lo que se analizó la necesidad de tener un relé 
+térmico para este módulo en específico y se llegó a la conclusió n de 
+que no se requiere ya que la exigencia de los motores en el laboratorio 
+no supondrían un riesgo a los mismos. 
+ Al probar la botonera del PLC LOGO! nos damos cuenta de que si ya 
+tenemos un programa en dicho PLC puede ser modificado media",methodology,cd5cf19ea6e2751eb1f51759d019f5fc35ce9c1ec1a9090e0979584302c6d90b,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/1084,application_stage,real_application_documented,103,"os en el presente estudio 
+de investigación.  
+ 
+Haciendo una comparación objetiva  entre las evaluaciones de entrada con 
+las de salida al grupo  experimental, se evidencia que hay prog resos en el nivel de 
+razonamiento lógico matemático ; un 58% de estudiantes se encontraban en el 
+nivel de inicio antes de la aplicación del Módulo Autoinstructivo, este porcentaje 
+disminuye hasta un 0% de estudiantes , mientras que los estudiantes que se 
+encontraban en el nivel de proceso aumentó de  42% a 86% . Con lo que se 
+concluye que aplicando el Módulo Autoinstructivo Arquímedes, hay tendencias 
+en el incremento  del aprendizaje de los alumnos del Instituto Superior 
+Tecnológico Público Francisco de Paula Gonzales Vigil de la ciudad de Tacna. 
+ 
+Comparando los resultados de la evaluación de entrada y salida del grupo de 
+control, se evidencia que no hay progresos en el nivel de razonamiento ló",results,7ea17c72e48866b3c3f2c416cff1aa5c910b77794455b0252819bc158af5b0cb,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/1084,context,context_documented,85," 
+75 
+ 
+ 
+ 
+ 
+ 
+ 
+CAPÍTULO IV 
+ 
+ 
+4.1 DESCRIPCIÓN DEL TRABAJO DE CAMPO 
+ 
+Se ha considerado como grupo control a los estudiantes del II semestre de la 
+carrera de Contabilidad del turno noche, mientras el grupo experimental estuvo 
+representado por los estudiantes del II semestre del turno diurno. Los criterios de 
+inclusión establecidos en la clasificación de los datos de la muestra f ueron los 
+estudiantes regulares, matriculados en el II semestre, el estudio se desarrolló entre 
+el mes de agosto a diciembre del año 2016. 
+ 
+4.2 DISEÑO DE LA PRESENTACIÓN DE LOS RESULTADOS 
+ 
+Para una mejor comprensión de los resultados obtenidos se ha considerado cuatro 
+momentos: 
+ 
+El primero , se refiere al análisis e interpretación de la clasificación de las 
+notas de entrada y salida del grupo control y el grupo experimental. 
+ 
+El segundo, se refiere a la verificación de la distribución de norma",methodology,7ea17c72e48866b3c3f2c416cff1aa5c910b77794455b0252819bc158af5b0cb,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/1084,outcome,outcome_documented,107," 
+97 
+ 
+ 
+ 
+Cuarta: El aprendizaje mediante el módulo autoinstructivo “Arquímedes”, 
+da la oportunidad al estudiante para generar el análisis acerca de la nueva 
+información que le brinda el docente, subsanando ellos mismos sus propios 
+errores. A su vez, es de gran importancia pa ra que el estudiante aprenda 
+analizando el procedimiento que lo llevó a alcanzar un resultado.   
+ 
+Quinta: En la última evaluación que se hace a ambos grupos de estudio, se 
+verificó un incremento significativo en el aprendizaje de los estudiantes del grupo 
+experimental con una media de 12,17 a 14, 31. En  general, los  estudiantes del 
+grupo experimental demostraron un mejor nivel de razonamiento lógico 
+matemático que el de los estudiantes del grupo de control , después de la 
+aplicación del módulo  autoinstructivo  “Arquímedes”. 
+ 
+ 
+ ",conclusions,7ea17c72e48866b3c3f2c416cff1aa5c910b77794455b0252819bc158af5b0cb,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/1084,assessment_limitation,limitation_documented,108,"rno a los elementos influyentes en el rendimiento  académico de los 
+estudiantes, particularmente se brinda la presente investigación a modo de aporte 
+sobre el empleo d el módulo autoinstructivo “Arquímedes”, para mejorar 
+significativamente el nivel de razonamiento lógico de los estudiantes ; existen 
+muchos factores más, y sólo con una mayor cantidad de investigaciones se podrá 
+estar en  condiciones de ampliar el conocimiento de las personas responsables del 
+buen rendimiento estudiantil.  
+ 
+Cuarta: Se sugiere ajustar el modelo propuesto en esta  investigación, para 
+implementarlo en la educación secundaria , todo ello a fin de generar una mejor 
+base en el área lógico – matemática, de modo que los estudiantes al momento de 
+comenzar sus estudios superiores, no tengan dificultades. 
+  ",conclusions,7ea17c72e48866b3c3f2c416cff1aa5c910b77794455b0252819bc158af5b0cb,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/681,application_stage,no_real_application_documented,57,"56 
+ 
+ 
+5. Se encontró una relación estadísticamente significativa entre el tiempo  de 
+consumo de tabaco con la presencia de disfunción eréctil. Para el tiempo de 
+enfermedad de diabetes mellitus y de hiperplasia benigna de próstata, no se 
+encontró relación estadísticamente significativa. 
+  ",conclusions,b0b55479fc93e656a90fc8546a977a0db404acc93f4cf4f20927d9d803a304b9,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/681,context,context_documented,34,"33 
+ 
+4.3. POBLACIÓN Y MUESTRA 
+ 
+4.3.1. Población 
+La población est uvo compuesta por los pacientes atendidos en el 
+consultorio externo de urología del hospital III Daniel Alcides 
+Carrión de Tacna del 1 de marzo hasta el 18 de marzo del 2019. 
+Se usó un muestreo no probabilístico por conveniencia, dando un 
+total de 104 pacientes que cumplían los criterios de inclusión. 
+ 
+4.3.1.1. Criterios de Inclusión 
+a. Pacientes masculinos. 
+b. Pacientes comprendidos entre las edades de 40 a 70 años. 
+c. Pacientes atendidos en el consultorio externo de 
+urología. 
+ 
+4.3.1.2. Criterios de Exclusión 
+a. Pacientes que se nieguen a participar de la investigación. 
+b. Pacientes con encuestas incompletas y/o sin los datos 
+necesarios para la investigación. 
+c. Paciente con antecedente de  accidente cerebro vascular 
+y/o lesión medular. 
+ 
+4.4. INSTRUMENTOS DE RECOLECCIÓN DE DATOS 
+Para el desarrollo d",methodology,b0b55479fc93e656a90fc8546a977a0db404acc93f4cf4f20927d9d803a304b9,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/681,outcome,outcome_documented,49,"48 
+ 
+Tabla Nro. 05 
+DISTRIBUCIÓN POR FRECUENCIA DEL GRADO DE DISFUNCIÓN 
+ERÉCTIL EN LOS PACIENTES ATENDIDOS EN EL CONSULTORIO 
+EXTERNO DE UROLOGÍA DEL HOSPITAL DANIEL ALCIDES 
+CARRION – TACNA, MARZO 2019 
+FUNCIÓN ERÉCTIL n % 
+DISFUNCIÓN ERÉCTIL SEVERA 8 7,7 
+DISFUNCIÓN ERÉCTIL MODERADA 3 2,9 
+DISFUNCIÓN ERÉCTIL LEVE A MODERADA 20 19,2 
+DISFUNCIÓN ERÉCTIL LEVE 37 35,6 
+NO DISFUNCIÓN ERÉCTIL 36 34,6 
+TOTAL 104 100.0 
+Fuente: Cuestionario IIEF adaptado para el Perú. 
+Mediana: 22 (18-27) puntos 
+ 
+INTERPRETACIÓN 
+En la presenta tabla se observa la distribución de la esfera de función eréctil del 
+cuestionario IIEF, donde el 34,6% de los pacientes no presenta n disfunción eréctil 
+y el 65,4% si presentan algún grado de disfunción eréctil, de estos, el 35,6% de los 
+pacientes presentan disfunción eréctil leve, el 19,2% los pacientes presentan 
+disfunción eréctil de leve a moderada, el 2,9% de",results,b0b55479fc93e656a90fc8546a977a0db404acc93f4cf4f20927d9d803a304b9,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/681,assessment_limitation,limitation_documented,56,"nte de no cirugía prostática y la presencia de sobrepeso 
+y obesidad fueron los antecedentes más frecuentes y dentro de las 
+comorbilidades las más frecuentes fueron la hiperplasia benigna de próstata, 
+seguido de la diabetes mellitus y la dislipidemia.  
+ 
+3. La incidencia de disfunción eréctil en los pacientes  atendidos en el 
+consultorio externo de urología del hospital III Daniel Alcides Carrión de 
+Tacna, durante el periodo del 1 de marzo al 18 de marzo  del 2019 fue del 
+65,4%. 
+ 
+4. De los pacientes atendidos con disfunción eréctil, la mayor frecuencia de 
+pacientes presentaba  disfunción eréctil leve  en un 35,6% , seguido de  
+disfunción eréctil leve-moderada con un 19,2%. ",conclusions,b0b55479fc93e656a90fc8546a977a0db404acc93f4cf4f20927d9d803a304b9,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/4891,application_stage,no_real_application_documented,29,"28  
+en total 18 placas con 4 discos estériles por placa, que incluyen dos placas de 
+control: una positiva y otra negativa. 
+Examinando de esta manera el efecto antibacteriano, utilizando los irrigantes de 
+Solución de cloro activo y hipoclorito de calcio en concentraciones del 2.5% y del 
+5.25%. 
+4.3.1 Criterios de inclusión 
+ 
+• Cepa de “Enterococcus Faecalis ATCC 29212” viable 
+• Cepa de “Candida albicans ATCC 10231” viable 
+• Solución clorada de sodio al 2,5% 
+• Solución clorada de sodio al 5,25% 
+• Solución de hipoclorito de calcio al 2,5%  
+• Solución de hipoclorito de calcio al 5,25% 
+ 
+ 
+4.3.2 Criterios de exclusión 
+ 
+• Placas Petri que están contaminadas en la investigación de cultivo. 
+• Colonias de Enterococcus faecalis contaminadas. 
+• Colonias de Candida albicans contaminadas. 
+• Discos de sensibilidad de ceftriaxona en mal estado o contaminados 
+• Discos de sensibilidad d",methodology,48003175578a26a009f6b6abad9641adcf8bd1b4838650638ad9a4be01b34891,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/4891,context,context_documented,28,"METODOLOGÍA DE LA INVESTIGACIÓN 
+ 
+4.1 Diseño de la Investigación 
+Experimental: al ser un estudio in vitro donde introducimos intencionalmente una o 
+más variables (variable independiente) para demostrar si hay un efecto sobre la otra 
+variable (variable dependiente). 
+Prospectiva: la información fue recopilados y obtenidos de primera fuente. 
+Transversal: las variables fueron estudiadas en un determinado momento en el 
+tiempo. 
+4.2 Ámbito de estudio 
+ 
+El presente estudio se desarrolló en la Universidad Privada de Tacna específicamente 
+en la Facultad de Ciencias de la Salud, en el laboratorio de Microbiología con el 
+propósito de evaluar la efectividad antibacteriana del hipoclorito de calcio y el 
+hipoclorito de sodio ante biofilm de Enterococcus faecalis y cándida albicans. 
+4.3 Muestra y Unidad de Estudio 
+ 
+Conformada por las colonias de Enterococcus Faecalis ATCC 29212 y Cándida ",methodology,48003175578a26a009f6b6abad9641adcf8bd1b4838650638ad9a4be01b34891,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/4891,outcome,outcome_documented,52,"CONCLUSIONES 
+ 
+ 
+1. Con los datos presentados podemos concluir que tanto en el caso de los biofilms de 
+Cándida Albicans ATCC 10231 y Enterococcus faecalis ATCC 29212 el 
+hipoclorito de calcio al 5,25% demostró tener una eficacia antimicrobiana mayor al 
+hipoclorito de calcio al 2,5%. 
+2. Con los datos presentados podemos concluir que tanto en el caso de los biofilms de 
+Cándida Albicans ATCC 10231 y Enterococcus faecalis ATCC 29212 el Solución 
+de cloro activo  al 5,25% demostró tener una eficacia antimicrobiana mayor al 
+hipoclorito de sodio al 2,5%. 
+3. Existieron diferencias (sig.<0,05) entre el hipoclorito de sodio e hipoclorito de calcio 
+al 2,5% y 5,25% en su actividad antimicrobiana en los biofilms de Cándida albicans 
+y Enterococcus faecalis . Con la prueba PostHoc se pudo identificar q ue estas 
+diferencias estaban presentes entre todos los grupos de análisis. 
+4. Entre los gr",conclusions,48003175578a26a009f6b6abad9641adcf8bd1b4838650638ad9a4be01b34891,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/4891,assessment_limitation,limitation_documented,51,"50  
+características de los biofilms  estudiados, y las variaciones metodológicas entre los 
+estudios podrían explicar por qué el NaClO al 5,25% fue más efectivo en el presente 
+estudio, mientras que la concentración al 2,5% mostro resultados adecuados en el estudio 
+de Valera MC et al. 
+Finalmente, al evaluar si hay diferencia entre la actividad antimicrobiana del hipoclorito 
+de calcio al 2,5% y 5,25% y el Solución de cloro activo  al 2,5% y 5,25% frente a los 
+biofilms de Enterococcus faecalis y Cándida albicans, se halló que existieron diferencias 
+estadísticamente significativas (sig.<0,05) resultado que coindice con lo hallado por 
+Cardozo L.R. (12) pero difieren con el autor Gómez C.R. (10) quien halló que la acción 
+antibacteriana y antifúngica del hipoclorito de calcio y el Solución de cloro activo fue 
+similar frente a Enterococcus faecalis y Cándida albicans y con Dutta A. , G",results,48003175578a26a009f6b6abad9641adcf8bd1b4838650638ad9a4be01b34891,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/5539,application_stage,no_real_application_documented,85,"s madres sobre la prevenci ón de la anemia y el nivel de
+hemoglobina en los niños de 3 a 5 años, demostrado con un p – valor
+de 0,000 y un coeficiente Rho de Spearman de 0,522 que indica una
+correlación positiva y moderada. A mayor conocimiento  de las
+madres sobre prevención de la anemia , mejores niveles de
+hemoglobina en los niños.",conclusions,187204e1354c0c8d13fb7306e18027bed37be873b8ad32eef114b0b48fec0711,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/5539,context,context_documented,71," 
+57 
+ 
+TABLA N° 04 
+RELACIÓN DEL CONOCIMIENTO SOBRE PREVENCIÓN DE LA ANEMIA 
+EN MADRES Y NIVEL DE HEMOGLOBINA EN NIÑOS DE 3 A 5 AÑOS 
+EN LA INSTITUCIÓN EDUCATIVA INICIAL 
+ JORGE CHÁVEZ, TACNA – 2025 
+Fuente: Cuestionario “Conocimiento sobre prevención de la anemia en madres ” y Tamizaje de 
+Hemoglobina en niños de la I.E.I. Jorge Chávez, Tacna 2025 
+Elaborado por: Romero M.  
+INTERPRETACIÓN: 
+En la tabla N°0 4 se muestra la relación entre las variables de estudio, 
+destacándose que el 3 8,5% de madres cuentan con  un nivel de 
+conocimiento medio sobre la prevención de la anemia y tienen niños que 
+presentan un nivel normal de hemoglobina, además, aquellas madres que 
+cuentan con un nivel de conocimiento alto con un 32,1 % también tienen 
+hijos con un nivel de hemoglobina normal; por otro lado, el 10,3% de 
+madres posee un nivel bajo de conocimiento y sus hijos presentan valores 
+por deb",methodology,187204e1354c0c8d13fb7306e18027bed37be873b8ad32eef114b0b48fec0711,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/5539,outcome,outcome_documented,80,"os que previenen 
+la anemia.  
+En definitiva, aunque el nivel de conocimiento medio predomina en la 
+población estudiada, resulta necesario fortalecer las dimensiones de 
+suplementación y alimentación, de mod o que el conocimiento bajo se 
+eleve progresivamente a niveles medios o altos y el nivel de 
+conocimiento medio alcance un nivel óptimo. Esto permitirá cons olidar 
+la adherencia a las prácticas preventivas y contribuir a la reducción 
+sostenida de la anemia infantil.  
+Según la Tabla N°03, el 78,2% de los niños de 3 a 5 años de la I.E.I. 
+Jorge Chávez tiene un nivel de hemoglobina normal, mientras que el 
+15,4% an emia leve y el 6,4% anemia moderada. Estos hallazgos ",results,187204e1354c0c8d13fb7306e18027bed37be873b8ad32eef114b0b48fec0711,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/5539,assessment_limitation,limitation_documented,52,"METODOLOGÍA DE LA INVESTIGACIÓN  
+ 
+3.1  ENFOQUE DE INVESTIGACIÓN 
+      La presente investigación se enmarca en un enfoque cuantitativo, 
+puesto que se basa en la recolección de datos numéricos que permiten, 
+a través del análisis estadístico, confirmar o r efutar la hipótesis 
+planteada (55).  
+ 
+ 
+3.2  TIPO DE INVESTIGACIÓN 
+      Es de tipo correlacional porque se centra en explorar la relación 
+entre las variables estudiadas. Adopta un diseño no experimental, ya 
+que se analizan las variables tal como se presentan en la realidad, sin 
+ser manipuladas. Además, es de corte transversal debido a que la 
+recolección de datos se realizó un momento y contexto determinado  
+(55). 
+ 
+3.3  MÉTODO DE INVESTIGACIÓN 
+      Para el estudio  desarrollado se empl eó el método  hipotético – 
+deductivo, ya que par tió de una premisa formulada en base a  
+antecedentes teóricos, posteriormente se aplic",methodology,187204e1354c0c8d13fb7306e18027bed37be873b8ad32eef114b0b48fec0711,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/4781,application_stage,no_real_application_documented,98,"CAPITULO IV: RESULTADOS 
+ 
+ 
+Esta investigación se llevó a cabo en EsSalud Calana – Tacna, centrándose en los 
+pacientes asegurados. El objetivo principal fue analizar la eficiencia de la gestión de 
+citas médicas tras la evaluación conceptual de la propuesta del sistema web. Para este 
+fin, se aplicaron cuestionarios a los asegurados, con el objetivo de recoger datos sobre 
+el uso del sistema propuesto al momento de simular la reserva de citas médicas y  los 
+tiempos de espera teóricos involucrados en el proceso. 
+Los resultados mostraron que, al utilizar el sistema propuesto, los usuarios 
+pudieron agendar sus citas médicas de manera más rápida y eficaz. La plataforma 
+facilitó la asignación de horarios disponibles, mejorando la experiencia teórica de los 
+pacientes al reducir la espera y optimizar la organización de las citas.  Estos hallazgos 
+respaldaron la hipótesis de que a implem",results,42727bcff64fe06ea606218b1051a06fdd3f444734289fce482a79a8280302d0,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/4781,context,context_documented,73,"ma web basado en el patrón MVC y la mejora en la gestión de 
+citas médicas, recopilando datos en un único momento. Al no intervenir en las 
+condiciones naturales del entorno, se obtuvo una visión más pr ecisa de la situación 
+actual, lo cual resultó pertinente para evaluar la viabilidad y pertinencia de la solución 
+tecnológica planteada dentro del contexto institucional. 
+ 
+3.2 Acciones y actividades 
+Para el adecuado desarrollo de la propuesta de mejora tecnológica, se ejecutó una serie 
+de acciones clave que orientaron la implementación conceptual del sistema web 
+propuesto. 
+ 
+ 
+",methodology,42727bcff64fe06ea606218b1051a06fdd3f444734289fce482a79a8280302d0,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/4781,outcome,outcome_documented,72," el sistema web y la gestión de citas médicas de EsSalud 
+Calana - Tacna. De esta manera, se pretendió evidenciar que la adopción del software 
+propuesto influyó directamente en la mejora del tiempo y la calidad del servicio ofrecido. ",methodology,42727bcff64fe06ea606218b1051a06fdd3f444734289fce482a79a8280302d0,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/4781,assessment_limitation,limitation_documented,72,"CAPITULO III: MARCO METODOLOGICO 
+ 
+ 
+3.1 Diseño de la investigación 
+3.1.1. Tipo de investigación 
+Según Hernández et al. (2014), la investigación básica tiene como finalidad incrementar 
+los conocimientos teóricos existentes, sin preocuparse de su aplicación inmediata . Al 
+llevarse a cabo con un enfoque cuantitativo, el investigador utilizó modelos organizados 
+que facilitan el análisis de hipótesis o, si no existían, la recopilación de evidencias que 
+respaldaran los principios de la  investigación. Este enfoque se distingu ió por la 
+meticulosidad en la implementación del diseño, la creación de hipótesis basadas en el 
+problema y el marco teórico, así como el uso de datos numéricos para evaluar de forma 
+objetiva las interacciones entre diferentes variables. 
+En esta investigación se utilizó este tipo de investigación, porque el objetivo es 
+presentar una correlación entre la gestió",methodology,42727bcff64fe06ea606218b1051a06fdd3f444734289fce482a79a8280302d0,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/2300,application_stage,no_real_application_documented,47,"datos  
+ 
+Cuestionarios 
+El instrumento utilizado fue el cuestionario dirigido a los a bogados 
+especialistas en derecho ci vil inscritos en el Colegio de Abogados de Tacna, 
+para evaluar Argumentación Jurídica y la pertinencia de las decisiones 
+adoptadas por los Jueces de Paz Letrado.  
+ ",methodology,9998c5a3a373e69460a24c23cf9251771928575675fd6d5dd36eec21d971d15b,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/2300,context,context_documented,51,"dológicos que se considere pertinente. Desde la dimensión ontológ ica el 
+problema existe en la realidad con respecto la argumentación jurídica y la 
+pertinencia de las decisiones adoptadas por los Jueces de Paz Letrado. La 
+unidad de análisis son los Jueces de Paz Letrado del Distrito Judicial de Tacna. 
+ 
+Desde la perspecti va axiológica se sostiene la importancia de demostrar 
+la práctica de los valores que tiene que tener el juez en el momento de la toma 
+de decisiones, como la probidad, la transparencia, el respeto, sobre todo la 
+equidad. Asimismo, desde la perspectiva socio lógica, el presente estudio hará 
+notar el impacto en la sociedad, ya que si las decisiones judiciales son producto 
+sobre todo de una sólida argumentación jurídica, entonces, se beneficiará en 
+alguna medida la comunidad en general.  
+ 
+ 
+ 
+ ",methodology,9998c5a3a373e69460a24c23cf9251771928575675fd6d5dd36eec21d971d15b,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/2300,outcome,outcome_documented,52,"RESULTADOS 
+ 
+5.1 Presentación 
+En el presente capitulo se consideran los resultados a nivel de variables, 
+dimensiones e indicadores, que se han obtenido después haber procesado los 
+datos provenientes de la recolección de información, mediante la estadística 
+descriptiva, con el objetivo de contrastar las hipótesis  
+ 
+5.2  Presentación, análisis e interpretación de resultados 
+ 
+5.2.1  Análisis descriptivo de  la variable independiente:  
+Variable Independiente: Argumentación Jurídica 
+ 
+Tabla 7    
+Argumentación jurídica 
+Categoría Frecuencia Porcentaje 
+Porcentaje 
+acumulado 
+Inadecuada 10 14,7 14,7 
+Regularmente 
+adecuada 46 67,6 82,4 
+Adecuada 12 17,6 100,0 
+Total 68 100,0   
+Fuente: Matriz de Sistematización de Datos 
+ 
+Interpretación  
+Como se observa en la Tabla 7, los Ab ogados especialistas en derecho 
+civil inscritos en el Colegio de Abogados de Tacna, el 14,7  % manifiestan",results,9998c5a3a373e69460a24c23cf9251771928575675fd6d5dd36eec21d971d15b,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/2300,assessment_limitation,limitation_documented,41,"MARCO METODOLÓGICO 
+ 
+3.1 Tipo y diseño de la investigación 
+ 
+3.1.1 Tipo del diseño 
+El tipo de investigación es básica o fundamental, porque está orientada a 
+profundizar las variables de estudio sobre la argumentación Jurídica y la 
+pertinencia de las decisiones adoptadas por los Jueces de Paz Letrado del 
+Distrito Judicial de Tacna.   
+ 
+3.1.2 Diseño de investigación 
+La presente investigación es de diseño no experimental. 
+Asimismo, el nivel de investigación es explicativo; porque estudia la 
+relación entre las variables 1 y 2, es decir,  que indica porqu é la variable 
+independiente influye en la dependiente, en este caso la  argumentación 
+jurídica y la pertinencia de las decisiones adoptadas por los Jueces de Paz 
+Letrado.  
+X 
+M                    
+Y 
+ 
+Donde:  
+M : Muestra  
+X : Variable: Argumentación jurídica 
+Y : Variable: Pertinencia de las decisiones adoptadas por los Juec",methodology,9998c5a3a373e69460a24c23cf9251771928575675fd6d5dd36eec21d971d15b,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/2383,application_stage,no_real_application_documented,100,"MARCO METODOLÓGICO 
+ 
+3.1.  TIPO Y DISEÑO DE LA INVESTIGACIÓN 
+ 
+3.1.1. Tipo de investigación  
+El estudio se identifica como investigación básica, debido a que el 
+presente estudio busca ampliar y profundizar los conocimientos existentes 
+acerca de la cultura tributaria. Asimismo, por el fin que persigue, ofrecer 
+información que resulte útil para elevar la cultura tributaria y promover el 
+cumplimiento de obligaciones tributarias formales en los comerciantes del 
+centro comercial Coronel Mendoza de la ciudad de Tacna. 
+ 
+3.1.2. Diseño de investigación 
+El presente estudio de acuerdo a la naturaleza o materia de 
+investigación, responde a una investigación no  experimental transversal. 
+Responde a los diseños no experimentales, porque no recurre a la 
+manipulación de alguna de las variables en estudio, sino que éstas se 
+analizan tal y como suceden en la realidad. Responde a los estudio",methodology,04900ab37a9510ebdc2ad1b5b7dd5d1f27672fa91b80ed983813e77c7c05eb9e,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/2383,context,context_documented,159,"CONCLUSIONES 
+ 
+1.      El nivel de cultura tributaria influye significativamente en el 
+cumplimiento de obligaciones tributarias formales en los comerciantes 
+del centro comercial Coronel Mendoza de la ciudad de Tacna, año 
+2015, en lo referente a que la mayoría de los comerciantes no tienen 
+una actitud favorable hacia el cumplimiento de las obligaciones 
+tributarias, así como no tienen una sólida formación en valores.  
+ 
+2.      La actitud influye significativamente en el cumplimiento de 
+obligaciones tributarias formales en los comerciantes del Centro 
+comercial coronel Mendoza de la ciudad de Tacna, año 2015, ya qu e 
+no tienen una total predisposición para cumplir con las normas 
+tributarias, debido a que no valoran la importancia de la recaudación 
+fiscal.  
+ 
+3.      El cumplimiento voluntario influye significativamente en el 
+cumplimiento de obligaciones tributarias form ales e",conclusions,04900ab37a9510ebdc2ad1b5b7dd5d1f27672fa91b80ed983813e77c7c05eb9e,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/2383,outcome,outcome_documented,160,"147 
+ 
+2015, ya que los comerciantes no sienten que tienen algún beneficio 
+con el pago de sus tributos.  
+ 
+4.      La educación tributaria influye significativamente en el cumplimiento 
+de obligaciones tributarias formales en los comerciantes del Centro 
+comercial coronel Mendoza de la ciudad de Tacna, año 2015, ya que 
+no están informados sólidamente sobre temas tributarios.  
+ 
+5.      La formación en valores influye significativamente en el 
+cumplimiento de obligaciones tributarias formales en los comerciantes 
+del centro comercial Coronel Mendoza de la ciudad de Tacna, año 
+2015, ya  que no demuestran una óptima conducta en lo referente al 
+cumplimiento de las obligaciones fiscales.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,04900ab37a9510ebdc2ad1b5b7dd5d1f27672fa91b80ed983813e77c7c05eb9e,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/2383,assessment_limitation,limitation_documented,116,"merciantes del centro 
+comercial Coronel Mendoza, algunas veces buscan informarse sobre 
+temas tributarios; sin embargo, no desarrollan buenas prácticas de cultura 
+tributaria.    
+ ",results,04900ab37a9510ebdc2ad1b5b7dd5d1f27672fa91b80ed983813e77c7c05eb9e,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/933,application_stage,no_real_application_documented,103," 94   
+ 
+Seguidamente colocamos sobre la misma superficie dentinaria   
+hipoclorito de sodio al 5 %  con el auxilio  de un aplicador 
+desechable por 60 segundos, para posteriormente lavarla con un 
+spray aire-agua de la jeringa triple por 20 segundos, al final de 
+los cuales se procedió a secar la antes mencionada superficie 
+con un chorro de aire por 5 segundos , evitando resecar  la  
+dentina. (Figura 35 y 36) 
+    
+          Figura 35 
+     
+   Figura 36 
+",methodology,ada71ecb81a8f093ffaed8e8270d56b5743d8b254c88a6c45a4d1162d941a959,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/933,context,context_documented,83,"METODOLOGÍA DE LA INVESTIGACIÓN 
+ 
+3.1 TIPO DE DISEÑO DE INVESTIGACIÓN 
+El tipo de  diseño de la investigación es experimental, comparativo, 
+transversal y relacional. 
+ 
+ 3.2 ÁMBITO DE ESTUDIO:  
+El estudio se realizó en la ciudad de Tacna, en los  laboratorios de la 
+Facultad de Ciencias de la Salud, Escuela  Profesional de 
+Odontología y la Facultad de ingeniería, Escuela de  Metalurgia de la 
+Universidad  Nacional Jorge Basadre Grohmann. 
+ 
+3.3.  MUESTRA: 
+La muestra estuvo conformada por 40 terceros molares  humanos  
+los que fueron extraídos por motivos ortodoncicos, periodontales o 
+protéticos, libres de caries, de restauraciones,  y fracturas o fisuras, 
+extraídos a pacientes en una faja etárea de 20 a 30 años de edad , 
+conservados en formalina al 2% por 24 horas y posteri ormente en ",methodology,ada71ecb81a8f093ffaed8e8270d56b5743d8b254c88a6c45a4d1162d941a959,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/933,outcome,outcome_documented,138,"CONCLUSIONES 
+                          
+PRIMERA 
+• La aplicación del hipoclorito de sodio sobre la dentina resulta 
+eficaz para la resistencia adhesiva cuando se le utiliza 
+previamente a la aplicac ión del sistema adhesivo de 5ta 
+generación, ocurriendo lo contrario cuando se le utiliza con un 
+adhesivo de 6ta generación. 
+ 
+SEGUNDA 
+• Hecha la prueba de resistencia adhesiva a la trac ción, 
+aplicando sobre la superficie dentinaria un adhesivo de 5ta 
+generación, se obtuvo un valor promedio de 10,4120 MPa, y 
+cuando se em pleó un sistema adhesivo de 6ta g eneración el 
+valor promedio fue de 15,4320 MPa. 
+TERCERA  
+• Hecha la prueba de resistencia adhesiva a la tracción, con  la 
+aplicación de hipoclorito de sodio al 5% sobre la superficie 
+dentinaria  asociado a un sistema adhesivo de 5ta g eneración, 
+se obtuvo un valor promedio de 17, 1880 MPa, y cuando se ",conclusions,ada71ecb81a8f093ffaed8e8270d56b5743d8b254c88a6c45a4d1162d941a959,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/933,assessment_limitation,limitation_documented,130," 121   
+ 
+DISCUSIÓN 
+ 
+Uno de los puntos  importantes  a la hora de comparar  los resultados  de 
+la fuerza de adhesión  entre los diferentes estudios, es valorar el tipo  de 
+prueba de fuerza  que se ha utilizado. Esta puede  ser de resistencia al 
+corte, tracción,  torsión o una combinación de los  ya mencionados. En 
+nuestra investigación, la prueba  que se realizó fue,  de resistencia a la 
+tracción  ya que esta es la prueba más común para realizar pruebas de 
+adhesión. 
+En el presente estudio se hallaron diferencias significativas  entre cada 
+uno de los grupos,  donde la dentina tratada  con hipoclorito de sodio  al 
+5% después del grabado ácido  y  un adhesivo de  5ta generación 
+presentó mayor resistencia a la tracción, mientras que en el grupo donde 
+fue utilizado el hipoclorito de sodio al 5% asociado a un adhesivo  de 6ta  
+generación  presentó una disminución de la resistenci",results,ada71ecb81a8f093ffaed8e8270d56b5743d8b254c88a6c45a4d1162d941a959,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/252,application_stage,no_real_application_documented,34," 
+26 
+ 
+Se definió como control a toda gestante a término con una 
+ganancia adecuada de peso durante el embarazo de acuerdo al 
+IMC pregestacional cuyo parto se atendió en el servicio de 
+Obstetricia del Hospital Hipólito Unanue de Tacna  en el periodo 
+enero - junio del 2018.  
+ 
+3.2.2 MUESTRA 
+ 
+La muestra está constituida por las madres gestantes  a término 
+que tuvieron su parto en el Hospital Hipólito Unanue Tacna y  
+cumplen los criterios de inclusión y exclusión.  De acuerdo a la 
+revisión de los datos consignados en las historias clínicas con 
+los criterios de inclusión y exclusión, se obtuvieron 703 casos 
+aptos para el estudio. 
+ 
+ 
+A. CRITERIOS DE INCLUSIÓN: 
+ Gestantes a término con una ganancia de peso  en el 
+embarazo, según su IMC pregestacional  cuyo parto haya 
+sido atendido en el Hospital Hipólito Unanue Tacna en el 
+periodo enero-junio del 2018  
+ 
+ Primer control pr",methodology,0a55722154865a71ea2bbaeb1bbdb4867ddef97f59deb6c273b1b07af3d5ec33,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/252,context,context_documented,33,"DISEÑO METODOLÓGICO 
+ 
+3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN 
+ 
+El diseño de investigación es un  estudio retrospectivo, transversal, 
+analítico, de casos y controles. 
+ 
+3.2 POBLACIÓN Y MUESTRA 
+ 
+     3.2.1 POBLACIÓN 
+ 
+La población de estudios serán las madres gestantes a término 
+cuyo parto se atendieron  en el servicio de Obstetricia d el 
+Hospital Hipólito Unanue de Tacna en el periodo enero - junio del 
+2018. Durante el periodo del estudio se registraron un total de 
+1186 partos en gestantes a término. 
+ 
+Se definió como caso a toda gestante a término con una 
+ganancia de peso  durante el embarazo , en déficit o en exceso, 
+de acuerdo al IMC pregestacional  cuyo parto que se atendió en 
+el servicio de Obstetricia del Hospital Hipólito Unanue de Tacna  
+en el periodo enero - junio del 2018.  
+ ",methodology,0a55722154865a71ea2bbaeb1bbdb4867ddef97f59deb6c273b1b07af3d5ec33,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/252,outcome,outcome_documented,81,"CONCLUSIONES 
+ 
+1. La ganancia inadecuada de peso en el embarazo a término se asocia 
+con IMC pregestacional , y  no está asociado con edad  materna, talla  
+materna, peso pregestacional, N° CPN y edad gestacional 
+ 
+2. La baja ganancia peso en el embarazo a término se asocia  
+negativamente con  desproporción céfalo pélvica , y no está asociado 
+con tipo de parto, desgarro perineal, hemorragia pos parto, hipertensión 
+inducida por el embarazo y diabetes gestacional.  
+ 
+ 
+3. La baja ganancia peso en el embarazo a término no está asocia con 
+complicaciones perinatales. 
+ 
+ 
+4. La excesiva ganancia peso en el embarazo a término se asocia 
+positivamente con parto por cesárea, hemorragia pos parto y 
+desproporción céfalo pélvica, y no está asociado con desgarro perineal, 
+hipertensión inducida por el embarazo y diabetes gestacional.  
+ 
+ 
+5. La excesiva ganancia peso en el embarazo a términ",conclusions,0a55722154865a71ea2bbaeb1bbdb4867ddef97f59deb6c273b1b07af3d5ec33,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/252,assessment_limitation,limitation_documented,43," 
+35 
+ 
+GRÁFICO N°1 
+ 
+INCIDENCIA DE GANANCIA DE PESO EN GESTANTES A TÉRMINO 
+EN EL HOSPITAL HIPÓLITO UNANUE DE TACNA EN EL  
+PERIODO ENERO – JUNIO DEL 2018 
+ 
+ 
+ 
+Fuente: Historias clínicas del archivo del Hospital Hipólito Unanue de Tacna  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+",results,0a55722154865a71ea2bbaeb1bbdb4867ddef97f59deb6c273b1b07af3d5ec33,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,

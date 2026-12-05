@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12969/3083": {
+    "record_id": "hdl:20.500.12969/3083",
+    "application_status": "real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "a8eb86f85803353d504804335d3e8e04fcb6df9ff29e76a7f65f7ae7db731a79",
+    "pdf_pages": 167,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T11:08:39.075130+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "2754ad6a55e0b6857683da3cd281ebf1ae67a57c582e51860d95ead1c5e639fc",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "real_application_documented",
+        "page": 84,
+        "quote": "67 \n \n  \n \n4.2 Diseño de la Presentación de los Resultados \n \nLos resultados se presentaron de manera resumida en cada una de las \ndimensiones de las dos variables, además para cada pregunta que conforma la \ndimensión se presentaron los resultados descriptivos; después se efectuó el \ncontraste de las hipótesis , que han servido de base para el desarrollo de las \ndiscusiones respectivas. \n \n \n4.3 Resultados \n \n4.3.1 Resultados de la variable “Marketing Relacional” \n \nEn la Tabla 4 y Figura  7 se presentan los resultados afines con la \ndimensión “Necesidades del cliente”, de donde el 73,2% de los clientes del BCP – \nAgencia Tacna consideran de nivel regular la atención de sus necesidades por \nparte de la entidad, el 15,7% de nivel adecuado y el 11,0 % de nivel inadecuado; \npor tanto la mayoría considera que tiene cierta incomodidad con el servicio \nfinanciero prestado, pues sus expectativa",
+        "section": "results",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 128,
+        "quote": "111 \n \n  \n \nTabla 34 \nContraste de hipótesis general \nAjuste del modelo \nModelo \nLogaritmo de la \nverosimilitud -2 Chi-cuadrado gl Sig. \nSólo intersección 66,521    \nFinal 11,077 55,444 1 0,000 \n \nPseudo R cuadrado \nCox y Snell 0,135 \nNagelkerke 0,181 \nMcFadden 0,105 \nNota: Ambos cuestionarios \n \n \n4.6 Discusión de Resultados \n \nConsiderando el análisis del trabajo de campo efectuado, se encontró que \nexiste influencia del marketing relacional  sobre la imagen corporativa del Banco \nde Crédito  del Perú – Agencia Tacna, puesto que se obtuvo un valor de chi -\ncuadrado = 55,444 (p = 0,000), y un valor de R 2 de Nagelkerke = 0,181, que \nimplica que en un 18,1% los cambi os en la imagen de la entidad se generan por \nlas variaciones de las estrategias de marketing relacional; por tanto, si la entidad \ndesea priorizar la mejora de su imagen como entidad frente a sus clientes y a la \ncomunidad,",
+        "section": "results",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 131,
+        "quote": "CONCLUSIONES \n \n \nPrimera \n \nExiste influencia del marketing relacional  sobre la imagen corporativa del \nBanco de Crédito  del Perú – Agencia Tacna, 2022, dado qu e se obtuvo un chi -\ncuadrado = 55,444 (p = 0,000) y un R2 de Nagelkerke = 0,181, que implica que en \nun 18,1% los cambios en la imagen de la entidad se generan por las variaciones de \nlas estrategias de marketing relacional; además el 57,0% de los clientes \nconsideran de nivel regular la aplicación de estrategias de marketing relacional de \nparte de la entidad, siendo la dimensión más destacada la “Gestión de la base de \ndatos”; el 52,8% considera de nivel regular la imagen corporativa de la entidad, y \nla dimensión más destacada los “Servicios ofertados”. \n \nSegunda \n \nExiste influencia de las necesidades del cliente sobre la imagen corporativa \ndel Banco de Crédito del Perú – Agencia Tacna, 2022, dado que se obtuvo un chi-\n",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 73,
+        "quote": "MARCO METODOLÓGICO \n \n \n3.1 Hipótesis  \n \n3.1.1 Hipótesis General \n \nEl marketing relacional i nfluye en la imagen corporativa del Banco de \nCrédito del Perú – Agencia Tacna, 2022. \n \n3.1.2 Hipótesis Específicas \n \na) Las necesidades del cliente influyen en la imagen corporativa del Banco de \nCrédito del Perú – Agencia Tacna, 2022. \nb) La gestión de la base de cliente s in fluye en la imagen corporativa del \nBanco de Crédito del Perú – Agencia Tacna, 2022. \nc) La satisfacción del cliente influye en la imagen corporativa del Banco de \nCrédito del Perú – Agencia Tacna, 2022. \nd) La retención del cliente influye en la imagen corporat iva del Banco de \nCrédito del Perú – Agencia Tacna, 2022. ",
+        "section": "methodology",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

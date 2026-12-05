@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/3084": {
+    "record_id": "hdl:20.500.12510/3084",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "17dc6b93e0620d2cbab1a37aaf9c37da9cafa41249affdd4d133da123a678826",
+    "pdf_pages": 255,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:36:08.598610+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "33bea2abffbeaffee26fb023f66b424eb25a42091cbfee75049bf139d189c284",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 32,
+        "quote": "Metodología \ndel programa \n Sesiones \n Materiales \n Duración \n Modalidad \n \n11-24 \n",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 126,
+        "quote": "CONCLUSIONES Y RECOMENDACIONES \n5.1. CONCLUSIONES \n La percepción que los docentes del nivel primario presentan\nsobre el empleo de un programa educativo basado en la\nconciencia plena (mindfulness) para reducir el nivel de estrés es\npositiva (87,62 %).\n La percepción de los docentes del nivel primario sobre los\nconceptos del programa educativo para reducir el nivel de estrés\nes positiva (89,52 %).\n La percepción de los docentes del nivel primario sobre la\nestructura del programa educativo para reducir el nivel de estrés\nes positiva (88,57 %).\n La percep ción de los docentes del nivel primario sobre la\nmetodología del programa educativo para reducir el nivel de\nestrés es positiva (78,10 %).\n La percepción de los docentes del nivel primario sobre los\nresultados del programa educativo para reducir el nivel de estrés\nes positiva (80,95 %).",
+        "section": "conclusions",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 127,
+        "quote": "114 \n \n La apreciación personal de los docentes del nivel primario sobre \nel programa educativo para reducir el nivel de estrés es positiva \n(85,71 %). \n \n El empleo del programa educativo en escolares, basado en la \nconciencia plena (mindfulness) para reducir el nivel de estrés, es \npositiva, (p = 0,008 < 0,05). \n \n \n \n  ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 119,
+        "quote": "106 \n \nautoridades de cada institución de manera presencial y virtual con el fin \nde facilitar el llenado de los instrumentos. \n \n- Tabla N° 0 5, en relación a la percepción de los docentes sobre la \naplicación del programa educativo basado en la conciencia plena \n(Mindfulness) para reducir el estrés en los escolares, se observa que el \n87,62% de docentes presentó una percepción positiva, mientras que la \npercepción negativa fue repr esentando por el 12,38% del total de \nencuestados. \n \nEstos datos son reforzados en diferentes investigaciones como la de \nCandel L.; (51), Las técnicas de relajación y meditación, su aplicación \nen el aula y sus beneficios en el alumnado de educación primaria . Un \nestudio de enfoque mixto de España (2020), da como Resultados, que \nla aplicación de técnicas de relajación y meditación en el aula mejora \nla atmósfera del aula, los niveles de concentración de ",
+        "section": "results",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

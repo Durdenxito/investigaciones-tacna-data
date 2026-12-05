@@ -6,9 +6,10 @@
   <meta name="description" content="Seis reportes de investigaciones UNJBG y UPT sobre Tacna, con filtros de universidad, año, mes y día.">
   <title>Investigaciones sobre Tacna</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23193b38'/%3E%3Ctext x='16' y='23' text-anchor='middle' fill='white' font-family='sans-serif' font-size='24'%3ET%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
-  <script src="core.js" defer></script>
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=progressive1">
+  <script src="core.js?v=progressive1" defer></script>
+  <script src="analysis.js?v=progressive1" defer></script>
+  <script src="app.js?v=progressive1" defer></script>
 </head>
 <body>
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -45,9 +46,25 @@
     <form class="filters" id="filters" aria-label="Filtrar investigaciones">
       <label>Universidad<select id="university"><option value="">Todas las universidades</option></select></label>
       <label>Año<select id="year"><option value="">Todos los años</option></select></label>
-      <label>Mes<select id="month" title="Selecciona un año con meses disponibles" disabled><option value="">Todos los meses</option></select></label>
+      <label>Resultado del PDF<select id="level"><option value="">Todos los resultados</option><option value="real_application_documented">Aplicación real documentada</option><option value="no_real_application_documented">Sin aplicación documentada en la evidencia revisada</option><option value="insufficient_evidence">Evidencia insuficiente</option><option value="not_analyzed">Pendiente de análisis</option><option value="error">Error de procesamiento</option></select></label>
+      <label>Facultad<select id="faculty"><option value="">Todas</option></select></label>
+      <label>Escuela<select id="school"><option value="">Todas</option></select></label>
+      <details class="advanced-filters"><summary>Más filtros académicos y temporales</summary><div class="advanced-grid">
       <label>Día<select id="day" title="Selecciona un mes con días disponibles" disabled><option value="">Todos los días</option></select></label>
-      <label>Madurez estimada<select id="level"><option value="">Todos los niveles</option><option value="sin_evidencia">Sin evidencia textual detectada</option><option value="piloto">Indicios de prototipo / piloto</option><option value="produccion">Indicios de producción</option><option value="sin_resumen">Resumen no disponible</option></select></label>
+      <label>Mes<select id="month" title="Selecciona un año con meses disponibles" disabled><option value="">Todos los meses</option></select></label>
+      <label>Programa<select id="program"><option value="">Todos</option></select></label>
+      <label>Nivel académico<select id="degree_level"><option value="">Todos</option></select></label>
+      <label>Tema (contiene)<input id="topic" type="search" list="topic-options" placeholder="Ej. Agua"><datalist id="topic-options"></datalist></label>
+      <label>Finalidad informada<select id="purpose"><option value="">Todas</option></select></label>
+      <label>Enfoque<select id="approach"><option value="">Todos</option></select></label>
+      <label>Tipo de aporte<select id="contribution"><option value="">Todos</option></select></label>
+      <label>Procesamiento<select id="processing_status"><option value="">Todos</option><option value="pending">Pendiente</option><option value="completed">Procesada</option><option value="error">Error</option></select></label>
+      <label>Revisión<select id="review_status"><option value="">Todas</option></select></label>
+      <label>Publicación desde<input id="publication_from" type="number" min="1900" max="2100" placeholder="Año"></label>
+      <label>Publicación hasta<input id="publication_to" type="number" min="1900" max="2100" placeholder="Año"></label>
+      <label>Ejecución desde<input id="execution_from" type="number" min="1900" max="2100" placeholder="Año documentado"></label>
+      <label>Ejecución hasta<input id="execution_to" type="number" min="1900" max="2100" placeholder="Año documentado"></label>
+      </div></details>
       <label class="search-label"><span class="visually-hidden">Buscar un estudio</span><span class="search-field"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input id="search" type="search" placeholder="Buscar por título, autor o tema…"></span></label>
       <button type="reset" class="reset"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-reset"/></svg>Limpiar filtros</button>
     </form>
@@ -55,18 +72,24 @@
       <p id="status" role="status" aria-live="polite">Consultando las investigaciones…</p>
       <details class="data-info"><summary>Sobre los datos</summary><div class="data-info-content"><p>Selección por la palabra Tacna en título, resumen o materias. La mención no certifica el lugar de ejecución ni representa toda la producción regional.</p><p id="coverage" class="scope"></p><p id="time-coverage" class="scope date-note"></p></div></details>
     </div>
+    <p id="analysis-updated" class="scope" role="status"></p>
+    <p id="analysis-coverage" class="scope"></p>
+    <p class="scope">La finalidad aplicada no prueba ejecución real. Facultad, escuela y fechas de ejecución requieren información documentada. Las equivalencias organizativas verificadas no acreditan adscripción histórica; los datos desconocidos no se deducen del título ni de la fecha de publicación.</p>
     <button id="retry" type="button" hidden>Reintentar descarga</button>
     <section id="panorama" data-report aria-labelledby="panorama-title" hidden>
       <h2 id="panorama-title" class="visually-hidden">Panorama de investigaciones</h2>
       <div class="metrics">
         <article class="metric"><div class="metric-heading"><p>Investigaciones</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-catalog"/></svg></div><strong id="total">—</strong></article>
-        <article class="metric"><div class="metric-heading"><p>Señales de aplicación</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-application"/></svg></div><strong id="applied">—</strong></article>
-        <article class="metric"><div class="metric-heading"><p>Proporción con señales</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-ratio"/></svg></div><strong id="rate">—</strong></article>
-        <article class="metric"><div class="metric-heading"><p>Señales de producción</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-time"/></svg></div><strong id="production">—</strong></article>
+        <article class="metric"><div class="metric-heading"><p>Aplicaciones documentadas</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-application"/></svg></div><strong id="applied">—</strong></article>
+        <article class="metric"><div class="metric-heading"><p>Aplicación entre análisis concluyentes</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-ratio"/></svg></div><strong id="rate">—</strong></article>
+        <article class="metric"><div class="metric-heading"><p>Analizadas</p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-time"/></svg></div><strong id="production">—</strong></article>
+        <article class="metric"><p>Pendientes</p><strong id="pending">—</strong></article>
+        <article class="metric"><p>Evidencia insuficiente</p><strong id="insufficient">—</strong></article>
+        <article class="metric"><p>Errores de procesamiento</p><strong id="errors">—</strong></article>
       </div>
       <div class="charts">
         <article class="panel year-panel"><div class="panel-heading"><h2>Publicaciones por año</h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-time"/></svg></div><div id="years-chart" class="year-chart" role="list" aria-label="Cantidad de investigaciones por año"></div><p class="chart-note">El año en curso está incompleto.</p></article>
-        <article class="panel"><div class="panel-heading"><h2>Señales de aplicación</h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-application"/></svg></div><div id="levels-chart" class="level-chart" role="list" aria-label="Cantidad por nivel de madurez"></div><p class="chart-note">Indicios en el resumen; no acreditan una implementación.</p></article>
+        <article class="panel"><div class="panel-heading"><h2>Estado del análisis de tesis</h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-application"/></svg></div><div id="levels-chart" class="level-chart" role="list" aria-label="Cantidad por resultado del PDF"></div><p class="chart-note">Clasificación automática sustentada en fragmentos del PDF; pendiente de revisión. No certifica uso actual.</p></article>
       </div>
     </section>
     <section id="tiempo" data-report aria-labelledby="tiempo-title" hidden>
@@ -79,17 +102,17 @@
       </article>
     </section>
     <section id="universidades" data-report aria-labelledby="universidades-title" hidden>
-      <div class="table-heading"><h2 id="universidades-title">Investigaciones por universidad</h2></div>
+      <div class="table-heading"><h2 id="universidades-title">Procedencia académica</h2><label class="grouping">Agrupar por<select id="academic-group"><option value="universidad">Universidad</option><option value="faculty">Facultad</option><option value="school">Escuela</option><option value="program">Programa</option><option value="degree_level">Nivel académico</option></select></label></div>
       <article class="panel"><div id="university-chart" class="bar-chart" role="list" aria-label="Cantidad por universidad"></div>
-        <div class="table-wrap"><table class="summary-table"><caption>Distribución de los registros filtrados</caption><thead><tr><th scope="col">Universidad</th><th scope="col">Registros</th><th scope="col">Participación</th><th scope="col">Con señales textuales</th><th scope="col">Con fecha completa</th></tr></thead><tbody id="university-table"></tbody></table></div>
+        <div class="table-wrap"><table class="summary-table"><caption>Distribución de los registros filtrados</caption><thead><tr><th scope="col" id="academic-column">Universidad</th><th scope="col">Registros</th><th scope="col">Participación</th><th scope="col">Aplicaciones documentadas</th><th scope="col">Con fecha completa</th></tr></thead><tbody id="university-table"></tbody></table></div>
         <details class="report-notes"><summary>Alcance de la comparación</summary><p>UNJBG corresponde a una selección histórica por Tacna; UPT tiene otra fecha de captura. Estos conteos no representan toda la productividad de cada universidad. Una fecha incompleta no indica ausencia de publicaciones.</p></details>
       </article>
     </section>
     <section id="madurez" data-report aria-labelledby="madurez-title" hidden>
-      <div class="table-heading"><h2 id="madurez-title">Señales de aplicación</h2></div>
-      <article class="panel"><div id="maturity-chart" class="bar-chart" role="list" aria-label="Cantidad por señal textual"></div>
-        <div class="table-wrap"><table class="summary-table"><caption>Clasificación de la selección filtrada</caption><thead><tr><th scope="col">Clasificación</th><th scope="col">Registros</th><th scope="col">Porcentaje</th></tr></thead><tbody id="maturity-table"></tbody></table></div>
-        <p class="chart-note">Indicios en el resumen; no acreditan una implementación. Consulta el catálogo para contrastarlos.</p>
+      <div class="table-heading"><h2 id="madurez-title">Estado del análisis de tesis</h2></div>
+      <article class="panel"><div id="maturity-chart" class="bar-chart" role="list" aria-label="Cantidad por resultado del PDF"></div>
+        <div class="table-wrap"><table class="summary-table"><caption>Resultados y pendientes de la selección filtrada</caption><thead><tr><th scope="col">Clasificación</th><th scope="col">Registros</th><th scope="col">Porcentaje</th></tr></thead><tbody id="maturity-table"></tbody></table></div>
+        <p class="chart-note">Clasificación automática sustentada en fragmentos del PDF; pendiente de revisión. No certifica uso actual. Consulta el catálogo para contrastarlos.</p>
       </article>
     </section>
     <section id="temas" data-report aria-labelledby="temas-title" hidden>
@@ -101,7 +124,7 @@
     </section>
     <section id="explorar" data-report aria-labelledby="explorar-title" hidden>
       <div class="table-heading"><h2 id="explorar-title">Catálogo de estudios</h2><p><strong id="results">0</strong> resultados</p></div>
-      <div class="table-wrap"><table><caption class="visually-hidden">Investigaciones filtradas, ordenadas por año y fecha disponible descendentes</caption><thead><tr><th scope="col">Investigación y autores</th><th scope="col">Fecha de publicación</th><th scope="col">Materias</th><th scope="col">Madurez estimada</th><th scope="col">Documento</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <div class="table-wrap"><table><caption class="visually-hidden">Investigaciones filtradas, ordenadas por año y fecha disponible descendentes</caption><thead><tr><th scope="col">Investigación y autores</th><th scope="col">Fecha de publicación</th><th scope="col">Materias</th><th scope="col">Resultado del análisis</th><th scope="col">Documento</th></tr></thead><tbody id="rows"></tbody></table></div>
       <div class="pagination"><p id="page-info" aria-live="polite"></p><div><button id="previous" type="button">← Anterior</button><button id="next" type="button">Siguiente →</button></div></div>
     </section>
     <footer><p>Fuentes: <a href="https://repositorio.unjbg.edu.pe/" target="_blank" rel="noopener noreferrer">UNJBG ↗</a> · <a href="https://repositorio.upt.edu.pe/" target="_blank" rel="noopener noreferrer">UPT ↗</a></p><a id="download" href="https://raw.githubusercontent.com/Durdenxito/investigaciones-tacna-data/main/data/investigaciones_tacna.csv">Descargar CSV ↓</a></footer>

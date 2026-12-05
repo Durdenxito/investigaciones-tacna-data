@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12969/4891": {
+    "record_id": "hdl:20.500.12969/4891",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "partial_ocr",
+    "pdf_sha256": "48003175578a26a009f6b6abad9641adcf8bd1b4838650638ad9a4be01b34891",
+    "pdf_pages": 107,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:32:12.686720+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "514cca03625dcd61f02cbc6620e11cf25dbae2a04185081c2c1a16d35fd22593",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 29,
+        "quote": "28  \nen total 18 placas con 4 discos estériles por placa, que incluyen dos placas de \ncontrol: una positiva y otra negativa. \nExaminando de esta manera el efecto antibacteriano, utilizando los irrigantes de \nSolución de cloro activo y hipoclorito de calcio en concentraciones del 2.5% y del \n5.25%. \n4.3.1 Criterios de inclusión \n \n• Cepa de “Enterococcus Faecalis ATCC 29212” viable \n• Cepa de “Candida albicans ATCC 10231” viable \n• Solución clorada de sodio al 2,5% \n• Solución clorada de sodio al 5,25% \n• Solución de hipoclorito de calcio al 2,5%  \n• Solución de hipoclorito de calcio al 5,25% \n \n \n4.3.2 Criterios de exclusión \n \n• Placas Petri que están contaminadas en la investigación de cultivo. \n• Colonias de Enterococcus faecalis contaminadas. \n• Colonias de Candida albicans contaminadas. \n• Discos de sensibilidad de ceftriaxona en mal estado o contaminados \n• Discos de sensibilidad d",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 28,
+        "quote": "METODOLOGÍA DE LA INVESTIGACIÓN \n \n4.1 Diseño de la Investigación \nExperimental: al ser un estudio in vitro donde introducimos intencionalmente una o \nmás variables (variable independiente) para demostrar si hay un efecto sobre la otra \nvariable (variable dependiente). \nProspectiva: la información fue recopilados y obtenidos de primera fuente. \nTransversal: las variables fueron estudiadas en un determinado momento en el \ntiempo. \n4.2 Ámbito de estudio \n \nEl presente estudio se desarrolló en la Universidad Privada de Tacna específicamente \nen la Facultad de Ciencias de la Salud, en el laboratorio de Microbiología con el \npropósito de evaluar la efectividad antibacteriana del hipoclorito de calcio y el \nhipoclorito de sodio ante biofilm de Enterococcus faecalis y cándida albicans. \n4.3 Muestra y Unidad de Estudio \n \nConformada por las colonias de Enterococcus Faecalis ATCC 29212 y Cándida ",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 52,
+        "quote": "CONCLUSIONES \n \n \n1. Con los datos presentados podemos concluir que tanto en el caso de los biofilms de \nCándida Albicans ATCC 10231 y Enterococcus faecalis ATCC 29212 el \nhipoclorito de calcio al 5,25% demostró tener una eficacia antimicrobiana mayor al \nhipoclorito de calcio al 2,5%. \n2. Con los datos presentados podemos concluir que tanto en el caso de los biofilms de \nCándida Albicans ATCC 10231 y Enterococcus faecalis ATCC 29212 el Solución \nde cloro activo  al 5,25% demostró tener una eficacia antimicrobiana mayor al \nhipoclorito de sodio al 2,5%. \n3. Existieron diferencias (sig.<0,05) entre el hipoclorito de sodio e hipoclorito de calcio \nal 2,5% y 5,25% en su actividad antimicrobiana en los biofilms de Cándida albicans \ny Enterococcus faecalis . Con la prueba PostHoc se pudo identificar q ue estas \ndiferencias estaban presentes entre todos los grupos de análisis. \n4. Entre los gr",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 51,
+        "quote": "50  \ncaracterísticas de los biofilms  estudiados, y las variaciones metodológicas entre los \nestudios podrían explicar por qué el NaClO al 5,25% fue más efectivo en el presente \nestudio, mientras que la concentración al 2,5% mostro resultados adecuados en el estudio \nde Valera MC et al. \nFinalmente, al evaluar si hay diferencia entre la actividad antimicrobiana del hipoclorito \nde calcio al 2,5% y 5,25% y el Solución de cloro activo  al 2,5% y 5,25% frente a los \nbiofilms de Enterococcus faecalis y Cándida albicans, se halló que existieron diferencias \nestadísticamente significativas (sig.<0,05) resultado que coindice con lo hallado por \nCardozo L.R. (12) pero difieren con el autor Gómez C.R. (10) quien halló que la acción \nantibacteriana y antifúngica del hipoclorito de calcio y el Solución de cloro activo fue \nsimilar frente a Enterococcus faecalis y Cándida albicans y con Dutta A. , G",
+        "section": "results",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

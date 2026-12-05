@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/3470": {
+    "record_id": "hdl:20.500.12510/3470",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "274c458756b8f568d354ee3dd8e9e466c96305df35530c71bc125d7d9e5c7d12",
+    "pdf_pages": 160,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:46:33.971573+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "87971b18c42ea8cbbbf93e18e0476452456639715d8bf39de7bd4f2f8b2fcbf2",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 141,
+        "quote": "126 \n4. El cumplimiento de las obligaciones tributarias  sustanciales influyen\ndisminuyendo las acciones que trasgreden las normas tributarias de las\nempresas industriales de Tacna.\n5. Las recomendaciones que surgen de la auditoría tributaria preventiva\ninfluyen en las omisiones que transgreden las normas trib utarias de las\nempresas industriales de Tacna.",
+        "section": "conclusions",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 139,
+        "quote": "de las empresas industriales medianas de la ciudad de Tacna. \nEn el ámbito local, Vargas (2019)  indicó que mediante las \nrecomendaciones basadas en la auditoría tributaria preventiva se \ncontribuye al cumplimiento de la s obligaciones tributarias evitando as í \nincurrir en infracciones y sanciones tributarias  y Apaza (2019), indica que \nexiste una alta relación significativa entre la fiscalización y las infracciones \ntributarias; lo que concuerda con el resultado de la presente investigación. ",
+        "section": "results",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 140,
+        "quote": "CONCLUSIONES \n1. La auditoría tributaria preventiva tiene un efecto positivo en el\ncumplimiento de las obligaciones tributarias por parte de la empresa, lo\nque significa que quienes la adoptan para sus empresas,  cometerán\nmenos infraccione s y por consiguiente disminuirán las sanciones\nimpuestas por la administración tributaria a las empresas industriales\nde la ciudad de Tacna.\n2. Los resultados de la auditoría tributaria preventiva traducidos a\nrecomendaciones relacionadas a las obligaciones tributarias formales,\nemitidas por el auditor, inciden directamente en la tributación de lo s\ncontribuyentes, disminuyendo los actos que transgreden las normas\ntributarias de las empresas industriales de Tacna.\n3. Las recomendaciones que surgen como result ado de la aplicación de\nuna auditoría tributaria independiente referentes a las obligaciones\nformales disminuyen las omisiones que transgreden l",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 72,
+        "quote": "l análisis de los resultados de las tablas.  \nFinalmente, se contrastará la hipótesis y se elaborarán las conclusiones y \nrecomendaciones. ",
+        "section": "methodology",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

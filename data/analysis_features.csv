@@ -3516,7 +3516,7 @@ hdl:20.500.12510/6036,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12510/6037,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6039,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/604,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12510/6040,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6040,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:06:43.619912+00:00,2f86addd2634c0d74367b03a1d522a0dc5cb6631fae6a21a40521686f98cf4f3,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,70
 hdl:20.500.12510/6042,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6043,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6044,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -3620,7 +3620,7 @@ hdl:20.500.12510/6180,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12510/6181,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6183,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6184,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12510/6185,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6185,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:07:43.351294+00:00,811e7372896069fe4dcda0d5e707fbf1aaf4efc5d87102f627179a34abd14aa6,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,b7
 hdl:20.500.12510/6186,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6187,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6188,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -3642,7 +3642,7 @@ hdl:20.500.12510/621,pending,not_analyzed,,,,,not_identified,not_identified,not_
 hdl:20.500.12510/6212,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6214,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6215,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T11:51:07.905914+00:00,428cac095007b8883cfbcd78c72a0c5949ff9362dbac001a68253f5b60352208,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,aa
-hdl:20.500.12510/6217,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6217,completed,real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:04:23.236925+00:00,41c0b6bb0be8258766abc28c9c165b3e56469bcc27c17a62389ec10f27035ee4,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,45
 hdl:20.500.12510/6218,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6219,completed,real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T11:28:57.777388+00:00,2a1df0b84dfb1225d567f086b258fadafd6f1c1e149ea3bf14f83649e0764513,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,ff
 hdl:20.500.12510/622,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -3657,7 +3657,7 @@ hdl:20.500.12510/6229,completed,no_real_application_documented,pending,,,,not_id
 hdl:20.500.12510/623,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6230,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6231,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12510/6232,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6232,completed,real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:05:15.588706+00:00,48f01b4b1e465ae55fcf0c5e9f503cdf406fef284a90e621b1269f3e5b938b14,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,82
 hdl:20.500.12510/6233,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6235,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6236,completed,real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T11:27:47.571680+00:00,8cfbd5c42ff9fbfcebf6ba77a47b2a7bf4bb2dc806aab787d5107f7b6abe67ee,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,70
@@ -3676,7 +3676,7 @@ hdl:20.500.12510/6253,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12510/6255,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6256,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6257,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12510/6258,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6258,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:07:11.410341+00:00,53e011201a5ee1aca065f38cef244b48016396e41f68399091dbd60620f67a55,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,3c
 hdl:20.500.12510/626,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6260,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6261,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -3690,7 +3690,7 @@ hdl:20.500.12510/6269,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12510/627,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6270,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6275,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T09:53:36.438651+00:00,bbb89c92708c6756372fb1fd736396dde521a24fbfb641476d25356324c83e52,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,28
-hdl:20.500.12510/6276,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6276,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:03:25.776392+00:00,2083e2d933e5fd31cc7e880480e2da9dcd2ad820181e962520f1c3e2bcd394bc,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,9a
 hdl:20.500.12510/6278,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T12:01:38.890057+00:00,c1aa2616ccc3e719722afde45b9c35158114552a21337739c4e490cff0e77e35,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,09
 hdl:20.500.12510/628,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/629,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -7000,7 +7000,7 @@ hdl:20.500.12969/4955,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12969/4956,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/4957,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/4958,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/4959,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/4959,completed,no_real_application_documented,pending,Facultad de Ciencias Empresariales,,Ingeniería Comercial,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/4959?show=full,,qwen2.5:7b-instruct,2026-12-05T12:05:38.066288+00:00,b4f61ee45a6db2b68c5fcdd75bca70f4dfd783a96f56c7444388298fae21dcae,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,a5
 hdl:20.500.12969/496,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/4961,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/4962,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -7212,7 +7212,7 @@ hdl:20.500.12969/5235,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12969/5239,completed,no_real_application_documented,pending,"Facultad de Educación, Ciencias de la Comunicación y Humanidades",,Psicología,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5239?show=full,,qwen2.5:7b-instruct,2026-12-05T11:49:54.231264+00:00,eed0a9d32fec1e320d43b9b34fa56e206fd49e01d1751f4c328a51d405caf019,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,5b
 hdl:20.500.12969/524,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5240,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5241,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/5241,completed,no_real_application_documented,pending,"Facultad de Educación, Ciencias de la Comunicación y Humanidades",,Ciencias de la Comunicación,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5241?show=full,,qwen2.5:7b-instruct,2026-12-05T12:06:12.941800+00:00,a2a8ad75e43d4c409753e32dcff3edcf062c6d0a0dd711468a700358b77622aa,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,a0
 hdl:20.500.12969/5242,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5243,completed,no_real_application_documented,pending,"Facultad de Educación, Ciencias de la Comunicación y Humanidades",,Psicología,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5243?show=full,,qwen2.5:7b-instruct,2026-12-05T11:55:07.762625+00:00,eca77ffbeb4c9ec933e325b69c632309a2fa60c7d44682b759d51d6e320faa19,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,be
 hdl:20.500.12969/5244,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,

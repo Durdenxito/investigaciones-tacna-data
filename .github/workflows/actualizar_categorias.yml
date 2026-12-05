@@ -1,0 +1,31 @@
+name: Actualizar categorias academicas
+on:
+  schedule:
+    - cron: '17 6 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: investigaciones-tacna
+  cancel-in-progress: false
+jobs:
+  academic-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: --require-hashes -r requirements.lock.txt
+      - run: python etl/academic_metadata.py --university UNJBG
+      - run: python etl/academic_metadata.py --university UPT
+      - name: Publicar categorias verificadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/academic_metadata.json data/academic_dimensions.json data/academic_dimensions.json.gz
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "data: refresh qualified academic categories [skip ci]"
+          git pull --rebase origin main
+          git push

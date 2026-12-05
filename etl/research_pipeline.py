@@ -1,6 +1,7 @@
 """Recolecta ambas universidades y publica el modelo web y Power BI."""
 import argparse
 import json
+import re
 import requests
 from pathlib import Path
 from repository_metadata import collect_repository_records, RepositoryClient
@@ -33,9 +34,15 @@ def main():
         raw, coverage = collect_repository_records(config)
     if args.enrich_limit < 0:
         parser.error('--enrich-limit must be nonnegative')
+    cache_path = root / 'data/academic_metadata.json'
+    academic_cache = json.loads(cache_path.read_text(encoding='utf-8'))['records'] if cache_path.exists() else {}
     enriched, attempts = [], 0
     metadata_client = RepositoryClient()
     for row in raw:
+        handle = row.get('handle') or next(iter(re.findall(r'20\.500\.\d+/\d+', row.get('enlace',''))), '')
+        cached = academic_cache.get('hdl:' + handle)
+        if cached and not row.get('academic_metadata'):
+            row = {**row, **{key:cached[key] for key in ('academic_metadata','academic_source','document_types')}}
         if attempts < args.enrich_limit and (not args.enrich_university or row['universidad'] == args.enrich_university):
             attempts += 1
             try:

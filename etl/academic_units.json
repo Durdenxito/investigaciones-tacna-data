@@ -82,5 +82,461 @@
     "source_url": "https://www.gob.pe/institucion/unjbg/normas-legales/8119759-5746-2026-un-jbg",
     "mapping_type": "current_organization",
     "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería de Minas",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería de Minas",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Metalúrgica y Materiales",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Metalúrgica y Materiales",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Mecánica",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Mecánica",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Química",
+    "faculty": "Facultad de Ingeniería",
+    "school": "Escuela Profesional de Ingeniería Química",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ciencias Contables y Financieras",
+    "faculty": "Facultad de Ciencias Jurídicas y Empresariales",
+    "school": "Escuela Profesional de Ciencias Contables y Financieras",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Contabilidad",
+    "faculty": "Facultad de Ciencias Jurídicas y Empresariales",
+    "school": "Escuela Profesional de Ciencias Contables y Financieras",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ciencias Administrativas",
+    "faculty": "Facultad de Ciencias Jurídicas y Empresariales",
+    "school": "Escuela Profesional de Ciencias Administrativas",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Derecho y Ciencias Políticas",
+    "faculty": "Facultad de Ciencias Jurídicas y Empresariales",
+    "school": "Escuela Profesional de Derecho y Ciencias Políticas",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Comercial",
+    "faculty": "Facultad de Ciencias Jurídicas y Empresariales",
+    "school": "Escuela Profesional de Ingeniería Comercial",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Agronomía",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Agronomía",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Medicina Veterinaria y Zootecnia",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Medicina Veterinaria y Zootecnia",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería en Economía Agraria",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Ingeniería en Economía Agraria",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Economía Agraria",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Ingeniería en Economía Agraria",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería en Industrias Alimentarias",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Ingeniería en Industrias Alimentarias",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Pesquera",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Ingeniería Pesquera",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Ambiental",
+    "faculty": "Facultad de Ciencias Agropecuarias",
+    "school": "Escuela Profesional de Ingeniería Ambiental",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Obstetricia",
+    "faculty": "Facultad de Ciencias de la Salud",
+    "school": "Escuela Profesional de Obstetricia",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Enfermería",
+    "faculty": "Facultad de Ciencias de la Salud",
+    "school": "Escuela Profesional de Enfermería",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Medicina Humana",
+    "faculty": "Facultad de Ciencias de la Salud",
+    "school": "Escuela Profesional de Medicina Humana",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Odontología",
+    "faculty": "Facultad de Ciencias de la Salud",
+    "school": "Escuela Profesional de Odontología",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Farmacia y Bioquímica",
+    "faculty": "Facultad de Ciencias de la Salud",
+    "school": "Escuela Profesional de Farmacia y Bioquímica",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación de Lengua y Literatura",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación de Lengua y Literatura",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación de Matemática y Computación",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación de Matemática y Computación",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación de Ciencias Naturales",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación de Ciencias Naturales",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación de Idioma Extranjero",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación de Idioma Extranjero",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación de Ciencias Sociales",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación de Ciencias Sociales",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación Inicial",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación Inicial",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Educación Primaria",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Educación Primaria",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ciencias de la Comunicación",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Ciencias de la Comunicación",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Historia",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Historia",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Psicología",
+    "faculty": "Facultad de Educación, Comunicación y Humanidades",
+    "school": "Escuela Profesional de Psicología",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Biología - Microbiología",
+    "faculty": "Facultad de Ciencias",
+    "school": "Escuela Profesional de Biología - Microbiología",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Física Aplicada",
+    "faculty": "Facultad de Ciencias",
+    "school": "Escuela Profesional de Física Aplicada",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Matemática",
+    "faculty": "Facultad de Ciencias",
+    "school": "Escuela Profesional de Matemática",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Civil",
+    "faculty": "Facultad de Ingeniería Civil, Arquitectura y Geotecnia",
+    "school": "Escuela Profesional de Ingeniería Civil",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Ingeniería Geológica-Geotecnia",
+    "faculty": "Facultad de Ingeniería Civil, Arquitectura y Geotecnia",
+    "school": "Escuela Profesional de Ingeniería Geológica-Geotecnia",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Arquitectura",
+    "faculty": "Facultad de Ingeniería Civil, Arquitectura y Geotecnia",
+    "school": "Escuela Profesional de Arquitectura",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "university": "UNJBG",
+    "program": "Artes",
+    "faculty": "Facultad de Ingeniería Civil, Arquitectura y Geotecnia",
+    "school": "Escuela Profesional de Artes",
+    "degree_levels": [
+      "undergraduate"
+    ],
+    "source_url": "https://transparencia.unjbg.edu.pe/documentos/2025/transparencyportal/transparencyportalmanagementdocuments/fc593ef3-b217-4afc-8894-4faee1ce12f7.pdf",
+    "mapping_type": "current_organization",
+    "verified_at": "2026-12-05"
   }
 ]

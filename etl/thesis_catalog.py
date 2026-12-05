@@ -124,6 +124,7 @@ def export_results(records, store, output, signature, policy=None):
                 'application_status': result['application_status'], 'analysis_status': result['analysis_status'],
                 'review_status': 'pending', 'analysis_model': result['model'], 'analyzed_at': result['analyzed_at'],
                 'analysis_signature': result['processing_signature'], 'analysis_policy': result.get('analysis_policy', '')})
+            features[row['record_id']].update({key:value for key,value in result.get('research_dimensions', {}).items() if key in columns})
             for claim in result['claims']:
                 writer.writerow({'record_id': row['record_id'], **claim, 'pdf_sha256': result['pdf_sha256'],
                                  'review_status': 'pending', 'model': result['model']})

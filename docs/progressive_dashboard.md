@@ -4,11 +4,15 @@ El catálogo completo de investigaciones que mencionan Tacna permanece disponibl
 
 ## Filtros y gráficos
 
+La interfaz es un panel con navegación lateral y seis vistas. Vista general presenta seis gráficos; Categorías combina áreas, subáreas, temas, aportes y un mapa de calor por año; Procedencia presenta facultades, escuelas, programas y niveles; Evolución presenta series y periodos; Aplicación compara resultados; Catálogo presenta fichas con citas. Los gráficos permiten activar filtros al hacer clic o con el teclado. El CSV exportado corresponde a la selección actual. Las explicaciones se consultan en el diálogo de fuentes, sin subtítulos repetidos en los paneles.
+
+La extracción académica utiliza el formato OAI-PMH `dim` de ambas fuentes, independiente del PDF y del listado HTML. La captura del 5 de diciembre recuperó campos académicos para 7.592 de las 7.683 investigaciones seleccionadas. `academic_metadata.json` conserva campos y URLs; `academic_dimensions.json.gz` publica la proyección ligera para la web. La tarea `Actualizar categorias academicas` la renueva semanalmente, sin ejecutar un modelo. Las áreas y subáreas se traducen de códigos URI OCDE documentados, nunca del título; la taxonomía se respalda en la [tabla CONCYTEC](https://portalbeneficiostributarios.concytec.gob.pe/wp-content/uploads/2024/10/anexos_directiva_001_2019_concyte_dpp.pdf).
+
 - Universidad, facultad, escuela, programa y nivel académico. Facultad y escuela proceden de metadatos explícitos o de una correspondencia verificada de programa y nivel. Lo desconocido aparece como «Sin dato documentado».
 - Tema: búsqueda entre las materias del repositorio, sin convertir coincidencias en prueba de aplicación.
 - Año y rango de publicación; mes y día únicamente cuando la fuente ofrece esa precisión.
 - Rango de ejecución: intersección con el periodo documentado. No usa la fecha de publicación como sustituto. Los registros sin periodo conocido quedan fuera al activar este filtro.
-- Resultado del PDF, estado de procesamiento y estado de revisión. La finalidad, el enfoque y el aporte se ofrecen cuando existen etiquetas documentadas; esta versión del clasificador de aplicación no las inventa ni las completa por palabras clave.
+- Resultado del PDF, estado de procesamiento y estado de revisión. En análisis nuevos, una extracción semántica separada recupera finalidad, enfoque, aporte y fechas de ejecución con citas verificadas de los fragmentos del cuerpo de la tesis. No cambia la decisión de aplicación. Los análisis anteriores conservan los valores desconocidos: no se rellenan retrospectivamente por palabras clave. Estas dimensiones son automáticas y requieren revisión; no tienen una evaluación independiente de precisión.
 
 El panorama muestra total, analizadas, aplicación documentada, pendientes, evidencia insuficiente y errores. La cobertura divide las analizadas entre la selección completa; la proporción de aplicaciones divide positivas entre positivas y negativas concluyentes. Excluye evidencia insuficiente, pendientes y errores de esa proporción. El gráfico temporal conserva la precisión de la fuente. La página Universidades permite agrupar por universidad, facultad, escuela, programa o nivel. Temas conserva el ranking de materias y el catálogo permite abrir las citas y páginas del PDF.
 

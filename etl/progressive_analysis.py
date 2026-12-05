@@ -67,6 +67,19 @@ def public_result(result):
         roles = {c.get('evidence_role') for c in row['claims'] if c.get('section') in ('methodology', 'results', 'conclusions')}
         if not {'execution', 'context', 'outcome'} <= roles:
             raise ValueError('Application lacks own-study execution/context/outcome evidence')
+    dimensions = result.get('research_dimensions', {})
+    if dimensions:
+        from thesis_analysis import LABELS
+        clean = {}
+        for key in ('purpose','approach','contribution','execution_start_year','execution_end_year'):
+            value = dimensions.get(key, '')
+            if not value or value == 'not_identified': continue
+            dimension = key.removesuffix('_year')
+            supported = {str(c['label'])[:4] if key.endswith('_year') else c['label'] for c in row['claims'] if c['dimension'] == dimension}
+            if str(value) not in supported or (not key.endswith('_year') and value not in LABELS[key]):
+                raise ValueError('Research category lacks a supporting citation')
+            clean[key] = value
+        row['research_dimensions'] = clean
     return row
 
 
@@ -110,6 +123,10 @@ def snapshot(model, rows, academics=None, errors=None, policy=None):
         item.update({k: v for k, v in (academics or {}).get(rid, {}).items() if k in ('faculty', 'school', 'program', 'degree_level', 'purpose', 'approach', 'contribution', 'execution_start_year', 'execution_end_year', 'academic_status', 'academic_source', 'academic_mapping_source')})
         if raw:
             item.update({k:v for k,v in raw.get('academic', {}).items() if v and v != 'not_identified' and (not item.get(k) or item[k] == 'not_identified')})
+            if not stale:
+                item.update(raw.get('research_dimensions', {}))
+            else:
+                item.update(purpose='not_identified', approach='not_identified', contribution='not_identified', execution_start_year='', execution_end_year='')
         view.append(item)
     return {'schema_version': 1, 'records': view}
 
@@ -165,6 +182,8 @@ def preserve_feature_analyses(output):
                 if view.get(row['record_id'], {}).get('stale'):
                     row.update(application_status='not_analyzed', analysis_status='stale_requires_reanalysis')
                 row.update(analysis_model=value['model'], analysis_signature=value['processing_signature'], analysis_policy=value.get('analysis_policy', ''))
+                if not view.get(row['record_id'], {}).get('stale'):
+                    row.update({k:v for k,v in value.get('research_dimensions', {}).items() if k in columns})
                 row.update({k:v for k,v in value.get('academic', {}).items() if k in columns and v and v != 'not_identified' and (not row.get(k) or row[k] == 'not_identified')})
         temporary = feature.with_suffix('.tmp')
         with temporary.open('w', encoding='utf-8', newline='') as stream:

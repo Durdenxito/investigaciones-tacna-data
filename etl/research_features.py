@@ -7,8 +7,8 @@ import unicodedata
 
 
 def normalize(value):
-    return ''.join(c for c in unicodedata.normalize('NFD', str(value or '').casefold())
-                   if unicodedata.category(c) != 'Mn').strip()
+    text = ''.join(c for c in unicodedata.normalize('NFD', str(value or '').casefold()) if unicodedata.category(c) != 'Mn')
+    return re.sub(r'\s*-\s*', '-', re.sub(r'\s+', ' ', text.replace('–','-').replace('—','-'))).strip()
 
 
 def time_dimensions(value, prefix='publication'):
@@ -33,11 +33,17 @@ def time_dimensions(value, prefix='publication'):
 def academic_dimensions(row, mappings=()):
     fields = row.get('academic_metadata') or {}
     first = lambda key: next(iter(fields.get(key) or []), '')
-    program = first('thesis.degree.discipline')
+    program_raw = first('thesis.degree.discipline')
+    program = re.sub(r'^Escuela\s+Profesional\s+de\s+', '', program_raw, flags=re.I).strip()
     grantor = first('thesis.degree.grantor')
     level = first('thesis.degree.level')
     normalized_level = {'pregrado': 'undergraduate', 'bachiller': 'undergraduate', 'titulo profesional': 'undergraduate',
+                        'titulo de segunda especialidad': 'specialization', 'segunda especialidad': 'specialization',
                         'maestria': 'masters', 'maestro': 'masters', 'doctorado': 'doctorate', 'doctor': 'doctorate'}.get(normalize(level), 'not_identified')
+    if normalized_level == 'not_identified':
+        levels = {'bachelorThesis':'undergraduate', 'masterThesis':'masters', 'doctoralThesis':'doctorate'}
+        documented = {levels[value.rsplit('/',1)[-1]] for value in row.get('document_types', []) if value.rsplit('/',1)[-1] in levels}
+        if len(documented) == 1: normalized_level = documented.pop()
     result = {'faculty': '', 'school': '', 'program': program, 'degree_level': normalized_level, 'degree_level_raw': level,
               'degree_name': first('thesis.degree.name'), 'degree_grantor': grantor,
               'academic_source': row.get('academic_source', ''), 'academic_mapping_source': '',
@@ -47,9 +53,18 @@ def academic_dimensions(row, mappings=()):
         match = re.search(label, grantor, re.I)
         if match:
             result[key] = match.group().strip()
+    if not result['school'] and re.match(r'^Escuela\s+Profesional\s+de\b', program_raw, re.I):
+        result['school'] = program_raw
+    result['school'] = re.sub(r'\bPost\s*Grado\b', 'Posgrado', result['school'], flags=re.I)
     matches = [m for m in mappings if m.get('university') == row.get('universidad')
                and program and normalize(m.get('program')) == normalize(program)
                and (not m.get('degree_levels') or normalized_level in m['degree_levels'])]
+    if not matches and result['school']:
+        candidates = [m for m in mappings if m.get('university') == row.get('universidad')
+                      and normalize(m.get('school')) == normalize(result['school'])
+                      and (not m.get('degree_levels') or normalized_level in m['degree_levels'])]
+        if len({(m.get('faculty'),m.get('school')) for m in candidates}) == 1:
+            matches = candidates[:1]
     if len(matches) > 1:
         raise ValueError(f'Ambiguous academic mapping: {program}')
     if matches:

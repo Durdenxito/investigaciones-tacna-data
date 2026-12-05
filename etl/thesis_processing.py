@@ -27,7 +27,7 @@ def analysis_policy_signature(model=None):
 
 def processing_signature(model=None):
     model = model or MODEL_CONFIG.get('application_model', MODEL_CONFIG['model'])
-    names = ['application_assessment.py', 'thesis_sections.py', 'thesis_retrieval.py', 'thesis_ocr.py', 'thesis_processing.py', 'quality_gate.py', 'local_model.json']
+    names = ['application_assessment.py', 'thesis_sections.py', 'thesis_retrieval.py', 'thesis_ocr.py', 'thesis_processing.py', 'quality_gate.py', 'local_model.json', 'research_dimensions.py', 'thesis_analysis.py']
     digest = hashlib.sha256()
     for name in names:
         digest.update(Path(__file__).with_name(name).read_bytes())
@@ -108,5 +108,13 @@ def process_document(record_id, title, store=STORE, model=None, signature=None, 
               'scope': 'full_pdf_text_index_with_semantic_evidence_retrieval',
               'generative_model_reads_every_page': False,
               'analyzed_at': datetime.now(timezone.utc).isoformat()}
+    write_json(result_path, result)
+    try:
+        from research_dimensions import classify_dimensions
+        dimensions, category_claims = classify_dimensions(passages, model)
+        result.update(research_dimensions=dimensions, categorization_status='completed')
+        result['claims'].extend(category_claims)
+    except Exception as error:
+        result.update(categorization_status='error', categorization_error=type(error).__name__)
     write_json(result_path, result)
     return result

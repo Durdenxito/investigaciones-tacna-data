@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const data = require('../web/core.js');
 require('./test_progressive_web.cjs');
+require('./test_categories.cjs');
 const header = 'titulo,autores,anio,abstract,enlace,materias,universidad,nivel_madurez';
 const sample = `${header}\r\n"Tacna, estudio","Autor ""A""",2020,"Linea 1\nLinea 2",https://example.test,Tacna,UNJBG,Teorico\r\n`;
 const rows = data.parseCSV(sample);

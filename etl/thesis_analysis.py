@@ -1,6 +1,7 @@
 """Semantic analysis with local Ollama and literal, page-checked evidence."""
 import json
 import re
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -84,14 +85,17 @@ def page_chunks(document, max_chars=MODEL_CONFIG['chunk_characters']):
         yield batch
 
 
-def ollama_claims(pages, model, correction=None):
+def ollama_claims(pages, model, correction=None, dimensions=None):
     if not model or not isinstance(model, str):
         raise ValueError('A local Ollama model name is required')
     passages = evidence_passages(pages)
     if not passages:
         return {'claims': []}
     properties = {}
-    for dimension, labels in LABELS.items():
+    selected = {key:value for key,value in LABELS.items() if dimensions is None or key in dimensions}
+    if dimensions is not None and set(dimensions) != set(selected):
+        raise ValueError('Unknown research classification dimension')
+    for dimension, labels in selected.items():
         if dimension.startswith('execution_'):
             labels = sorted({match.group() for source in passages.values()
                              for match in re.finditer(r'\b(?:19|20)\d{2}(?:-\d{2}(?:-\d{2})?)?\b', source['text'])
@@ -107,7 +111,8 @@ def ollama_claims(pages, model, correction=None):
     schema = {'type': 'object', 'additionalProperties': False, 'properties': properties, 'required': list(properties)}
     response = requests.post('http://127.0.0.1:11434/api/chat', json={
         'model': model, 'stream': False, 'think': False, 'format': schema,
-        'options': {'temperature': 0, 'num_ctx': MODEL_CONFIG['context_size'], 'num_predict': 1000},
+        'options': {'temperature': 0, 'num_ctx': MODEL_CONFIG['context_size'], 'num_predict': 1000,
+                    'num_gpu':int(os.environ.get('THESIS_NUM_GPU','0')), 'num_thread':int(os.environ.get('THESIS_NUM_THREADS','6'))},
         'messages': [{'role': 'system', 'content': SYSTEM_PROMPT + ('\nCorrige este error de validacion anterior: ' + correction if correction else '')},
                      {'role': 'user', 'content': json.dumps({'passages': passages}, ensure_ascii=False)}]}, timeout=(10, MODEL_CONFIG['request_timeout_seconds']))
     response.raise_for_status()
@@ -115,7 +120,7 @@ def ollama_claims(pages, model, correction=None):
     if result.get('done_reason') == 'length':
         raise ValueError('Model response was truncated; reduce the chunk size')
     payload = json.loads(result['message']['content'])
-    if not isinstance(payload, dict) or set(payload) != set(LABELS):
+    if not isinstance(payload, dict) or set(payload) != set(selected):
         raise ValueError('Expected each classification dimension once, with evidence or null')
     claims = []
     for dimension, claim in payload.items():

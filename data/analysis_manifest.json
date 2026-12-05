@@ -1,1 +1,8 @@
-{"analysis_policy":"e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588","generated_at":"2026-12-05T12:19:38.741015+00:00","record_count":7683,"revision":"56fc0123410a159e753ab2cca2f0e6e7dcee76526d7372844d0a620d727cf451","schema_version":1,"snapshot":"analysis_snapshot.json"}
+{
+  "schema_version": 1,
+  "revision": "248037837ea65218788537d23599b079b8798f53c5902b107dc358ae589036fc",
+  "snapshot": "analysis_snapshot.json",
+  "generated_at": "2026-12-05T12:42:24.247254+00:00",
+  "record_count": 7820,
+  "analysis_policy": "e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588"
+}

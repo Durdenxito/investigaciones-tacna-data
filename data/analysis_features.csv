@@ -3347,7 +3347,7 @@ hdl:20.500.12510/581,pending,not_analyzed,,,,,not_identified,not_identified,not_
 hdl:20.500.12510/5810,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/5814,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/5815,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12510/5816,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/5816,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T11:52:39.700828+00:00,5bcf1f86ac22f66da6b84df4f15f550afb6a1f7cb4f46fd141d57a79eee6d0a0,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,30
 hdl:20.500.12510/5817,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/5818,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/5819,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -3641,7 +3641,7 @@ hdl:20.500.12510/6209,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12510/621,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6212,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6214,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12510/6215,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12510/6215,completed,no_real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T11:51:07.905914+00:00,428cac095007b8883cfbcd78c72a0c5949ff9362dbac001a68253f5b60352208,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,aa
 hdl:20.500.12510/6217,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6218,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12510/6219,completed,real_application_documented,pending,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,qwen2.5:7b-instruct,2026-12-05T11:28:57.777388+00:00,2a1df0b84dfb1225d567f086b258fadafd6f1c1e149ea3bf14f83649e0764513,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,ff
@@ -7172,8 +7172,8 @@ hdl:20.500.12969/5178,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12969/518,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5182,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5183,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5184,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5185,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/5184,completed,no_real_application_documented,pending,"Facultad de Educación, Ciencias de la Comunicación y Humanidades",,Psicología,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5184?show=full,,qwen2.5:7b-instruct,2026-12-05T11:51:54.322639+00:00,b76e6259a9f8e4041012a8368c86fdd5ea5c8f781ebf64d679be49baf6c514fd,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,c7
+hdl:20.500.12969/5185,completed,no_real_application_documented,pending,"Facultad de Educación, Ciencias de la Comunicación y Humanidades",,Educación Inicial,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5185?show=full,,qwen2.5:7b-instruct,2026-12-05T11:53:06.125833+00:00,43ac21b6528b0572cfa0e922f62fac4194055deb0ac6e6bf733a2702b66231a7,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,e5
 hdl:20.500.12969/5187,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5189,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/519,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -7214,7 +7214,7 @@ hdl:20.500.12969/524,pending,not_analyzed,,,,,not_identified,not_identified,not_
 hdl:20.500.12969/5240,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5241,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5242,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5243,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/5243,completed,no_real_application_documented,pending,"Facultad de Educación, Ciencias de la Comunicación y Humanidades",,Psicología,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5243?show=full,,qwen2.5:7b-instruct,2026-12-05T11:55:07.762625+00:00,eca77ffbeb4c9ec933e325b69c632309a2fa60c7d44682b759d51d6e320faa19,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,be
 hdl:20.500.12969/5244,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5245,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5246,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -7269,7 +7269,7 @@ hdl:20.500.12969/5315,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12969/5317,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5318,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5320,completed,insufficient_evidence,pending,,Escuela de Post Grado,Maestría en Derecho Constitucional,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5320?show=full,,qwen2.5:7b-instruct,2026-12-05T11:41:44.273598+00:00,67e448d17cc370285441ebd22dc11320ec933dfb7d6ba4ba7e5428b36237494a,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,85
-hdl:20.500.12969/5321,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/5321,completed,no_real_application_documented,pending,,Escuela de Post Grado,Maestría en Administración y Dirección de Empresas,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5321?show=full,,qwen2.5:7b-instruct,2026-12-05T11:55:34.198811+00:00,5c0a644ed8b7406d78500e63ac60e1427199cbf433d4610baa17b001b785b794,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,3b
 hdl:20.500.12969/5323,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5325,completed,real_application_documented,pending,Facultad de Ciencias Empresariales,,Ciencias Contables y Financieras,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5325?show=full,,qwen2.5:7b-instruct,2026-12-05T11:46:10.524771+00:00,18e2e15194d3d53adc1cd543a44d7a0815dc16c7558719a52b3ebef940953d16,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,f4
 hdl:20.500.12969/5327,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
@@ -7288,15 +7288,15 @@ hdl:20.500.12969/5343,pending,not_analyzed,,,,,not_identified,not_identified,not
 hdl:20.500.12969/5344,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5345,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5346,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5347,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5349,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/5347,completed,no_real_application_documented,pending,Facultad de Ciencias de la Salud,,Tecnología Médica con mención en Laboratorio Clínico y Anatomía Patológica,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5347?show=full,,qwen2.5:7b-instruct,2026-12-05T11:52:16.979431+00:00,df80b1b1a6a223c866d988e48d6fabb2df42467a889304e59f6644308a839e4d,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,8f
+hdl:20.500.12969/5349,completed,no_real_application_documented,pending,Facultad de Ciencias de la Salud,,Tecnología Médica con mención en Terapia Física y Rehabilitación,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5349?show=full,,qwen2.5:7b-instruct,2026-12-05T11:53:41.231587+00:00,aecb7adee04b4a35f554ae950c0600f8d6dce5d4dc04ef55cc86579a0b17bf32,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,4d
 hdl:20.500.12969/535,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5351,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5353,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5354,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5356,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5357,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
-hdl:20.500.12969/5358,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
+hdl:20.500.12969/5358,completed,no_real_application_documented,pending,,Escuela de Post Grado,Maestría en Docencia Universitaria y Gestión Educativa,not_identified,not_identified,not_identified,not_identified,,,explicit_metadata,https://repositorio.upt.edu.pe/handle/20.500.12969/5358?show=full,,qwen2.5:7b-instruct,2026-12-05T11:54:20.148979+00:00,deff4d7aa8dedd721ba123bbb7315540d68d304ffbff985dfbb6aa0aae91d808,e072ea61b5d27e6123ecbf88fb813ed15d374c4c080a227667ba48e9d3cb8588,False,28
 hdl:20.500.12969/536,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5360,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,
 hdl:20.500.12969/5363,pending,not_analyzed,,,,,not_identified,not_identified,not_identified,not_identified,,,not_identified,,,,,,,,

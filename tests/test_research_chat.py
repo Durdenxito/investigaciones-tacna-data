@@ -49,7 +49,7 @@ def fixture():
 
 
 def plan(**changes):
-    return {'intent': 'compare', 'scope': 'analyzed', 'filters': {}, 'group_by': 'university',
+    return {'intent': 'explain', 'scope': 'analyzed', 'filters': {}, 'group_by': 'university',
             'text_query': '', 'limit': 6, **changes}
 
 
@@ -87,6 +87,25 @@ class ResearchChatTest(unittest.TestCase):
         self.assertEqual(report['selected_count'], 1)
         self.assertEqual(report['statistics']['application_rate_pct'], 50)
         self.assertEqual(report['statistics']['total_catalog'], 5)
+
+    def test_statistical_questions_calculate_all_rows_without_loading_pdf_quotes(self):
+        with patch.object(self.store, 'evidence') as evidence:
+            report = self.query.execute(plan(intent='statistics'))
+        evidence.assert_not_called()
+        self.assertEqual(report['statistics']['analyzed'], 3)
+        self.assertEqual(report['selected_count'], 3)
+        self.assertEqual(len(report['groups']), 2)
+        self.assertEqual(report['evidence'], {})
+        self.assertEqual(report['documents'], [])
+
+    def test_numeric_comparison_is_rendered_by_python_without_a_second_model_call(self):
+        http = Mock(); http.post.side_effect = [model_response(plan(intent='compare'))]
+        result = ResearchChatService(self.store, http=http).ask('Compara las tasas entre universidades')
+        self.assertEqual(http.post.call_count, 1)
+        self.assertEqual(len(result['statements']), 2)
+        upt = next(row for row in result['statements'] if row['text'].startswith('UPT:'))
+        self.assertIn('1 con aplicación documentada entre 2 análisis concluyentes (50.0 %)', upt['text'])
+        self.assertEqual(upt['source_ids'], ['G2'])
 
     def test_faculty_and_time_filters_use_actual_fields_and_normalize_accents(self):
         report = self.query.execute(plan(filters={'faculty_contains': 'ingenieria', 'publication_from': 2021, 'publication_to': 2021}))
@@ -200,6 +219,35 @@ class ResearchChatTest(unittest.TestCase):
         ResearchChatService(self.store, http=http)
         http.post.assert_not_called()
 
+    def test_greetings_and_help_reply_without_querying_ollama_or_pdf_evidence(self):
+        http = Mock()
+        chat = ResearchChatService(self.store, http=http)
+        for question in ('¡Hola!', 'Buenos días', 'Hola, ¿qué tal?', '¿Qué puedes hacer?', 'Gracias'):
+            with self.subTest(question=question), patch.object(chat.query, 'execute') as execute:
+                result = chat.ask(question)
+                self.assertEqual(result['kind'], 'conversation')
+                self.assertTrue(result['statements'][0]['text'])
+                self.assertEqual(result['sources'], {})
+                self.assertIsNone(result['report']['statistics'])
+                execute.assert_not_called()
+        http.post.assert_not_called()
+
+    def test_greeting_prefix_does_not_hide_a_research_question(self):
+        http = Mock()
+        http.post.side_effect = [model_response(plan()), model_response({
+            'statements': [{'text': 'Resultados de la comparación.', 'source_ids': ['S0']}]})]
+        chat = ResearchChatService(self.store, http=http)
+        chat.ask('Hola, compara las universidades')
+        self.assertEqual(http.post.call_count, 2)
+
+    def test_thanking_the_assistant_preserves_previous_research_context(self):
+        chat = ResearchChatService(self.store, http=Mock())
+        chat.last_plan = plan(filters={'university': ['UPT']})
+        chat.last_ids = ['hdl:20.500.12969/1']
+        chat.ask('Muchas gracias')
+        self.assertEqual(chat.last_plan['filters'], {'university': ['UPT']})
+        self.assertEqual(chat.last_ids, ['hdl:20.500.12969/1'])
+
     def test_chat_runs_validated_query_and_references_original_pdf_page(self):
         http = Mock()
         http.post.side_effect = [model_response(plan(filters={'application_status': ['real_application_documented']})),
@@ -215,7 +263,7 @@ class ResearchChatTest(unittest.TestCase):
         http = Mock(); http.post.side_effect = [model_response(plan(group_by='DROP TABLE research'))] * 2
         chat = ResearchChatService(self.store, http=http)
         with patch.object(chat.query, 'execute') as execute, self.assertRaisesRegex(ValueError, 'consulta valida'):
-            chat.ask('Hola')
+            chat.ask('Compara universidades')
         execute.assert_not_called()
 
     def test_answer_with_invented_sources_is_never_displayed(self):

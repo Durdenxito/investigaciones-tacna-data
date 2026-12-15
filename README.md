@@ -32,6 +32,12 @@ Para analizar y publicar tesis nuevas, abre el [notebook de Colab](https://colab
 
 ## Reproducir
 
+Los saludos y la ayuda tienen una respuesta directa y no cargan el modelo. Para las preguntas de investigación, el panel muestra la etapa y el tiempo transcurrido. Las consultas estadísticas calculan sobre todos los registros filtrados sin descargar citas de PDF.
+
+Para probar el chat del dashboard en tu PC, ejecuta `py -3 scripts/research_chat_server.py`, abre <http://127.0.0.1:8765/> y pulsa **Asistente**. El servidor recupera una captura actual de los resultados publicados y usa esa misma captura para los gráficos y el chat. Ollama debe estar disponible en `127.0.0.1:11434` con `qwen2.5:7b-instruct`; no se inicia ni se consulta el modelo hasta enviar una pregunta desde el panel.
+
+Las conversaciones se mantienen separadas en memoria y **Nueva conversación** limpia el contexto del panel. Reinicia el servidor para cargar publicaciones más recientes; `--offline` usa `data/` y `--port 8766` cambia el puerto. Los avances que solo estén en Drive necesitan publicarse antes de consultarlos aquí. El servidor escucha únicamente en `127.0.0.1`; esta prueba local no habilita un endpoint público ni el chat en GitHub Pages. Ctrl+C detiene el servidor del dashboard, sin detener el servicio independiente de Ollama.
+
 ```sh
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v

@@ -128,7 +128,7 @@ class ResearchQueryService:
                                'selected_count': sum(row['record_id'] in selected_ids for row in rows)})
         selected.sort(key=lambda row: (-sum(normalize(row['title']).count(term) for term in terms),
                                        -(row['publication_year'] or 0), row['record_id']))
-        documents = selected[:plan['limit']]
+        documents = [] if plan['intent'] in ('statistics', 'compare') else selected[:plan['limit']]
         sources = {}
         for row in documents:
             proof = self.store.evidence(row['record_id'])
@@ -153,7 +153,7 @@ class ResearchQueryService:
             warnings.append('Los filtros metodologicos excluyen registros sin esa etiqueta; la cobertura mostrada corresponde al subconjunto filtrado.')
         if terms:
             warnings.append('Busqueda por palabras en titulo, resumen y materias; no es una revision exhaustiva del texto completo.')
-        if len(selected) > len(documents):
+        if plan['intent'] not in ('statistics', 'compare') and len(selected) > len(documents):
             warnings.append(f'Los ejemplos cubren {len(documents)} de {len(selected)} coincidencias; las estadisticas usan toda la poblacion filtrada.')
         if documents and not sources:
             warnings.append('No se recuperaron citas verificables para los ejemplos; no se pueden justificar detalles del PDF.')

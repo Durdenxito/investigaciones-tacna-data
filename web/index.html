@@ -5,9 +5,10 @@
   <meta name="description" content="Panel de investigaciones sobre Tacna: áreas, facultades, escuelas y aplicación documentada.">
   <title>Dashboard de investigación</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b73ed'/%3E%3Cpath d='M8 23V15h4v8m2 0V9h4v14m2 0V5h4v18' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=operations4">
+  <link rel="stylesheet" href="styles.css?v=operations5">
   <script src="core.js?v=operations4" defer></script><script src="analysis.js?v=operations4" defer></script>
   <script src="categories.js?v=operations4" defer></script><script src="charts.js?v=operations4" defer></script><script src="app.js?v=operations4" defer></script>
+  <script src="chat.js?v=local2" defer></script>
 </head>
 <body class="is-loading">
   <a class="skip" href="#content">Ir al contenido</a>
@@ -114,5 +115,14 @@
     <section id="explorar" data-report aria-label="Catálogo" hidden><div class="catalog-header"><h2>Investigaciones</h2><span id="results"></span></div><div id="rows" class="catalog-grid"></div><div class="pagination"><p id="page-info" aria-live="polite"></p><div><button id="previous" type="button" class="secondary-button">Anterior</button><button id="next" type="button" class="secondary-button">Siguiente</button></div></div></section>
   </main>
   <dialog id="info-dialog" aria-labelledby="info-title"><div class="dialog-heading"><h2 id="info-title">Metodología y fuentes</h2><button id="close-info" type="button" class="icon-button" aria-label="Cerrar">×</button></div><p id="coverage"></p><p id="time-coverage"></p><p id="analysis-coverage"></p><p>Las áreas y subáreas proceden de códigos OCDE. Facultad, escuela y programa proceden de metadatos académicos y equivalencias verificadas. La finalidad aplicada no acredita ejecución real. Los resultados automáticos del PDF están pendientes de revisión y no certifican uso actual.</p><p>El catálogo incluye registros que mencionan Tacna en el título, resumen o materias. Un registro puede pertenecer a varias áreas; sus conteos no se suman.</p><p id="insufficient"></p><a href="https://github.com/Durdenxito/investigaciones-tacna-data/blob/main/docs/progressive_dashboard.md" target="_blank" rel="noopener noreferrer">Consultar documentación</a></dialog>
+  <button id="chat-toggle" class="chat-launcher" type="button" aria-label="Abrir asistente de investigación" aria-controls="research-chat" hidden><span aria-hidden="true">✧</span> Asistente</button>
+  <dialog id="research-chat" class="research-chat" aria-labelledby="chat-title">
+    <header class="chat-header"><div><h2 id="chat-title">Asistente de investigación</h2><span id="chat-context" class="chat-context">Local</span></div><div><button id="chat-reset" class="text-button" type="button">Nueva conversación</button><button id="chat-close" class="icon-button" type="button" aria-label="Cerrar asistente">×</button></div></header>
+    <div id="chat-messages" class="chat-messages" role="log" aria-label="Conversación" aria-live="polite" aria-relevant="additions">
+      <div id="chat-welcome" class="chat-welcome"><span aria-hidden="true">✧</span><h3>¿Qué quieres consultar?</h3><div class="chat-suggestions"><button type="button" data-question="Compara la aplicación real documentada entre UPT y UNJBG.">Comparar universidades <span aria-hidden="true">↗</span></button><button type="button" data-question="Muéstrame investigaciones con aplicación real documentada de ingeniería publicadas desde 2020, con sus evidencias.">Explorar aplicaciones de ingeniería <span aria-hidden="true">↗</span></button></div></div>
+    </div>
+    <form id="chat-form" class="chat-form"><label for="chat-question" class="visually-hidden">Pregunta sobre las investigaciones</label><textarea id="chat-question" rows="2" maxlength="2000" placeholder="Pregunta sobre las investigaciones…" required></textarea><button id="chat-send" class="primary-button" type="submit" aria-label="Enviar pregunta">Enviar <span aria-hidden="true">↑</span></button></form>
+    <p id="chat-status" class="chat-status" role="status">Las consultas de investigación usan el modelo local.</p>
+  </dialog>
 </body>
 </html>

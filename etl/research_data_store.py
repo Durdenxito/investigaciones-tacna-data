@@ -147,6 +147,7 @@ class ResearchDataStore:
         store = cls(read_json(data / 'modelo_web.json'), json.loads(raw_snapshot),
                     read_json(data / 'academic_dimensions.json') if (data / 'academic_dimensions.json').exists() else {},
                     proof_loader=load_shard, policy=manifest.get('analysis_policy', ''))
+        store.data_directory = data
         store.updated_at = manifest['generated_at']
         if persistent:
             store.include_checkpoints(Path(persistent) / 'checkpoints')

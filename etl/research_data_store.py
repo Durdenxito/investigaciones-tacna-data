@@ -205,6 +205,13 @@ class ResearchDataStore:
             return None
         if any(proof.get(key, '') != expected.get(key, '') for key in ('pdf_sha256', 'analyzed_at', 'categorized_at')):
             return None
+        claims = proof.get('claims')
+        if not isinstance(claims, list) or len(claims) > 16 or type(proof.get('pdf_pages')) is not int:
+            return None
+        if any(not isinstance(claim, dict) or type(claim.get('page')) is not int
+               or not 1 <= claim['page'] <= proof['pdf_pages'] or not isinstance(claim.get('quote'), str)
+               or not 1 <= len(claim['quote']) <= 6200 for claim in claims):
+            return None
         return proof
 
     def options(self):

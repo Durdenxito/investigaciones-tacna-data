@@ -36,6 +36,12 @@ Los saludos y la ayuda tienen una respuesta directa y no cargan el modelo. Para 
 
 Para probar el chat del dashboard en tu PC, ejecuta `py -3 scripts/research_chat_server.py`, abre <http://127.0.0.1:8765/> y pulsa **Asistente**. El servidor recupera una captura actual de los resultados publicados y usa esa misma captura para los gráficos y el chat. Ollama debe estar disponible en `127.0.0.1:11434` con `qwen2.5:7b-instruct`; no se inicia ni se consulta el modelo hasta enviar una pregunta desde el panel.
 
+Añade `--ram` para CPU/RAM sin VRAM, contexto de 4096 y residencia del modelo durante 15 minutos entre consultas; los pesos existentes permanecen en D:. Para repetir las preguntas reales y verificar RAM/VRAM: `py -3 evaluation/evaluate_research_chat.py` con el servidor iniciado en ese modo. El informe está en `evaluation/chat_local/results.json`; las pruebas unitarias no activan modelos.
+
+El asistente responde conceptos generales del proyecto con definiciones revisadas y declara las preguntas ajenas a su contexto. Cuando no hay evidencia suficiente, se abstiene. Las cifras se calculan en Python; en las respuestas sobre tesis el modelo solo selecciona IDs y el código reproduce fragmentos guardados, sin aceptar afirmaciones libres aunque contengan un ID de cita válido. No puede acreditar vigencia actual, causalidad ni detalles ausentes del texto conservado. Las citas no sustituyen el PDF completo ni una revisión del clasificador original.
+
+La API limita tamaño, tiempo, frecuencia y concurrencia, valida Host/Origin local, no sirve archivos privados y añade CSP y protección de marcos/tipos de contenido. SQLite usa consultas parametrizadas y es de solo lectura. No hay herramientas para ejecutar código o leer secretos; los intentos de cambiar reglas o fabricar citas se rechazan. La interfaz usa `textContent` y enlaces de referencia restringidos. Son controles para el servidor local, no autenticación para una API pública.
+
 Las conversaciones se mantienen separadas en memoria y **Nueva conversación** limpia el contexto del panel. Reinicia el servidor para cargar publicaciones más recientes; `--offline` usa `data/` y `--port 8766` cambia el puerto. Los avances que solo estén en Drive necesitan publicarse antes de consultarlos aquí. El servidor escucha únicamente en `127.0.0.1`; esta prueba local no habilita un endpoint público ni el chat en GitHub Pages. Ctrl+C detiene el servidor del dashboard, sin detener el servicio independiente de Ollama.
 
 ```sh

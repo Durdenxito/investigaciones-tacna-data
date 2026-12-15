@@ -77,6 +77,26 @@ class LocalChatServerTest(unittest.TestCase):
         self.assertEqual(response.json()['analyzed'], 1)
         self.assertEqual(self.runtime.sessions, {})
 
+    def test_security_headers_prevent_embedding_and_external_script_connections(self):
+        response = requests.get(self.base, timeout=5)
+        self.assertEqual(response.headers['X-Frame-Options'], 'DENY')
+        self.assertEqual(response.headers['X-Content-Type-Options'], 'nosniff')
+        self.assertIn("script-src 'self'", response.headers['Content-Security-Policy'])
+        self.assertIn("connect-src 'self'", response.headers['Content-Security-Policy'])
+        self.assertEqual(response.headers['Referrer-Policy'], 'no-referrer')
+
+    def test_rate_limit_includes_fast_answers_and_returns_retry_after(self):
+        self.server.requests_per_minute = 2
+        for _ in range(2):
+            self.assertEqual(requests.post(self.base + '/api/chat', json={'question': 'hola'}, timeout=5).status_code, 200)
+        response = requests.post(self.base + '/api/chat', json={'question': 'hola'}, timeout=5)
+        self.assertEqual(response.status_code, 429)
+        self.assertEqual(response.headers['Retry-After'], '60')
+
+    def test_control_characters_and_oversized_bodies_are_rejected(self):
+        self.assertEqual(requests.post(self.base + '/api/chat', json={'question': 'hola\x00'}, timeout=5).status_code, 400)
+        self.assertEqual(requests.post(self.base + '/api/chat', json={'question': 'a' * 17000}, timeout=5).status_code, 400)
+
     def test_real_greeting_route_returns_without_model_inference_or_database_query(self):
         self.runtime.chat_factory = ResearchChatService
         with patch.object(ResearchChatService, '_generate') as inference:

@@ -1,11 +1,12 @@
 """Serve the dashboard and a local chat API. Loading the server never starts a model."""
 import argparse
-from collections import OrderedDict
+from collections import OrderedDict, deque
 from concurrent.futures import ThreadPoolExecutor
 import gzip
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import mimetypes
+import os
 from pathlib import Path
 import re
 import sys
@@ -41,6 +42,8 @@ class ChatRuntime:
         self.status = {'available': True, 'total': len(self.store.rows),
                        'analyzed': sum(row['processing_status'] == 'completed' for row in self.store.rows.values()),
                        'updated_at': self.store.updated_at, 'model': 'qwen2.5:7b-instruct', 'phase': 'idle'}
+        self.status.update(configured_device='cpu_ram' if os.environ.get('THESIS_NUM_GPU', '0') == '0' else 'gpu',
+                           context_size=int(os.environ.get('THESIS_CHAT_CONTEXT_SIZE', '8192')))
 
     def progress(self, phase):
         self.status['phase'] = phase
@@ -76,16 +79,39 @@ class ResearchChatServer(ThreadingHTTPServer):
     def __init__(self, project, runtime, port=8765):
         self.project = Path(project)
         self.runtime = runtime
+        self.request_times = deque()
+        self.rate_lock = threading.Lock()
+        self.requests_per_minute = 30
         super().__init__(('127.0.0.1', port), ChatHandler)
+
+    def allow_chat_request(self):
+        now = time.monotonic()
+        with self.rate_lock:
+            while self.request_times and self.request_times[0] <= now - 60:
+                self.request_times.popleft()
+            if len(self.request_times) >= self.requests_per_minute:
+                return False
+            self.request_times.append(now)
+            return True
 
 
 class ChatHandler(BaseHTTPRequestHandler):
+    def setup(self):
+        super().setup()
+        self.connection.settimeout(15)
+
     def send_content(self, status, content, content_type):
         self.send_response(status)
         self.send_header('Content-Type', content_type)
         self.send_header('Content-Length', str(len(content)))
         self.send_header('Cache-Control', 'no-store')
         self.send_header('X-Content-Type-Options', 'nosniff')
+        self.send_header('Referrer-Policy', 'no-referrer')
+        self.send_header('X-Frame-Options', 'DENY')
+        self.send_header('Cross-Origin-Resource-Policy', 'same-origin')
+        self.send_header('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
+        if status == 429:
+            self.send_header('Retry-After', '60')
         self.end_headers()
         try:
             self.wfile.write(content)
@@ -151,7 +177,12 @@ class ChatHandler(BaseHTTPRequestHandler):
         if urlsplit(self.path).path != '/api/chat':
             self.send_json(404, {'error': 'Ruta no disponible.'})
             return
+        if not self.server.allow_chat_request():
+            self.send_json(429, {'error': 'Se alcanzó el límite de consultas. Espera un minuto antes de continuar.'})
+            return
         try:
+            if self.headers.get('Transfer-Encoding') or len(self.headers.get_all('Content-Length', [])) != 1:
+                raise ValueError('Formato de solicitud no permitido.')
             length = int(self.headers.get('Content-Length', '0'))
             if not 0 < length <= 16384 or self.headers.get_content_type() != 'application/json':
                 raise ValueError('Envía una pregunta como JSON.')
@@ -161,10 +192,15 @@ class ChatHandler(BaseHTTPRequestHandler):
             question, session_id = payload.get('question'), payload.get('session_id')
             if not isinstance(question, str) or not 1 <= len(question.strip()) <= 2000:
                 raise ValueError('Escribe una pregunta de entre 1 y 2000 caracteres.')
+            if any(ord(c) < 32 and c not in '\n\r\t' for c in question):
+                raise ValueError('La pregunta contiene caracteres de control no permitidos.')
             if session_id is not None and (not isinstance(session_id, str) or str(uuid.UUID(session_id)) != session_id):
                 raise ValueError('Identificador de conversación no válido.')
         except (ValueError, TypeError, UnicodeDecodeError) as error:
             self.send_json(400, {'error': str(error)})
+            return
+        except TimeoutError:
+            self.send_json(408, {'error': 'La solicitud tardó demasiado en llegar.'})
             return
         quick_answer = ResearchChatService.quick_answer(question.strip())
         if quick_answer is not None:
@@ -192,7 +228,11 @@ def main():
     parser.add_argument('--port', type=int, default=8765)
     parser.add_argument('--project', type=Path, default=ROOT)
     parser.add_argument('--offline', action='store_true', help='Usar los datos de data/ sin descargar una captura nueva.')
+    parser.add_argument('--ram', action='store_true', help='CPU y RAM, sin VRAM; contexto de 4096 y modelo residente durante 15 minutos.')
     args = parser.parse_args()
+    if args.ram:
+        os.environ.update(THESIS_NUM_GPU='0', THESIS_CHAT_CONTEXT_SIZE='4096', THESIS_CHAT_KEEP_ALIVE='15m')
+        print('Modo CPU/RAM: sin GPU; los pesos existentes permanecen en D:.', flush=True)
     print('Cargando resultados guardados; el modelo todavía no se consulta.', flush=True)
     runtime = ChatRuntime(args.project, refresh=not args.offline)
     try:

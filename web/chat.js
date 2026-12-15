@@ -68,9 +68,21 @@
       }
       article.append(p);
     }
-    if (!cited.size && !(payload.report.warnings || []).length) { messages.append(article); scrollToLatest(); return; }
+    if (!cited.size && !(payload.report.warnings || []).length && !payload.report.plan) { messages.append(article); scrollToLatest(); return; }
     const details = node('details'), list = node('ul', undefined, 'chat-sources');
-    details.append(node('summary', 'Fuentes y alcance (' + cited.size + ')'));
+    details.append(node('summary', cited.size ? 'Fuentes y alcance (' + cited.size + ')' : 'Alcance de la consulta'));
+    if (payload.report.plan) {
+      const labels = {university:'Universidad',faculty_contains:'Facultad',school_contains:'Escuela',program_contains:'Programa',publication_from:'Publicación desde',publication_to:'Publicación hasta',execution_from:'Ejecución desde',execution_to:'Ejecución hasta',application_status:'Resultado',processing_status:'Procesamiento',purpose:'Finalidad',approach:'Enfoque',contribution:'Aporte',categorization_status:'Categorización',degree_level:'Nivel académico',record_ids:'Investigaciones'};
+      const scope = node('div', undefined, 'chat-query-scope');
+      scope.append(node('p', payload.report.plan.scope === 'catalog' ? 'Base: catálogo completo.' : 'Base: investigaciones analizadas.'));
+      for (const [key, value] of Object.entries(payload.report.plan.filters || {})) {
+        const values = Array.isArray(value) ? value : [value];
+        const text = Array.isArray(value) ? values.map(v => Object.hasOwn(ResearchAnalysis.labels, v) ? ResearchAnalysis.labels[v] : ResearchCategories.label(String(v))).join(', ') : String(value);
+        scope.append(node('p', (labels[key] || key) + ': ' + text));
+      }
+      if (payload.report.plan.text_query) scope.append(node('p', 'Búsqueda: ' + payload.report.plan.text_query));
+      details.append(scope);
+    }
     for (const key of cited) addSource(list, key, payload.sources[key]);
     details.append(list);
     for (const warning of payload.report.warnings || []) details.append(node('p', warning));

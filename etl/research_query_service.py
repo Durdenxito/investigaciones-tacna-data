@@ -5,7 +5,7 @@ import re
 from research_data_store import APPLICATION_STATES, normalize
 
 GROUP_FIELDS = ('university', 'faculty', 'school', 'program', 'publication_year', 'purpose',
-                'approach', 'contribution', 'application_status', 'categorization_status', 'degree_level')
+                'approach', 'contribution', 'application_status', 'categorization_status', 'processing_status', 'degree_level')
 EXACT_FILTERS = {
     'university': ('UNJBG', 'UPT'),
     'application_status': (*APPLICATION_STATES, 'not_analyzed'),
@@ -14,6 +14,7 @@ EXACT_FILTERS = {
     'contribution': ('diagnosis', 'improvement_proposal', 'software', 'predictive_model', 'prototype',
                      'intervention_evaluation', 'other', 'not_identified'),
     'categorization_status': ('not_attempted', 'completed', 'error'),
+    'processing_status': ('pending', 'completed', 'error'),
     'degree_level': ('undergraduate', 'masters', 'doctorate', 'specialization', 'not_identified'),
 }
 TEXT_FILTERS = {'faculty_contains': 'faculty', 'school_contains': 'school', 'program_contains': 'program'}
@@ -55,14 +56,28 @@ def validate_plan(plan):
     return plan
 
 
-def plan_schema():
-    properties = {key: {'type': 'array', 'items': {'type': 'string', 'enum': list(values)}, 'minItems': 1}
+def plan_schema(allowed_record_ids=None, allow_execution=True, publication_years=None, require_evidence=False):
+    properties = {key: {'type': 'array', 'items': {'type': 'string', 'enum': list(values)}, 'minItems': 1,
+                        'maxItems': len(values), 'uniqueItems': True}
                   for key, values in EXACT_FILTERS.items()}
-    properties.update({key: {'type': 'string', 'maxLength': 160} for key in TEXT_FILTERS})
+    properties.update({key: {'type': 'string', 'minLength': 1, 'maxLength': 160} for key in TEXT_FILTERS})
     properties.update({key: {'type': 'integer', 'minimum': 1900, 'maximum': 2100} for key in YEAR_FILTERS})
-    properties['record_ids'] = {'type': 'array', 'items': {'type': 'string'}, 'maxItems': 12}
+    if not allow_execution:
+        for key in ('execution_from', 'execution_to'):
+            properties.pop(key)
+    if publication_years is not None:
+        for key in ('publication_from', 'publication_to'):
+            if publication_years:
+                properties[key]['enum'] = sorted(publication_years)
+            else:
+                properties.pop(key)
+    if allowed_record_ids is None or allowed_record_ids:
+        item = {'type': 'string', 'pattern': '^hdl:20\\.500\\.(12510|12969)/[0-9]+$'}
+        if allowed_record_ids is not None:
+            item['enum'] = sorted(allowed_record_ids)
+        properties['record_ids'] = {'type': 'array', 'items': item, 'minItems': 1, 'maxItems': 12}
     return {'type': 'object', 'additionalProperties': False, 'properties': {
-        'intent': {'type': 'string', 'enum': ['statistics', 'search', 'compare', 'explain']},
+        'intent': {'type': 'string', 'enum': ['search', 'explain'] if require_evidence else ['statistics', 'search', 'compare', 'explain']},
         'scope': {'type': 'string', 'enum': ['analyzed', 'catalog']},
         'filters': {'type': 'object', 'additionalProperties': False, 'properties': properties},
         'group_by': {'enum': [None, *GROUP_FIELDS]}, 'text_query': {'type': 'string', 'maxLength': 200},
@@ -95,7 +110,7 @@ class ResearchQueryService:
         # Coverage and rates describe the metadata-filtered population, before an outcome/scope selection.
         selection_filters = {}
         for key, value in plan['filters'].items():
-            if key == 'application_status':
+            if key in ('application_status', 'processing_status'):
                 selection_filters[key] = value
             elif key in EXACT_FILTERS or key == 'record_ids':
                 column = 'record_id' if key == 'record_ids' else key
@@ -115,7 +130,7 @@ class ResearchQueryService:
         sql = 'SELECT * FROM research' + (' WHERE ' + ' AND '.join(clauses) if clauses else '')
         population = [dict(row) for row in self.store.connection.execute(sql, values)]
         selected = [row for row in population if (plan['scope'] == 'catalog' or row['application_status'] in APPLICATION_STATES)
-                    and (not selection_filters or row['application_status'] in selection_filters['application_status'])]
+                    and all(row[key] in value for key, value in selection_filters.items())]
         groups = []
         if plan['group_by']:
             field = plan['group_by']

@@ -39,7 +39,7 @@ def fixture():
                          'catalog_revision': source_revision(record), 'pdf_sha256': 'a' * 64,
                          'analyzed_at': '2026-12-05T00:00:00+00:00', 'review_status': 'pending'})
     rid = records[0]['registro_id']
-    proofs[rid] = {'record_id': rid, 'pdf_sha256': 'a' * 64, 'analyzed_at': '2026-12-05T00:00:00+00:00',
+    proofs[rid] = {'record_id': rid, 'pdf_sha256': 'a' * 64, 'pdf_pages': 15, 'analyzed_at': '2026-12-05T00:00:00+00:00',
                    'claims': [{'page': 8, 'dimension': 'application_stage', 'label': outcomes[0],
                                'quote': 'El sistema se implementó en la parcela de Tacna.', 'section': 'results'}]}
     model = {'schema_version': 1, 'registros': records, 'hechos': facts,
@@ -54,6 +54,8 @@ def plan(**changes):
 
 
 def model_response(payload):
+    if isinstance(payload, dict) and 'intent' in payload:
+        payload = {'decision': 'research', 'topic': None, 'query': payload}
     response = Mock()
     response.json.return_value = {'done_reason': 'stop', 'message': {'content': json.dumps(payload)}}
     return response
@@ -106,6 +108,14 @@ class ResearchChatTest(unittest.TestCase):
         upt = next(row for row in result['statements'] if row['text'].startswith('UPT:'))
         self.assertIn('1 con aplicación documentada entre 2 análisis concluyentes (50.0 %)', upt['text'])
         self.assertEqual(upt['source_ids'], ['G2'])
+
+    def test_methodological_distribution_names_unknowns_without_inventing_a_method(self):
+        http = Mock(); http.post.side_effect = [model_response(plan(intent='statistics', group_by='approach'))]
+        result = ResearchChatService(self.store, http=http).ask('Distribuye las tesis por enfoque')
+        unknown = next(row for row in result['statements'] if 'Sin identificar' in row['text'])
+        self.assertIn('2 coincidencias', unknown['text'])
+        self.assertIn('4 investigaciones', unknown['text'])
+        self.assertEqual(http.post.call_count, 1)
 
     def test_faculty_and_time_filters_use_actual_fields_and_normalize_accents(self):
         report = self.query.execute(plan(filters={'faculty_contains': 'ingenieria', 'publication_from': 2021, 'publication_to': 2021}))
@@ -235,7 +245,7 @@ class ResearchChatTest(unittest.TestCase):
     def test_greeting_prefix_does_not_hide_a_research_question(self):
         http = Mock()
         http.post.side_effect = [model_response(plan()), model_response({
-            'statements': [{'text': 'Resultados de la comparación.', 'source_ids': ['S0']}]})]
+            'answerability': 'supported', 'reason': 'none', 'source_ids': ['E1']})]
         chat = ResearchChatService(self.store, http=http)
         chat.ask('Hola, compara las universidades')
         self.assertEqual(http.post.call_count, 2)
@@ -251,7 +261,7 @@ class ResearchChatTest(unittest.TestCase):
     def test_chat_runs_validated_query_and_references_original_pdf_page(self):
         http = Mock()
         http.post.side_effect = [model_response(plan(filters={'application_status': ['real_application_documented']})),
-                                 model_response({'statements': [{'text': 'La tesis documenta la implementación en una parcela.', 'source_ids': ['E1']}]})]
+                                 model_response({'answerability': 'supported', 'reason': 'none', 'source_ids': ['E1']})]
         chat = ResearchChatService(self.store, http=http)
         result = chat.ask('¿Dónde se implementó?')
         self.assertEqual(result['sources']['E1']['page'], 8)
@@ -268,7 +278,7 @@ class ResearchChatTest(unittest.TestCase):
 
     def test_answer_with_invented_sources_is_never_displayed(self):
         http = Mock(); http.post.side_effect = [model_response(plan()), *[model_response({
-            'statements': [{'text': 'Inventado', 'source_ids': ['E999']}]
+            'answerability': 'supported', 'reason': 'none', 'source_ids': ['E999']
         })] * 2]
         chat = ResearchChatService(self.store, http=http)
         with self.assertRaisesRegex(ValueError, 'referencias validas'):
@@ -277,7 +287,7 @@ class ResearchChatTest(unittest.TestCase):
 
     def test_follow_up_receives_previous_filters_and_reset_clears_them(self):
         http = Mock()
-        answer = {'statements': [{'text': 'Resultados calculados.', 'source_ids': ['S0']}]}
+        answer = {'answerability': 'supported', 'reason': 'none', 'source_ids': ['E1']}
         previous = plan(filters={'publication_from': 2020})
         http.post.side_effect = [model_response(previous), model_response(answer), model_response(previous), model_response(answer)]
         chat = ResearchChatService(self.store, http=http)

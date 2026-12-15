@@ -5,11 +5,11 @@
   <meta name="description" content="Panel de investigaciones sobre Tacna: áreas, facultades, escuelas y aplicación documentada.">
   <title>Dashboard de investigación</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b73ed'/%3E%3Cpath d='M8 23V15h4v8m2 0V9h4v14m2 0V5h4v18' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=operations3">
-  <script src="core.js?v=operations3" defer></script><script src="analysis.js?v=operations3" defer></script>
-  <script src="categories.js?v=operations3" defer></script><script src="charts.js?v=operations3" defer></script><script src="app.js?v=operations3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=operations4">
+  <script src="core.js?v=operations4" defer></script><script src="analysis.js?v=operations4" defer></script>
+  <script src="categories.js?v=operations4" defer></script><script src="charts.js?v=operations4" defer></script><script src="app.js?v=operations4" defer></script>
 </head>
-<body>
+<body class="is-loading">
   <a class="skip" href="#content">Ir al contenido</a>
   <button id="sidebar-overlay" class="sidebar-overlay" type="button" aria-label="Cerrar navegación" tabindex="-1" hidden></button>
   <aside id="sidebar" class="sidebar" aria-label="Navegación principal">
@@ -25,47 +25,54 @@
     </nav>
     <div class="sidebar-bottom"><div class="source-pills"><span>UNJBG</span><span>UPT</span></div><a href="https://github.com/Durdenxito/investigaciones-tacna-data" target="_blank" rel="noopener noreferrer">Repositorio de datos</a><button id="open-info" type="button">Metodología y fuentes</button></div>
   </aside>
-  <main id="content">
-    <header class="topbar"><div class="page-heading"><button id="toggle-sidebar" type="button" class="icon-button" aria-label="Contraer navegación" aria-controls="sidebar" aria-expanded="true">☰</button><div><p class="breadcrumb">Dashboard de investigación <span>/</span> <span id="view-breadcrumb">Vista general</span></p><h1 id="view-title">Vista general</h1></div></div><div class="header-actions"><span id="analysis-updated" class="update-status" role="status">Cargando datos</span><button id="refresh" type="button" class="icon-button" aria-label="Actualizar datos">↻</button><button id="download" type="button" class="primary-button">Exportar CSV</button></div></header>
+  <main id="content" tabindex="-1" aria-busy="true">
+    <header class="topbar"><div class="page-heading"><button id="toggle-sidebar" type="button" class="icon-button" aria-label="Contraer navegación" aria-controls="sidebar" aria-expanded="true">☰</button><div><p class="breadcrumb">Dashboard de investigación</p><h1 id="view-title">Vista general</h1></div></div><div class="header-actions"><span id="analysis-updated" class="update-status" role="status">Cargando datos</span><button id="refresh" type="button" class="icon-button" aria-label="Actualizar análisis" disabled><span aria-hidden="true">↻</span></button><button id="download" type="button" class="primary-button" disabled>Exportar CSV <span aria-hidden="true">↓</span></button></div></header>
     <form id="filters" class="filter-panel" aria-label="Filtros de investigaciones">
       <div class="filter-main">
         <label class="search-box"><span class="visually-hidden">Buscar investigación</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar investigación, autor o tema"></label>
         <label>Universidad<select id="university"><option value="">Todas</option></select></label>
         <label>Área de conocimiento<select id="area"><option value="">Todas las áreas</option></select></label>
         <label>Facultad<select id="faculty"><option value="">Todas</option></select></label>
-        <label>Escuela<select id="school"><option value="">Todas</option></select></label>
-        <button id="toggle-filters" class="secondary-button" type="button" aria-expanded="false" aria-controls="advanced-filters">Más filtros <span id="filter-count"></span></button>
-        <button type="reset" class="text-button">Limpiar</button>
+        <div class="filter-actions"><button id="toggle-filters" class="secondary-button" type="button" aria-expanded="false" aria-controls="advanced-filters">Más filtros <span id="filter-count"></span><span class="filter-chevron" aria-hidden="true">⌄</span></button><button id="clear-filters" type="reset" class="text-button" disabled>Limpiar</button></div>
       </div>
       <div id="advanced-filters" class="advanced-grid" hidden>
+        <fieldset class="filter-group"><legend>Procedencia y categorías</legend><div class="filter-group-fields">
+        <label>Escuela<select id="school"><option value="">Todas</option></select></label>
         <label>Subárea<select id="subarea"><option value="">Todas</option></select></label>
         <label>Programa<select id="program"><option value="">Todos</option></select></label>
         <label>Nivel académico<select id="degree_level"><option value="">Todos</option></select></label>
         <label>Tipo de documento<select id="document_type"><option value="">Todos</option></select></label>
+        <label>Finalidad<select id="purpose"><option value="">Todas</option></select></label>
+        <label>Enfoque<select id="approach"><option value="">Todos</option></select></label>
+        <label>Tipo de aporte<select id="contribution"><option value="">Todos</option></select></label>
+        <label>Tema<input id="topic" type="search" list="topic-options" placeholder="Escribir tema"><datalist id="topic-options"></datalist></label>
+        </div></fieldset>
+        <fieldset class="filter-group"><legend>Publicación y ejecución</legend><div class="filter-group-fields">
         <label>Año<select id="year"><option value="">Todos</option></select></label>
         <label>Publicación desde<input id="publication_from" type="number" min="1900" max="2100" placeholder="Año"></label>
         <label>Publicación hasta<input id="publication_to" type="number" min="1900" max="2100" placeholder="Año"></label>
         <label>Mes<select id="month" disabled><option value="">Todos</option></select></label>
         <label>Día<select id="day" disabled><option value="">Todos</option></select></label>
-        <label>Resultado del análisis<select id="level"><option value="">Todos</option><option value="real_application_documented">Aplicación documentada</option><option value="no_real_application_documented">Sin aplicación documentada</option><option value="insufficient_evidence">Evidencia insuficiente</option><option value="not_analyzed">Pendiente de análisis</option><option value="error">Error de procesamiento</option></select></label>
-        <label>Finalidad<select id="purpose"><option value="">Todas</option></select></label>
-        <label>Metodología<select id="categorization_status"><option value="">Todas</option><option value="not_attempted">Pendiente</option><option value="completed">Procesada</option><option value="error">Error</option></select></label>
-        <label>Enfoque<select id="approach"><option value="">Todos</option></select></label>
-        <label>Tipo de aporte<select id="contribution"><option value="">Todos</option></select></label>
         <label>Ejecución desde<input id="execution_from" type="number" min="1900" max="2100" placeholder="Año"></label>
         <label>Ejecución hasta<input id="execution_to" type="number" min="1900" max="2100" placeholder="Año"></label>
+        </div></fieldset>
+        <fieldset class="filter-group"><legend>Análisis y revisión</legend><div class="filter-group-fields">
+        <label>Resultado del análisis<select id="level"><option value="">Todos</option><option value="real_application_documented">Aplicación documentada</option><option value="no_real_application_documented">Sin aplicación documentada</option><option value="insufficient_evidence">Evidencia insuficiente</option></select></label>
         <label>Procesamiento<select id="processing_status"><option value="">Todos</option><option value="pending">Pendiente</option><option value="completed">Analizada</option><option value="error">Error</option></select></label>
+        <label>Categorización metodológica<select id="categorization_status"><option value="">Todas</option><option value="not_attempted">Pendiente</option><option value="completed">Procesada</option><option value="error">Error</option></select></label>
         <label>Revisión<select id="review_status"><option value="">Todas</option></select></label>
-        <label>Tema<input id="topic" type="search" list="topic-options" placeholder="Escribir tema"><datalist id="topic-options"></datalist></label>
+        </div></fieldset>
       </div>
     </form>
     <div class="selection-row"><p id="status" role="status" aria-live="polite">Cargando investigaciones</p><div id="active-filters" class="active-filters"></div><button id="retry" type="button" class="text-button" hidden>Reintentar</button></div>
     <section class="metrics" aria-label="Indicadores">
-      <article class="metric"><span class="metric-icon blue" aria-hidden="true">▤</span><div><p>Investigaciones</p><strong id="total">—</strong></div><span class="metric-tail">seleccionadas</span></article>
-      <article class="metric"><span class="metric-icon teal" aria-hidden="true">◉</span><div><p>Aplicación documentada</p><strong id="applied">—</strong></div><span class="metric-tail" id="rate" title="Aplicaciones entre análisis concluyentes">—</span></article>
-      <article class="metric"><span class="metric-icon violet" aria-hidden="true">✓</span><div><p>Tesis analizadas</p><strong id="production">—</strong></div><span class="metric-tail" id="coverage-value">—</span></article>
+      <article class="metric"><span class="metric-icon blue" aria-hidden="true">▤</span><div><p>Investigaciones</p><strong id="total">—</strong></div></article>
+      <article class="metric"><span class="metric-icon teal" aria-hidden="true">◉</span><div><p>Aplicación documentada</p><strong id="applied">—</strong></div><span class="metric-tail" title="Aplicaciones entre análisis concluyentes"><span id="rate">—</span> de concluyentes</span></article>
+      <article class="metric"><span class="metric-icon violet" aria-hidden="true">✓</span><div><p>Tesis analizadas</p><strong id="production">—</strong></div><span class="metric-tail"><span id="coverage-value">—</span> de la selección</span></article>
       <article class="metric"><span class="metric-icon amber" aria-hidden="true">◷</span><div><p>Pendientes de análisis</p><strong id="pending">—</strong></div><span class="metric-tail"><span id="errors">—</span> errores</span></article>
     </section>
+    <div id="loading-panels" class="loading-panels" aria-hidden="true"><div></div><div></div></div>
+    <section id="empty-state" class="empty-results" hidden><span aria-hidden="true">⌕</span><h2>Sin coincidencias</h2><p>Prueba otra búsqueda o ajusta los filtros.</p><button type="reset" form="filters" class="primary-button">Restablecer filtros</button></section>
     <section id="panorama" class="dashboard-grid" data-report aria-label="Vista general" hidden>
       <article class="panel span-7"><div class="panel-header"><h2>Producción de investigación</h2><span class="panel-tag">Por año</span></div><div id="overview-trend" class="chart"></div></article>
       <article class="panel span-5"><div class="panel-header"><h2>Áreas de conocimiento</h2><span class="panel-tag">OCDE</span></div><div id="overview-areas" class="chart"></div></article>
@@ -105,8 +112,7 @@
       <article class="panel span-12"><div class="panel-header"><h2>Aplicaciones por año de publicación</h2></div><div id="application-trend" class="chart"></div></article>
     </section>
     <section id="explorar" data-report aria-label="Catálogo" hidden><div class="catalog-header"><h2>Investigaciones</h2><span id="results"></span></div><div id="rows" class="catalog-grid"></div><div class="pagination"><p id="page-info" aria-live="polite"></p><div><button id="previous" type="button" class="secondary-button">Anterior</button><button id="next" type="button" class="secondary-button">Siguiente</button></div></div></section>
-    <footer><span>Dashboard de investigación</span><button id="footer-info" type="button" class="text-button">Fuentes</button><span>UNJBG · UPT</span></footer>
   </main>
-  <dialog id="info-dialog"><div class="dialog-heading"><h2>Metodología y fuentes</h2><button id="close-info" type="button" class="icon-button" aria-label="Cerrar">×</button></div><p id="coverage"></p><p id="time-coverage"></p><p id="analysis-coverage"></p><p>Las áreas y subáreas proceden de códigos OCDE. Facultad, escuela y programa proceden de metadatos académicos y equivalencias verificadas. La finalidad aplicada no acredita ejecución real. Los resultados automáticos del PDF están pendientes de revisión y no certifican uso actual.</p><p>La cobertura histórica UNJBG es una selección disponible, no todo el repositorio. Un registro puede pertenecer a varias áreas; sus conteos no se suman.</p><p id="insufficient"></p><a href="https://github.com/Durdenxito/investigaciones-tacna-data/blob/main/docs/progressive_dashboard.md" target="_blank" rel="noopener noreferrer">Consultar documentación</a></dialog>
+  <dialog id="info-dialog" aria-labelledby="info-title"><div class="dialog-heading"><h2 id="info-title">Metodología y fuentes</h2><button id="close-info" type="button" class="icon-button" aria-label="Cerrar">×</button></div><p id="coverage"></p><p id="time-coverage"></p><p id="analysis-coverage"></p><p>Las áreas y subáreas proceden de códigos OCDE. Facultad, escuela y programa proceden de metadatos académicos y equivalencias verificadas. La finalidad aplicada no acredita ejecución real. Los resultados automáticos del PDF están pendientes de revisión y no certifican uso actual.</p><p>El catálogo incluye registros que mencionan Tacna en el título, resumen o materias. Un registro puede pertenecer a varias áreas; sus conteos no se suman.</p><p id="insufficient"></p><a href="https://github.com/Durdenxito/investigaciones-tacna-data/blob/main/docs/progressive_dashboard.md" target="_blank" rel="noopener noreferrer">Consultar documentación</a></dialog>
 </body>
 </html>

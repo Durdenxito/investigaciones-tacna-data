@@ -19,7 +19,21 @@ Si aparece el error de la versión anterior «Los pesos ... cambiaron», abre el
 
 Colab no garantiza una GPU concreta ni una sesión ilimitada. Si la VM se desconecta, abre de nuevo el notebook y ejecuta las celdas en orden. Los resultados terminados se recuperan de Drive; el documento en curso puede repetirse. No se implementan mecanismos para eludir los límites del servicio. [Límites oficiales](https://research.google.com/colaboratory/faq.html).
 
-## Qué se conserva
+## Chat con las investigaciones procesadas
+
+La sección **6. Chat con las investigaciones procesadas** permite conversar con Qwen2.5 7B en el propio notebook. En una sesión nueva ejecuta primero el montaje de Drive y las secciones 1 y 2; puedes omitir la validación y el procesamiento del catálogo si solo vas a consultar. Detén o espera a que termine la celda 4 antes de usar el chat, para no compartir la GPU entre ambas tareas.
+
+Ejecuta la celda de carga y después la conversación. Prueba «Compara la aplicación real documentada entre UPT y UNJBG», «Muéstrame investigaciones implementadas de ingeniería publicadas desde 2020» y luego «¿Y solo en UPT?». `/reiniciar` limpia el historial y `/salir` termina la conversación. Para incorporar resultados nuevos, vuelve a ejecutar la carga del chat. Se mantiene la conversación en memoria, sin escribirla en Drive ni en GitHub.
+
+`research_data_store.py` descarga el catálogo, las categorías académicas y el snapshot de una misma revisión de GitHub, verifica la huella del snapshot e incorpora checkpoints de Drive cuando corresponden a la misma política y fuente. No modifica los archivos del ETL ni los checkpoints. La proyección SQLite es de solo lectura; las citas se cargan cuando se necesitan y se contrastan con la revisión del análisis y la huella del PDF. El chat no requiere un token de publicación.
+
+`research_query_service.py` valida filtros y ejecuta consultas parametrizadas. Las cifras usan toda la población filtrada, no solo los ejemplos que caben en el contexto. La tasa usa positivos y negativos concluyentes; muestra por separado cobertura, pendientes, errores e insuficientes. Los filtros por aplicación seleccionan tesis sin cambiar artificialmente el denominador de esa tasa. La búsqueda temática inicial es por palabras de título, resumen y materias: no es una búsqueda semántica de todos los PDF.
+
+`research_chat_service.py` usa el modelo primero para proponer una consulta JSON validada y después para explicar los resultados con referencias a cálculos, metadatos o citas. Rechaza IDs de fuentes que no se recuperaron. Esa comprobación evita referencias inexistentes; no demuestra que toda interpretación del modelo sea correcta. Las citas guardadas no equivalen al texto íntegro de las tesis, ni las categorías pendientes a resultados negativos.
+
+Esta versión funciona dentro de Colab, sin interfaz web, API pública ni túnel. Las pruebas usan datos sintéticos y respuestas simuladas de Ollama: falta evaluar la calidad de las conversaciones en una GPU real. No se activó el modelo local al implementarla.
+
+## Archivos persistentes y recuperación
 
 Para corregir `/SymbolSetEncoding` en una sesión ya abierta, detén primero la celda del catálogo. Pega el contenido de `colab/apply_pdf_fix.py` en una celda nueva y ejecútala. Sube únicamente el archivo corregido `etl/thesis_document.py` cuando aparezca el selector. La celda actualiza el lector en memoria y en el ZIP guardado en Drive, sin borrar checkpoints. Después vuelve a ejecutar la celda 4: los fallidos se reintentan y los checkpoints compatibles se omiten.
 

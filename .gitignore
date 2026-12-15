@@ -7,3 +7,4 @@ Thumbs.db
 data/catalogo.sqlite
 data/.modelo-*/
 data/thesis_analysis/
+chat_cache/

@@ -17,7 +17,8 @@ def code(value):
 
 md('''
 # Dashboard de investigación — procesamiento en GPU
-Ejecutar en orden. Primero: **Entorno de ejecución → Cambiar tipo de entorno → GPU**.
+Para analizar tesis, ejecuta las secciones en orden. Para usar solo el chat, ejecuta el montaje de Drive,
+las secciones 1 y 2, y después la sección 6. Primero: **Entorno de ejecución → Cambiar tipo de entorno → GPU**.
 Este notebook ejecuta Qwen2.5 7B en Colab, sin activar el modelo de tu PC.
 El paquete se descarga automáticamente del repositorio público.
 Drive guarda resultados reanudables; las sesiones y la disponibilidad de GPU son limitadas.
@@ -103,6 +104,9 @@ sys.path.insert(0, str(PROJECT / 'colab'))
 ''')
 md('## 2. Instalar dependencias y descargar los mismos modelos en Colab')
 code('''
+import os
+if 'PROJECT' not in globals() or not os.environ.get('THESIS_OCR_DATA'):
+    raise RuntimeError('Ejecuta primero la sección 1 completa para configurar las rutas del proyecto y OCR.')
 subprocess.run(['apt-get', 'update', '-qq'], check=True)
 subprocess.run(['apt-get', 'install', '-y', '-qq', 'tesseract-ocr', 'tesseract-ocr-spa',
                 'libtesseract-dev', 'libleptonica-dev', 'pkg-config', 'zstd'], check=True)
@@ -223,6 +227,51 @@ for name in ('research_features.csv', 'research_evidence.csv', 'analysis_feature
         files.download(str(path))
     else:
         print('Todavía no se generó:', name)
+''')
+md('''
+## 6. Chat con las investigaciones procesadas
+Detén o espera a que termine la celda 4 antes de conversar, para no compartir la GPU con el análisis.
+En un entorno nuevo basta ejecutar el montaje de Drive, preparación e instalación (secciones 1 y 2).
+El chat no requiere ejecutar el catálogo ni publicar resultados. No cambia clasificaciones ni checkpoints.
+Descarga una captura pública consistente e incorpora resultados compatibles de tu Drive, aunque aún no se hayan publicado.
+Las preguntas se responden con cálculos del catálogo y citas guardadas, no con el texto completo de cada PDF.
+''')
+code('''
+from research_data_store import ResearchDataStore
+from research_chat_service import ResearchChatService
+if 'chat_store' in globals():
+    chat_store.close()
+chat_store = ResearchDataStore.from_project(PROJECT, PERSISTENT, refresh_public=True)
+research_chat = ResearchChatService(chat_store)
+print('Investigaciones cargadas:', len(chat_store.rows))
+print('Tesis con análisis disponible:', sum(row['processing_status'] == 'completed' for row in chat_store.rows.values()))
+print('Resultados compatibles recuperados de Drive:', getattr(chat_store, 'drive_results', 0))
+print('Chat listo. Esta preparación solo carga datos; el modelo se consulta al enviar una pregunta.')
+''')
+md('''
+Prueba: «Compara la aplicación real documentada entre UPT y UNJBG» o
+«Muéstrame investigaciones implementadas de ingeniería publicadas desde 2020».
+Puedes continuar con «¿Y solo en UPT?» o pedir las evidencias de las tesis mostradas.
+Escribe `/reiniciar` para limpiar la conversación y `/salir` para terminar.
+Para incorporar nuevos análisis, vuelve a ejecutar primero la celda de carga del chat.
+''')
+code('''
+from IPython.display import display, Markdown
+while True:
+    question = input('Tú (/salir para terminar): ').strip()
+    if question.lower() == '/salir':
+        break
+    if question.lower() == '/reiniciar':
+        research_chat.reset()
+        print('Conversación reiniciada.')
+        continue
+    if not question:
+        continue
+    try:
+        answer = research_chat.ask(question)
+        display(Markdown(answer['markdown']))
+    except Exception as error:
+        print('No se pudo responder:', str(error))
 ''')
 md('''
 No se ha ejecutado ni medido este notebook en una GPU de Colab desde el entorno local.

@@ -531,6 +531,185 @@ hdl:20.500.12510/1724,assessment_limitation,limitation_documented,63,"50
 Se aplicó el diseño experimental de análisis factorial, identificado en tres 
 variables para optimizar parámetros del proceso de cianuración por agitación, cuyas 
 variables fueron: tiempo, consumo de reactivo, granulometría.",methodology,913e80114b3df41fad11c69345df063d0a0925c966d837e85493d35c0c8e4695,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6292,application_stage,no_real_application_documented,93,"83  
+ 
+3.4. TÉCNICAS E INSTRUMENTOS PARA RECOLECCIÓN DE DATOS 
+TÉCNICA 
+Para la recolección de datos, se aplicó una encuesta, por ser un método que 
+permite obtener información de manera directa, sistemática  y estandarizada 
+sobre el nivel de conocimiento y la actitud de los participantes respecto a la 
+lactancia materna. Esta técnica se aplicó a los internos de ciencias de la salud 
+de las carreras de Medicina, Obstetricia, Enfermería y Odontología que rotan 
+en el Hospital Hipólito Unanue de Tacna durante el periodo de abril a mayo 
+del año 2026.  
+ 
+INSTRUMENTO 
+El instrumento empleado para la presente investigación fue un cuestionario 
+con preguntas cerradas, adaptado del estudio de López SC titulado “Nivel de 
+conocimientos y actitudes sobre lactancia materna en los profesionales de 
+salud del Servicio Rural y Urbano Marginal del Perú, 2019”, de la Universidad 
+Nacional Mayor de Sa",methodology,a137f07d20dfb2a158fab4e373a6cd681c7013f42360a661358cc8a4d9d6fbcd,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6292,context,context_documented,101,"91  
+ 
+Tabla 2. Nivel de conocimiento sobre lactancia materna en los internos de ciencias 
+de la salud del Hospital Hipólito Unanue de Tacna, 2026. 
+ 
+Nivel de conocimiento Frecuencia (N) Porcentaje (%) 
+Nivel de conocimiento bajo 4 4,17 
+Nivel de conocimiento regular 31 32,29 
+Nivel de conocimiento alto 61 63,54 
+Total 96 100,0 
+Fuente: Cuestionario aplicado a los internos de ciencias de la salud del Hospital Hipólito Unanue de 
+Tacna. 
+ 
+ 
+Interpretación: 
+En la tabla  2 muestra la distribución de frecuencia y porcentaje del nivel de 
+conocimiento sobre lactancia materna en los internos de ciencias de  la salud del 
+Hospital Hipólito Unanue de Tacna , se encontró que el 63,5% de los internos 
+presentó un nivel de conocimiento alto, seguido del 32,3% con un nivel de 
+conocimiento regular y únicamente el 4,2% con un nivel de conocimiento bajo. Estos 
+resultados evidencian que la mayoría ",results,a137f07d20dfb2a158fab4e373a6cd681c7013f42360a661358cc8a4d9d6fbcd,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6292,outcome,outcome_documented,109," (74,2%). En contraste, en la 
+presente investigación se evidenció una actitud promotora en el 97,9% de los 
+participantes y una mayor proporción de internos con nivel de conocimiento alto.  
+ ",results,a137f07d20dfb2a158fab4e373a6cd681c7013f42360a661358cc8a4d9d6fbcd,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6292,assessment_limitation,limitation_documented,96,"tando emitir juicios de valor, opiniones personales o 
+comentarios que pudieran influir en las respuestas de los internos. ",methodology,a137f07d20dfb2a158fab4e373a6cd681c7013f42360a661358cc8a4d9d6fbcd,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6289,application_stage,no_real_application_documented,74,"MARCO METODOLÓGICO 
+3.1. Tipo y Diseño de la investigación 
+3.1.1. Tipo de investigación 
+El estudio es observacional, ya que no hubo intervención alguna, solo 
+se busca evaluar el problema de acuerdo a la ocurrencia natural de 
+los hechos. 
+El estudio es Retrospectivo, debido a que se analizó el presente con 
+datos ya existentes anteriormente. 
+El estudio es Transversal, debido a que la recolección de datos se 
+realizó en un solo momento y no hubo mediciones sucesivas. 
+El estudio es Descriptivo, ya que se describió todo sobre las 
+interacciones medicamentosas potenciales. 
+3.1.2. Diseño de investigación 
+El estudio es no experimental ya que se llevó a cabo sin intervenir 
+en las variables, observando los fenómenos tal como ocurren en su 
+entorno natural, para luego proceder con su análisis. ",methodology,80cad08e5b5d607c28fff2994fef0edb68b273d5b0a282825ec5172a2c3f42b7,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6289,context,context_documented,108,"etes 
+mellitus e hipertensión arterial, atendidos en el servicio de Medicina del 
+Centro de Salud de Ciudad Nueva, en Tacna, como parte del proceso de 
+recolección y análisis de la información del estudio. Las interacciones 
+farmacológicas potenciales representan un problema relevante dentro de 
+la atención sanitaria, debido a que pueden modificar la respuesta 
+terapéutica esperada, incrementar la aparición de efectos adversos y 
+ ",results,80cad08e5b5d607c28fff2994fef0edb68b273d5b0a282825ec5172a2c3f42b7,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6289,outcome,outcome_documented,119,"CONCLUSIONES 
+1. De las 317 prescripciones evaluadas, 275 presentaron al menos una
+interacción farmacológica potencial, lo que representó el 86,8 %, en 
+pacientes con diabetes mellitus e hipertensión arterial atendidos en el 
+servicio de Medicina del Centro de Salud de Ciudad Nueva. Este 
+resultado evidencia una elevada presencia de posibles problemas 
+relacionados con la farmacoterapia. 
+2. Según el nivel de severidad, se determinó que el 90,8 % de las
+interacciones farmacológicas potenciales fueron de grado moderado, 
+consideradas clínicamente significativas; mientras que el 8,9 % 
+correspondió a interacciones de grado mayor (contraindicadas) y el 
+0,3 % a grado menor, evidenciando que la may oría de interacciones 
+requieren vigilancia y seguimiento farmacoterapéutico para prevenir 
+posibles eventos adversos. 
+3. Se identificó que el mecanismo de interacción farmacológica
+predominante ",conclusions,80cad08e5b5d607c28fff2994fef0edb68b273d5b0a282825ec5172a2c3f42b7,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6289,assessment_limitation,limitation_documented,86," conjunto amplio de interacciones con baja 
+frecuencia individual (0,3 %; n = 1), lo cual evidencia una alta 
+heterogeneidad en los esquemas terapéuticos, característica común en 
+poblaciones con múltiples patologías y tratamientos concomitantes. 
+ 
+ 
+ ",results,80cad08e5b5d607c28fff2994fef0edb68b273d5b0a282825ec5172a2c3f42b7,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6361,application_stage,no_real_application_documented,43," 
+ 
+28 
+ 
+3.2.2. Diseño Procedimental 
+Preparación de los animales 
+Días antes de la ejecución del trabajo las alpacas fueron 
+entrenadas al flujo de manejo como el ingreso al área de espera 
+posteriormente al ingreso del área de ecografías.  
+Se ingresó a las alpacas individualmente al área de 
+ecografía en donde se realizó la sujeción y la inmovilización con el 
+uso de 2 sogas de 2 ,5 metros amarrándoles las extremidades 
+posteriores y anteriores hacia su cuerpo quedando así el animal en 
+el piso en posición de cubito ventral, enseguida se cubren los ojos 
+con una venda.  
+Se instaló a las hembras encima de la mesa de exploración 
+para la evaluación ultrasonográfica, en donde se realiza la 
+evaluación ecográfica del ovario con la ayuda de un traductor 
+transrectal de 7, 5MHZ. Este procedimiento consiste en la 
+introducción de la mano izquierda enguant ada y lubricada por el 
+recto del ",methodology,44d3ea94066f398a9d9f8974790039e71b54e36e8f72fcc097b11f6f2a89b00e,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6361,context,context_documented,40,"METODOLOGÍA DE LA INVESTIGACIÓN 
+3.1. Materiales de investigación 
+3.1.1. Ubicación Geográfica y Temporal 
+El trabajo de investigación se llevó a cabo, en el laboratorio de 
+investigación del proyecto “Uso de la biotecnología para el mejoramiento 
+genético y desarrollo de capacidades en el manejo de alpacas (Vicugna 
+pacus) en la zona altoandina de Tacna” ubicado en el fundo los Pichones 
+de la Universidad Nacional Jorge Basadre Grohmann que se encuentra 
+ubicada en la región de Tacna, ubicada en la coordenada geográfica: latitud 
+sur 18º01’36”, longitud oeste 70º15’2,4”, y una altitud de 560 msnm. 
+ 
+3.1.2. Población y Muestra  
+Población: 
+Se trabajó con 10 alpacas hembras vacías entre 4 a 7 años de 
+edad, con antecedentes de un parto durante su vida reproductiva, las 
+cuales recibirán los tratamientos hormonales de eCG y FSH. Para la 
+colecta de semen se contó con tres alpacas macho c",methodology,44d3ea94066f398a9d9f8974790039e71b54e36e8f72fcc097b11f6f2a89b00e,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6361,outcome,outcome_documented,55," 
+ 
+40 
+ 
+Tabla 4  
+Porcentaje de ovocitos fertilizados invitro tratadas con eCG y FSH 
+Tratamientos 
+  
+ 
+COCs 
+Viables 
+N° 
+Ovocitos 
+Maduros 
+Porcentaje 
+maduración 
+invitro 
+N° 
+Ovocitos 
+Fertilizados 
+Porcentaje 
+fertilización 
+invitro 
+eCG 14 9 64,28% 2 22,22%a 
+FSH 9 7 77,77% 3 42,85%a 
+ 
+En la Tabla 4, se observa los COCS viables, ovocitos maduros, 
+ovocitos fertilizados obtenidos luego de la superestimulación ovárica 
+con eCG y FSH, no encontrándose diferencias significativas entre la 
+proporción de ovocitos fertilizados y los tratamientos 
+hormonales(p>0,05). Para el tratamiento eCG los COCS viables 
+obtenidos son 14, fueron superiores a los COCS viabl  es obtenidos 
+por FSH, en cuanto a la maduración invitro para el tratamiento eCG y 
+FSH se obtuvier on porcentajes de 64% y 70%, respectivamente, en 
+cuanto al porcentaje de fertilización para eCG y FSH fue 22, 22% y 
+42,85%, re",results,44d3ea94066f398a9d9f8974790039e71b54e36e8f72fcc097b11f6f2a89b00e,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6361,assessment_limitation,limitation_documented,60,"ltados sugieren que tanto la eCG como la 
+FSH pueden ser utilizadas para la superestimulación ovárica en 
+alpacas, aunque no se observaron diferencias significativas en la 
+fertilización in vitro de los ovocitos. Esto concuerda con estudios 
+previos en camélidos sudamericanos, donde se han obtenido 
+resultados similares (Ruiz, 2018; Trasorras, 2013). No obstante, se 
+requiere más investigación para optimizar la técnica de Ovum pick up 
+de esa forma obtener mejores tazas de recuperación y calidad de 
+ovocitos para evidenciar los tratamientos hormonales. 
+ 
+2. Ovocitos fertilizados invitro tratadas con eCG y FSH. 
+Brogliatti et al. (2000) menciona que los ovocitos capaces de  
+ser fertilizados in vitro puede estar influenciada por factores como la ",results,44d3ea94066f398a9d9f8974790039e71b54e36e8f72fcc097b11f6f2a89b00e,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/6219,application_stage,real_application_documented,65," 46   
  
  Evaluación de un destilador solar tipo cubeta de una vertiente 
@@ -591,6 +770,7 @@ diferencias en la remoción de materia orgánica y pH entre los acumuladores
 evaluados, lo que sugiere la necesidad de un tratamiento complementario 
 para aplicaciones de consumo humano directo. 
   ",conclusions,2a1df0b84dfb1225d567f086b258fadafd6f1c1e149ea3bf14f83649e0764513,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6219,approach,quantitative,61,"METODOLOGÍA DE LA INVESTIGACIÓN Tipo de investigación La presente in vestigación fue de tipo experimental y de enfoque cuantitativo, debido a que se manipuló el sistema de destilación solar mediante tipo de acumulador de calor y la profundidad de la salmuera residual de aceituna verde, con el fin de evaluar su efecto sobre la recuperación de agua.",methodology,2a1df0b84dfb1225d567f086b258fadafd6f1c1e149ea3bf14f83649e0764513,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/1427,application_stage,no_real_application_documented,78,"da al actor civil, por parte de los jueces 
 penales, para intervenir en la pretensión punitiva del proceso penal. 
      El diseño de la investigación corresponde a la No -Experimental de corte 
@@ -758,6 +938,71 @@ limitada, generando un círculo de violencia que afecta no solo la
 integridad física, sino también el desarrollo emocional del adolescente. 
 Aunque el porcentaje registrado en este estudio no es el más alto 
 comparado con otras investigaciones, sigue siendo alarmante por sus ",results,ab1c25b2467d19f7f5e419474a78b6e2413f00b62c674dc4c13a0e9202fe306e,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6416,application_stage,no_real_application_documented,68," Marco metodológico 
+3.1   Descripción del tipo y diseño de investigación  
+3.1.1 Tipo de investigación 
+La investigación básica constituye la base de la investigación aplicada y es 
+esencial para el desarrollo de la ciencia (Ñaupas et al., 2018). En este estudio, se adopta 
+este tipo de inve stigación, orientada a generar conocimientos que respalden futuros 
+trabajos de sentido aplicado y tecnológico. Asimismo, se sigue un enfoque cuantitativo, 
+que implica recolectar datos para comprobar hipótesis mediante la medición numérica 
+y el análisis estadístico, tal como lo menciona Hernández et. al. (2014). 
+3.1.2 Nivel de investigación 
+Según Salkind (1998, como se citó  en Bernal, 2016), la investigación 
+correlacional tiene como objetivo identificar la relación entre variables o sus 
+resultados, sin establecer una relación de causalidad. Esta investigación es de nivel 
+correlacional descri",methodology,2bc44d4184e0bd3b9029089b620a461b027976841830ed523a6bec6a7fd9b123,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6416,context,context_documented,116,"Conclusiones 
+A partir del análisis e interpretación de los resultados obtenidos en esta 
+investigación se establecen las siguientes conclusiones:  
+1. La identidad cultural se relaciona significativamente con la convivencia escolar en 
+los estudiantes de tercer grado de secu ndaria I.E Prócer Manuel Calderón de la 
+Barca de Tacna , presentando un nivel regular de correlación , como se pudo 
+observar en los resultados estadísticos mediante la prueba  no paramétrica de Rho 
+Spearman, donde se evidencia un coeficiente de 0, 411 y un p -valor de 0,000. Lo 
+que afirma que, a nivel regular de identidad cultural en los estudiantes, hay nivel  
+regular de convivencia escolar. 
+ 
+2. La identidad geográfica se relaciona significativamente con la convivencia escolar 
+en los estudiantes de tercer grado de secundaria de la I.E. Prócer Manuel Calderón 
+de la Barca de Tacna , presentando un nivel bajo",conclusions,2bc44d4184e0bd3b9029089b620a461b027976841830ed523a6bec6a7fd9b123,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6416,outcome,outcome_documented,117,"103 
+ 
+ 
+través de los resultados estadísticos, mediante la correlación Rho de Spearman , 
+donde se muestra un coeficiente de 0,  353 y un p -valor de 0,000. Lo que afirma 
+que, a nivel  bajo de identidad histórica en los estudiantes, hay nivel  bajo d e 
+convivencia escolar. 
+ 
+4. Las manifestaciones culturales se relacionan significativamente con la convivencia 
+escolar en los estudiantes de tercer grado de secundaria de la I.E. Prócer Manuel 
+Calderón de la Barca de Tacna, presentando un nivel regular de correlación, como 
+se evidenció a través de los resultados estadísticos, mediante la correlación Rho de 
+Spearman, donde se muestra un coeficiente de 0,485 y un p-valor de 0,000. Lo que 
+afirma que, a nivel regular de manifestaciones culturales en los estudiantes, hay 
+nivel regular de convivencia escolar.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,2bc44d4184e0bd3b9029089b620a461b027976841830ed523a6bec6a7fd9b123,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6416,assessment_limitation,limitation_documented,108,"4.4  Discusión de resultados 
+La investigación tuvo como propósito describir y determinar la relación entre 
+la identidad cultural y la convivencia escolar en estudiantes de tercer grado de 
+secundaria de la I.E Prócer Manuel Calderón de la Barca, Tacna, 2025. 
+En este estudio, se obtuvo que, en la variable identidad cultural, la mayoría de 
+los estudiantes encuestados de tercer grado de secundaria de la  institución educativa 
+Prócer Manuel Calderón de la Barca de Tacna, presenta un nivel alto de identidad 
+cultural (51,04 %), lo que evidencia que los estudiantes tienen un fuerte sentido de 
+pertenencia hacia su territorio y entorno geográfico, el reconocimiento de la historia 
+compartida de su comunidad, y la valoración de manifestaciones y expresiones propias ",results,2bc44d4184e0bd3b9029089b620a461b027976841830ed523a6bec6a7fd9b123,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6416,approach,quantitative,68,"futuros trabajos de sentido aplicado y tecnológico. Asimismo, se sigue un enfoque cuantitativo, que implica recolectar datos para comprobar hipótesis mediante la medición numérica y el análisis estadístico, tal como lo menciona Hernández et. al. (2014). 3.1.2 Nivel de investigación Según Salkind (1998, como se citó en Bernal, 2016), la",methodology,2bc44d4184e0bd3b9029089b620a461b027976841830ed523a6bec6a7fd9b123,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/3059,application_stage,no_real_application_documented,25,"18 
  
  
@@ -950,6 +1195,89 @@ requiere una intervención integral sustentada en criterios técnicos, una gesti
 institucional continua y la participación activa de la ciudadanía. Los resultados 
 obtenidos son consistentes con los principios internacionales de conservación 
 patrimonial, la normativa peruana vigente y los lineamientos técnicos del ",results,01f5ba46436f30023ded7b75f9a47de09008935823734c057b89ecddfc9babc2,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6319,application_stage,no_real_application_documented,132,"112 
+TABLA N° 21 
+DISTRIBUCIÓN   DE   PACIENTES   HIPERTENSOS   SEGÚN    RIESGO 
+CARDIOVASCULAR Y ANTECEDENTE FAMILIAR DE HIPERTENSIÓN  
+EN EL CENTRO DE SALUD LA ESPERANZA, TACNA, 2025 
+ 
+ ANTECEDENTE FAMILIAR 
+DE HIPERTENSIÓN Total 
+No Sí 
+RIESGO 
+CARDIOVASCULAR 
+SEGÚN HEARTS Bajo  n 55 9 64 
+% 25,8% 22,5% 25,3% 
+Moderado  n 61 12 73 
+% 28,6% 30,0% 28,9% 
+Alto  n 89 17 106 
+% 41,8% 42,5% 41,9% 
+Muy alto  n 8 2 10 
+% 3,8% 5,0% 4,0% 
+ Total n 213 40 253 
+% 100,0% 100,0% 100,0% 
+Fuente: Datos recolectados de las historias clínicas del Centro de Salud La Esperanza, Tacna, 
+2025. 
+ 
+INTERPRETACIÓN 
+En la tabla 21 se observa la tabla cruzada entre la variable antecedente 
+familiar de hipertensión y riesgo cardiovascular de pacientes hipertensos del 
+Centro de Salud La Esperanza, Tacna, 2025 . S e observ ó que, de los 
+pacientes qu e no t enían antecedente familiar, el 41,8% tenía un riesgo 
+c",results,9d38e4f8de3843ffbcff82b938c9f7279ffd1b48c61b572b3c9883dca2c4194e,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6319,context,context_documented,209,"imera mirada al riesgo 
+cardiovascular utilizando las herramientas proporcionadas por la estrategia 
+HEARTS, siendo útil para evaluaciones posteriores que midan el impacto que 
+tendrá la implementación de esta estrategia en la salud de los hipertensos de 
+nuestra región.  ",results,9d38e4f8de3843ffbcff82b938c9f7279ffd1b48c61b572b3c9883dca2c4194e,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6319,outcome,outcome_documented,133,"113 
+GRÁFICO N° 22 
+DISTRIBUCIÓN   DE    PACIENTES   HIPERTENSOS   SEGÚN   RIESGO 
+CARDIOVASCULAR Y ANTECEDENTE FAMILIAR DE HIPERTENSIÓN  
+EN EL CENTRO DE SALUD LA ESPERANZA, TACNA, 2025 
+ 
+ 
+Fuente: Tabla N° 21 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+22,5%
+25,8%
+30,0%
+28,6%
+42,5%
+41,8%
+5,0%
+3,8%
+0% 25% 50% 75% 100%
+Sí
+No
+Bajo Moderado Alto Muy alto",results,9d38e4f8de3843ffbcff82b938c9f7279ffd1b48c61b572b3c9883dca2c4194e,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6319,assessment_limitation,limitation_documented,69,"MARCO METODOLÓGICO 
+ 
+3.1. DISEÑO DE INVESTIGACIÓN 
+El estudio tuvo un enfoque cuantitativo (61), por la medición numérica 
+de las variables mediante instrumentos estandarizados, el análisis estadístico 
+y el algoritmo oficial de la calculadora HEARTS de la OPS/OMS (62) para la 
+estimación del riesgo cardiovascular en pacientes con hipertensión . 
+(10,50,63) 
+El estudio tuvo un alcance descriptivo, ya que su propósito fue estimar 
+la frecuencia y distribución de la variable principal , la categoría de riesgo 
+cardiovascular a 10 años según la HEARTS App de la OPS/OMS (62,64), y 
+caracterizar las variables clínicas asociadas, sin pretender establecer 
+relaciones causales. 
+El diseño correspondió a un estudio observacional, de corte transversal 
+y de recolección retrospectiva (61,65). 
+- Observacional: No se manipuló ninguna variable; ni se asignó 
+exposición, solo se observaron datos clín",methodology,9d38e4f8de3843ffbcff82b938c9f7279ffd1b48c61b572b3c9883dca2c4194e,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6319,approach,quantitative,69,"MARCO METODOLÓGICO 3.1. DISEÑO DE INVESTIGACIÓN El estudio tuvo un enfoque cuantitativo (61), por la medición numérica de las variables mediante instrumentos estandarizados, el análisis estadístico y el algoritmo oficial de la calculadora HEARTS de la OPS/OMS (62) para la estimación del riesgo cardiovascular en pacientes con hipertensión .",methodology,9d38e4f8de3843ffbcff82b938c9f7279ffd1b48c61b572b3c9883dca2c4194e,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12510/6319,contribution,diagnosis,73,"(<5%) Riesgo Moderado (5 a <10%) Riesgo Alto (10% a <20%) Riesgo Muy Alto (20% a <30%) Riesgo Crítico (> o = 30%) Cualitativ a Ordinal Politómic a I. VARIABLES CLINICAS Grupo de edad (30) Tiempo transcurrido desde el nacimiento hasta la fecha de la atención registrada, expresado en años cumplidos. Demog ráfica Años cumplidos al momento de la",methodology,9d38e4f8de3843ffbcff82b938c9f7279ffd1b48c61b572b3c9883dca2c4194e,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/601,application_stage,no_real_application_documented,56,"  
 57 
  
@@ -1116,6 +1444,92 @@ hdl:20.500.12510/4399,assessment_limitation,limitation_documented,44,"iona signi
 burnout en los profesores de secundaria de la Institución Educativa Emblemática Coronel 
 Bolognesi, Tacna - 2023. 
 ",methodology,ac58d8a099a6baee1c83e226d6be05da9e18ba206ce133f2c1ff66e84e4b6645,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6079,application_stage,no_real_application_documented,58,"MARCO METODOLÓGICO 
+ 
+3.1. DISEÑO DE INVESTIGACIÓN 
+Este presente estudio corresponde a un estudio de tipo observacional , 
+retrospectivo y comparativo entre dos grupos de neonatos que fueron atendidos en 
+hospitalización neonatología en el Hospital Hipólito Unanue de Tacna durante los 
+años 2020 – 2025. 
+3.2. POBLACIÓN DEL ESTUDIO 
+La población está  conformada por los pacientes con diagnóstico de 
+hipoglucemia neonatal que fueron hospitalizados en el s ervicio de neonatología 
+en el Hospital Hipólito Unanue de Tacna durante los años 2020 – 2025; el cual 
+está constituido por 91 pacientes con hipoglucemia neonatal , comparado con 
+pacientes sanos atendidos durante el mismo periodo, seleccionadas mediante un 
+muestreo probabilístico aleatorio simple, constituyendo 182 individuos. 
+Criterios de inclusión: 
+ Neonatos Hospitalizados en el servicio de neonatología en el Hospital 
+Hipólito U",methodology,a548fd1cfa67b88bf5d8ea2b3d841c632dc4d3689d037800f6206623dc19082d,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6079,context,context_documented,144,"CONCLUSIONES 
+Primera. La incidencia de hipoglucemia neonatal en el Hospital 
+Hipólito Unanue de Tacna, d urante el 2020 a 2025 fue de 6 ,5 casos 
+por 1000 recién nacidos vivos. 
+Segunda. Las características maternas más frecuentes de  
+hipoglucemia neonatal en el hospital Hipólito Unanue de Tacna 
+durante el periodo 2020 – 2025 fueron parto por cesárea, edad de 20 
+– 34 años, controles prenatales insuficientes y sobrepeso. 
+Tercera. Las características perinatales más frecuentes de  
+hipoglucemia neonatal en el hospital Hipólito Unanue de Tacna, 2020 
+– 2025 fueron  peso ad ecuado para la edad gestacional, p arto a 
+término, alto peso al nacer y sexo masculino. 
+Cuarta. Los factores de riesgo materno en recién nacidos con 
+hipoglucemia neonatal en el hospital Hipólito Unanue de Tacna, 2020 
+– 2025 fueron el parto por cesárea, ITU, sobrepeso, edad materna 
+avanzada y controles prenatales",conclusions,a548fd1cfa67b88bf5d8ea2b3d841c632dc4d3689d037800f6206623dc19082d,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6079,outcome,outcome_documented,144," insuficientes. 
+Quinta. Los factores de r iesgo perinatal en recién nacidos con 
+hipoglucemia neonatal en el hospital Hipólito Unanue de Tacna,  
+durante el periodo 2020 – 2025 fueron la sepsis neonatal, ictericia 
+neonatal, parto pretérmino, bajo y alto peso al nacer y grande para la 
+edad gestacional. 
+ 
+ ",conclusions,a548fd1cfa67b88bf5d8ea2b3d841c632dc4d3689d037800f6206623dc19082d,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6079,assessment_limitation,limitation_documented,86,"70 
+ 
+TABLA 07 
+TIPO DE PARTO COMO FACTOR DE RIESGO MATERNO EN RECIÉN 
+NACIDOS CON HIPOGLUCEMIA NEONATAL EN EL HOSPITAL 
+HIPÓLITO UNANUE DE TACNA 2020 – 2025 
+ 
+FACTORES 
+MATERNOS 
+INDICADOR 
+POR 
+VARIABLE 
+GRUPO 
+TOTAL 
+N (%) 
+(IC 95%) 
+P 
+VALOR 
+ 
+CON 
+HIPOGLUCEMIA 
+N (%) 
+SIN 
+HIPOGLUCEMIA 
+N (%) 
+TIPO DE 
+PARTO 
+CESAREA 72 (26,4) 179 (65,6) 
+251 
+(91,9) 
+(4,520;54,846) 0,000 
+VAGINAL 19 (7,0) 3 (1,1) 
+22 
+(8,1) 
+ 
+Interpretación: 
+Respecto al tipo de parto, la cesárea fue la vía de culminación del 
+embarazo más frecuente, representando el 91,9% de los casos 
+(n=251), de los cuales 72 neonatos (26,4%) pertenecieron al grupo 
+con hipoglucemia y 179 (65,6%) al grupo sin hipoglucemia. 
+ 
+El parto vaginal representó el 8,1% de la población (n=22), 
+correspondiendo 19 casos (7,0%) al grupo con hipoglucemia y 3 
+casos (1,1%) al grupo sin hipoglucemia. Se encontró una diferencia 
+estadística",results,a548fd1cfa67b88bf5d8ea2b3d841c632dc4d3689d037800f6206623dc19082d,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5159,application_stage,no_real_application_documented,44,"écnico 
 aprobado en 2022, revisando sus componentes principales: memoria descriptiva, 
 metrados, presupuesto, análisis de precios unitarios, pl anos de diseño y cronograma 
@@ -1550,29 +1964,29 @@ muestras e información recolectada.
  
 3.2. Acciones y actividades  
 3.2.1. Medir el nivel de concentración de metales pesados en el botadero Intiorko 
-Para este objetivo  se realizó la solicitud de información por transparencia a la 
-municipalidad de Tacna y  se recabaron datos  a través del  portal interactivo de 
+Para este objetivo se realizó la solicitud de información por transparencia a la 
+municipalidad de Tacna y se recabaron datos a través del portal interactivo de 
 fiscalización ambiental lo cual permitió conocer información secundaria para el análisis 
 del área de estudio. 
  
 3.2.1.1. Generación de un mapa de ubicación 
-La inves",methodology,bdab1fad76b35e773db7ba3c4afa4a35c6c428f6903700f1e1495f335a18ed44,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+La investiga",methodology,cacb0028d7a724088ac8d2b2a5f82116eb91d64db29ad6e489af95afeeb74155,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
 hdl:20.500.12969/5304,context,context_documented,62,"CONCLUSIONES 
  
  
 Se ha determinado que no existe presencia de elevadas concentraciones de metales 
-pesados como lo son Arsénico  Bario Cadmio Cromo Mercurio y Plomo en el botadero del 
+pesados como lo son Arsénico Bario Cadmio Cromo Mercurio y Plomo en el botadero del 
 cerro intiorko. Esto confirma la hipótesis nula de que no existe una significativa alteración 
 en la calidad del suelo frente a estos componentes. Esto según lo establecido en el Decreto 
-Supremo N.º 011 -2017-MINAM el cual aporta valores máximos de concentración para 
+Supremo N.º 011-2017-MINAM el cual aporta valores máximos de concentración para 
 parámetros inorgánicos  
  
 La identificación de puntos de muestreo fue determinada en 10 puntos siendo estos 8 para 
 suelo industrial y 2 para suelo residencial los cuales fueron adecuados según lo expuesto 
 en la guía para muestreo de suelos D.S. N°002 -2013 MINAM siendo un antecedente como 
 primera línea base de información en tema de muestreos. Junto con los mapas permitió 
-identificar las á reas degradas por residuos sólidos constituyen",conclusions,bdab1fad76b35e773db7ba3c4afa4a35c6c428f6903700f1e1495f335a18ed44,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
-hdl:20.500.12969/5304,outcome,outcome_documented,62,"do una herramienta visual 
+identificar las áreas degradas por residuos sólidos constituyendo ",conclusions,cacb0028d7a724088ac8d2b2a5f82116eb91d64db29ad6e489af95afeeb74155,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5304,outcome,outcome_documented,62,"una herramienta visual 
 para la señalización de donde se aplicarán las actividades de cierre y adecuación. 
  
 Las actividades propuestas para un plan de cierre y adecuación son posibles debido a que 
@@ -1580,25 +1994,14 @@ la R.M N°150 – 2019 MINAM adecua la formulación de acciones para poder recup
 degradadas por residuos municipales esto evidencia que las actividades propuestas 
 pueden darse a cabo. No obstante, se identificaron limitaciones en cuanto la necesidad de 
 cooperación entre los actores sociales de un proyecto municipalidad y población aun siendo 
-que se requerirá un presupuesto aproximado de S/ 19 972 231 para que un proyecto pueda 
+que se requerirá un presupuesto aproximado de S/ 
+ 19 972 231 para que un proyecto pueda 
 tener una buena trayectoria debido a que contempla estudios de línea base planteados en 
 este trabajo. 
-  ",conclusions,bdab1fad76b35e773db7ba3c4afa4a35c6c428f6903700f1e1495f335a18ed44,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
-hdl:20.500.12969/5304,assessment_limitation,limitation_documented,36,"tigación se llevó a cabo en el botadero intiorko, está ubicado frente a la carretera 
-Tacna–Tarata, entre los kilómetros 7 y 8 para una mayor representación del terreno se 
-generó un mapa de ubicación. 
- 
-3.2.1.2. Enfocar áreas degradadas por residuos sólidos en el botadero intiorko 
-Se estableció  donde se encontraban las áreas afectadas por residuos sólidos de 
-manera que se generaron mapas interactivos con la información recolectada para la 
-visualización del alcance que tenían estos residuos. 
- 
-3.2.1.3. Generación de una ficha de campo 
-La figura 1 muestra el proceso de adquisición de información y generación de mapas 
-para la identificación de puntos de muestreo, para documentar como se encontró el área 
-de estudio durante la primera visita a la zona se generó una ficha de campo la cual 
-contiene datos de los puntos de muestreo establecidos. Las observaciones al momento 
-de revisar",methodology,bdab1fad76b35e773db7ba3c4afa4a35c6c428f6903700f1e1495f335a18ed44,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+  ",conclusions,cacb0028d7a724088ac8d2b2a5f82116eb91d64db29ad6e489af95afeeb74155,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5304,assessment_limitation,limitation_documented,53,"rrar y adecuarlo buscando recuperar el área 
+degradada por la disposición de residuos. 
+ ",results,cacb0028d7a724088ac8d2b2a5f82116eb91d64db29ad6e489af95afeeb74155,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5377,application_stage,no_real_application_documented,89,"77 
  
 permitió aceptar la hipótesis alternativa. En términos integrales, la provisión 
@@ -1842,6 +2245,65 @@ descriptiva por considerarse el más apropiado a la naturaleza del
 problema y correlacional por la relación entre las dos variables.  
 De corte transversal porque los datos fueron recolectados en 
 un momento dado y grupo determinado.  ",methodology,22a4462231f396348e1317deec5177d5bda7c57da6f3a980c6d91d4e69b43ade,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6343,application_stage,no_real_application_documented,137," observa, según el indicador Nagelkerke, que la influencia 
+del c ontrol de la elaboración del estado de situación financiera  sobre la 
+razonabilidad del estado de situación financiera es del 96,6 %. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,a2d442ea0f5cc18c9ae22efeb4f2f7b4b800526f0a4ce0e93b97642816b3cb44,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6343,context,context_documented,62,"MARCO METODOLÓGICO 
+ 
+En este capítulo, se presenta el marco metodológico que orienta la investigación, 
+proporcionando una estructura explícita y sistemática para el desarrollo del estudio. La 
+metodología empleada es  preponderante para asegurar la validez y confiabilidad de los 
+resultados obtenidos, al mismo tiempo que permite una profunda comprensión del 
+fenómeno objeto de estudio. 
+3.1. Tipo, diseño, nivel y método de investigación 
+3.1.1. Tipo de estudio 
+Se clasifica como investigación básica. Su objetivo es ampliar y profundizar los 
+conocimientos científicos sobre la realidad, sin buscar aplicaciones prácticas inmediatas 
+(Lerma, 2022). 
+3.1.2. Diseño de investigación  
+El diseño de la investigación es no experimental y transversal. Se considera no 
+experimental porque no implica la manipulación intenci onal de variables. Además, es 
+transversal, ya que el análisis de los dato",methodology,a2d442ea0f5cc18c9ae22efeb4f2f7b4b800526f0a4ce0e93b97642816b3cb44,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6343,outcome,outcome_documented,136,"CONCLUSIONES 
+ 
+1. Se ha comprobado que el control contable influye positivamente en la razonabilidad 
+del estado de situación financiera de las empresas hoteleras, Tacna, 2023 , de 
+acuerdo a la prueba de correlación de Spearman, cuyo valor es 0,996, que significa 
+correlación positiva perfecta . Así mismo, en la tabla 3 6, se observa , según el 
+indicador Nagelkerke, que la influencia del control contable sobre la razonabilidad 
+del estado de situación financiera es del 99,9 %. 
+2. Se ha demostrado que e l control de la aplicación de las normas contables  influye 
+positivamente en la razonabilidad del estado de situación financiera de las empresas 
+hoteleras, Tacna, 2023, de acuerdo a la prueba de correlación de Spearman, cuyo  
+valor 0,881 significa correlación positiva muy fuerte.  Así mismo, en la tabla 38, se 
+observa, según el indicador Nagelkerke, que la influencia del control de",conclusions,a2d442ea0f5cc18c9ae22efeb4f2f7b4b800526f0a4ce0e93b97642816b3cb44,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6343,assessment_limitation,limitation_documented,132,"ucra que se revise y valide los datos utilizados, así 
+como asegurar que las prácticas contables sean consistentes y transparentes, lo que 
+permite a los grupos de interés conseguir una visión clara de la situación económica de la 
+entidad. Entonces, se deduce que la mayo ría de las empresas hoteleras sí  controlan la 
+elaboración del estado de situación financiera.  
+El i ndicador 10:  control de la elaboración del estado de situación financiera: 
+activo, según la tabla 17 y figura 16 , es regular (76.3 %). Al respecto, el control de la 
+elaboración del estado de situación financiera, específicamente en lo que respecta al 
+activo, s e refiere a la supervisión y gestión de los procesos mediante los cuales se 
+identifican, registran y presentan todos los bienes y derechos que posee una entidad en un 
+momento determinado. Este control asegura que la información sobre los activos sea 
+preci",results,a2d442ea0f5cc18c9ae22efeb4f2f7b4b800526f0a4ce0e93b97642816b3cb44,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5243,application_stage,no_real_application_documented,96,"ocional. En la presente 
 investigación, al predominar un nivel medio, se podría interpretar que los 
 estudiantes no presentan una autocompasión óptima, lo cual los dejaría más 
@@ -2165,6 +2627,59 @@ necesariamente se configura una relación estadísticamente significativa.
  
  
   ",results,eed0a9d32fec1e320d43b9b34fa56e206fd49e01d1751f4c328a51d405caf019,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5477,application_stage,no_real_application_documented,95,"95 
+ 
+7. La calidad espermática presentó diferencias parciales según la presencia de 
+resistencia a la insulina en los varones obesos de la ciudad de Tacna. Las diferencias 
+se evidenciaron en el volumen seminal, la viscosidad, la motilida d progresiva, la 
+inmotilidad y la morfología normal, mientras que el pH, la licuefacción, la motilidad 
+no progresiva, los defect os morfológicos específicos y la concentración espermática 
+no mostraron diferencias entre los grupos. 
+ 
+  ",conclusions,72da8a51fb481278436fc45921943dea990c9eb49b0149070943856c287d6511,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5477,context,context_documented,48,"48 
+ 
+• Según el número de mediciones: transversal, debido a que la información 
+correspondiente a las variables de estudio fue recolectada en un único 
+momento, sin realizar seguimiento de los participantes (102). 
+• Según el número de variables : analítico, debido a que evaluó dos 
+variables principales: la resistencia a la insulina y la calidad espermática. 
+Asimismo, comparó los parámetros de la calidad espermática entre los 
+grupos de varones obesos con y sin resistencia a la insulina, permitiendo 
+contrastar la hipótesis planteada (103). 
+ 
+4.2. Ámbito de estudio 
+La presente investigación se desarrolló en la ciudad de Tacna, Perú, y estuvo 
+dirigida a varones obesos de 20 años a más , quienes fueron captados mediante 
+convocatoria abierta a la comunidad. 
+La elección de la ciudad de Tacna como ámbito de estudio respond ió a la 
+elevada frecuencia de obesidad registrada en la regió",methodology,72da8a51fb481278436fc45921943dea990c9eb49b0149070943856c287d6511,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5477,outcome,outcome_documented,89,"ún la presencia de resistencia a 
+la insulina, los resultados no evidenciaron diferencias estadíst icamente significativas 
+entre los varones obesos con y sin resistencia a la insulina, indicando que esta alteración 
+metabólica no se asoció con cambios en la concentración de espermatozoides en la 
+población evaluada. 
+ 
+Este hallazgo coincide con lo reportad o por Peng et al. (24), quienes no 
+encontraron diferencias significativas en la co ncentración espermática al comparar 
+grupos según el índice de masa corporal. De igual manera, Wang et al. (28) informaron 
+que la obesidad no modificó significativamente este parámetro seminal. En contraste, ",results,72da8a51fb481278436fc45921943dea990c9eb49b0149070943856c287d6511,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5477,assessment_limitation,limitation_documented,93,"93 
+ 
+LIMITACIONES DEL ESTUDIO 
+ 
+La presente investigación presentó algunas limitaci ones que deben considerarse 
+al interpretar los resultados. En primer lugar, debido al diseño transversal del estudio, no 
+fue posible establecer relaciones causales entre la resistencia a la insulina y la calidad 
+espermática, sino únicamente comparar diferencias entre los grupos evaluados. 
+Asimismo, el empleo de un muestreo no probabilístico por conveniencia puede 
+limitar la generalización de los resultados hacia toda  la población de varones obesos de 
+la ciudad de Tacna. 
+Por otro lado, aunque se establecieron criterios de selección para reducir factores 
+que podrían afectar la calidad seminal, no fue posible controlar completamente otros 
+factores asociados, como hábitos de vida, alimentación, actividad física, estrés o factores 
+ambientales. 
+Finalmente, la eval uación espermática se realizó a p",results,72da8a51fb481278436fc45921943dea990c9eb49b0149070943856c287d6511,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/2386,application_stage,no_real_application_documented,62,"cos de la atención, las 
 relaciones interpersonales, que se establecen entre el personal médico y los  
 usuarios del servicio y el contexto o entorno de la atención. Estas dimensiones, ",methodology,5362418424f062c4d8b28b8338abde4e787b8ea62ac8a12db54e3d4b600737a1,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
@@ -2380,6 +2895,53 @@ esta etapa se solicitó l a firma del consenti",methodology,aecb7adee04b4a35f554
 hdl:20.500.12969/5349,assessment_limitation,limitation_documented,48,"al. Por otro lado, en la 
 dimensión motricidad, el 64.29% (n=45) registró retraso, mientras que el 24.29% (n=17) 
 se ubicó en la categoría normal y el 11.43% (n=8) en riesgo.",results,aecb7adee04b4a35f554ae950c0600f8d6dce5d4dc04ef55cc86579a0b17bf32,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5490,application_stage,no_real_application_documented,88," 54 hm³/año, reportada en la literatura.  
+ 
+La superficie agrícola en el ámbito del acuífero La Yarada experimentó un crecimiento 
+continuo a lo largo del periodo 2013 -2026, incrementándose de 18  584,57 ha a 30  
+949,47 ha, lo que representó una expansión neta de 12 364,90 ha (66,53 %) a una tasa 
+promedio de 1 034,76 ha/año (R2 = 0,9892). La clasificación multitemporal mediante el 
+algoritmo Random Forest  en Google Earth Engine  evidenció un desempeño óptimo 
+(Precisión Global promedio de 97 ,42 % e Índice Kappa de 0 ,9472), permitiendo 
+identificar un patrón de dispersión y fragmentación espacial que alcanzó su mayor pico 
+de crecimiento interanual en el año 2016 (+2 220,88 ha), coincidente temporalmente con 
+la vigencia del Decreto Supremo N.º 007-2015-MINAGRI, sin que los datos disponibles 
+permitan establecer causalidad.  
+ El comportamiento espacial y temporal de los niveles pi",conclusions,592b73664a7e8b781ceaf4cfa33a04731cbb425b1454aa9b6a06fd4755fd1030,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5490,context,context_documented,88," 54 hm³/año, reportada en la literatura.  
+ 
+La superficie agrícola en el ámbito del acuífero La Yarada experimentó un crecimiento 
+continuo a lo largo del periodo 2013 -2026, incrementándose de 18  584,57 ha a 30  
+949,47 ha, lo que representó una expansión neta de 12 364,90 ha (66,53 %) a una tasa 
+promedio de 1 034,76 ha/año (R2 = 0,9892). La clasificación multitemporal mediante el 
+algoritmo Random Forest  en Google Earth Engine  evidenció un desempeño óptimo 
+(Precisión Global promedio de 97 ,42 % e Índice Kappa de 0 ,9472), permitiendo 
+identificar un patrón de dispersión y fragmentación espacial que alcanzó su mayor pico 
+de crecimiento interanual en el año 2016 (+2 220,88 ha), coincidente temporalmente con 
+la vigencia del Decreto Supremo N.º 007-2015-MINAGRI, sin que los datos disponibles 
+permitan establecer causalidad.  
+ El comportamiento espacial y temporal de los niveles pi",conclusions,592b73664a7e8b781ceaf4cfa33a04731cbb425b1454aa9b6a06fd4755fd1030,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5490,outcome,outcome_documented,82,"ación al aplicar primeras diferencias, correlación parcial, análisis 
+de panel y correlaciones individuales por pozo, junto con la ausencia de una asociación 
+significativa en los rezagos evaluados, proporciona un respaldo importante para 
+considerar la expansión agríco la como uno de los principales factores asociados al 
+comportamiento descendente del nivel freático del acuífero La Yarada. 
+ 
+  ",results,592b73664a7e8b781ceaf4cfa33a04731cbb425b1454aa9b6a06fd4755fd1030,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5490,assessment_limitation,limitation_documented,88,"CONCLUSIONES 
+ 
+ 
+La expansión de la superficie agrícola presentó una asociación positiva y 
+estadísticamente significativa con el aumento de la profun didad del nivel freático del 
+acuífero La Yarada durante el periodo 2013 -2025. Esta asociación se mantuvo al 
+analizar las primeras diferencias interanuales (r = 0 ,593; p = 0 ,042), lo que evidencia 
+una relación moderada entre las variaciones de ambas variables. En consecuencia, se 
+rechaza la hipótesis nula y se encuentra sustento estadístico para la hipótesis de 
+investigación. No obstante, debido a que no se dispuso de registros de los volúmenes 
+de extracción por pozo, los resultados no permiten e stablecer por sí solos una relación 
+causal entre la expansión agrícola y el descenso del nivel freático. La interpretación 
+debe considerar también el contexto hidrogeológico del acuífero y la recarga natural 
+estimada en aproximadamente",conclusions,592b73664a7e8b781ceaf4cfa33a04731cbb425b1454aa9b6a06fd4755fd1030,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/6145,application_stage,no_real_application_documented,72," 
  
  
@@ -3111,6 +3673,88 @@ hdl:20.500.12510/1004,assessment_limitation,limitation_documented,78,"0,05) en l
 superficie de esmalte tratado con un agente condicionante y un sistema 
 adhesivo autograbante. 
  ",conclusions,b3f958c3636c29f59d5fb84b3d02d1f2dde1908c42b0ea10c7c6763347bfbd13,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6397,application_stage,no_real_application_documented,69,"   
+ 
+58 
+TABLA N°1 
+ ESTILOS DE VIDA EN ADOLESCENTES DE LA INSTITUCIÓN 
+EDUCATIVA CAROLINA FREYRE ARIAS, SAMA LAS  
+YARAS, TACNA – 2025 
+ 
+Estilos de vida N % 
+No saludable 29 20,00% 
+Saludable 116 80,00% 
+Total 145 100,00% 
+Fuente: Cuestionario de Estilos de vida en adolescentes de la I.E Carolina Freyre Arias, Sama,2025. 
+Elaborado: por Bazán-Riverón et al y modificado por la autora (Zevallos M.) 
+ 
+DESCRIPCIÓN: 
+En la tabla Nº 1 se presentan los estilos de vida en adolescentes de la 
+Institución Educativa Carolina Freyre Arias, Sama Las Yaras – 2025. Del 
+total de 145 adolescentes encuestados, se observa que 116 que 
+representan el 80 ,00 %, presentan un esti lo de vida saludable. Por otro 
+lado, 29 adolescentes, equivalentes al 20,00 %, presentan un estilo de vida 
+no saludable. Asimismo, en la tabla se muestra la distribución de 
+frecuencias y porcentajes correspondientes a cada ca",methodology,9fc3e7f71123c1d31e9879cbf3526ee9913304d4827447f5998e81dfd93f57ff,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6397,context,context_documented,54,"METODOLOGÍA DE LA INVESTIGACIÓN 
+3.1. Enfoque de la investigación 
+La presente investigación presenta un enfoque cuantitativo, 
+caracterizado por el uso de da tos medibles obtenidos mediante la 
+aplicación de un cuestionario y la toma de medidas antropométricas 
+en los estudiantes. La información recopilada fue procesada y 
+analizada mediante métodos estadísticos, con la finalidad de 
+determinar la relación entre las variables de estudio, en concordancia 
+con lo señalado por Hernández Sampieri et al., quienes refieren que 
+este enfoque se basa en la medición de variables y el análisis 
+estadístico para la comprobación de hipótesis (40) 
+ 
+3.2. Tipo de investigación 
+El tipo de  investigación, según las características , corresponde a  
+una investigación básica, ya que genera un cuerpo de conocimientos 
+teóricos. De acuerdo con la secuencia temporal, es de tipo transversal, 
+debido a que ",methodology,9fc3e7f71123c1d31e9879cbf3526ee9913304d4827447f5998e81dfd93f57ff,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6397,outcome,outcome_documented,79," 
+68 
+ 
+TABLA N° 5 
+RELACIÓN ENTRE ESTILOS DE VIDA Y ESTADO NUTRICIONAL DE ADOLESCENTES DE 
+ LA INSTITUCIÓN EDUCATIVA CAROLINA FREYRE ARIAS,  
+SAMA LAS YARAS, TACNA - 2025 
+Estilos de vida 
+Estado nutricional Interpretación 
+X2; P valor Delgadez Normal Sobrepeso Obesidad TOTAL 
+N % N % N % N % N % 
+No saludable 0 0% 5 3,45% 13 8,97% 11 7,59% 29 20,00% χ² = 10,657; P = 
+0,005 < 0,05 
+Sí existe una 
+relación 
+estadísticamente 
+significativa 
+Saludable 0 0% 59 40,69% 30 20,69% 27 18,62% 116 80,00% 
+TOTAL 0 0% 64 44,14% 43 29,66% 38 26,21% 145 100,00% 
+Fuente: Cuestionario de Estilos de vida - Ficha de registro antropométrico en adolescentes de la I.E Carolina Freyre Arias, 2025. 
+Elaborado: por Bazán-Riverón et al y modificado por la autora (Zevallos M.) 
+ 
+ 
+ 
+ ",methodology,9fc3e7f71123c1d31e9879cbf3526ee9913304d4827447f5998e81dfd93f57ff,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6397,assessment_limitation,limitation_documented,95,"CONCLUSIONES Y RECOMENDACIONES 
+5.1. Conclusiones 
+- Se identificó que en los adolescentes de la Institución Educativa 
+Carolina Freyre Arias predomin aron los estilos de vida saludable s 
+(80,00 %), mientras que el 20,00 % pres entaron estilos de vida no 
+saludable, lo que refleja que la mayoría de los adolescentes presenta 
+estilos de vida favorables para la promoción y el mantenimiento de su 
+salud. 
+- Se determinó que las dimensiones alimentación ( 82,07 %), actividad 
+física ( 60,69%), estado emocional ( 67,59 %), relaciones sociales 
+(67,59 %) y toxicomanías (9 0,48 %) evidenciaron un predominio de  
+estilos de vida saludables; sin embargo, la dimensión salud (56,55 %) 
+presentó un predominio de estilo s de vida no saludable s, 
+constituyéndose en el principal aspecto que requiere fortalecerse 
+mediante estrategias de promoción de la salud dirigidas a los 
+adolescentes. 
+- Se ident",conclusions,9fc3e7f71123c1d31e9879cbf3526ee9913304d4827447f5998e81dfd93f57ff,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/4536,application_stage,no_real_application_documented,44,"25 
  
 En este sentido, la presente investigación se enfocó en determinar el grado de relación 
@@ -3162,6 +3806,114 @@ SEGUNDA:
 Se estableció que no existe una relación estadísticamente significativa entre las habilidades 
 técnicas y el desempeño laboral de los trabajadores  municipales (Rho = 0.31; p = 0.829), 
 rechazando la primera hipótesis específica. Este resultado sugiere",conclusions,ffffd057f3512a5ec0a2a39aeef1b21ee5d91b7684f320179ee05dfe09592a81,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6338,application_stage,no_real_application_documented,61,"   
+ 
+50 
+ 
+ 
+TABLA N° 04 
+ENFERMEDAD Y NIVEL DEL DESEMPEÑO LABORAL DEL 
+ENFERMERA/O EN EL CENTRO QUIRÚRGICO 
+DEL HOSPITAL HIPÓLITO UNANUE, 
+TACNA – 2024 
+ 
+Que presentan 
+enfermedad 
+Evaluación del Desempeño 
+Laboral Total 
+Bajo Regular  Optimo 
+No 
+N 0 1 4 5 
+%  0,0 20,0 80,0 100,0 
+Si 
+N 0 12 8 20 
+%  0,0 60,0 40,0 100,0 
+Total 
+N 0 13 12 25 
+%  0,0 52,0 48,0 100,0 
+Fuente: Cuestionario aplicado a los/as Enfermeros/as del Centro Quirúrgico del 
+Hospital Hipólito Unanue de Tacna, sobre las enfermedades asociadas al desempeño 
+laboral. Modificado por: Lic Hanna Huanca Cáceres. 
+ 
+ 
+En la tabla N°04 se observa si en el Centro Quirúrgico del Hospital 
+Hipólito Unanue, Tacna - 2024 los enfermeros presentan o no 
+enfermedad, y si esto  influyen en el desempeño laboral. Se obtuvo 
+como resultado que el 80% NO presentan enfermedad y su desempeño 
+laboral es OPTIMO.  Asi mismo, se observa que ",results,a61909c7189248fec7e005efb75ab78bd40e02bf6aa9fef995e74fea04ab4322,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6338,context,context_documented,58,"   
+ 
+47 
+ 
+ 
+TABLA N° 03 
+NIVEL DEL DESEMPEÑO LABORAL DEL ENFERMERO/A EN EL 
+CENTRO QUIRÚRGICO DEL HOSPITAL  
+HIPÓLITO UNANUE, TACNA – 2024 
+Fuente: Cuestionario aplicado a los/as Enfermeros/as del Centro Quirúrgico del Hospital  Hipólito Unanue de Tacna las 
+dimensiones del desempeño laboral. Modificado por: Lic Hanna Huanca Cáceres. 
+ 
+En la tabla N° 03  se observa el nivel del desempeño laboral de los 
+enfermeros en el centro quirúrgico Hipólito Unanue, Tacna año 2024 en 
+relación a las dimensiones: Orientación d e resultados, calidad, relaciones 
+interpretaciones, iniciativa y trabajo en equipo. Respecto a la dimensión 
+“orientación de resultados” se aprecia un nivel de desempeño laboral medio 
+representado en 72% (n=18)  y optimo representa do en  28% (n=7). 
+Respecto a la dimisión “calidad” se aprecia un nivel de desempeño laboral 
+medio representado en 56% (n=14), y optimo repres",results,a61909c7189248fec7e005efb75ab78bd40e02bf6aa9fef995e74fea04ab4322,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6338,outcome,outcome_documented,60,"   
+ 
+49 
+ 
+ 
+GRÁFICO N° 03 
+NIVEL DEL DESEMPEÑO LABORAL DEL ENFERMERO/A EN 
+ EL CENTRO QUIRÚRGICO DEL HOSPITAL  
+HIPÓLITO UNANUE, TACNA – 2024 
+Fuente: Tabla N°03 
+  
+0
+0
+0
+0
+0
+72
+56
+64
+16
+60
+28
+44
+36
+84
+40
+0 10 20 30 40 50 60 70 80 90
+ORIENTACIÓN DE RESULTADOS
+CALIDAD
+RELACIONES INTERPERSONALES
+DIMENSIÓN: INICIATIVA
+TRABAJO EN EQUIPO
+DIMENSIONES DEL DESEMPEÑO LABORAL
+Optimo Regular Bajo",results,a61909c7189248fec7e005efb75ab78bd40e02bf6aa9fef995e74fea04ab4322,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6338,assessment_limitation,limitation_documented,65,"   
+ 
+54 
+ 
+ 
+4.3  Discusión 
+Una vez obtenidos los resultados, resulta fundamental contrastarlos con 
+investigaciones previas afines, con el propósito de emitir juicio crítico sobre 
+las semejanzas y diferencias encontradas. Lo que  permite enriquecer el 
+análisis, otorgando mayor profundidad y solidez a las conclusiones de la 
+presente investigación. 
+La presente investigación titulada “Enfermedades Asociadas al desempeño 
+laboral del enfermero/a en el centro quirúrgico del hospital Hipólito Unanue, 
+Tacna – 2024” t uvo como objetivo principal, analizar las enfermedades 
+asociadas al desempeño laboral del enfermero/a en el centro quirúrgico del 
+hospital Hipólito Unanue, Tacna, año 2024. En primer lugar, se enlistó y se 
+dio definición a los diferentes términos de la variable dependiente e 
+independiente, con el fin de mejorar el entendimiento de dichas variables. 
+Asi mismo, en la pre",results,a61909c7189248fec7e005efb75ab78bd40e02bf6aa9fef995e74fea04ab4322,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5356,application_stage,no_real_application_documented,50,"MARCO METODOLÓGICO 
  
  
@@ -3446,6 +4198,79 @@ docentes de la Universidad Privada de Tacna en el año 2025.
 • H3: Existe una relación significativa entre los factores sociodemográficos 
 y la comunicación y colaboración de las competencias digitales de los 
 docentes de la Universidad Privada de Tacna en el año",methodology,deff4d7aa8dedd721ba123bbb7315540d68d304ffbff985dfbb6aa0aae91d808,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5401,application_stage,no_real_application_documented,60,"MARCO METODOLÓGICO 
+ 
+3.1 Hipótesis  
+3.1.1 Hipótesis General 
+ 
+Existe una relación significativa entre el clima institucional y la percepción de 
+la calidad educativa en las estudiantes de quinto grado de secundaria de la I.E. 
+Mercedes Indacochea de Tacna, 2025. 
+3.1.2 Hipótesis Específicas 
+ 
+HE1. Existe una relación significativa entre la dimensión estructural del clima 
+institucional y la percepción de la calidad educativa en las estudiantes de quinto grado 
+de secundaria de la I.E. Mercedes Indacochea de Tacna, 2025. 
+ 
+HE2. Existe una r elación significativa entre la dimensión relacional del clima 
+institucional y la percepción de la calidad educativa en las estudiantes de quinto grado 
+de secundaria de la I.E. Mercedes Indacochea de Tacna, 2025. 
+ 
+HE3. Existe una  relación significativa entre la dimensión cultural del clima 
+institucional y la percepción de la calidad educativa",methodology,52e78236c2aa536191252b4ef30f35a932dfe2a0970b604c90431ada00e8a8b6,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5401,context,context_documented,109,"CONCLUSIONES 
+ 
+PRIMERA: Se concluye que existe una r elación positiva alta y 
+estadísticamente significativa entre el clima institucional y la percepción de la 
+calidad educativa en las estudiantes de quinto grado de educación secundaria 
+de la Institución Educativa Mercedes Indacochea de la ciudad de Tacna, durante 
+el año 2025  (r = 0,854; p  0,001). Este resultado evidencia que un clima 
+institucional positivo se asocia con la forma en que las estudiantes valoran la 
+calidad del servicio educativo que reciben, destacando la relevancia de 
+promover condiciones institucionales adecuadas para el desarrollo del proceso 
+educativo. 
+ 
+SEGUNDA: Se concluye que la dimensión estructural del clima institucional 
+se relaciona de manera positiva y significativa con la percepción de la calidad 
+educativa en las estudiantes de quinto grado  de educación secundaria de la 
+Institución Educativa Me",conclusions,52e78236c2aa536191252b4ef30f35a932dfe2a0970b604c90431ada00e8a8b6,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5401,outcome,outcome_documented,110,"pertinencia e identidad institucional favorece una percepción positiva de la 
+calidad educativa por parte de las estudiantes. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,52e78236c2aa536191252b4ef30f35a932dfe2a0970b604c90431ada00e8a8b6,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5401,assessment_limitation,limitation_documented,85,"85 
+ 
+ 
+Figura 2 
+Porcentaje de las estudiantes según los niveles del clima institucional 
+Nota. Elaboración propia a partir de los datos de la tabla 20. 
+En la tabla 19 y la figura 2, se observa que la mayoría de estudiantes percibe el 
+clima institucional en un n ivel alto, representado por el 68,2 % (45 estudiantes). 
+Asimismo, el 30,3% (20 estudiantes) lo percibe en un nivel regular, mientras que solo 
+el 1,5% (1 estudiante) percibe el clima institucional en un nivel bajo. 
+ 
+Tabla 20 
+Distribución de estudiantes según los niveles alcanzados en las dimensiones del 
+clima institucional 
+Dimensiones Bajo Regular Alto 
+ n % n % n % 
+Estructural 1 1,5 35 53,0 30 45,5 
+Relacional 1 1,5 21 31,8 44 66,7 
+Cultural 1 1,5 10 15,2 55 83,3 
+Nota. Elaboración propia a partir de los datos procesados en IBM SPSS Statistics, versión 27. 
+",results,52e78236c2aa536191252b4ef30f35a932dfe2a0970b604c90431ada00e8a8b6,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5383,application_stage,no_real_application_documented,45," al correo del 
 director, quien asignó responsables para hacer seguimiento de la aplicación de estos 
 durante dos semanas. 
@@ -3902,6 +4727,62 @@ hdl:20.500.12510/6217,assessment_limitation,limitation_documented,79,"adecuadas 
 evaluados. 
 Posteriormente, con la finalidad de obtener una visión integral de las 
 condiciones microbiológicas, se realizó una prueba binomial global, ",results,41c0b6bb0be8258766abc28c9c165b3e56469bcc27c17a62389ec10f27035ee4,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6217,approach,quantitative,50,"METODOLOGÍA DE LA INVESTIGACIÓN 4.1 Tipo de investigación El estudio es de tipo cuantitativo, ya que se apoya en la medición numérica de variables y el análisis estadístico. Asimismo, se clasifica como observacional, correlacional, comparativo y de corte transversal, dado que se recopilan datos en un momento único del tiempo con el fin de describir",methodology,41c0b6bb0be8258766abc28c9c165b3e56469bcc27c17a62389ec10f27035ee4,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12510/6330,application_stage,no_real_application_documented,117,"ucionalizar la revisión periódica de hitos y sancionar planes de 
+mejora con responsables y plazos, se traduce en una ejecución más precisa, oportuna y 
+transparente del gasto, cerrando brechas entre la programación y los resultados y elevando 
+la eficiencia institucional. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,9b14ce93a956823b630d2d08c13f50522512d78603565ba2b9afb15c40df7b16,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6330,context,context_documented,77,"CAPÍTULO III: MARCO METODOLÓGICO 
+ 
+3.1. Enfoque 
+Este estudio se desarrolla con un enfoque cuantitativo porque pretende 
+examinar la relación entre la gestión de la recaudación del impuesto predial y la 
+eficiencia del gasto público utilizando datos medibles y analizables de forma 
+objetiva. Hernández, Fernández y Baptista (2014) , explican que el e nfoque 
+cuantitativo trabaja con información numérica obtenida mediante instrumentos 
+estructurados, como encuestas o cuestionarios, y que luego esa información se 
+procesa con técnicas estadísticas para contrastar hipótesis. La ventaja de este 
+enfoque es que  permite resultados más precisos y, en lo posible, replicables, 
+reduciendo la influencia de interpretaciones subjetivas. Por ello, la investigación 
+empleará un análisis correlacional y aplicará la prueba de Spearman para 
+identificar el grado de relación en tre las variables, de modo",methodology,9b14ce93a956823b630d2d08c13f50522512d78603565ba2b9afb15c40df7b16,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6330,outcome,outcome_documented,99,"asto público. La magnitud  del coeficiente 
+refleja una correlación muy alta, lo que indica que a medida que se fortalecen los procesos 
+de recaudación, también mejora la eficiencia en la utilización de los recursos públicos. 
+En síntesis, una gestión recaudatoria más efectiva contribuye al uso más racional y óptimo 
+del gasto público, demostrando la interdependencia entre ambas variables en el contexto 
+de la administración financiera municipal. 
+ 
+ 
+ 
+ 
+ 
+ ",results,9b14ce93a956823b630d2d08c13f50522512d78603565ba2b9afb15c40df7b16,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6330,assessment_limitation,limitation_documented,115,"CONCLUSIONES 
+PRIMERA 
+En la Municipalidad Distrital de Alto de la Alianza se confirma una relación 
+positiva y estadísticamente significativa entre la Gestión de la recaudación del impuesto 
+predial y la Eficiencia del gasto público con ρ = 0,967, p = 0,000, n = 98, lo que conlleva 
+el rechazo de H₀ y la aceptación de H₁. En términos descriptivos, la gestión de recaudación 
+es valorada como inadecuada por 21,4 %, regularmente adecuada por 46,9 % y adecuada 
+por 31,6 %, mientras que la eficiencia del gasto es considerada inadecuada por 22,4 %, 
+regularmente adecuada por 46,9 % y adecuada por 30,6 %. La magnitud de la correlación 
+sugiere que mejoras consistentes en los procesos de recaudación se asocian con 
+incrementos tangibles en la capacidad de asignar, comprometer, devengar y pagar con 
+oportunidad y racionalidad los recursos públicos. Esta evidencia indica que las prácticas 
+recaud",conclusions,9b14ce93a956823b630d2d08c13f50522512d78603565ba2b9afb15c40df7b16,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5208,application_stage,no_real_application_documented,59,"METODOLOGÍA DE LA INVESTIGACIÓN 
 4.1 Diseño de investigación 
 Es un estudio observacional analítico longitudinal prospectivo. 
@@ -4525,6 +5406,54 @@ Segunda: La evaluación de las normativas del Ministerio de Salud (MINSA), en re
 las categorías arquitectónicas de función, forma, espacio y estructura, influyó en el 
 diseño y desarrollo del proyecto arquitectónico del Centro de Salud Viñani Tipo I-4.  
 Tercera: Se ha logrado aplicar los criterios de ",conclusions,bb3cdfb3bc7029932870eb98feb61f232bd8f2f1ea677acca6a051c21d0bc8d5,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6339,application_stage,no_real_application_documented,29,"MARCO METODOLÓGICO 
+3.1. Tipo y Diseño de la investigación  
+El tipo de investigación es aplicada, explicativa y documental. Aplicada, porque 
+su objetivo es generar conocimiento práctico que le permita a la Caja Municipal de 
+Ahorro y Crédito de Tacna S.A mejorar la calidad de su cartera crediticia. Explicativa, 
+porque busca determinar las causas y efectos entre los factores intrínsecos y extrínsecos 
+de la entidad sobre la calidad de la cartera crediticia. Se enfoca en comprender cómo y 
+por qué estos factores influyen en la calidad de los créditos  otorgados mediante la 
+aplicación de un modelo de regresión lineal múltiple. Finalmente, es Documental, porque 
+el estudio se basa en la recolección, análisis y procesamiento de datos secundarios ya 
+existentes, tales como reportes financieros, indicadores de la SBS y estadísticas 
+macroeconómicas sobre la inflación y el PBI.  
+El diseño d",methodology,9886d20882777578be0468473b59210718f1b66d4eb5696ecb304ba0c921614f,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6339,context,context_documented,74,"CONCLUSIONES 
+1. Se concluye que los factores intrínsecos y extrínsecos determinaron la calidad de 
+la cartera crediticia de la Caja Municipal de Ahorro y Crédito de Tacna S.A. 
+durante el periodo 2020 -2024. El modelo de regresión lineal múltiple  empleado 
+obtuvo un 𝑅2 ajustado de 0,783 y una significancia global (𝑝 < 0,001), lo cual 
+evidencia que las variables internas y externas explican, en conjunto el 78,3 % de 
+la variable morosidad. Este  hallazgo confirma la validez de la hipótesis general 
+planteada y demuestra que la calidad de la cartera crediticia depende tanto de la 
+gestión institucional como del entorno económico. 
+ 
+2. Se determinó que los factores intrínsecos  – particularmente la solvencia y la 
+eficiencia – ejercen una influencia significativa sobre la calidad de la cartera 
+crediticia. La solvencia (𝛽 = −0,448; 𝑝 = 0,001) y la eficiencia (𝛽 =
+−0,642; 𝑝 = 0,001) most",conclusions,9886d20882777578be0468473b59210718f1b66d4eb5696ecb304ba0c921614f,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6339,outcome,outcome_documented,74,"ción estadísticamente significativa (𝑝 = 0,418); esto indica que 
+las variaciones de esta  variable no tuvieron un impacto significativo en la 
+dinámica de la cartera a lo largo del periodo de estudio. ",conclusions,9886d20882777578be0468473b59210718f1b66d4eb5696ecb304ba0c921614f,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6339,assessment_limitation,limitation_documented,37,"RESULTADOS 
+5.1. Preparación de los datos  
+Los datos utilizados en el estudio se extrajeron de los estados financieros y los 
+informes económicos oficiales de la CMAC Tacna. y de fuentes oficiales como el INEI y 
+el BCRP. Se tomaron 60 observaciones (trimestrales) para el periodo 2020-2024. 
+Las variables consideradas fueron: 
+Variable dependiente: Calidad de Cartera (Morosidad)  
+Variables independientes:  
+Variables intrínsecas: Solvencia, eficiencia, colocaciones. 
+Variables extrínsecas: Inflación, Producto Bruto Interno (PBI). 
+5.2. Análisis Descriptivo de las variables 
+5.2.1. Análisis Descriptivo 
+Se llevó a cabo  un análisis descriptivo de todas las variables, trabajando con un 
+total de 60 observaciones o puntos de datos (enero 2020 a diciembre 2024).  
+Tabla 1 
+Cálculo descriptivo de las variables del estudio (N=60) 
+Variable Mínimo Máximo Media Desviación Típica 
+Morosidad (%)",results,9886d20882777578be0468473b59210718f1b66d4eb5696ecb304ba0c921614f,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/3923,application_stage,no_real_application_documented,80,"as. 
  
 Figura 16 
@@ -4729,6 +5658,54 @@ del 61,5% que presentó un nivel de exposición de riesgo
 moderado y no present ó accidentes ocupacionales y 23,1% que 
 presentó un nivel de riesgo moderado y si presentó accidentes 
 ocupacionales; así mismo el 12,8% que presentó un niv",methodology,948809efd22017139a006770bc54fb8d9ce66c6d409f9e3857508e39e5c01ced,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5504,application_stage,no_real_application_documented,57,"RESULTADOS 
+ 
+4.1. DESCRIPCION DEL TRABAJO DE CAMPO 
+El trabajo de campo se ejecutó según lo planificado. Tras obtener la autorización de las 
+empresas importadoras, se aplicó el cuestionario a sus clientes, garantizando el anonimato y la 
+confidencialidad, y contando con el consentimiento informado de quienes participaron de forma 
+voluntaria. El instrumento fue un cuestionario estructurado sobre las variables marketing emocional 
+y fidelización, con e scala de Likert de cinco alternativas (de ""Totalmente en desacuerdo"" a 
+""Totalmente de acuerdo""). 
+Se reunieron las respuestas de 412 clientes, que constituyeron la muestra efectiva. Los datos 
+se codificaron y depuraron en Microsoft Excel y se procesaron en IBM SPSS Statistics versión 27. 
+Con este programa se evaluó la confiabilidad mediante el Alfa de Cronbach, se realizaron los análisis 
+descriptivos, se aplicó la prueba de normalidad",results,d8ee55e596a8f9c3b170794032de6fb3caabe4548d4a09f56f5f90a84916c50d,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5504,context,context_documented,44,"METODOLOGÍA  
+3.1. TIPO DE INVESTIGACIÓN  
+La presente investigación tuvo un enfoque cuantitativo y fue de tipo básica, pura o 
+fundamental. Este tipo de investigación se orientó a la generación de nuevo conocimiento teórico, sin 
+un fin de aplicación inmediata, contribuyendo a la ampliación y consolidación del marco conceptual 
+de la disciplina. En el presente caso, se buscó aportar evidencia empírica que profundizara el 
+entendimiento teórico de la relación entre el marketing emocional y la f idelización de los clientes en 
+el contexto de las empresas importadoras de productos para el hogar de Tacna, sirviendo como base 
+para futuras investigaciones aplicadas. 
+Según (Hernández -Sampieri & Mendoza, Metodología de la investigación: Las rutas 
+cuantitativa, cualitativa y mixta., 2018), la investigación básica busca generar conocimiento teórico 
+nuevo, ampliando el cuerpo conceptual de la",methodology,d8ee55e596a8f9c3b170794032de6fb3caabe4548d4a09f56f5f90a84916c50d,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5504,outcome,outcome_documented,98,"CONCLUSIONES 
+PRIMERA: Se determinó que el marketing emocional influye de manera directa, significativa y 
+sustantiva en la fidelización de los clientes de las empresas importadoras de productos para el hogar 
+en Tacna, 2026 (Rho = 0.586; p = 0.000), explicando el 50.2 % de la variabilidad de dicha fidelización 
+(Nagelkerke = 0.502; p = 0.000; Wald = 118.712; razón de momios ≈ 41.9), con lo cual se confirmó 
+la hipótesis general de la investigación. 
+SEGUNDA: Se estableció que la relación con el cliente influye significativamente en la fidelización 
+de los clientes (chi -cuadrado = 45.301; p = 0.000), explicando el 16.9 % de su variabilidad 
+(Nagelkerke = 0.169), siendo esta la dimensión con la menor capacidad exp licativa entre las cinco 
+evaluadas, aunque su efecto resultó estadísticamente significativo y en la dirección esperada. 
+TERCERA: Se determinó que las experiencias sensoriales",conclusions,d8ee55e596a8f9c3b170794032de6fb3caabe4548d4a09f56f5f90a84916c50d,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5504,assessment_limitation,limitation_documented,45,"28  
+En el presente caso, la investigación buscó determinar la influencia, es decir, el efecto causal 
+que el marketing emocional, a través de sus dimensiones de relación con los clientes, experiencias 
+sensoriales, imagen publicitaria, visión de marca y comunicaci ón emocional, ejerció sobre la 
+fidelización de los clientes. Por lo tanto, no se buscó únicamente describir las variables o establecer 
+correlaciones simples, sino determinar relaciones de causa y efecto mediante la aplicación de técnicas 
+estadístico-econométricas apropiadas. 
+3.3. DISEÑO DE INVESTIGACIÓN  
+La investigación correspondió a un diseño no experimental, transversal y de tipo causal -
+explicativo. Fue no experimental porque no se manipula ron deliberadamente las variables; por el 
+contrario, los fenómenos fueron observados como tal como se presentaron en su contexto natural para 
+posteriormente ser analizados (Her",methodology,d8ee55e596a8f9c3b170794032de6fb3caabe4548d4a09f56f5f90a84916c50d,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/3245,application_stage,no_real_application_documented,49,"49 
 las cuales, existía una mayor contaminación sonora y en las que la contaminación 
 no se presenta.  
@@ -4827,6 +5804,64 @@ procesos de inferencia clínica en obstetricia, la interpretación de datos de p
 diagnósticas y las inferencias relacionadas con el estado de salud materna e infantil. 
 A continuación, se centró en el reconocimiento de supuestos, con sesiones 
 dedicadas a identificar supuestos en protocolos y procedimientos obstétricos, así como en ",methodology,e7d8a721f3f4aa62f030dc8666c42c282083f8b28808ae97d9cda58fc4c9417f,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/5900,approach,quantitative,52,"2020). Por ello, este tipo de investigación tiene la finalidad de solucionar problemas socialmente relevantes que hayan sido previamente identificados por el investigador. En cuanto al enfoque, esta propuesta se basa en un enfoque cuantitativo, el mismo que se basa en la medición y valoración cuantitativa de las variables, indicadores y",methodology,e7d8a721f3f4aa62f030dc8666c42c282083f8b28808ae97d9cda58fc4c9417f,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12510/5900,contribution,intervention_evaluation,88,"CONCLUSIONES 1. Respecto a la hipótesis general, el análisis de los datos obtenidos mediante la prueba de signos de Wilcoxon permitió rechazar la hipótesis nula y aceptar la hipótesis alternativa (Hi), concluyendo que el programa “Eureka” mejora significativamente la variable pensamiento crítico en los estudiantes de obstetricia de la Universidad",conclusions,e7d8a721f3f4aa62f030dc8666c42c282083f8b28808ae97d9cda58fc4c9417f,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12510/6305,application_stage,no_real_application_documented,55,"42 
+ 
+3.1.3. Descripción de las características de la investigación 
+La investigación se clasifica como cuantitativa, enfocándose en la medición 
+numérica y el análisis estadístico para evaluar la efectividad del yeso como 
+deshidratante en la recuperación de la fase orgánica del crudo generado en  la 
+extracción con solventes de cobre. Las evaluaciones se llevaron a cabo en un marco 
+transversal y correlacional, lo que permitió la recolección y análisis de datos durante 
+un período específico, facilitando así la identificación de las relaciones entre las 
+variables. Además, el est udio es de carácter experimental, ya que implic ó la 
+manipulación controlada de variables como la proporción o ratio de yeso y el nivel 
+de agitación para observar sus efectos en la desestabilización del crudo. 
+ 
+3.2. Población y muestra 
+3.2.1. Población  
+La población , objetivo de esta investigación est u",methodology,0c8de92ba528f19fc2e57b3212e04eaf6b6ec92252ac85c71f8dee3785a7100c,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6305,context,context_documented,55,"vo conformada por las 
+soluciones sintéticas de laboratorio que formarán y simularán  el crudo producido 
+durante el proceso de extracción con solventes de cobre. Estas soluciones se 
+elaboraron empleando reactivos específicos que reflejan las condiciones operativas 
+presentes en las plantas hidrometalúrgicas. 
+ 
+3.2.2. Muestra 
+Dado que se emple ó soluciones sintéticas en un entorno de laboratorio, se 
+aplicó un muestreo no probabilístico. Esto se debe a que la preparación de las 
+soluciones impli có la adquisición de reactivos específicos, como extractante, ",methodology,0c8de92ba528f19fc2e57b3212e04eaf6b6ec92252ac85c71f8dee3785a7100c,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6305,outcome,outcome_documented,86,"Conclusiones
+• Bajo las condiciones experimentales evaluadas, el yeso demostró ser un
+agente deshidratante altamente efectivo para el tratamiento de crudo generado
+en el proceso de extracción por solventes de cobre, logrando recuperaciones
+de fase orgánica superiores al 90 % con yeso húmedo y alcanzando hasta
+96,48 %, cuando el yeso es previamente secado . Estos resultados validan la
+efectividad del yeso como material desestabilizante de emulsiones a cuoso–
+orgánico, esto confirma su viabilidad técnica  en la recuperación de la fase
+orgánica.
+• La cuantificación del rendimiento mostró, que partiendo de un crudo con 58,3
+% de fase orgánica, las recuperaciones obtenidas variaron entre 25,7 % y 94,3
+% dependiendo del ratio yeso/crudo y  el nivel de agitación . Los análisis
+factorial y ANOVA evidenciaron que el ratio yeso/crudo es el factor más
+influyente (p = 0,001), seguido de la interacci",conclusions,0c8de92ba528f19fc2e57b3212e04eaf6b6ec92252ac85c71f8dee3785a7100c,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6305,assessment_limitation,limitation_documented,52,"Marco metodológico 
+3.1. Tipo y diseño de la investigación 
+Según Rivas (2022) , basado en la normativa APA, la investigación 
+cuantitativa se refiere a cualquier estudio en el que sea posible medir, cuantificar o 
+contar las variables definidas, lo que permite generalizar los resultados a una 
+población más amplia.  La presente investigación se clasifica como cuantitativa, 
+dado que se centra en la medición numérica y el análisis estadístico de los datos, lo 
+que permite evaluar la eficacia del yeso como deshidratante en la recuperación de 
+la fase orgánica del crudo producido mediante procesos de extracción con solventes 
+de cobre.  
+El desarrollo de las evaluaciones, el cual inclu yó el tiempo qu e abarca la 
+obtención de los reactivos y la planeación de los experimentos, se  llevó a cabo en 
+un período determinado, tiempo en que se recabó la información resultante de las 
+pruebas met",methodology,0c8de92ba528f19fc2e57b3212e04eaf6b6ec92252ac85c71f8dee3785a7100c,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6305,approach,quantitative,52,"Marco metodológico 3.1. Tipo y diseño de la investigación Según Rivas (2022) , basado en la normativa APA, la investigación cuantitativa se refiere a cualquier estudio en el que sea posible medir, cuantificar o contar las variables definidas, lo que permite generalizar los resultados a una población más amplia. La presente investigación se",methodology,0c8de92ba528f19fc2e57b3212e04eaf6b6ec92252ac85c71f8dee3785a7100c,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12510/6305,contribution,predictive_model,54,"este diseño con la evaluación de puntos centrales para investigar la posible presencia de correlaciones cuadráticas. En otras palabras, esto ayudó a descartar la linealidad en el modelo matemático generado. Se utiliz ó el software estadístico Minitab19 (versión de prueba) para el análisis estadístico, según el diseño planteado se eval úo 11 pruebas",methodology,0c8de92ba528f19fc2e57b3212e04eaf6b6ec92252ac85c71f8dee3785a7100c,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12510/5917,application_stage,real_application_documented,133,"Conclusiones 
 Primera.  Los estudiantes de primer grado de secundaria de la Institución Educativa 
 Enrique Paillardelle lograron mejoras significativas en la creación de 
@@ -5031,6 +6066,7 @@ carbonatada Coca-Cola, con diferencia estadísticamente significativa (p = 0,000
 hdl:20.500.12510/6258,assessment_limitation,limitation_documented,54,"órico sobre el comportamiento de las variables, sin perseguir una 
 aplicación práctica inmediata. Es longitudinal debido a que la recolección 
  ",methodology,53e011201a5ee1aca065f38cef244b48016396e41f68399091dbd60620f67a55,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6258,approach,quantitative,54,"MARCO METODOLÓGICO 3.1 Enfoque y nivel de investigación 3.1.1 Enfoque de investigación Esta investigación adopto un enfoque cuantitativo, dado que implicó la recolección estructurada de datos numéricos y la posterior aplicación de análisis estadísticos, con el propósito de contrastar de manera objetiva las hipótesis y evaluar el comportamiento de",methodology,53e011201a5ee1aca065f38cef244b48016396e41f68399091dbd60620f67a55,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/4012,application_stage,no_real_application_documented,10,"Capítulo IV: Resultados        
 4.1       Descripción del trabajo de campo       
 4.2       Presentación de los resultados  
@@ -5898,6 +6934,94 @@ SI NO
 TIPO DE DISCAPACIDAD
 Tipo de discapacidad
 MOTRIZ SENSORIAL",methodology,25b4df5ed87964a45b811b22bd3bfe8ec9c2712a38edafbac218c0e6b0012ba5,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5480,application_stage,no_real_application_documented,84,"69 
+ 
+5.3.3. Variable Felicidad y Engagement Académico 
+ 
+Tabla 8 
+Análisis descriptivo de las variables felicidad y engagement académico 
+Variable 
+Felicidad 
+Variable Engagement Académico 
+Bajo Medio Alto Total 
+n % n % n % n % 
+Muy bajo 55 18.8 20 6.8 18 6.1 93 31.7 
+Bajo 14 4.8 12 4.1 14 4.8 40 13.7 
+Medio 18 6.1 35 11.9 44 15 97 33.1 
+Alto 7 2.4 11 3.8 27 9.2 45 15.4 
+Muy alto 0 0 2 0.7 16 5.5 18 6.1 
+Total 94 32.1 80 27.3 119 40.6 293 100 
+Nota. Datos obtenidos de la aplicación de la Escala de Felicidad de Alarcón (2006) 
+y la Escala Utrecht de Engagement Académico de Schaufeli et al. (2003) a 293 
+estudiantes de una facultad de una universidad privada de Tacna, 2025. 
+ 
+De acuerdo con la tabla 6, se obtiene que de 31.7% de estudiantes con un 
+nivel muy bajo de felicidad, el 18.8% presenta un nivel bajo de engagement 
+académico, el 6.8% un nivel medio y el 6.1% un nivel alto; en ta",results,a571424ed857626a32bae646bd3c61c10491cc25992e4218bf51dd66e5ac31f3,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5480,context,context_documented,68,"Metodología 
+ 
+4.1. Enunciado de las Hipótesis 
+ 
+4.1.1. Hipótesis General 
+ 
+Existe relación entre felicidad y engagement académico en estudiantes de 
+una facultad de una universidad privada de Tacna, 2025. 
+ 
+4.1.2. Hipótesis Específicas 
+ 
+El nivel de felicidad que predomina es medio en estudiantes de una facultad 
+de una universidad privada de Tacna, 2025. 
+El nivel de engagement académico que predomina es bajo en estudiantes de 
+una facultad de una universidad privada de Tacna, 2025. 
+Existe relación entre felicidad y las dimensiones de engagement académico 
+en estudiantes de una facultad de una universidad privada de Tacna, 2025. 
+   
+4.2. Operacionalización de Variables y Escalas de Medición 
+ 
+4.2.1. Variable Felicidad 
+ 
+4.2.1.1. Definición Operacional. Es un estado emocional de plenitud 
+que el individuo percibe de manera subjetiva, siendo una sensación de satisfacción 
+que sol",methodology,a571424ed857626a32bae646bd3c61c10491cc25992e4218bf51dd66e5ac31f3,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5480,outcome,outcome_documented,96,"6.1. Conclusiones 
+ 
+6.1.1. Primera 
+ 
+Se concluye, con un nivel de confianza del 95%, que existe relación 
+(p=0.000) entre felicidad y engagement académico en estudiantes de una facultad 
+de una universidad privada de Tacna, 2025. 
+ 
+6.1.2. Segunda 
+ 
+Se concluye que el nivel de felicidad que predomina es medio en estudiantes 
+de una facultad de una universidad privada de Tacna, 2025, registrando un 33.10% 
+(97 estudiantes) del total de la muestra. 
+ 
+6.1.3. Tercera 
+ 
+Se concluye que el nivel de engagement académico que predomina no es 
+bajo en los estudiantes de una facultad de una universidad privada de Tacna, 2025, 
+sino alto, el cual registra una mayor frecuencia con un 40.60% (119 estudiantes), 
+mientras que el nivel bajo registra un 32.10% de la muestra (94 estudiantes).  
+ 
+6.1.4. Cuarta 
+ 
+Se concluye, con un nivel de confianza del 95%, que existe relación 
+(p=0.000) entre feli",conclusions,a571424ed857626a32bae646bd3c61c10491cc25992e4218bf51dd66e5ac31f3,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5480,assessment_limitation,limitation_documented,98,"
+estudiantes hacia servicios de orientación psicológica. 
+ 
+6.2.4. Cuarta 
+ 
+Se sugiere a futuros investigadores  se realicen nuevas investigaciones 
+considerando las variables empleadas en est udio, pero empleando instrumentos 
+alternativos como los que consideran las dimensiones conductual, cognitiva y 
+emocional del engagement académico. Por otro lado, se sugiere una comparación 
+de grupos en futuros estudios, considerando sexo, ciclos académicos y escuelas, 
+para tomar conocimiento de las diferencias posibles.  En esa línea, se sugiere 
+también, realizar estudios que correlacionen el engagement académico junto a otras 
+variables que puedan encontrarse asociadas a esta. 
+  ",conclusions,a571424ed857626a32bae646bd3c61c10491cc25992e4218bf51dd66e5ac31f3,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/2582,application_stage,no_real_application_documented,81,"o ampliar su portafolio de clientes a través de una mayor 
 penetración del mercado, dando a conocer el gran portafolio de productos 
 con que cuenta, así como el asesoramiento con el que cuenta, mejorando 
@@ -6070,6 +7194,54 @@ sustancias psicoactivas, mientras que el 68,5% no presentaba consu mo.
 Estos resultados muestran una prevalencia mayor de consumo en 
 comparación con el presente estudio, lo que sugiere que en contextos 
 hospitalarios o de mayor complejidad clínica puede existir una mayor ",results,2083e2d933e5fd31cc7e880480e2da9dcd2ad820181e962520f1c3e2bcd394bc,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6402,application_stage,no_real_application_documented,69,"MARCO METODOLÓGICO 
+ 
+3.1. Metodología de la investigación  
+3.1.1. Tipo De Investigación  
+Según Borja (2012), de acuerdo con el fin que se persigue, la investigación 
+de tipo APLICADA, debido a que busca dar solución a una problemática específica 
+mediante el desarrollo de una propuesta técnica de ampliación y mejoramiento del 
+sistema de abastecimiento de agua potable y alcantarillado del centro poblado de 
+Sitajara. En ese sentido, la investigación utiliza conocimientos científicos y técnicos 
+para plantear un diseño que contribuya a mejorar la calidad de vida de la población, 
+mediante el uso de herramientas especializadas para el análisis y modelamiento 
+hidráulico. 
+ 
+3.1.2. Diseño de Investigación  
+El diseño de la investigación es no experimental, debido a que las variables 
+de estudio no serán  manipuladas deliberadamente, sino que se observarán y 
+analizarán en su estado actua",methodology,3a4ee58c0a6d9137e2c63d72ddb97b0e1fda47560048108da5797b4c559df27c,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6402,context,context_documented,288,"CONCLUSIONES 
+• Se concluye que la ampliación y el mejoramiento de la red existente
+del sistema de agua potable y alcantarillado permiten cubrir al cien
+por ciento de la población con el acceso a estos servicios básicos,
+generando un impacto positivo en la calidad de vida de los
+beneficiarios del centro poblado de Sitajara. Asimismo, la
+implementación de estos sistema s contribuye a la reducción de
+enfermedades de origen hídrico, mejora las condiciones de higiene
+personal y dom iciliaria, y eleva las condiciones de habitabilidad.
+De igual manera, se evidencian efectos favorables en la salud
+pública, la nutrición infantil  y el desarrollo de las actividades
+educativas y económicas, al disminuir el tiempo destinado a la
+recolección y abastecimiento de agua.
+• Se determinó una dotación de 120 L/hab·día para el sistema de
+abastecimiento de agua potable, valor que permite cubrir
+adecuadamente",conclusions,3a4ee58c0a6d9137e2c63d72ddb97b0e1fda47560048108da5797b4c559df27c,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6402,outcome,outcome_documented,289," mejoramiento del sistema de abastecimiento de 
+agua potable y alcantarillado del centr o poblado de Sitajara. El 
+diseño propuesto se desarrolló considerando criterios técnicos y 
+lineamientos aplicables a sistemas de saneamien to en el ámbito 
+rural, garantizando una solución adecuada a las condiciones 
+existentes. ",conclusions,3a4ee58c0a6d9137e2c63d72ddb97b0e1fda47560048108da5797b4c559df27c,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6402,assessment_limitation,limitation_documented,96,"das, acompañada 
+de su respectiva interpretación, permitiendo identificar la percepción de la 
+población respecto al servicio de abastecimiento de agua potable y su influencia en 
+la calidad de vida. 
+ 
+Con la finalidad de contextualizar los resultados obtenidos, en primer lugar, 
+se presenta la caracterización general de la población encuestada; posteriormente, 
+se desarrollan los resultados correspondientes  a cada una d e las dimensiones de 
+estudio. ",results,3a4ee58c0a6d9137e2c63d72ddb97b0e1fda47560048108da5797b4c559df27c,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/3773,application_stage,no_real_application_documented,120,"ilibrio no estará exento de desafíos, como aglomeraciones y preocupaciones de 
 seguridad. Por tanto, es fundamental abordar estas problemáticas con un enfoque 
 equitativo y eficaz, implementando regulaciones que definan con precisión los límites y 
@@ -6177,6 +7349,61 @@ estadísticamente significativas (sig.<0,05) resultado que coindice con lo halla
 Cardozo L.R. (12) pero difieren con el autor Gómez C.R. (10) quien halló que la acción 
 antibacteriana y antifúngica del hipoclorito de calcio y el Solución de cloro activo fue 
 similar frente a Enterococcus faecalis y Cándida albicans y con Dutta A. , G",results,48003175578a26a009f6b6abad9641adcf8bd1b4838650638ad9a4be01b34891,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5398,application_stage,no_real_application_documented,23,"CAPÍTULO II: METODOLOGÍA 
+I. TIPO Y DISEÑO DE INVESTIGACIÓN 
+1.1.   Es de tipo básico  
+La presente investigación es de tipo básica, toda vez que tiene como finalidad 
+ampliar y profundizar el conocimiento jurídico relacionado con la discrecionalidad 
+administrativa en la designación de los secretarios técnicos de los Procedimientos 
+Administrativos Disciplinarios y su incidencia en la legalidad administrativa. El 
+estudio se orienta al análisis e interpretación de normas jurídicas, do ctrina 
+especializada, jurisprudencia y documentos administrativos vinculados con la 
+problemática investigada, sin perseguir una aplicación práctica inmediata, sino la 
+generación de conocimiento jurídico que contribuya al desarrollo doctrinal de la 
+materia (Ramos, 2022). 
+ 
+1.2.   Nivel de investigación  
+La investigación posee un nivel descriptivo -analítico. Es descriptiva porque 
+identifica y examina",methodology,8a93613d17e22038dc0b9a59757cd02b72102b013aec4a1ee3fe203ddb71d678,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5398,context,context_documented,54,"CAPÍTULO V: CONCLUSIONES 
+ 
+1. Conclusión: Conclusión sobre la sujeción de la discrecionalidad al 
+principio de legalidad 
+Se concluye que la discrecionalidad administrativa no constituye una potestad  
+absoluta, sino una facultad sometida al principio de legalidad. Conforme al análisis 
+doctrinario y normativo desarrollado, toda decisión de designación debe 
+encontrarse sustentada en criterios objetivos y verificables que permitan acreditar 
+la idoneidad d el funcionario designado para ejercer las funciones de secretario 
+técnico del PAD. 
+ 
+2. Conclusión: Conclusión sobre la relevancia jurídica de la función del 
+secretario técnico 
+Se concluye que la designación del secretario técnico posee relevancia jurídica 
+dentro del Procedimiento Administrativo Disciplinario debido a que dicho servidor 
+desarrolla funciones técnicas vinculadas con la precalificación de hechos, 
+organización del ",conclusions,8a93613d17e22038dc0b9a59757cd02b72102b013aec4a1ee3fe203ddb71d678,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5398,outcome,outcome_documented,55,"ue el respeto al debido procedimiento administrativo exige que las 
+actuaciones desarrolladas dentro del PAD sean ejecutadas por funcionarios que 
+cuenten con la competenci a técnica necesaria y actúen conforme a los principios 
+que rigen la potestad sancionadora de la Administración Pública. En tal sentido, la 
+adecuada designación del secretario técnico constituye un elemento que contribuye 
+al fortalecimiento de las garantías procedimentales, la tutela de los derechos de los 
+administrados y la correcta aplicación del ordenamiento jurídico. 
+ 
+  ",conclusions,8a93613d17e22038dc0b9a59757cd02b72102b013aec4a1ee3fe203ddb71d678,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5398,assessment_limitation,limitation_documented,49,"desarrollarse dentro de los límites establecidos 
+por el ordenamiento jurídico y sometida a mecanismos de control que garanticen su 
+compatibilidad con los principios del Estado de Derecho. Sin embargo, los 
+resultados muestran que, en la práctica municipal, estos elementos no se cumplen 
+de manera uniforme, lo que genera decisiones basadas en criterios subjetivos como 
+la confianza política o relaciones personales. 
+En tal sentido, el análisis efectuado permite advertir que la discrecionalidad 
+administrativa no debe ser entendida como una facultad ajena al control jurídico, 
+sino como una potestad cuyo ejercicio exige motivación suficiente y observancia 
+de los principios que rigen la función pública. Desde esta perspectiva, la 
+designación de los secretarios técnicos del Procedimiento Administrativo 
+Disciplinario adquiere especial relevancia, debido a que su actuac ión se encuentra 
+",results,8a93613d17e22038dc0b9a59757cd02b72102b013aec4a1ee3fe203ddb71d678,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/1214,application_stage,no_real_application_documented,85,"85 
  
  
@@ -6602,6 +7829,7 @@ g.l. 2
 Sig. ",methodology,e1468369a1c7c60476f3f737460000eaf5e5c11e937351276a7a7e2486c4a473,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
 hdl:20.500.12510/6111,assessment_limitation,limitation_documented,73,"es tienen 
 una diferente concepción de vida, además de tener hábitos diferentes a lo ",results,e1468369a1c7c60476f3f737460000eaf5e5c11e937351276a7a7e2486c4a473,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6111,approach,quantitative,47,"METODOLOGÍA DE LA INVESTIGACIÓN 3.1. ENFOQUE DE INVESTIGACIÓN El documento actual reunió los requisitos metodológicos de un estudio que utiliza un enfoque cuantitativo, ya que se identificaron los elementos relacionados con la autoestima y los estilos de vida. Se realizó la obtención de información a través de encuestas para verificar la hipótesis",methodology,e1468369a1c7c60476f3f737460000eaf5e5c11e937351276a7a7e2486c4a473,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/4121,application_stage,no_real_application_documented,84,"ar el área de muestra, la cual tiene una dimensión 
 de 230 m2 la cual está sujeta a previos cálculos realizados, de acuerdo con los criterios 
 del método PCI, para luego así realizar una inspección detallada en cada muestra 
@@ -6958,6 +8186,7 @@ bienestar integral de los adolescentes, fomentando un desarrollo personal
 equilibrado y resiliente frente a situaciones de Bullying. 
  
 Desde la perspectiva de ",results,c737890e015267d8b0f3738c21796bd6199823d997a4da893a22a3e3aa78df43,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6238,approach,quantitative,53,"METODOLOGÍA DE LA INVESTIGACIÓN 3.1. ENFOQUE DE LA INVESTIGACIÓN El estudio adoptó un enfoque cuantitativo porque permitió medir objetivamente las variables, así como analizar estadísticamente la relación entre ellas. (40) 3.2. TIPO DE INVESTIGACIÓN Según Dankhe, el tipo de investigación fue descriptivo, ya que se buscó describir las",methodology,c737890e015267d8b0f3738c21796bd6199823d997a4da893a22a3e3aa78df43,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/4924,application_stage,no_real_application_documented,62,"METODOLOGÍA 
 3.1. TIPO DE INVESTIGACIÓN 
 El proyecto se clasifica como básico, dado que su objetivo es generar y expandir el 
@@ -7032,6 +8261,108 @@ configuración sugiere servicios heterogéneos y poca estandarización, lo que a
 del visitante y la competitividad del destino. Para revertirla, se requiere un programa municipal-
 regional de fortalecimiento de operadores (certificación de competencias, rutas de formalización 
 simplificada, mesas de articulación y compras públicas de servicios turísticos), acomp",results,7d5e5305d5abb2a1494746c8056b34fb83b9d2d90e926e648ab2cd6938499544,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6303,application_stage,no_real_application_documented,95,"MARCO METODOLÓGICO 
+3.1 Descripción del tipo y diseño de investigación 
+La presente investigación se enmarca dentro del enfoque cuantitativo, el 
+cual permite recolectar y analizar datos de manera objetiva con base en mediciones 
+numéricas. Según Hernández et al. (2014), este enfoque busca establecer patrones 
+de comportamiento, con el fin de generalizar los resultados a una población mayor. 
+Asimismo, el estudio corresponde al nivel básico, ya que tiene como 
+finalidad ampliar el conocimiento teórico sobre los hábitos lectores y las actitudes 
+hacia la lectura, sin pretender intervenir directamente en la realidad educativa.  
+En cuanto a su diseño, se adopta una estructura no experimental de tipo 
+descriptivo-correlacional, lo cual implica observar y describir los fenómenos tal 
+como ocurren en su contexto natural, sin manipular deliberadamente las variables. 
+Específicamente, se buscó ",methodology,8228b41f7afd963182d6b7b9b46225315160dac09ba37d3a904c576fb985794c,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6303,context,context_documented,119,"e constituye un 
+hábito de lectura regular en la mayoría de los estudiantes. 
+De acuerdo a estos resultados , se puede concluir que los estudiantes tienen 
+una relación moderada con la lectura, pudiendo llegar a un nivel alto. El 26,9 % de 
+estudiantes, que es una parte pequeña de la población de estudio  posee una baja 
+frecuencia de lectura, es decir, que se requiere utilizar estrategias planificadas, para 
+inculcar el gusto por la lectura, quizás también signifique que se ejerza control en 
+el manejo de redes sociales u otro tipo de distracciones digitales ; asimismo, se 
+puede fortalecer las políticas educativas dirigidas a la promoción de la lectura, en 
+particular políticas que incluyan procesos activos y significativos para motivar la 
+lectura por placer, desarrollo personal y avance académico. 
+ 
+ ",methodology,8228b41f7afd963182d6b7b9b46225315160dac09ba37d3a904c576fb985794c,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6303,outcome,outcome_documented,149,"CONCLUSIONES 
+De acuerdo a los resultados obtenidos en el desarrollo del presente trabajo de 
+investigación, se llegó a las siguientes conclusiones : 
+Primera. 
+ 
+Existe una relación positiva y estadísticamente significativa entre el 
+hábito lector y la actitud hacia la lectura (ρ = 0,484; p = 0,000), valor 
+que es inferior al nivel de significancia establecido (α = 0,05). Este 
+resultado evidencia una correlación de magnitud moderada entre ambas 
+variables en los estudiantes del VII ciclo de la I.E. Don José de San 
+Martín de Tacna. En este sentido, los estudiantes que presentan un 
+mayor desarrollo del hábito lector tienden a manifestar actitudes más 
+favorables hacia la lectura, las cuales se reflejan  en sus dimensiones 
+cognitiva, afectiva y conductual. 
+ 
+Segunda. 
+ 
+Existe una relación positiva y significativa entre la frecuencia lectora y 
+la actitud hacia la lectura (ρ = 0,418; ",conclusions,8228b41f7afd963182d6b7b9b46225315160dac09ba37d3a904c576fb985794c,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6303,assessment_limitation,limitation_documented,150,"émicos o 
+recreativos, tienden a desarrollar una actitud más favorable h acia la 
+lectura. Por el contrario, quienes no presentan una preferencia definida 
+por ciertos contenidos o géneros suelen manifestar actitudes más 
+neutrales o menos positivas. En consecuencia, la diversidad en las 
+elecciones lectoras y la posibilidad de exp lorar distintos géneros y 
+formatos textuales contribuyen al fortalecimiento de una valoración 
+positiva hacia la lectura. 
+ 
+ 
+  ",conclusions,8228b41f7afd963182d6b7b9b46225315160dac09ba37d3a904c576fb985794c,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5499,application_stage,no_real_application_documented,143," sito, el análisis 
+de las dinámicas de abastecimiento alimentario y de los requerimientos 
+operativos del mercado mayorista. Este paso de recolección de información 
+permitió organizar el conjunto arquitectónico según su compatibilidad de 
+actividades, de modo que se estableció una clara segregación entre los flujos 
+logísticos, comerciales, peatonales y de servicios complementarios. Es así 
+que la ubicación de cada equipamiento responde a criterios de proximidad 
+funcional y de igual manera la ubicación de las actividades complementarias 
+se relacione entre sí, con el resultado de ser capaz de optimizar los tiempos 
+de operación, reducir las interferencias y garantizando un funcionamiento 
+continuo del sistema de abastecimiento. Asimismo, para el planteamiento se 
+tuvo en cuenta las condiciones actuales del terreno como la topografía, 
+vientos predominantes, orientación solar y la estr",methodology,07cf730a4171505d6d5e10033d027797a0ef9e5522c04bc1f565769822ba22cb,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5499,context,context_documented,143,"uctura y flujo vial existente, 
+lo que en conjunto permitió que cada decisión de diseño contribuya 
+simultáneamente al desempeño funcional y ambiental del proyecto.
+ 
+Además, opera bajo los principios de economía circular, mediante el 
+aprovechamiento de los residuos orgánicos generados durante la actividad 
+comercial diaria, lo cual la diferencia del modelo tradicional de mercado.
+ ",methodology,07cf730a4171505d6d5e10033d027797a0ef9e5522c04bc1f565769822ba22cb,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5499,outcome,outcome_documented,212,"212 
+ 
+De acuerdo con el segundo problema específico, se concluye que un sistema de 
+abastecimiento verdaderamente sostenible requiere de la integración simultanea de 
+condiciones ambientales, logísticas y tecnológicas, en la concepción del diseño 
+arquitectónico. Esto se observa en la propuesta ya que se asume estas variables, por medio 
+de la segregación funcional de flujos, gestión residuos y el tratamiento de los recursos 
+hídricos y energéticos, complementándolos con las estrategias de diseño bioclimáticos ya 
+que la propuesta se adapta a la orientación solar, de vientos predominante y de la 
+topografía del terreno natural. Además, que la configuración espacial es flexible y modular 
+tanto en las naves de venta mayorista y en los puestos del mercado minorista, lo que 
+garantiza que el mercado tenga la capacidad de responder a futuras variaciones de 
+demanda contando además con infra",conclusions,07cf730a4171505d6d5e10033d027797a0ef9e5522c04bc1f565769822ba22cb,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5499,assessment_limitation,limitation_documented,87,"3. CAPITULO III: METODOLOGÍA DE LA INVESTIGACIÓN 
+3.1. TIPO DE INVESTIGACIÓN 
+Tipo  
+La presente investigación es de tipo descriptivo y proyectual. Es 
+descriptiva ya que tiene como objetivo “describir algunas características 
+fundamentales de conjuntos homogéneos de fenómenos, utiliza criterios 
+sistemáticos que permiten establecer la estructura o el comportamiento de los 
+fenómenos en estudio, proporcionando información sistemática y comparable con 
+la de otras fuentes ” (Sabino,1992). Asimismo, es proyectual porque, a partir del 
+diagnóstico y análisis previo, plantea una propuesta de diseño arquitectónico 
+como respuesta a las problemáticas detectadas. 
+ ",methodology,07cf730a4171505d6d5e10033d027797a0ef9e5522c04bc1f565769822ba22cb,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/3559,application_stage,no_real_application_documented,28,"- 20 - 
  
 TABLA N° 01 
@@ -7275,6 +8606,70 @@ Hipótesis nula
 H0:  La relación entre la responsabilidad social y la imagen 
 corporativa percibida por los usuarios de la Municipalidad 
 ",results,fe9370ecf3a823e34df6c7350b211aeacb677f3e66bddcf722d7aa4ca2341602,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6286,application_stage,no_real_application_documented,104," 92 
+Quinta 
+De acuerdo al objetivo específico 4, se ha logrado establecer que el 
+margen financiero bruto tiene una correlación no significativa con la 
+rentabilidad financiera de la Caja Municipal de Ahorro y Crédito de Tacna 
+S.A., años 2022 al 2024; afirmación que se sostiene en el resultado de la 
+contrastación de la hipótesis general que indica que el p-valor obtenido de 
+0,882 es mayor al nivel de significancia (∝ = 0,05) y la correlación de 
+Pearson (0,184) indica una relación débil entre las variables de estudio. 
+ 
+ 
+  ",conclusions,6e05c012260b98347d003413aaaa45b8a39334ae2eca1f2ceeb3d6e01786de1e,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6286,context,context_documented,55,"MARCO METODOLÓGICO 
+ 
+3.1. Tipo de investigación 
+La investigación fue de tipo básic o. La investigación básica o pura 
+es aquella dirigida a incrementar los enunciados teóricos de una 
+determinada ciencia (Arias, 2019, p. 22).  
+ 
+3.2.  Nivel de investigación  
+El estudio fue de nivel correlacional. Este tipo de estudios tiene como 
+finalidad conocer la relación o grado de asociación que exista entre dos o 
+más conceptos, categorías o variables contexto específico (Hernández et 
+al. 201 4, p. 98 ): Product ividad y Rentabilidad  de la Caja Municipal de 
+Ahorro y Crédito de Tacna S.A., años 2022 al 2024.  
+ 
+3.3.  Diseño de investigación  
+El diseño de la investigación es no experimental y longitudinal. Es no 
+experimental, debido a que el e studio se realiz ó sin la  manipulación 
+deliberada de variables y sólo se observ ó los fenómenos en su ambiente 
+natural para analizarlos; asimismo",methodology,6e05c012260b98347d003413aaaa45b8a39334ae2eca1f2ceeb3d6e01786de1e,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6286,outcome,outcome_documented,102,"CONCLUSIONES 
+ 
+Primera 
+Al concluir la presente investigación respecto al objetivo general se 
+arriba a la conclusión que la la productividad tiene una correlación no 
+significativa con la rentabilidad de la Caja Municipal de Ahorro y Crédito de 
+Tacna S.A., años 2022 al 2024; afirmación que se sostiene en el resultado 
+de la contrastación de la hipótesis general que indica que el p -valor 
+obtenido de 0, 827 es m ayor al nivel de significancia (∝ = 0,0 5) y la 
+correlación de Pearson (0,269) indica una relación débil entre las variables 
+de estudio. 
+ 
+Segunda 
+De acuerdo al objetivo específico 1, se ha logrado establecer que los 
+gastos de explotación tienen una correlación no significativa con la 
+rentabilidad económica de la Caja Municipal de Ahorro y Crédito de Tacna 
+S.A., años 2022 al 2024; afirmación que se sostiene en el resultado de la 
+contrastación de la hipótesis general qu",conclusions,6e05c012260b98347d003413aaaa45b8a39334ae2eca1f2ceeb3d6e01786de1e,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6286,assessment_limitation,limitation_documented,99,"DISCUSIÓN 
+ 
+El objetivo general que se ha propuesto es describir cómo es la 
+relación de la productividad con la rentabilidad de la Caja Municipal de 
+Ahorro y Crédito de Tacna S.A., años 2022 al 2024 . Habiéndose obtenido 
+después de efectuar el trabajo de investigación, un resultado que indica que 
+esta relación no es significativa; sino, por el contrario, es débil. Al respecto, 
+Escobar y Osorio  (2024) indican una educación financiera sólida impacta 
+positivamente en las empresas desde su prod uctividad. En el mismo 
+sentido, González (2013) obtuvo como resultado lo que debe hacer la 
+empresa por mejorar las falencias que tiene frente a su capital humano, 
+reconociendo que un grupo es fundamental para la operatividad de la 
+empresa y es primordial para la generación de valor en la misma. Asimismo, 
+García (2016)  presenta como resultado que la eficiencia técnica en las 
+operaciones ",results,6e05c012260b98347d003413aaaa45b8a39334ae2eca1f2ceeb3d6e01786de1e,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/3320,application_stage,no_real_application_documented,52,"38 
  
 recomendados por la Organización Internacional d e Normalización (ISO) y 
@@ -7915,6 +9310,77 @@ función pública. A pesar de no ofrecer estabilidad laboral inmediata, está mo
 permite adquirir experiencia, adaptarse al entorno institucional y adquirir 
 experiencia laboral.  
 TERCERO: A lo largo de mi trayectoria en entidades como la Dirección Distrital",conclusions,fe4a85099405031c2bce1813f32114a3823ddbcce2f7491bf2e3a6e646d617cd,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5235,application_stage,no_real_application_documented,49,"METODOLOGÍA 
+ 
+3.1. TIPO DE INVESTIGACIÓN 
+Correspondió el tipo pura, así lo señalan Ñaupas et al. (2018), en efecto no está 
+motivado por el lucro económico, sino por la pura curiosidad y la enorme emoción 
+que supone descubrir nueva información. 
+ 
+El estudio de enfoque cuantitativo , se conceptualiza como un tipo de 
+investigación que utiliza métodos cuantitativos, apoyados en técnicas numéricas y 
+procedimientos estadísticos, para la recopilación, procesamiento y estudio sistemático 
+de la información. Se sustenta en la premisa de que las variables pueden medirse y que 
+es posible identificar relaciones de causa y efecto entre ellas (Hadi et al., 2023). 
+ 
+3.2. NIVEL DE INVESTIGACIÓN 
+Correspondió el correlacional,  según lo sostiene  Valderrama (2016), estos 
+estudios tienen por propósito, examinar cómo se relacionan dos o más variables, 
+midiendo cada una por separado y luego cuant",methodology,7b2351be45845f11d0fba617f864428d251fb478d7c8bc3db8dee8524cef8eef,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5235,context,context_documented,81,"CONCLUSIONES 
+ 
+Primera 
+Los resultados demuestran una relación  significativa entre la satisfacción con la 
+supervisión y el compromiso organizacional en los trabajadores de la empresa 
+AGROBEL del Sur, Tacna, durante el año 2025 (r = 0,871; p = 0,000). En cuanto a la 
+distribución de respuestas, el 65 % de los trabajadores se ubican en el nivel de “Bajo”, 
+lo que denota una percepción desfavorable en la dimensión analizada. 
+ 
+Segunda 
+Se identificó una relación significativa entre la satisfacción con el ambiente físico y el 
+compromiso organizacional en los  empleados de la empresa AGROBEL del Sur, 
+Tacna, 2025 (r = 0,773; p = 0,000). Respecto a la percepción de los participantes, el 
+82 % se sitúa en el nivel de “Bajo”, lo cual evidencia una percepción desfavorable de 
+la dimensión referida al ambiente físico. 
+ 
+Tercera 
+Los hallazgos muestran una relación significativa entre la sat",conclusions,7b2351be45845f11d0fba617f864428d251fb478d7c8bc3db8dee8524cef8eef,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5235,outcome,outcome_documented,78,"66 
+ 
+DISCUSIÓN 
+El estudio ejecutado tuvo como propósito determinar la relación existente entre 
+la satisfacción laboral y el compromiso organizacional en los trabajadores de la 
+empresa AGROBEL del Sur, Tacna, durante el año 2025. Los valores obtenidos 
+demostraron que la variable satisfacción laboral se ubicó predominantemente en  la 
+categoría “algo satisfecho”, alcanzando un 68% de las respuestas;  en tanto que la 
+variable compromiso organizacional se situó en el nivel “comprometido”, con una 
+representación del 62%; en cuanto a la vinculación entre las variables seleccionadas, 
+estas se relacionan de forma significativa, esta afirmación se sustenta en el valor de 
+Spearman de 0.783 (alta) y el p-valor de 0.000. 
+ 
+El resultado del estudio de Verenzuela et al. (2024) con una metodología 
+similar al estudio realizado, señala la existencia de una relación fuerte y positiva (rxy= 
+0,8",results,7b2351be45845f11d0fba617f864428d251fb478d7c8bc3db8dee8524cef8eef,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5235,assessment_limitation,limitation_documented,55,"RESULTADOS 
+ 
+4.1. DESCRIPCIÓN DEL TRABAJO DE CAMPO 
+Tras emplear los instrumentos pertinentes, se e fectuó la organización y el  
+tratamiento de la información recopilada. 
+ 
+En este caso, la compañía AGROBEL del Sur, ubicada en la ciudad de Tacna, 
+cuenta con un a cantidad  determinada de capital humano , los  mismos que fueron 
+considerados en el estudio, contando con una muestra censal de 34  empleados a 
+diferentes áreas de la empresa. 
+ 
+Concluida la reco gida de información, se ejecutó la sistematización y  
+procesamiento de los resultados, los mismos que se exponen en tablas de frecuencias 
+y figuras de barras con sus análisis pertinentes. 
+ 
+ 
+ 
+ 
+ 
+  ",results,7b2351be45845f11d0fba617f864428d251fb478d7c8bc3db8dee8524cef8eef,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/4856,application_stage,no_real_application_documented,72,"MARCO METODOLÓGICO 
  
 3.1. TIPO, DISEÑO Y NIVEL DE LA INVESTIGACIÓN 
@@ -8040,6 +9506,125 @@ El ámbito de la investigación es regional y se realizó en las instalaciones d
 la Caja Municipal de Ahorro y Crédito Cusco S.A., Agencia Basadre, tomando
 en cuenta los resultados del periodo 2016 – 2018.
 ",methodology,bcf3991b646326d2eaca7e72a07d7d9ab38bdaaf35840dd2f4d5cda0499f6f1e,pending,qwen2.5:7b-instruct,limitation,pymupdf_text_layer,
+hdl:20.500.12969/5376,application_stage,no_real_application_documented,46,"ex aminar las relaciones entre 
+las variables. Por lo tanto, este diseño posibilitó el análisis del impacto que la auditoría interna 
+tiene en la gestión administrativa de World Solutions Enterprises S.A.C. a lo largo del 2025, 
+manteniendo las condiciones reales en las que se llevaron a cabo las tareas organizativas. 
+3.4.- POBLACIÓN Y MUESTRA 
+3.4.1.- Población 
+El total de los trabajadores de la compañía World Solutions Enterprises S.A.C., que 
+ejecutan tareas en las distintas secciones de la organización, constituyó la población. Se consideró 
+apropiado incluir a todos los empleados que participaron en los procedi mientos organizacionales 
+asociados con las variables de investigación, ya que el estudio tenía como objetivo examinar la 
+influencia de la auditoría interna en la gestión administrativa dentro de la compañía. Según 
+Hernández-Sampieri y Mendoza (2018), la po blación es el ",methodology,adf4952e492527bd1a1445a1aef7da314dd2ca1401cf19dfa1b994b0b0b39398,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5376,context,context_documented,45,"METODOLOGÍA 
+ 
+3.1.- TIPO DE INVESTIGACIÓN 
+Esta investigación fue realizada con una óptica de investigación básica, o pura, porque su 
+objetivo era producir conocimiento científico sobre la conexión entre la auditoría interna y la 
+gestión administrativa, sin buscar implementar inmediatamente solucio nes prácticas. Su objetivo 
+fue profundizar la comprensión teórica de las variables analizadas y brindar evidencia que ayude 
+a expandir el conocimiento en el campo de la administración y la auditoría.  Según Hernández-
+Sampieri y Mendoza (2018), el objetivo de la investigación básica es generar conocimientos que 
+posibiliten la explicación de fenómenos concretos y robustecer los fundamentos teóricos de una 
+disciplina científica. En esta línea, el estudio actual tuvo como objetivo describir cómo la auditoría 
+interna afecta la gestión administrativa en la compañía World Solutions Enterpris",methodology,adf4952e492527bd1a1445a1aef7da314dd2ca1401cf19dfa1b994b0b0b39398,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5376,outcome,outcome_documented,92,"78 
+ 
+Por lo tanto, se concluye que la auditoría interna tiene una influencia positiva y significativa 
+en la gestión administrativa de la compañía World Solutions Enterprises S.A.C., ubicada 
+en Tacna, en 2025. Los resultados indican que el desempeño de la gestió n administrativa 
+mejora notablemente cuando se fortalecen los procesos de evaluación del control interno, 
+se supervisan y verifican los procesos, y además se realiza un seguimiento y una mejora 
+continua. Esto se manifiesta en una planificación organizacional más efectiva, un control y 
+supervisión más eficientes y una toma de decisiones enfocada en la eficacia y en el 
+cumplimiento de las metas institucionales. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",results,adf4952e492527bd1a1445a1aef7da314dd2ca1401cf19dfa1b994b0b0b39398,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5376,assessment_limitation,limitation_documented,45,"METODOLOGÍA 
+ 
+3.1.- TIPO DE INVESTIGACIÓN 
+Esta investigación fue realizada con una óptica de investigación básica, o pura, porque su 
+objetivo era producir conocimiento científico sobre la conexión entre la auditoría interna y la 
+gestión administrativa, sin buscar implementar inmediatamente solucio nes prácticas. Su objetivo 
+fue profundizar la comprensión teórica de las variables analizadas y brindar evidencia que ayude 
+a expandir el conocimiento en el campo de la administración y la auditoría.  Según Hernández-
+Sampieri y Mendoza (2018), el objetivo de la investigación básica es generar conocimientos que 
+posibiliten la explicación de fenómenos concretos y robustecer los fundamentos teóricos de una 
+disciplina científica. En esta línea, el estudio actual tuvo como objetivo describir cómo la auditoría 
+interna afecta la gestión administrativa en la compañía World Solutions Enterpris",methodology,adf4952e492527bd1a1445a1aef7da314dd2ca1401cf19dfa1b994b0b0b39398,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5069,application_stage,no_real_application_documented,60,"encial, en la cual se 
+realizó el contraste de hipótesis, parti endo de la prueba de normalidad de las 
+variables y aplicando las pruebas estadísticas correspondientes, en función de los 
+objetivos de la investigación. 
+3.8.2 Técnicas  
+Para la recolección de datos en la presente investigación, se empleó la técnica 
+de la encuesta, ya que permite recopilar información de manera sistemática, 
+objetiva y estructurada sobre las percepciones, actitudes y opiniones de los 
+estudiantes sobre el nivel de educación científica y las competencias para la 
+investigación que ostentan (Hernández y Mendoza, 2023).  
+3.8.3 Instrumentos  
+El instrumento que se utilizó para aplicar esta técnica fue un cuestionario 
+diseñado específicamente para la investigación. De acuerdo con Latorre y Justo 
+(2021) un cuestionario es un instrumento cuya finalidad es medir las variables y 
+dimensiones definidas en el es",results,dc8f81a00e11282e9e4a7e98a4cc5192017992018b93ad48ec5ae97abf249462,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5069,context,context_documented,65," consistencia interna. 
+4.2 DISEÑO DE LA PRESENTACIÓN DE LOS RESULTADOS 
+La recolección de datos se efectuó mediante cuestionarios autoaplicados 
+dirigidos a estudiantes matriculados en las seis carreras de la facultad. La población 
+total ascendió a 1 014 estudiantes y la muestra efectiva quedó en 280 participantes, 
+lo que representó una tasa de respuesta del 27.61 %. Los datos se levantaron según 
+el cronograma acordado con la universidad y, al finalizar la aplicación, se agradeció 
+la colaboración de los participantes y se informó que los resultados se usarían con 
+fines académicos; además se compartió un informe preliminar con la institución.  
+ 
+ ",results,dc8f81a00e11282e9e4a7e98a4cc5192017992018b93ad48ec5ae97abf249462,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5069,outcome,outcome_documented,57,"57 
+ 
+enmarca en la mejora de las condiciones de calidad educativo, siendo pertinente 
+para analizar el vínculo entre educación científica y competencias investigativas en 
+estudiantes universitarios. 
+3.7 POBLACIÓN Y MUESTRA 
+3.7.1 Unidad de estudio 
+La unidad de estudio estuvo conformada por estudiantes de la Facultad de 
+Ciencias Empresariales de la Universidad Privada de Tacna. 
+3.7.2 Población 
+La población es conceptualizada por el conjunto total de unidades de 
+observación que comparten características comunes relacionadas con la docencia 
+en dicha universidad (Sánchez-Carlessi y Reyes, 2021). 
+La población de esta investigación estuvo conformada por el total de 
+estudiantes de la Facultad de Ciencias Empresariales de la Universidad Privada de 
+Tacna, la cual asciende a 1014 estudiantes, distribuidos de la siguiente manera:  
+Tabla 3 
+Población de estudio 
+Carrera Integrantes 
+Esc",results,dc8f81a00e11282e9e4a7e98a4cc5192017992018b93ad48ec5ae97abf249462,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5069,assessment_limitation,limitation_documented,80,". (2023) advierte de la posible sobreestimación en 
+autopercepciones, por lo que es recomendable contrastar los avances metodológicos 
+con rúbricas y evaluaciones docentes; Duche et al. (2024) recuerda que la falta de 
+consenso en medición obliga a usar instrumentos claros y comparables. Finalmente, 
+la efectividad de la formación metodológica puede verse limitada por barreras 
+prácticas identificadas por Ramos (2024) —falta de tutoría y recursos — y por 
+factores socioeconómicos señalados por Flores e t al. (2023), por lo que el 
+fortalecimiento metodológico debe ir acompañado de tutorías y condiciones 
+institucionales favorables, tal como sugiere la intervención exitosa de Segoviar y 
+Núñez (2025). 
+Sobre la competencia tecnológica (objetivo específico 2), el modelo señala 
+que esta dimensión explica alrededor del 60.1% de la variabilidad (Nagelkerke = 
+.601, p = .002). Este resultado ",results,dc8f81a00e11282e9e4a7e98a4cc5192017992018b93ad48ec5ae97abf249462,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/4818,application_stage,no_real_application_documented,56,"ra y 
 responsabilidad en la supervisión del sistema de control interno. Por otro lado, 
 también indicaron que la Municipalidad Distrital de Pachía manifiesta objetividad 
@@ -8223,6 +9808,43 @@ autoexamen de mamas, que por iniciativa propia, no se realizarían e l
 autoexamen de mama porque no tienen ningún síntoma, el 74% 
 nunca pensaron hacerse el autoexamen de mamas periódicamente, 
 el 55% consideran que el autoexamen de mamas es molesto, pero ",results,28e1c8068902b33ba43809284b7cb149d09e9c25d114aeffd69987d09e5c75d2,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5531,application_stage,no_real_application_documented,30,"30 
+ 
+evaluar la efectividad y el imp acto de estas medidas en el desarrollo 
+socioeconómico y la gestión pública de la región. 
+La presente investigación adopta un diseño de estudio de caso de enfoque 
+cualitativo, siguiendo los planteamientos de Hernández -Sampieri y Mendoza 
+(2018). Este diseño resulta pertinente porque permite examinar de manera profunda 
+y contextualizada un fenómeno contemporáneo dentro de un sistema delimitado (la 
+implementación normativa en el Gobierno Regional de Tacna durante el periodo 
+2023), a partir del análisis intensiv o de unidades documentales específicas (las 
+Ordenanzas Regionales N.° 004, 006, 015 y 016 y sus respectivos informes 
+técnicos). 
+II. FUENTES DE INFORMACIÓN 
+Las fuentes documentales vienen a ser las siguientes: 
+• Ordenanzas Regionales emitidas por el Consejo Regional de Tacna, 
+las cuales, contienen disposiciones normativas de carácter ",methodology,0a360c1b4bad87995e00125fcee4927f495189caecd8c617a1fcac67d12f7046,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5531,context,context_documented,29,"CAPÍTULO III. METODOLOGÍA 
+I. TIPO Y DISEÑO DE INVESTIGACIÓN 
+Por la finalidad o propósito de la presente investigación, se enmarca en el 
+ámbito de la investigación básica. En este caso, se busca analizar y comprender 
+cómo las decisiones legislativas del Consejo Regional se traducen en acciones 
+concretas y políticas implementadas por el Gobierno Regional. El objetivo es ",methodology,0a360c1b4bad87995e00125fcee4927f495189caecd8c617a1fcac67d12f7046,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5531,outcome,outcome_documented,79,"79 
+ 
+Se puede afirmar que la cadena productiva de la apicultura en Tacna 
+enfrenta un proceso de consolidación a través de las actividades enfocadas a la 
+promoción productiva, la mejora del mercadeo y la transformación de  la miel de 
+abeja. Sin embargo, aún existen serios retos como la falta de tecnología, el control 
+inadecuado de plagas y la ausencia de mercados directos que brinden mejores 
+oportunidades para los productores. Además, no existe la viabilidad ni el 
+presupuesto para el proyecto de inversión que apoye a los apicultores de la región. 
+",conclusions,0a360c1b4bad87995e00125fcee4927f495189caecd8c617a1fcac67d12f7046,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5531,assessment_limitation,limitation_documented,95,"ionales que permitan incluir sus disposiciones en la 
+planificación institucional, definir las responsabilidades de las autoridades 
+responsables de su implementación y asegurar cuando sea necesario la 
+disponibilidad de los recursos requeridos para su implementación. Este problema 
+se observa claramente en la Orde nanza Regional N° 015 -2023 la cual dispone la ",conclusions,0a360c1b4bad87995e00125fcee4927f495189caecd8c617a1fcac67d12f7046,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/607,application_stage,no_real_application_documented,53,"ologix 1200 . Estos si 
 cuentan con puertos de salida para el control de máquinas eléctricas 
 con tensión y corriente alterna. M ás su cantidad es insuficiente para 
@@ -8323,6 +9945,61 @@ la granulometría del material volado. Este método permitió establecer relacio
 causa–efecto entre la energía liberada por los explosivos y la respuesta dinámica del 
 macizo rocoso, mediante la comparación de los resultados obtenidos en el periodo sin 
 intervención (enero–marzo de 2025) y el periodo con i",methodology,4ae6f9e2e56826c7e421d20bc4a6d60aa27428277e40af6a1920409586a0855a,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6092,approach,quantitative,58,"permitiendo evaluar la velocidad de onda P, la VPP Crítica y la fragmentación del material. Este diseño permitirá comparar los resultados del primer periodo sin mejora (enero–marzo de 2025) con los del segundo periodo con implementación (abril –junio de 2025), utilizando modelos matemáticos como el Holmberg & Persson y el software Split Online para",methodology,4ae6f9e2e56826c7e421d20bc4a6d60aa27428277e40af6a1920409586a0855a,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12510/6092,contribution,intervention_evaluation,64,"del daño inducido por vibraciones y la calibración de los modelos matemáticos empleados en el estudio La comparación entre el primer y segundo trimestre evidencia variaciones significativas en los indicadores analizados, reflejando una reducción del factor de potencia, una mejora en la fragmentación (disminución del P80) y una disminución",results,4ae6f9e2e56826c7e421d20bc4a6d60aa27428277e40af6a1920409586a0855a,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12969/5433,application_stage,no_real_application_documented,93,"CONCLUSIONES 
+ 
+ 
+ 
+Primera. Se concluye que existe una relación positiva y estadísticamente significativa 
+entre el control interno de inventarios y la rentabilidad del Club Deportivo de Handball Real Tacna 
+durante el año 2025, obteniéndose un coeficiente Rho de Spearman de 0,833 y un nivel de 
+significancia de p < 0,001. Este resultado evidencia que mayores niveles de control interno de 
+inventarios se encuentran asociados con mayores niveles de rentabil idad en los participantes 
+considerados en la investigación. 
+Segunda. Se concluye que existe una relación positiva y estadísticamente significativa 
+entre el control interno de inventarios y la rentabilidad en ventas, obteniéndose un coeficiente Rho 
+de Spearman de 0,887 y un nivel de significancia de p < 0,001. Este resultado evidencia que 
+mayores niveles de control interno de inventarios se encuentran asociados con una percepción ",conclusions,9f8e1ff8bfa8d7ad72153332c9d0092e267423dfb98ffc8e3c519e78f2737094,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5433,context,context_documented,93,"CONCLUSIONES 
+ 
+ 
+ 
+Primera. Se concluye que existe una relación positiva y estadísticamente significativa 
+entre el control interno de inventarios y la rentabilidad del Club Deportivo de Handball Real Tacna 
+durante el año 2025, obteniéndose un coeficiente Rho de Spearman de 0,833 y un nivel de 
+significancia de p < 0,001. Este resultado evidencia que mayores niveles de control interno de 
+inventarios se encuentran asociados con mayores niveles de rentabil idad en los participantes 
+considerados en la investigación. 
+Segunda. Se concluye que existe una relación positiva y estadísticamente significativa 
+entre el control interno de inventarios y la rentabilidad en ventas, obteniéndose un coeficiente Rho 
+de Spearman de 0,887 y un nivel de significancia de p < 0,001. Este resultado evidencia que 
+mayores niveles de control interno de inventarios se encuentran asociados con una percepción ",conclusions,9f8e1ff8bfa8d7ad72153332c9d0092e267423dfb98ffc8e3c519e78f2737094,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5433,outcome,outcome_documented,93,"CONCLUSIONES 
+ 
+ 
+ 
+Primera. Se concluye que existe una relación positiva y estadísticamente significativa 
+entre el control interno de inventarios y la rentabilidad del Club Deportivo de Handball Real Tacna 
+durante el año 2025, obteniéndose un coeficiente Rho de Spearman de 0,833 y un nivel de 
+significancia de p < 0,001. Este resultado evidencia que mayores niveles de control interno de 
+inventarios se encuentran asociados con mayores niveles de rentabil idad en los participantes 
+considerados en la investigación. 
+Segunda. Se concluye que existe una relación positiva y estadísticamente significativa 
+entre el control interno de inventarios y la rentabilidad en ventas, obteniéndose un coeficiente Rho 
+de Spearman de 0,887 y un nivel de significancia de p < 0,001. Este resultado evidencia que 
+mayores niveles de control interno de inventarios se encuentran asociados con una percepción ",conclusions,9f8e1ff8bfa8d7ad72153332c9d0092e267423dfb98ffc8e3c519e78f2737094,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5433,assessment_limitation,limitation_documented,93,"más 
+favorable sobre la relación entre ingresos y gastos y la generación de excedentes económicos. Esta 
+conclusión debe interpretarse considerando que la rentabilidad en ventas fue evaluada mediante la 
+percepción de los participantes y no mediante el cálculo directo de ratios financieros. 
+Tercera. Se concluye que existe una relación positiva y estadísticamente significativa entre 
+el control interno de inventarios y el rendimiento del activo fijo, obteniéndose un coeficiente Rho 
+de Spearman de 0,861 y un nivel de significancia de p < 0,001. El resultado evidencia que mayores 
+niveles de control interno de inventarios se encuentran asociados con una percepción más 
+favorable sobre el aprovechamiento y conservación de los recursos materiales utilizados por el 
+club. Esta dimensión no implica que todos los implementos deportivos sean considerados 
+contablemente como activos fijos, sino ",conclusions,9f8e1ff8bfa8d7ad72153332c9d0092e267423dfb98ffc8e3c519e78f2737094,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/542,application_stage,real_application_documented,127,"las madres con actitud negativa hacia las IRAs son: amas de casa 
 (p=0,031 ), edad ::;; 30 años, casadas y/o convivientes, educación 
 secundaria o superior, con hijo único (p>O, 05). 
@@ -9129,6 +10806,74 @@ Tercero
  
 El Trastorno por déficit de atención e hiperactividad presenta una relación negativa, 
 moderada y estadísticamente significativa con el logro de aprendizaje en el área de ",conclusions,43ac21b6528b0572cfa0e922f62fac4194055deb0ac6e6bf733a2702b66231a7,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5446,application_stage,no_real_application_documented,42,"CAPÍTULO IV: METODOLOGÍA DE LA INVESTIGACIÓN 
+4.1 Diseño de investigación 
+4.1.1 Nivel   
+El presente estudio corresponde a un nivel relacional, el cual, según lo señalado 
+por Supo, no busca establecer relaciones causales directas, sino identificar una 
+posible dependencia estadística entre dos fenómenos  (81); se abordaron las 
+variables riesgo de caídas y sarcopenia con el propósito de explorar la posible 
+asociación entre ambas en la población adulta mayor.  
+4.1.2 Diseño 
+El estudio adopta un diseño epidemiológico-analítico, el cual permite examinar 
+asociaciones entre variables mediante la comprobación o rechazo de hipótesis 
+planteadas. Este tipo de diseño, común en el ámbito de la salud, no solo 
+contribuye al desarrollo de inferencias estadísticas, sino que también facilita la 
+identificación y predicción de posibles factores de exposición vinculados al 
+riesgo de desarrollar de",methodology,f05cddf7073a8f08c2b852467edff097866fb92c02cff21c4d8992c42fa1e31f,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5446,context,context_documented,50,"RESULTADOS 
+1. Resultados Descriptivos 
+ 
+Figura 4. Edad según el sexo del adulto mayor en centros de atención de Tacna, 
+2025. 
+Nota. Elaborado con base a los resultados de la encuentra de datos 
+sociodemográficos aplicado en 2025. 
+La Figura 4 muestra la distribución por edad y sexo de los adultos mayores 
+atendidos en los centros de atención de Tacna en el año 2025 , la mayoría de 
+participantes se encuentra en el rango etario de 75 a 89 años, concentrando el 70,0 
+% de la población total. Este grupo está compuesto por 13 varones (43,3 %) y 8 
+mujeres (26,7 %), lo que evidencia una ligera mayor representación masculina en 
+este intervalo de edad. En el rango etario de 60 a 74 años se identificó al 20,0 % 
+de la muestra, conformado por 4 hombres (13,3 %)  y 2 mujeres (6,7 %) , lo que 
+indica que los adultos mayores más jóvenes están menos repres entados en 
+comparación con los de mayor",results,f05cddf7073a8f08c2b852467edff097866fb92c02cff21c4d8992c42fa1e31f,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5446,outcome,outcome_documented,74,"CONCLUSIONES 
+PRIMERA 
+Existe una asociación fuerte y significativa entre el equilibrio y el riesgo de sarcopenia. 
+La prueba de Chi -cuadrado de Pearson arrojó un valor de χ² = 12,468 con una 
+significancia p = 0,002, y un coeficiente V de Cramer de 0,645 . Confirmando que los 
+adultos mayores con mayor riesgo de sarcopenia presentan alteraciones significativas en 
+el equilibrio, evidenciando una estrecha interacción entre ambas variables.  
+SEGUNDA 
+Existe una asociación moderada y estadísticamente significativa  entre la marcha y el 
+riesgo de sarcopenia. E l análisis mediante Chi -cuadrado de Pearson mostró un valor de 
+χ² = 8,318 con una significancia p = 0,016 y un coeficiente V de Cramer de 0,527 . Se 
+concluye que los adultos mayores con mayor riesgo de sarcopenia presentan con mayor 
+frecuencia alteraciones en la dimensión marcha evaluada mediante la escala de Tinetti. 
+TERCERA ",conclusions,f05cddf7073a8f08c2b852467edff097866fb92c02cff21c4d8992c42fa1e31f,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5446,assessment_limitation,limitation_documented,75,"75 
+ 
+CUARTA 
+Existe una asociación moderada y estadísticamente significativa entre el riesgo de caídas 
+y el riesgo de sarcopenia. El análisis de Chi-cuadrado de Pearson evidenció un valor de 
+χ² = 8,859 con un nivel de significancia p = 0,012, y un coeficiente V de Cramer de 0,543. 
+Concluyendo que la presencia de  riesgo de sarcopenia presentó con mayor frecuencia 
+niveles elevados de riesgo de caídas. Este hallazgo resalta la importancia de la 
+identificación temprana del riesgo de sarcopenia como parte de la valoración integral 
+orientada a la prevención de caídas en adultos mayores institucionalizados. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,f05cddf7073a8f08c2b852467edff097866fb92c02cff21c4d8992c42fa1e31f,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5306,application_stage,no_real_application_documented,54,"METODOLOGÍA 
  
 En este capítulo se presenta la metodología implementada para realizar la 
@@ -9503,6 +11248,7 @@ Interpretación:
 En la Tabla Nº 04, se observa que, el 72,2 % de los estudiantes presenta 
 un nivel medio de conocimiento, seguido del 23,8 % con nivel alto y 4, 0 % 
 con niv",methodology,702bb6a16c5daf420fc2bc05c7df828dcd920e077e164fa0052f8dbcde7f4f9e,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6227,approach,quantitative,58,"METODOLOGÍA DE LA INVESTIGACIÓN 3.1. ENFOQUE DE LA INVESTIGACIÓN El presente estudio corresponde a un tipo de investigación de tipo cuantitativo y descriptivo-correlacional, ya que se recolectaron datos numéricos para determinar la relación existente entre el nivel de conocimiento que tienen los alumnos de 4.º y 5.º año de secundaria de la",methodology,702bb6a16c5daf420fc2bc05c7df828dcd920e077e164fa0052f8dbcde7f4f9e,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12969/3083,application_stage,real_application_documented,84,"67 
  
   
@@ -11056,6 +12802,58 @@ Laboral de los trabajadores de la cadena de farmacias Inkafarma de Tacna,
 periodo 2025. 
 − La dimensión clima laboral se relaciona directamente con la Satisfacción 
 Laboral de los trabajadores de la cadena de farmacias Inkafarma de Tacna,",methodology,a732b44277f7d3488bfc58ada862c5ab9973487a106a671bf7572deb2cf7faaf,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5423,application_stage,no_real_application_documented,50,"METODOLOGÍA 
+ 
+4.1. Enunciado de las hipótesis 
+4.1.1. Hipótesis general 
+El branding emocional se relaciona significativamente con la fidelización de clientes de la 
+empresa Agroindustrias Santa Elena S.R.L., Tacna 2023. 
+ 
+4.1.2. Hipótesis especificas 
+a. El vínculo se relaciona significativamente con la fidelización de clientes de la 
+empresa Agroindustrias Santa Elena S.R.L., Tacna 2023. 
+b. Las experiencias sensoriales se relacionan significativamente con la fidelización de 
+clientes de la empresa Agroindustrias Santa Elena S.R.L., Tacna 2023. 
+c. La imaginación se relaciona significativamente con la fidelización de clientes de la 
+empresa Agroindustrias Santa Elena S.R.L., Tacna 2023. 
+d. La visión se relaciona significativamente con la fidelización de clientes de la 
+empresa Agroindustrias Santa Elena S.R.L., Tacna 2023. 
+ 
+4.2. Operacionalización de variables y escalas de medició",methodology,1a84d8a0a8c1094b90142702cc8180a6e2229be21b9248a72c42f1d5b9c06c31,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5423,context,context_documented,79,"6.1. Conclusiones 
+Primera 
+Se determinó una correlación significativamente alta (0,816, p < 0,001) entre el branding  
+emocional y la fidelización de clientes de Agroindustrias Santa Elena S.R.L. en Tacna 
+2023, lo que sugiere una asociación positiva sólida entre estas variables. Estos hallazgos 
+indican que a medida que la percepción de branding emocional aumenta, también lo hace 
+la fidelización del cliente, respaldando la importancia de estrategias emocionales en la 
+retención de clientes. 
+ 
+Segunda 
+Se determinó una correlación significativamente alta (0,715, p < 0,001) entre el vínculo  y 
+la fidelización de clientes de Agroindustrias Santa Elena S.R.L. en Tacna 2023, indicando 
+una asociación positiva entre estas variables. Estos resultados sugieren que  a medida que  
+aumenta la percepción de vínculo entre la empresa y el cliente, también tiende a aumentar 
+la fidelización del c",conclusions,1a84d8a0a8c1094b90142702cc8180a6e2229be21b9248a72c42f1d5b9c06c31,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5423,outcome,outcome_documented,82,"70 
+correlación significativamente alta entre la visión y la fidelización del cliente, es crucial 
+que la empresa articule una dirección clara y una estrategia definida que resuene con sus 
+clientes. Se sugiere que la empresa comunique activamente su visión a través de todos los 
+canales disponibles, incluidos el sitio web, las redes sociales y el material promocional. 
+Además, se recomienda involucrar a los clientes en el proceso de desarrollo de la visión, 
+permitiéndoles sentirse  parte de la misión y los objetivos de la empresa. Al centrarse en 
+comunicar una visión clara y definida, Agroindustrias Santa Elena S.R.L. puede aumentar 
+la fidelización del cliente y fortalecer su posición en el mercado, lo que contribuirá al éxito 
+continuo de la empresa. 
+ 
+  ",conclusions,1a84d8a0a8c1094b90142702cc8180a6e2229be21b9248a72c42f1d5b9c06c31,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5423,assessment_limitation,limitation_documented,73,"
+fuerte asociación positiva entre estas dos variables. Este resultado sugiere que a medida que 
+aumenta la percepción de branding emocional, también  tiende a aumentar la fidelización 
+del cliente, según la muestra de 384 observaciones. 
+5.6. Discusión 
+En la evaluación de la dimensión del vínculo de clientes en la Empresa 
+Agroindustrias Santa Elena, se observa que un considerable 58.1  % de los encuestados ",results,1a84d8a0a8c1094b90142702cc8180a6e2229be21b9248a72c42f1d5b9c06c31,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/3580,application_stage,no_real_application_documented,64,"lito Unanue de 
 Tacna durante los años del 2018 al 2019. Se observa con respecto a la ",results,b6fc99c1032123661b8fee0a47897fb0225da8aea7c73ac9a68ad1c784a4d635,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
 hdl:20.500.12510/3580,context,context_documented,46,"32 
@@ -11577,6 +13375,65 @@ Educativa Dr. Luis Alberto Sánchez, Tacna 2024.
 emocional y el estrés académico en los alumnos del nivel secundario de la 
 Institución Educativa Dr. Luis Alberto Sánchez, Tacna 2024. 
 • Existe r",methodology,0b11f0691cfd450198705556676edd4f4fb1904599f96a495ddc67d88940dc6d,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6302,application_stage,no_real_application_documented,49,"36 
+ 
+4.3.2. Método procedimental  
+El procedimiento para la determinación de la presencia de metales pesados (As, 
+Cd y Pb) en músculo, hígado y riñón de ovinos se desarrolló en distintas etapas: 
+a) Presencia de ovinos: se identificaron en zona baja de los Humedales de Ite los 
+rebaños de ovejas. 
+b) Selección: se realizó muestreo por conveniencia para la selección de ovinos. 
+c) Transporte: los animales fueron trasladados al Camal de Ite. 
+d) Beneficio: Se sacrificó al animal para la recolección de hígado, riñón y 
+músculo, depositando las muestras en bolsas ziplock codificadas. 
+e) Congelación: se colocó las muestras en coolers con hielo gel de 0 a 4 ºC. 
+f) Pesaje: se pesaron 500g. de músculo, hígado y riñón. 
+g) Incineración: las muestras listas se colocaron en crisoles y se llevaron a  la 
+mufla a 520 °C x 8 h para lograr la incineración completa, todo ello se realizó 
+en el labor",methodology,ff36b59fd7584fea8e60d51ac52a06206e44f4c329c77c8afb87f2c3592c967c,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6302,context,context_documented,46,"33 
+ 
+4.2. Población y muestra  
+4.2.1. Población  
+La población de estudio estuvo conformada por un rebañ o de 
+aproximadamente 120 ovinos ubicados en la zona baja de  los Humedales de Ite , 
+distrito de Ite, provincia Jorge Basadre, región Tac na (Anexo 2), los cuales son 
+criados bajo un sistema de pastoreo , considerando aquellos individuos aptos para 
+muestreo de tejidos (músculo y vísceras), con el fin de evaluar la presencia de 
+metales pesados (arsénico, cadmio y plomo).  
+4.2.2. Muestra 
+La muestra estuvo constituida por 10 ovinos seleccionados del rebaño 
+poblacional, de los cuales se obtuvieron tres tipos de tejido: 500 gramos de 
+hígado, 500 gramos de riñón y 500 gramos de músculo por animal. En total, se 
+analizaron 30 muestras distribuidas en los tres tejidos mencionados , revisar 
+(Anexo 1). 
+ El muestreo empleado fue de tipo no probabilístico por conveniencia, 
+debido a q",methodology,ff36b59fd7584fea8e60d51ac52a06206e44f4c329c77c8afb87f2c3592c967c,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6302,outcome,outcome_documented,53,"40 
+ 
+Las concentraciones de arsénico (As) registradas en muestras de músculo 
+de ovinos provenientes de los humedales de Ite mostraron valores bajos, 
+comprendidos entre 0,010 ppm y 0,030 ppm, con una media de 0,0175 ppm y una 
+mediana de 0,0150 ppm, lo que refleja una tendencia central baja y una 
+distribución simétrica del contaminante.  
+La desviación estándar de 0,0096 ppm y la varianza cercana a cero 
+refuerzan la existencia de homogeneidad en los niveles de exposición entre los 
+animales muestreados.  
+El análisis percentilar evidenció un primer cuartil (Q1) de 0,0100 ppm y 
+un tercer cuartil (Q3) de 0,0275 ppm, estableciendo un rango intercuartílico (RIC) 
+de 0,0175 ppm. A partir de este valor se calcularon los límites para detección de 
+valores atípicos bajo el criterio de Tukey: 
+Límite inferior: –0,0163 ppm (no aplicable por ser negativo) 
+Límite superior: 0,0538 ppm 
+Dado que",results,ff36b59fd7584fea8e60d51ac52a06206e44f4c329c77c8afb87f2c3592c967c,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6302,assessment_limitation,limitation_documented,66," de hígado supera el LMP 
+internacional de 0 ,15 ppm, lo que demanda acciones urgentes de monitoreo y 
+evaluación del riesgo. 
+La ausencia de Cd y Pb fueron ND ya que sus concentraciones podrían 
+encontrarse por debajo de la sensibilidad del equipo utilizado, por tanto,  no debe 
+interpretarse como una condición permanente, sino como un resultado puntual 
+condicionado por las características del lote, la temporada y el tipo de pastoreo. 
+Como advierte Karimi et al. (2021). ",results,ff36b59fd7584fea8e60d51ac52a06206e44f4c329c77c8afb87f2c3592c967c,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/1570,application_stage,no_real_application_documented,59,"Resultados 
  
 4.1. Descripción del trabajo de campo 
@@ -13213,6 +15070,44 @@ tres días en una semana.
  
  
  ",methodology,a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5468,application_stage,insufficient_evidence,36,"3. CAPÍTULO III: METODOLOGÍA DE LA INVESTIGACIÓN 
+3.1. Tipo de investigación  
+Según el propósito 
+""Investigación aplicada con carácter proyectual""  
+La presente investigación es aplicada con carácter proyectual, pues parte de una 
+problemática urbano-arquitectónica relacionada con las condiciones del espacio público y su 
+articulación con el equipamiento comunal de la Urbanización Tacna, distrito de Pocollay. Para 
+ello, se analizarán las condiciones físico-espaciales, funcionales, ambientales y de 
+accesibilidad, así como la vida pública, la apropiación social y la vitalidad urbana. Los 
+resultados permitirán establecer criterios de revitalización que sustenten una propuesta urbano-
+arquitectónica orientada a mejorar la calidad del entorno urbano. 
+Según el tipo de enfoque 
+""Cualitativo"" 
+La investigación adopta un enfoque cualitativo, orientado a comprender las condiciones 
+del espaci",methodology,9f9a1197fcc63bc35f007f282c447e4c31e13f041c08d6c77ec6d3d01fb6c5c2,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5468,context,context_documented,90,"CONCLUSIONES 
+La investigación permitió identificar criterios de revitalización del espacio público 
+orientados al mejoramiento de la calidad del entorno urbano de la Urbanización Tacna, 
+distrito de Pocollay. El diagnóstico evidenció una limitada articulación entre el local 
+comunal, la losa deportiva y los espacios públicos adyacentes, así como condiciones que 
+restringen la accesibilidad, la permanencia y el desarrollo de actividades comunitarias. A 
+partir de estos resultados, se establecieron criterios de accesibilidad, continuidad espacial y 
+articulación funcional orientados a fortalecer la integración del equipamiento comunal con su 
+entorno inmediato. 
+Respecto a la apropiación social, se identificaron como criterios de revitalización la 
+accesibilidad universal, la seguridad peatonal y la integración entre el equipamiento comunal 
+y el espacio público. Estos criterios permitirí",conclusions,9f9a1197fcc63bc35f007f282c447e4c31e13f041c08d6c77ec6d3d01fb6c5c2,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5468,outcome,outcome_documented,91,"s criterios de accesibilidad, integración espacial, 
+permanencia, diversidad de usos y articulación funcional desarrollados en la propuesta 
+pueden servir como referencia para futuras intervenciones orientadas al mejoramiento de la 
+calidad del entorno urbano en otros sectores de la ciudad de Tacna. 
+",conclusions,9f9a1197fcc63bc35f007f282c447e4c31e13f041c08d6c77ec6d3d01fb6c5c2,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5468,assessment_limitation,limitation_documented,36,"o público y la calidad del entorno urbano de la Urbanización Tacna, distrito de 
+Pocollay. Mediante la observación directa, la encuesta técnica a especialistas y el análisis 
+documental, se examinarán las características físicas, funcionales, ambientales y de 
+accesibilidad, así como las dinámicas de uso, permanencia, apropiación social y vitalidad 
+urbana. La información obtenida permitirá complementar el diagnóstico y establecer criterios 
+para la propuesta de revitalización urbano-arquitectónica. ",methodology,9f9a1197fcc63bc35f007f282c447e4c31e13f041c08d6c77ec6d3d01fb6c5c2,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/5131,application_stage,no_real_application_documented,105,"CONCLUSIONES 
 a) Se concluye que la mayoría de los pacientes con sobrepes o y obesidad 
 atendidos en el Centro de Salud Metropolitano de Tacna presentó un 
@@ -13882,6 +15777,56 @@ preocupan por hacerlos sentir bien y estén felices con el servicio que ofrecen.
 Los hallazgos se justifican en un 29.40% de clientes que indicaron estar de 
 acuerdo, y otro 36.90% que indicaron estar ni de acuerdo ni en desacuerdo. 
  ",results,ee3ea196c206e319b796c20547236cc8b2c880f4d24886841423f32cde439a05,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12510/6352,application_stage,no_real_application_documented,64,"MARCO METODOLÓGICO 
+3.1.Tipo y nivel de investigación. 
+La investigación realizada es de tipo descriptiva, debido a que la finalidad está 
+delimitada a evaluar y determinar la presencia natural de residuos de antibióticos en la leche 
+cruda tal y como se presenta en sus condiciones habituales, sin alterar, manipular ni controlar 
+deliberadamente las variables de estudio ni las dosis aplicadas en los establos. 
+La presente investigación corresponde a un diseño no experimental y de corte  
+transversal. Es no experimental porque las variables se observan en su contexto real sin 
+intervención directa del investigador, y es de corte transversal debido a que la recolección de 
+los datos y la evaluación de la presencia de residuos de antibióticos s e ejecutan en un periodo 
+de tiempo específico y determinado. 
+3.2.Ámbito de estudio 
+El desarrollo operativo y el análisis de las muestras de la pr",methodology,3b16e01081852644a09e61fd59ee0caef1c7acba63cc83f517adee52bb8af1a4,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12510/6352,context,context_documented,65,"55 
+ 
+el cual fue seleccionado por contar con la infraestructura idónea, las condiciones 
+ambientales controladas y, de manera específica, con los equipos de incubación térmica 
+automatizados indispensables para cumplir con los tiempos y temperaturas exigidas por 
+el kit de ensayo para la correcta lectura de los residuos de antibióticos. 
+3.3.Población y Muestra 
+La población de estudio estuvo comprendida por la totalidad del volumen de leche 
+cruda de vaca procedente de los diferentes establos ganaderos de la cuenca lechera de Tacna, 
+la cual es centralizada de forma diaria para su comercialización como leche de mez cla en el 
+establecimiento de atención y ventas del Fondo de Fomento Ganadero (FONGAL Tacna). 
+Se recolectaron un total de 30 muestras de leche cruda de vaca que se analizaron por 
+duplicado, que fueron obtenidas de manera directa en el establecimiento de FONGAL Tacna. 
+Debi",methodology,3b16e01081852644a09e61fd59ee0caef1c7acba63cc83f517adee52bb8af1a4,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12510/6352,outcome,outcome_documented,83,"CONCLUSIONES 
+• Se determinó la presencia de residuos de antibióticos en la leche cruda de vaca 
+comercializada por el FONGAL Tacna, obteniendo una prevalencia general del 46,67%. 
+• En cuanto a la identificación de familias de antibióticos, se determinó que las Sulfonamidas 
+representaron la mayor prevalencia en las muestras positivas, estando presentes en el 
+46,67% del total de muestras. Mientras que los ß-lactámicos se detectaron en conjunto con 
+la presencia de Sulfonamidas, con una prevalencia del 26,67% del total de muestras 
+analizadas. Además, cabe recalcar que no se detectó la presencia de la familia de las 
+Tetraciclinas.  
+• El patrón de la doble presencia de antibióticos es del 57,14% de las muestras positivas.  
+  ",conclusions,3b16e01081852644a09e61fd59ee0caef1c7acba63cc83f517adee52bb8af1a4,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12510/6352,assessment_limitation,limitation_documented,78,"68 
+ 
+ganado y su entorno, sino que también complica la seguridad alimentaria, ya que exponer a las 
+personas a residuos múltiples hace mucho más difícil evaluar los riesgos toxicológicos. Como 
+se observa en la Figura 9, el hecho de que no aparezcan muestras positivas únicamente para β-
+lactámicos constituye el hallazgo central de la presente investigación. Esto refuerza la idea de 
+que las Sulfonamidas se han convertido en la base del tratamiento en el FONGAL. 
+En el ámbito nacional, en un primer estudio  titulado “Frecuencia de ß -lactámicos y 
+tetraciclinas en leche fresca en la cuenca de Arequipa ”, se analizaron muestras provenientes 
+de la cuenca lechera de Arequipa, reportando una prevalencia del 16,1% ; sin embargo, este 
+estudio fue realizado en un contexto de mayor escala, por ello tuvo un mayor tamaño muestral 
+(Ortiz et al. , 2008). En la misma región , en la investigación t",results,3b16e01081852644a09e61fd59ee0caef1c7acba63cc83f517adee52bb8af1a4,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/3937,application_stage,no_real_application_documented,42,"42 
  
 DISCUSIÓN 
@@ -15108,6 +17053,55 @@ del total de nacidos vivos, La mayor frecuencia anual se prese ntó en 2012,
 con un 0,06%, en tanto que los valores más bajos se observaron en 2020 y 
 2021, ambos con 0,01%. Según el tipo de patologías bucales en los niños de 
 0 a 6 meses nacidos entre 2010 -2024 se evidencia que la an",methodology,4f1072e1bc0222b552ef50625e976c8df5a12abc73d934e94738a3f83cd1b592,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5487,application_stage,no_real_application_documented,41," realizar se encuentran: 
+• Identificación de transiciones entre clases de cobertura del suelo, permitiendo 
+determinar los cambios ocurridos entre categorías en los distintos periodos 
+analizados.  
+• Cuantificación de la superficie ocupada por cada categoría de cobe rtura del 
+suelo, expresada en unidades de área (m²) y porcentajes, lo cual permitirá 
+comparar la distribución espacial de las coberturas en los diferentes años.  
+• Determinación de áreas de expansión urbana, identificando las zonas donde se 
+ha producido el c recimiento de áreas construidas y de infraestructura vial en 
+detrimento de coberturas vegetales.  
+Los resultados obtenidos serán representados mediante mapas temáticos de 
+cambio, tablas comparativas de superficie y análisis de variación porcentual, lo que 
+permitirá interpretar las dinámicas territoriales y comprender los procesos de 
+transformación del paisaje e",methodology,191cf722b6cebdc4e2edf0d382aa82842164df297a215d4908b594184f8c6a0d,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5487,context,context_documented,46,"o del suelo 
+y coexistencia de áreas urbanizadas con espacios aún no consolidados. 
+",results,191cf722b6cebdc4e2edf0d382aa82842164df297a215d4908b594184f8c6a0d,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5487,outcome,outcome_documented,42,"ntas de análisis geoespacial en entorno SIG, lo que 
+permitirá generar representaciones cartográficas proye ctadas del uso y cobertura del 
+suelo al año 2030. 
+Los resultados serán expresados mediante mapas temáticos proyectados, así 
+como tablas comparativas de superficie y porcentajes estimados, facilitando la 
+interpretación de la evolución futura del territorio y contribuyendo a la comprensión de 
+los procesos de expansión urbana en las zonas periurbanas del distrito de Alto de la 
+Alianza. 
+ 
+3.3. Materiales e instrumentos 
+La investigación se desarrolló principalmente a partir de información geoespacial digital. 
+Las imágenes Landsat 8 obtenidas del USGS EarthExplorer fueron utilizadas para la 
+identificación y clasificación de las coberturas; la cartografía oficial del Gobierno 
+Regional de Tacna permitió delimitar el ámbito de estudio; y las herramientas SIG fueron 
+empleadas par",methodology,191cf722b6cebdc4e2edf0d382aa82842164df297a215d4908b594184f8c6a0d,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5487,assessment_limitation,limitation_documented,45,"parativos, los cuales permiten visualizar la distribución 
+espacial de las coberturas del suelo y cuantificar las variaciones ocurridas durante el 
+periodo analizado. 
+ 
+4.1. Identificar y clasificar las categorías de uso y cobertura del suelo  
+4.1.1. Delimitación del área de estudio  
+El área de estudio corresponde al distrito de Alto de la Alianza, ubicado en la ciudad de 
+Tacna, en el departamento del mismo nombre, al sur del Perú. Este distrito forma parte 
+del área urbana de la ciudad de Tacna y presenta sectores periféricos que han 
+experimentado procesos de crecimiento urbano y transformación territorial en los últimos 
+años. 
+La delimitación espacial del área de estudio  (Figura 1 ) se realizó u tilizando 
+cartografía oficial en formato shapefile proporcionada por el Gobierno Regional de 
+Tacna (GRT), la cual fue procesada mediante herramientas de Sistemas de Información 
+Geográ",results,191cf722b6cebdc4e2edf0d382aa82842164df297a215d4908b594184f8c6a0d,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5487,approach,quantitative,34,"CAPÍTULO III: MARCO METODOLÓGICO 3.1. Diseño de la investigación La investigación es de enfoque cuantitativo, de tipo aplicada, porque utiliza datos geoespaciales para generar información útil para la gestión ambiental y territorial. El diseño es no experimental, longitudinal y retrospectivo, debido a que no se manipula n las coberturas del suelo y",methodology,191cf722b6cebdc4e2edf0d382aa82842164df297a215d4908b594184f8c6a0d,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12969/5487,contribution,diagnosis,77,"CONCLUSIONES En relación con el primer objetivo específico, se identificaron y clasificaron cuatro categorías de uso y cobertura del suelo en las zonas periurbanas del distrito de Alto de la Alianza para los años 2015, 2020 y 2025: cobertura vegetal, suelo erosionado, área construida y red vial. En 2015 estas categorías representaron el 11 ,476 %,",conclusions,191cf722b6cebdc4e2edf0d382aa82842164df297a215d4908b594184f8c6a0d,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12510/738,application_stage,no_real_application_documented,63,"METODOLOGÍA DE LA INVESTIGACIÓN 
  
  
@@ -16168,6 +18162,45 @@ separación de la variable dependencia emocional en las estudiantes de las
 instituciones educativas femeninas de Tacna, 2022 
 Existe relación entre la funcionalidad familiar y la dimensión miedo a la 
 soledad de la variable dependencia emocional en las estudiantes de las in",methodology,b76e6259a9f8e4041012a8368c86fdd5ea5c8f781ebf64d679be49baf6c514fd,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5479,application_stage,no_real_application_documented,69,"puede apreciar que de l total de estudiantes, el 30.9% 
+(n=90) presentan un nivel medio de adicción a redes sociales y un nivel severo de 
+insatisfacción con la imagen corporal ; seguidamente el 16.2% (n=47) muestran nivel 
+bajo de adicción a redes sociales y un nivel severo de insatisfacción con la imagen 
+corporal; seguido de un 11.3% (n=33) que presentan nivel medio de adicción a redes 
+sociales y un nivel marcado de insatisfacción con la imagen corporal; por otra parte, se 
+encontró que el 10.7% (n=31) presentan un nivel bajo de adicción a redes sociales y un 
+nivel marcado de insatisfacción con la imagen corporal. ",methodology,bfcd8ec948e6f3baa33ed8bb66e7cf10a34349c62e9a79d155b7fca65e429693,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5479,context,context_documented,86,"72 
+ 
+6.2. Sugerencias 
+ 
+6.2.1. Primera 
+ 
+A los directivos de las instituciones educativas del distrito de Ciudad Nueva, en 
+coordinación con el área de Psicología, los docentes tutores y los padres de familia, 
+implementar un programa psicoeducativo de prevención dirigido a reducir los niveles 
+de ad icción a las redes sociales y promover una imagen corporal saludable en las 
+estudiantes. Debido a la relación encontrada entre ambas variables, este programa 
+debería incluir actividades que fomenten el uso responsable de las redes sociales, el 
+análisis crí tico de los contenidos y de los estándares de belleza difundidos en las 
+plataformas digitales, así como el fortalecimiento de la autoestima y la aceptación del 
+propio cuerpo. Además, se sugiere realizar talleres para estudiantes y escuelas para 
+padres que brinden herramientas para acompañar a las adolescentes en el uso adecuado 
+d",conclusions,bfcd8ec948e6f3baa33ed8bb66e7cf10a34349c62e9a79d155b7fca65e429693,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5479,outcome,outcome_documented,80,"s  de adicción  
+(38.5%), de lo cual se infiere que presentan dificultad e incapacidad para disminuir su 
+uso y gestionar el tiempo empleado.  
+Estas discrepancias podrían explicarse por factores contextuales, tales como el 
+acceso a internet y a dispositivos electrónicos, la  disponibilidad de espacios de 
+recreación presencial, las normas familiares respecto al uso de tecnologías. 
+Al analizar  el segundo objetivo específico, se encontró que  en su mayoría 
+presenta un nivel de insatisfacción severa (54.64%), lo cual significa que este nivel se 
+caracteriza por un malestar intenso, pensamientos persistentes y emociones negativas 
+hacia el propio cuerpo. Asimismo, pueden presentarse conductas frecuentes de 
+evitación, gran preocupación por la apariencia, comparaciones sociales constantes, baja 
+autoestima un efecto claro en el bienestar emocional y social de las estudiantes . Dado 
+que ",results,bfcd8ec948e6f3baa33ed8bb66e7cf10a34349c62e9a79d155b7fca65e429693,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5479,assessment_limitation,limitation_documented,84,"incrementarse los niveles de insatisfacción con la imagen corporal. Sin embargo, la ",conclusions,bfcd8ec948e6f3baa33ed8bb66e7cf10a34349c62e9a79d155b7fca65e429693,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/2147,application_stage,no_real_application_documented,57,"
 resultados de dos instrumentos, cada uno enfocado en una variable de la 
 investigación, calificado bajo cinco escalas (Totalmente en desacuerdo, en 
@@ -16300,6 +18333,141 @@ relación de las variables (Carrasco, 2009).
 4.3.1 Método de investigación  
 El presente trabajo de investigación considera los siguientes 
 métodos:  ",methodology,a8e8dabfbc0ba9391ff624f6d97cf2fd1b778b982e36227116966dae47f450db,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5457,application_stage,no_real_application_documented,102,"texto en particular (p.109). 
+El presente estudio es de nivel correlacional, ya que buscó la vinculación de 
+las variables comunicación interna y la variable clima organizacional, así como en 
+sus dimensiones en Comunicación interna: Canales de comunicación interna, 
+comunicación esencial, comunicación operativa, comunicación estratégica, tipos de 
+comunicación (Charry, 2017) y en Clima organizacional: Motivación, empatía, 
+liderazgo directivo, ambiente laboral (Pachas, 2018), los cuales interactúan en los 
+servidores públicos de la Municipalidad Distrital de Ilabaya, 2025. 
+3.5. Diseño de investigación 
+El diseño es de tipo No experimental – transversal, porque no se construyó ninguna 
+situación, sino que se observa ron las situaciones ya existentes, no provocadas 
+intencionalmente por el investigador de la maestría de gestión y políticas públicas, 
+asimismo, la recogida de información ",methodology,5d471396a2b61dc303978edfe21dcc7c7d3adc3257e4cd5313f88eb58f07607b,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5457,context,context_documented,97,"MARCO METODOLÓGICO 
+ 
+3.1. Hipótesis 
+ 
+3.1.1. Hipótesis general 
+HGo: La comunicación interna (CI) no se relaciona con el clima 
+organizacional de manera positiva y significativa en los servidores públicos 
+de la Municipalidad Distrital de Ilabaya, en el año 2025 
+HG1: La comunicación interna (CI) se relaciona con el clima organizacional 
+de manera positiva y significativa en los servidores públicos de la 
+Municipalidad Distrital de Ilabaya, en el año 2025 
+ 
+3.1.2. Hipótesis específicas 
+ 
+Primera hipótesis específica 
+HE0: Los canales de comunicación (CC) interna no se relaciona de manera 
+positiva y significativa con el clima organizacional en los servidores 
+públicos de la Municipalidad Distrital de Ilabaya, en el año 2025. 
+HE1: Los canales de comunicación (CC ) interna se relaciona de manera 
+positiva y significativa con el clima organizacional en los servidores 
+públicos de la Mu",methodology,5d471396a2b61dc303978edfe21dcc7c7d3adc3257e4cd5313f88eb58f07607b,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5457,outcome,outcome_documented,177,"CONCLUSIONES 
+Posterior al análisis de los resultados hallados en la relación de las variables 
+comunicación interna y clima organizacional en los servidores públicos de la 
+Municipalidad Distrital de Ilabaya, 2025, se concluye que: 
+ 
+1. La comunicación interna presenta una relación estadísticamente 
+significativa con el clima organizacional en los servidores públicos de la 
+Municipalidad Distrital de Ilabaya, 2025. El coeficiente de Spearman (ρ = 
+0,666; p < 0,001) confirmó la hipótesis general, evidenciando que una mejor 
+percepción de la comunicación interna se relaciona con una percepción más 
+favorable del clima organizacional , el cual se caracteriza por motivación, 
+empatía, liderazgo directivo y ambiente laboral.  Además, se encontró que 
+las dimensiones se encuentran relacionadas entre sí, lo que evidencia que 
+una percepción favorable de los distintos componentes de la comunic",conclusions,5d471396a2b61dc303978edfe21dcc7c7d3adc3257e4cd5313f88eb58f07607b,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5457,assessment_limitation,limitation_documented,180,"tados señalan que una valoración favorable de los aspectos 
+relacionados con un ambiente laboral positivo, cordial y colaborativo, los 
+cuales se relacionan favorablemente con la percepción de la comunicación 
+interna. Se denota deficiencias y valoraciones bajas en los ítems referidos a 
+recursos e infraestructura.  
+ 
+ 
+ ",conclusions,5d471396a2b61dc303978edfe21dcc7c7d3adc3257e4cd5313f88eb58f07607b,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5521,application_stage,no_real_application_documented,91,"esiva 
+    Agresión 
+Verbal 
+Agresión 
+Física Hostilidad Ira 
+Variable 
+Clima Social 
+Familiar 
+Coeficiente de 
+correlación -,418 -,371 -,427 -,506 
+Sig. (bilateral) ,003 ,003 ,002 ,003 
+N 176 176 176 176 
+Nota. N = tamaño de la muestra; Sig. (bilateral) = nivel de significancia. Elaboración propia con 
+base en los datos obtenidos con los instrumentos aplicados a los estudiantes, procesados en SPSS.  
+ 
+ 
+ 
+ ",results,fcbdf2c35eea1a25e2f67b3412394e5aff0a0d6b90650e244a1a3890fcf407d8,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5521,context,context_documented,67,"Metodología 
+ 
+4.1. Enunciado de las Hipótesis 
+ 
+4.1.1. Hipótesis General 
+ 
+Existe relación inversa y significativa entre clima social familiar y conducta 
+agresiva en estudiantes de educación secundaria de la Institución Educativa N° 
+42005 José Rosa Ara, Tacna 2022. 
+ 
+4.1.2. Hipótesis Específicas 
+ 
+El nivel de clima social familiar que predomina es malo en estudiantes de 
+educación secundaria de la Institución Educativa N° 42005 José Rosa Ara, Tacna 
+2022. 
+El nivel de conducta agresiva que predomina es alto en estudiantes de 
+educación secundaria de la Institución Educativa N° 42005 José Rosa Ara, Tacna 
+2022.  
+Existe relación significativa entre el clima social familiar y las dimensiones 
+de la conducta agresiva en estudiantes de educación secundaria de la Institución 
+Educativa N° 42005 José Rosa Ara, Tacna 2022. 
+ ",methodology,fcbdf2c35eea1a25e2f67b3412394e5aff0a0d6b90650e244a1a3890fcf407d8,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5521,outcome,outcome_documented,97,"6.1. Conclusiones 
+ 
+6.1.1. Primera 
+ 
+Se concluye, con un nivel de confianza del 95%, que existe relación inversa 
+y significativa (p = ,00 1; Rho = -,435) entre clima social familiar y conducta 
+agresiva en estudiantes de educación secundaria de la Institución Educativa N° 
+42005 José Rosa Ara, Tacna 2022. 
+ 
+6.1.2. Segunda 
+ 
+Se concluye que el nivel de clima social familiar que predomina no es malo, 
+sino es regular, el cual registra el 73.90% es decir la mayor frecuencia, el nivel 
+bueno registra un 19.90%, mientras que el nivel malo registra únicamente un 6.20% 
+de la muestra. 
+ 
+6.1.3. Tercera 
+ 
+Se concluye que el nivel de conducta agresiva que predomina  no es alto, 
+sino el medio, el cual registra el 56.80% es decir la mayor frecuencia, el nivel bajo 
+registra un 38.10%, mientras que el nivel alto registra únicamente un 5.10% de la 
+muestra. 
+ 
+ 
+ 
+ ",conclusions,fcbdf2c35eea1a25e2f67b3412394e5aff0a0d6b90650e244a1a3890fcf407d8,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5521,assessment_limitation,limitation_documented,96,"82 
+ 
+conducta agresiva, sino también en la variable clima social familia y el constructo 
+total de la variable conducta agresiva. 
+Finalmente, se exponen las limitaciones del presente estudio, reconociendo 
+que, al tratarse de instrumentos extensos, el proceso de aplicación y de 
+procesamiento de la información fue lento. Sin embargo, se previó de ello a los 
+estudiantes, buscando que el llenado de las encuestas fuese realizado de manera 
+sincera. Otra limitación se encuentra relacionada al acceso a la información de la 
+variables, que, al tratarse de variables y teorías clásicas, la informac ión resulta 
+limitada por la antigüedad y la cantidad de investigaciones que hacían uso de estas 
+teorías, por lo que se tuvo que poner énfasis en el parafraseo de las bases teóricas. 
+ ",results,fcbdf2c35eea1a25e2f67b3412394e5aff0a0d6b90650e244a1a3890fcf407d8,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/5979,application_stage,no_real_application_documented,52,"MARCO METODOLÓGICO 
 3.1. Tipo y diseño de investigación  
 3.1.1. Tipo de investigación  
@@ -16660,6 +18828,148 @@ la relación entre variables, y cada una de ellas de forma independiente.
 3.3.1. Población 
  
 La población para el pre",methodology,c86b3b13708aa47379c9b3758eeb77fe3aba9c45f222375f9beb89179074c62f,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5414,application_stage,no_real_application_documented,45,"CAPÍTULO III: METODOLOGÍA DE LA INVESTIGACIÓN 
+ 
+ 
+ 
+ 
+ 
+3.1. Tipo de Investigación 
+La investigación fue abordada dentro del tipo de investigación básica, 
+enmarcada dentro de las ciencias sociales, ya que el propósito es generar y profundizar 
+el conocimiento teórico sobre la problemática principal del déficit de áreas verdes. 
+Según Hernández et al. (2014) sostiene que este tipo busca profundizar en el 
+entendimiento de los temas relacionados con el objeto de estudio. 
+Este tipo de investigación permitió sustentar de manera conceptual la propuesta 
+de bosque urbano lineal, debido a que no sólo se limita a diseñar una solución, sino 
+que antes de ello, genera conocimiento en base a la problemática, lo cual sirve como 
+un referente teórico para investigaciones futuras que se planteen en contextos 
+similares. 
+Finalmente, de acuerdo a la problemática planteada, este enfoque buscó 
+analiz",methodology,1cfbced04f90bcccd734c6f867af2dc7d7e3466dfc7004278c07cc26e40c8fd5,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5414,context,context_documented,125,"CONCLUSIONES 
+La presente investigación tuvo como propósito plantear una propuesta 
+arquitectónica de bosque urbano lineal, orientada a la mitigación del déficit de áreas 
+verdes y a la recuperación del espacio público en el eje de la Av. Augusto B. Leguía, 
+tramo Calle Cajamarca - Óvalo Túpac Amaru. A partir del análisis del problema, del 
+marco teórico fundamentado en el paisaje sostenible, los servicios ecosistémicos, de 
+la metodología aplicada y de la presentación de resultados, se desarrolló una propuesta 
+urbano arquitectónica que da respuesta directa a las demandas biofísicas, sociales, 
+ambientales y funcionales del contexto de estudio. 
+1. Conclusiones sobre el problema e hipótesis 
+En relación con el problema general planteado, se concluye que un bosque 
+urbano lineal constituye una respuesta idónea respecto al déficit de áreas verdes y 
+contribuye significativamente a la recu",conclusions,1cfbced04f90bcccd734c6f867af2dc7d7e3466dfc7004278c07cc26e40c8fd5,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5414,outcome,outcome_documented,128,"128 
+ 
+Finalmente, se concluye que el aporte de la investigación se basa en aportar al 
+cierre de brecha en infraestructura verde y espacio público, desde un enfoque 
+innovador al reconocer a la infraestructura como un eje estructurante del ordenamiento 
+territorial en zonas con un contexto árido como lo es el de la ciudad de Tacna, 
+superando la concepción tradicional del área verde. La propuesta de Bosque Urbano 
+Lineal demuestra que es posible regenerar el tejido urbano mediante soluciones 
+basadas en la naturaleza, devolviéndole al ciudadano un entorno digno y adaptado 
+rigurosamente a la realidad climática e hídrica de la ciudad de Tacna. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",conclusions,1cfbced04f90bcccd734c6f867af2dc7d7e3466dfc7004278c07cc26e40c8fd5,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5414,assessment_limitation,limitation_documented,46,"46 
+ 
+físicas espaciales del eje mencionado, facilitando el análisis y garantizando resultados 
+que puedan ser verificables y proporcionen una base sólida para la propuesta. 
+Por último, el diseño de investigación tuvo un enfoque en el no experimental, 
+debido a que no se contemplará una intervención sobre las variables de estudio que 
+componen la investigación (Gallardo, 2021); por otro lado, el estudio considera un 
+corte transversal debido a que la toma de datos será realizada en una sola instancia. 
+(Hernández y Mendoza, 2018). Se permitió la obtención de un diagnóstico preciso y 
+actual del espacio en el tramo correspondiente a la calle Cajamara a óvalo Túpac 
+Amaru. 
+3.3. Hipótesis 
+3.3.1. Hipótesis General 
+Un bosque urbano lineal, como respuesta al déficit de áreas verdes, contribuye a 
+la recuperación del espacio público en el eje de la avenida Augusto B. Leguía, tramo 
+calle Ca",methodology,1cfbced04f90bcccd734c6f867af2dc7d7e3466dfc7004278c07cc26e40c8fd5,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5414,approach,quantitative,45,"de estudio. Así mismo, la metodología empleada se alineó a un enfoque cuantitativo el cual según Hernández et al. (2014), “Utiliza la recolección de datos para probar hipótesis con base en la medición numérica y el análisis estadístico, con el fin establecer pautas de comportamiento y probar teorías.” Este enfoque permitió transformar la percepción",methodology,1cfbced04f90bcccd734c6f867af2dc7d7e3466dfc7004278c07cc26e40c8fd5,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12969/5414,contribution,diagnosis,48,"48 Encuestas: Las cuales se emplearon de forma anónima, teniendo en cuenta el consentimiento de los usuarios, estas se aplicarán para la recolección de información sobre la percepción social y ecosistémico por parte de la población, permitiendo recolectar datos a través de escalas de medición, y facilitando el análisis de correlación entre las",methodology,1cfbced04f90bcccd734c6f867af2dc7d7e3466dfc7004278c07cc26e40c8fd5,pending,qwen2.5:7b-instruct,,pdf_text_layer,
+hdl:20.500.12969/5478,application_stage,no_real_application_documented,94,"80 
+ 
+minutos por oficina, logrando recolectar las respuestas de ambos instrumentos 
+psicológicos de manera presencial. 
+Cuando se obtuvo la información necesaria recopilada , se desarrolló el  
+procedimiento estadístico, por medio de las  estrategias que permitieron llegar a la 
+verificación de las hipótesis mediante el uso de tablas, gráficos, con el uso del programa 
+estadístico Statistical Package for the Social Sciences (SPSS) en su versión 25, utilizado 
+con la intención de  obtener los análisis de los datos obtenidos y la facilidad para las 
+tablas y figuras.      
+  
+5.2.  Diseño de Presentación de los Resultados 
+ 
+Se presenta ron los resultados cuantitativos por medio  estadísticas descriptivas, 
+en forma de tablas y figuras. Inicialmente, los hallazgos se manifiestan por la  muestra 
+total, por su prevalencia e incidencia de las variables satisfacción laboral y síndrome de 
+bu",methodology,fd20b9dbeb0e4c99bfd7231745d503a5a06599041c2853e3fe85b58e6a30f172,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5478,context,context_documented,113,"
+Grohmann, el predominio de la insatisfacción laboral refleja limitaciones en el entorno 
+de trabajo que pueden repercutir en el bienestar y desempeño del personal 
+administrativo, situación que se vincula con riesgos como el síndrome de burnout. Al 
+contrastar con investigaciones previas, se confirma que la satisfacción laboral, cuando 
+se fortalece, incrementa el compromiso, mejora el desempeño y potencia la percepción 
+positiva del clima laboral y la responsabilidad social empresarial; mientras que su 
+deterioro condiciona negativamente estas dimensiones. Por ello, la satisfacción laboral 
+debe ser considerada un eje estratégico en la gestión institucional, ya que su alteración 
+genera efectos en cadena que impactan directamente en la productividad, la retención de 
+colaboradores y el bienestar organizacional. 
+De acuerdo con el segundo objetivo específico planteado en la  presente 
+i",results,fd20b9dbeb0e4c99bfd7231745d503a5a06599041c2853e3fe85b58e6a30f172,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5478,outcome,outcome_documented,117,"103 
+ 
+administrativo universitario, constituyendo una base para futuras investigaciones en 
+distintos contextos institucionales. 
+Es importante resaltar que, de acuerdo a lo hallado en la presente investigación, 
+ambas variables no cuentan con un grado de relación significativo, razón a ello, la OMS 
+(2022) propone recomendaciones para las intervenciones organizacionales y la 
+importancia de emplearlas para la salud mental de las personas dentro del ámbito 
+laboral. 
+De acuerdo a lo descrito anteriormente, se propone implementar talleres para 
+promover la satisfacción laboral y prevenir el síndrome de burnout, debiendo de abarcar 
+temas sobre el clima laboral, técnicas de afrontamiento frente al estrés laboral, 
+psicoeducación sobre el síndrome de burnout, resolución de conflictos, comunicación 
+asertiva, fortalecimiento de habilidades socioemocionales, gestión emocional e 
+inteligencia",results,fd20b9dbeb0e4c99bfd7231745d503a5a06599041c2853e3fe85b58e6a30f172,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5478,assessment_limitation,limitation_documented,83,"Metodología 
+ 
+4.1. Enunciado de las Hipótesis  
+ 
+4.1.1.  Hipótesis General 
+ 
+Existe relación entre la satisfacción laboral y el síndrome de burnout en el 
+personal administrativo de la Universidad Nacional Jorge Basadre Grohmann, Tacna 
+2025. 
+             
+4.1.2.  Hipótesis Específicas 
+ 
+El nivel de satisfacción laboral que predomina es insatisfecho en el personal 
+administrativo de la Universidad Nacional Jorge Basadre Grohmann, Tacna 2025. 
+El nivel de síndrome de burnout que predomina es moderado en el personal 
+administrativo de la Universidad Nacional Jorge Basadre Grohmann, Tacna 2025. 
+Existe relación significativa entre los niveles de satisfacción laboral y los niveles 
+de síndrome de burnout  en el personal administrativo de la Universidad Nacional Jorge 
+Basadre Grohmann, Tacna 2025. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",methodology,fd20b9dbeb0e4c99bfd7231745d503a5a06599041c2853e3fe85b58e6a30f172,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12969/1112,application_stage,no_real_application_documented,42,"RESULTADOS  
 4.1 Información y resultados generales de la encuesta – Cantidad y 
 frecuencia de consumo 
@@ -17126,6 +19436,7 @@ información contable estuvieron asociadas con mayores puntuaciones de rentabili
 y sostenibilidad. Además, el 62,00% de los comerciantes presentó un nivel medio en 
 esta dimensión; por tanto, se rechazó la hipótesis nula y se aceptó la tercera hipótesis 
 alterna específica. ",conclusions,4da2a507a0865b2c71d0e4fd006bf29d7cd6a8b1f8324ac186d8f02bedc855ef,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5341,approach,quantitative,41,"cuantitativa, porque se basa en la recolección y análisis de datos numéricos para comprobar las hipótesis planteadas y establecer relaciones entre las variables (García, 2019). Según el nivel de conocimiento es relacional, busca identificar y analizar las relaciones entre dos o más variables (Arias, 2020), en este caso, la formalización contable y",methodology,4da2a507a0865b2c71d0e4fd006bf29d7cd6a8b1f8324ac186d8f02bedc855ef,pending,qwen2.5:7b-instruct,,pdf_text_layer,
 hdl:20.500.12510/2931,application_stage,no_real_application_documented,66," METODOLOGÍA DE LA INVESTIGACIÓN 
  
 3.1. Enfoque de la investigación 
@@ -17520,6 +19831,55 @@ Comparación del Paramonoclorofenol
 alcanforado y CALEN (PMCC) a los 21 dias 
 si crecce
 no crece",methodology,ccfb730abf0480fcd9218c0d682fe084be3d96be56f3b9870290466b069b59e4,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
+hdl:20.500.12969/5510,application_stage,no_real_application_documented,69," Negocios Internacionales de la Universidad 
+Privada de Tacna, 2025. 
+Hipótesis alterna 
+H1: La formación influye significativamente en el emprendimiento empresarial de los 
+estudiantes de la Carrera de Administración de Negocios Internacionales de la Universidad 
+Privada de Tacna, 2025. 
+ ",results,09ef7f2706234627970f510be787016f6bfa00a86e474237387c67e337d062e3,pending,qwen2.5:7b-instruct,execution,pdf_text_layer,
+hdl:20.500.12969/5510,context,context_documented,36,"CAPITULO III: METODOLOGÍA DE LA INVESTIGACIÓN 
+ 
+3.1. TIPO DE INVESTIGACIÓN 
+ 
+Según Nieto (2018), la investigación básica, también llamada sustantiva o pura, se 
+denomina así porque no busca un objetivo comercial, sino que responde a la curiosidad y a la 
+satisfacción de generar nuevos conocimientos. Es considerada fundamental debido a su aporte al 
+progreso científico y porque sirve como base para la investigación aplicada o tecnológica. (p.1) 
+La investigación es de tipo básica o pura debido a que se busca recolectar información y 
+así incrementar el conocimiento respecto a la formación educativa y emprendimiento empresarial.    
+ 
+3.2. NIVEL DE INVESTIGACIÓN 
+ 
+De acuerdo con Guerrero (2022), este tipo de investigación se centra en identificar hechos 
+de la realidad para descubrir sus causas, las cuales son fundamentales para entender y modificar 
+los efectos. Se trata de investigaci",methodology,09ef7f2706234627970f510be787016f6bfa00a86e474237387c67e337d062e3,pending,qwen2.5:7b-instruct,context,pdf_text_layer,
+hdl:20.500.12969/5510,outcome,outcome_documented,77,"CONCLUSIONES 
+ 
+PRIMERA 
+Se determinó que la educación universitaria influye significativamente en el 
+emprendimiento empresarial  de quienes cursan la Carrera de  Administración de Negocios 
+Internacionales de la Universidad Privada de Tacna, obteniéndose una significancia de 0.000 y un 
+valor de Nagelkerke de 0.592, lo que muestra que la educación universitaria permite explicar el 
+59.2% de la variación del emprendimiento empresarial. 
+Este resultado confirma que la educación superior constituye un componente determinante 
+para fortalecer competencias, habilidades y actitudes emprendedoras, al proporcionar una 
+formación académica, personal y profesional que favorece el desarrollo de proyectos empresariales 
+y la inserción competitiva en el mercado. 
+ 
+SEGUNDA 
+Se analizó el efecto de la gestión estratégica sobre el emprendimiento empresarial, 
+obteniéndose un valor de significancia de",conclusions,09ef7f2706234627970f510be787016f6bfa00a86e474237387c67e337d062e3,pending,qwen2.5:7b-instruct,outcome,pdf_text_layer,
+hdl:20.500.12969/5510,assessment_limitation,limitation_documented,75,"rial del alumnado de la C arrera de 
+Administración de Negocios Internacionales de la Universidad Privada de Tacna, 2025. 
+Este resultado puede explicarse debido a que, si bien la universidad dispone de 
+infraestructura y servicios de apoyo, estos no se encuentran directamente articulados con 
+programas específicos de emprendimiento o no son utilizados activamente por los estudi antes, lo 
+que limita su impacto en el desarrollo de iniciativas emprendedoras. 
+Estos hallazgos difieren de lo reportado por  Inga (2019) , quien concluyó que las 
+incubadoras de negocios repercuten positivamente sobre la capacidad emprendedora cuando existe 
+una participación activa de los estudiantes. No obstante, los resultados del presente estudio se 
+relacionan con lo señalado po r Escobar (2019), quien concluyó que factores internos, como las ",results,09ef7f2706234627970f510be787016f6bfa00a86e474237387c67e337d062e3,pending,qwen2.5:7b-instruct,limitation,pdf_text_layer,
 hdl:20.500.12510/5816,application_stage,no_real_application_documented,42,"MARCO METODOLÓGICO 
  
 3.1. TIPO Y DISEÑO DE LA INVESTIGACIÓN 

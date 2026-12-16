@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:55:48.223909+00:00",
+  "generated_at": "2026-12-16T05:06:34.242670+00:00",
   "version_reglas": "2.0",
-  "registros": 9312,
-  "seleccion_tacna": 7683,
+  "registros": 11456,
+  "seleccion_tacna": 7863,
   "cobertura": [
     {
       "universidad": "UNJBG",
-      "registros": 4016,
-      "alcance": "captura_historica_filtrada_tacna",
-      "nota": "Fuente en vivo HTTP 502; no se afirma catalogo completo."
+      "registros": 6001,
+      "alcance": "catalogo_completo",
+      "url": "https://repositorio.unjbg.edu.pe/server/oai/request?verb=ListRecords&metadataPrefix=oai_dc"
     },
     {
       "universidad": "UPT",
-      "registros": 5296,
-      "alcance": "catalogo_completo_captura",
-      "capturada_en": "2026-11-11T06:37:44Z"
+      "registros": 5455,
+      "alcance": "catalogo_completo",
+      "url": "https://repositorio.upt.edu.pe/oai/request?verb=ListRecords&metadataPrefix=oai_dc"
     }
   ],
   "por_universidad": {
-    "UNJBG": 4016,
-    "UPT": 5296
+    "UNJBG": 6001,
+    "UPT": 5455
   },
   "tacna_por_universidad": {
-    "UNJBG": 4016,
-    "UPT": 3667
+    "UNJBG": 4099,
+    "UPT": 3764
   },
   "madurez_tacna": {
-    "sin_evidencia": 7615,
-    "piloto": 54,
-    "produccion": 14,
+    "sin_evidencia": 7793,
+    "piloto": 55,
+    "produccion": 15,
     "sin_resumen": 0
   },
   "tablas": {
@@ -50,7 +50,7 @@
       ]
     },
     "dim_anio": {
-      "filas": 24,
+      "filas": 25,
       "columnas": [
         "anio_id",
         "nombre"
@@ -65,7 +65,7 @@
       ]
     },
     "dim_registro": {
-      "filas": 9312,
+      "filas": 11456,
       "columnas": [
         "registro_id",
         "handle",
@@ -90,7 +90,7 @@
       ]
     },
     "fact_registro": {
-      "filas": 9312,
+      "filas": 11456,
       "columnas": [
         "registro_id",
         "universidad_id",
@@ -103,7 +103,7 @@
       ]
     },
     "dim_autor": {
-      "filas": 10100,
+      "filas": 12386,
       "columnas": [
         "autor_id",
         "nombre",
@@ -112,7 +112,7 @@
       ]
     },
     "dim_materia": {
-      "filas": 15504,
+      "filas": 18148,
       "columnas": [
         "materia_id",
         "nombre",
@@ -121,7 +121,7 @@
       ]
     },
     "puente_registro_autor": {
-      "filas": 10100,
+      "filas": 12386,
       "columnas": [
         "registro_id",
         "autor_id",
@@ -129,7 +129,7 @@
       ]
     },
     "puente_registro_materia": {
-      "filas": 44485,
+      "filas": 54948,
       "columnas": [
         "registro_id",
         "materia_id"

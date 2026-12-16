@@ -1,0 +1,134 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effect of the virtual classroom 'Geclass' on the access to audiovisual ICT resources in the learning process of master's students at the ESPG of the UNJBG in 2013. The research was quantitative and experimental, involving the use of a virtual classroom to assess the impact on students' learning outcomes and their access to ICT resources. The study found that 68.75% of the students maintained a grade of 14 or higher, indicating a high level of effect from the virtual classroom. Additionally, 65.63% of the students had a high level of access to ICT resources, suggesting that the virtual classroom contributed significantly to their learning process. The study used surveys to gather data from the students, and the results were statistically analyzed.",
+    "delivery": "real_world",
+    "execution": "s1",
+    "context": "s6",
+    "outcome": "s2",
+    "limitation": "s7"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 147,
+      "quote": "MARCO METODOLÓGICO \n4.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN. \n      Según el método en el manejo de los datos se establece que la \ninvestigación es de tipo cuantitativa porque se brindaran resultados finales \nestadísticos, según el objetivo que persigue la investigación se clasifica \nde tipo Aplicada o Tecnológica ya que la investigación busca resolver un \nproblema.        \n      De acuerdo con el grado de control de variables intervinientes se \nestablece el diseño de investigación Experimental. “El experimento en el \ncampo se refiere a un estudio experimental en una situación real, en \ndonde una o más variables independientes estará sujeta a manipulación \nbajo estricto control de otras variables de control”  (Namakforoosh, 2005, \np. 94). \n      Un diseño experimental tiene una clasificación de acuerdo con las \ncaracterísticas del estudio de investigación se establece un diseño \nexperiment",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 209,
+      "quote": "189 \n \n \nCAPÍTULO VI \nDISCUSIÓN \n6.1 DISCUSIÓN DE RESULTADOS. \n     Esta investigación tuvo como propósito Determinar el efecto del aula \nvirtual Geclass con el acceso a los medios audiovisuales informáticos, en \nel proceso de aprendizaje de los maestrantes de la ESPG-UNJBG. A \ncontinuación, se estarán discutiendo los principales hallazgos de este \nestudio. \n     Del análisis de los resultados de este estudio se puede afirmar que la \nprobabilidad de nivel de conocimiento en la TIC’s se determinó que el \n65,60% tiene un nivel alto y el 34,40% mantiene un nivel medio, \nresultados comparables con otro estudio sobre el conocimiento del aula \nvirtual y su aplicación por docentes estableciendo que el 68% conoce \ndichos conceptos teniendo mayor dificultad en los conceptos de \nvideoconferencia y biblioteca virtual, sobre las características del aula \nvirtual se observa que el 49% de los docentes",
+      "section": "results",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 214,
+      "quote": "CONCLUSIONES \nPRIMERA: Considerando los resultados de esta investigación sobre el \nEfecto del Aula Virtual Geclass en el proceso de aprendizaje por parte de \nlos maestrantes se determina el siguiente resultado, el 68,75% de los \nestudiantes mantuvo un promedio de nota mayor e igual a 14 y \ncontemplan un efecto del aula virtual Geclass de nivel alto. Es posible \nestablecer que el efecto de un aula virtual contribuye considerablemente \nen el proceso de aprendizaje de los estudiantes o maestrantes de una \nEscuela de Posgrado de la Universidad Nacional Jorge Basadre \nGrohmann –Tacna. \nSEGUNDA: Es importante adquirir conocimientos en las Tic’s ya que en \nnuestra actualidad es indispensable la utilización de ordenadores y \nprogramas que permitan crear, modificar, almacenar, administrar, proteger \ny recuperar la información, actividades principales que nos ayudan en el \nproceso de aprendizaje. ",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 215,
+      "quote": "195 \n \nTERCERA: Permitir el ingreso a un aula virtual nos permite acceder a sus \ndiferentes herramientas tales como descarga y subida de archivos \nvirtuales, foros en línea, videoconferencias y exámenes en línea, estas \nprincipales herramientas contribuyen favorablemente en el proceso de \naprendizaje de los alumnos como maestrantes dentro de una escuela de \nPosgrado. Considerando los resultados de esta investigación donde se \nobtiene que el 65,63% de los alumnos mantuvo un promedio de nota \nmayor e igual a 14 y contemplan un nivel de acceso al aula virtual Geclass \nalto. \nCUARTA: El empleo de medios audiovisuales informáticos tales como \narchivos digitales, videos educativos, links o enlacen virtuales, etc. que \npermitan representar el contenido de una materia o curso es un beneficio \npara el proceso de aprendizaje de los estudiante, asimismo es posible \nconsiderar según la presente inve",
+      "section": "conclusions",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 147,
+      "section": "methodology",
+      "text": "MARCO METODOLÓGICO \n4.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN. \n      Según el método en el manejo de los datos se establece que la \ninvestigación es de tipo cuantitativa porque se brindaran resultados finales \nestadísticos, según el objetivo que persigue la investigación se clasifica \nde tipo Aplicada o Tecnológica ya que la investigación busca resolver un \nproblema.        \n      De acuerdo con el grado de control de variables intervinientes se \nestablece el diseño de investigación Experimental. “El experimento en el \ncampo se refiere a un estudio experimental en una situación real, en \ndonde una o más variables independientes estará sujeta a manipulación \nbajo estricto control de otras variables de control”  (Namakforoosh, 2005, \np. 94). \n      Un diseño experimental tiene una clasificación de acuerdo con las \ncaracterísticas del estudio de investigación se establece un diseño \nexperiment"
+    },
+    "s2": {
+      "page": 214,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \nPRIMERA: Considerando los resultados de esta investigación sobre el \nEfecto del Aula Virtual Geclass en el proceso de aprendizaje por parte de \nlos maestrantes se determina el siguiente resultado, el 68,75% de los \nestudiantes mantuvo un promedio de nota mayor e igual a 14 y \ncontemplan un efecto del aula virtual Geclass de nivel alto. Es posible \nestablecer que el efecto de un aula virtual contribuye considerablemente \nen el proceso de aprendizaje de los estudiantes o maestrantes de una \nEscuela de Posgrado de la Universidad Nacional Jorge Basadre \nGrohmann –Tacna. \nSEGUNDA: Es importante adquirir conocimientos en las Tic’s ya que en \nnuestra actualidad es indispensable la utilización de ordenadores y \nprogramas que permitan crear, modificar, almacenar, administrar, proteger \ny recuperar la información, actividades principales que nos ayudan en el \nproceso de aprendizaje. "
+    },
+    "s3": {
+      "page": 199,
+      "section": "results",
+      "text": " 0 0,00 15 46,88 15 46,88 \nTotal 5 15,63 27 84,38 32 100,00  \nFuente: Encuesta 1. \n "
+    },
+    "s4": {
+      "page": 215,
+      "section": "conclusions",
+      "text": "stigación, el siguiente resultado, el \n62,50% de los maestrantes mantuvo un promedio de nota mayor e igual a \n14 y contemplan un nivel de acceso a los medios audiovisuales \ninformáticos alto. \nQUINTA: Aplicar la asistencia concurrente en el Aula virtual, mantiene a \nlos estudiantes actualizados e informados sobre el curso o materia a \nseguir, reflejando claramente un progreso notable en su proceso de "
+    },
+    "s5": {
+      "page": 195,
+      "section": "results",
+      "text": "0 0 0,00 0 0,00 \nMedio 5 15,63 10 31,25 15 46,88 \nAlto 0 0,00 17 53,13 17 53,13 \nTotal 5 15,63 27 84,38 32 100,00 \nFuente: Encuesta 1. \n "
+    },
+    "s6": {
+      "page": 209,
+      "section": "results",
+      "text": "189 \n \n \nCAPÍTULO VI \nDISCUSIÓN \n6.1 DISCUSIÓN DE RESULTADOS. \n     Esta investigación tuvo como propósito Determinar el efecto del aula \nvirtual Geclass con el acceso a los medios audiovisuales informáticos, en \nel proceso de aprendizaje de los maestrantes de la ESPG-UNJBG. A \ncontinuación, se estarán discutiendo los principales hallazgos de este \nestudio. \n     Del análisis de los resultados de este estudio se puede afirmar que la \nprobabilidad de nivel de conocimiento en la TIC’s se determinó que el \n65,60% tiene un nivel alto y el 34,40% mantiene un nivel medio, \nresultados comparables con otro estudio sobre el conocimiento del aula \nvirtual y su aplicación por docentes estableciendo que el 68% conoce \ndichos conceptos teniendo mayor dificultad en los conceptos de \nvideoconferencia y biblioteca virtual, sobre las características del aula \nvirtual se observa que el 49% de los docentes"
+    },
+    "s7": {
+      "page": 215,
+      "section": "conclusions",
+      "text": "195 \n \nTERCERA: Permitir el ingreso a un aula virtual nos permite acceder a sus \ndiferentes herramientas tales como descarga y subida de archivos \nvirtuales, foros en línea, videoconferencias y exámenes en línea, estas \nprincipales herramientas contribuyen favorablemente en el proceso de \naprendizaje de los alumnos como maestrantes dentro de una escuela de \nPosgrado. Considerando los resultados de esta investigación donde se \nobtiene que el 65,63% de los alumnos mantuvo un promedio de nota \nmayor e igual a 14 y contemplan un nivel de acceso al aula virtual Geclass \nalto. \nCUARTA: El empleo de medios audiovisuales informáticos tales como \narchivos digitales, videos educativos, links o enlacen virtuales, etc. que \npermitan representar el contenido de una materia o curso es un beneficio \npara el proceso de aprendizaje de los estudiante, asimismo es posible \nconsiderar según la presente inve"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2017,
+    "eval_count": 208,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/2109",
+  "pdf_sha256": "e856a459671123409c071c68164d3f0f746eb1e98fd8adeb90a0556ce8db1c5c",
+  "pdf_pages": 270,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 385,
+    "indexed_pages": 250,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4225,
+    "retrieved_pages": [
+      147,
+      195,
+      199,
+      209,
+      214,
+      215
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:08:55.034570+00:00",
+  "packet_pages": [
+    147,
+    150,
+    214
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 142.4
+}

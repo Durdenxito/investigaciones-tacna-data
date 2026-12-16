@@ -1,0 +1,64 @@
+{
+  "application_status": "observational_study",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p49_1",
+      "execution": "p77_2",
+      "context": "p49_2",
+      "outcome": "p77_1",
+      "operation": null,
+      "contradiction": "p49_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 77,
+      "quote": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66.",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 49,
+      "quote": "y retrospectivo, porque se midió en dos tiempos, pre y post (35). 3.2. POBLACIÓN Y MUESTRA Población: La población que se ha considerado para este trabajo de investigación ha sido conformada por los cuidadores familiares de niños de 3 a 8 meses que acuden al consultorio de Crecimiento y Desarrollo del Centro de Salud Augusto B. Leguía. Muestra: Se",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 77,
+      "quote": "CONCLUSIONES  Antes de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento Medio (68,6%) seguido de un conocimiento Bajo (21,4%) y finalmente el conocimiento Alto (10.0%).  Después de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "elapsed": 42.6,
+  "record_id": "hdl:20.500.12510/3521"
+}

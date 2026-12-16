@@ -1,0 +1,83 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p55_1",
+      "execution": "p55_3",
+      "context": "p49_1",
+      "outcome": "p77_2",
+      "operation": "p77_2",
+      "contradiction": "p77_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 55,
+      "quote": "49 educativo y que tenga como producto la práctica saludable de prevenir la anemia ferropénica a través de una alimentación nutritiva y rica en fierro. 3.5. PROCESAMIENTO DE DATOS Realizada la totalidad de los encuestados, se ordenó y se codificó los datos de la encuesta, creándose una base de datos para trabajar con el programa de SPPS versión",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 55,
+      "quote": "aplicó el consentimiento informado por cada cuidador familiar, respetando la confidencialidad y privacidad de la información obtenida, teniendo en cuenta los siguientes principios:  Principio de autonomía: Se respetó la autonomía del cuidador familiar siendo libre su participación en el desarrollo de la presente investigación,",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 77,
+      "quote": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66.",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 77,
+      "quote": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66.",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 77,
+      "quote": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66.",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [
+    "real_context_not_supported_by_decision"
+  ],
+  "review_status": "pending",
+  "pdf_sha256": "3b3fd98e6fb137627690fe33781b1a98f952ddbb567310664d0382feaada6cd4",
+  "pdf_pages": 144,
+  "packet_pages": [
+    49,
+    55,
+    77
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/3521",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 8.96
+}

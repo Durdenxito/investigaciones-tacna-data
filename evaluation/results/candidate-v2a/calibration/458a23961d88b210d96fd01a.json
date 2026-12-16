@@ -1,0 +1,73 @@
+{
+  "application_status": "existing_intervention_evaluated",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p17_1",
+      "execution": "p18_1",
+      "context": "p89_1",
+      "outcome": "p89_3",
+      "operation": "p89_2",
+      "contradiction": null
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 17,
+      "quote": "5 1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix.",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "existing_intervention_evaluated",
+      "page": 18,
+      "quote": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 89,
+      "quote": "77 CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 89,
+      "quote": "de temperatura que utiliza el Control PID a la plataforma de control CompactLogix mediante la plataforma de red EtherNet/IP, operaba sin ningún problema, La adecuada configuración y programación del Control PID en el panel del RSLogix5000 y RSView 32 , facilitó el trabajo.",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 89,
+      "quote": "plataforma de supervisión basada en el software de visualización RSVIew 32, facilitó la implementación de nuestra módulo de control de temperatura . Al mom ento de operativizar el sistema de control, se pudo comprobar que el controlador funcionaba correctamente, en un ambiente amigable para el operador. Se verificó que la interconexión del módulo",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "pdf_sha256": "7c1bc428e357333651972412ae381257577e13be90e3246f8b1bc67bb50d79a4",
+  "pdf_pages": 93,
+  "packet_pages": [
+    17,
+    18,
+    89
+  ],
+  "extraction_flagged_ocr": false,
+  "record_id": "hdl:20.500.12969/348",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 6.94
+}

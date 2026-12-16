@@ -1,35 +1,53 @@
-# Documentos académicos — Dashboard de investigación
+# Documentación — Dashboard de investigación
 
-La versión actual integra UNJBG y UPT mediante catálogo normalizado y estrella compartida con la web. FD04 incluye `{{MODELO_DATOS}}`: el generador inserta el diccionario y la cobertura producidos desde `data/manifest.json`.
+La entrega vigente reúne seis formatos y dos anexos independientes, cada uno en Word y PDF. Conserva las plantillas originales de `plantillas/`. Los PDF locales se exportan desde Word con sus índices actualizados.
 
-Antes de regenerar: `python documentos/actualizar_modelo.py`, renderizar PlantUML, `python documentos/generar.py` y `python documentos/verificar.py`. El workflow `.github/workflows/documentacion.yml` instala Python y TeX, genera los seis Word/PDF, los valida y adjunta artefactos. En main crea el commit; en pull requests no escribe en la rama.
+| Documento | Fuente vigente | PDF |
+| --- | --- | --- |
+| FD01 — Factibilidad | contenido/Factibilidad.md | pdf/FD01.pdf |
+| FD02 — Visión | contenido/Vision.md | pdf/FD02.pdf |
+| FD03 — SRS | contenido/SRS.md | pdf/FD03.pdf |
+| FD04 — SAD | contenido/SAD.md | pdf/FD04.pdf |
+| FD05 — Informe del proyecto | contenido/Informe_proyecto.md | pdf/FD05.pdf |
+| FD06 — Propuesta | contenido/Propuesta.md | pdf/FD06.pdf |
+| Anexo 01 — Diccionario de Datos | contenido/Anexo_01.md | pdf/Anexo 01 - Diccionario de Datos.pdf |
+| Anexo 02 — Estándar de Programación | contenido/Anexo_02.md | pdf/Anexo 02 - Estandar de Programacion.pdf |
 
-FD04 incorpora los diagramas de arquitectura de datos, carga periódica e infraestructura Azure. FD05 incorpora las seis vistas del dashboard y un ejemplo con año, mes y día. Sus imágenes se capturan del sitio con una presentación adaptada al documento y con conteos comprobados contra el mismo JSON y funciones JavaScript de la web.
+Los seis Word se guardan en la raíz del proyecto; los dos Word anexos, en `documentos/`. Las fuentes antiguas `contenido/FD01.md` a `FD06.md` son antecedentes y ya no alimentan los informes. El SRS usa lenguaje del dominio y el SAD describe la implementación existente, sin presentar las propuestas Azure históricas como desplegadas.
 
-Para regenerar las capturas: `npm ci --prefix documentos --ignore-scripts`, `npm exec --prefix documentos -- playwright install chromium` y `node documentos/capturar_reportes.cjs`, antes de generar los Word/PDF. Playwright está fijado en package-lock.json; es una herramienta documental y no una dependencia del sitio. En Linux CI se instala Chromium con `--with-deps`. `documentos/reportes_web.json` registra filtros y hashes; verificar.py rechaza capturas de otra versión del código o de los datos.
+`datos_portada.json` define título, integrantes, docente y curso. Todos los documentos incluyen a Enzo Leonel Laqui Luyo (2022073907) y RICHARD ALEXIS PODESTA CONDORI (2022075743), con Ing. PATRICK CUADROS QUIROGA e Inteligencia de negocios. Revisión y aprobación permanecen pendientes.
 
-Linux usa Liberation Sans si Arial no está instalada. Los cortes del 10/10/2026 conservados en los informes son antecedentes históricos; la cobertura vigente está en FD04 y `docs/modelo_datos.md`.
+## Regenerar en Windows
 
-Los seis Word de la raíz se completaron conservando las portadas de sus plantillas. Los PDF se generan con XeLaTeX: A4, Arial, márgenes laterales de 3 cm y verticales de 2,5 cm, escudo UPT, control de versiones e índice. La composición de Word y LaTeX puede diferir en los saltos de línea y página.
-
-- `contenido/`: texto editable de FD01 a FD06.
-- `datos_portada.json`: proyecto, curso, docente, estudiante y fecha.
-- `latex/`: seis fuentes `.tex` e imágenes PNG incluidas con `includegraphics`.
-- `diagramas/`: fuentes PlantUML `.puml` de las imágenes.
-- `pdf/`: seis PDF compilados desde LaTeX.
-- `plantillas/`: originales Word, conservados para regenerar sin perder el formato de portada.
-
-## Regenerar
-
-Se necesita Python con `python-docx` y Pillow, XeLaTeX (MiKTeX o TeX Live) con los paquetes declarados en los `.tex`, fuente Arial y Java con PlantUML. Estas dependencias son de documentación, no del ETL.
+Se requieren Word, Python, Node y las dependencias documentales disponibles. Playwright está fijado en `package-lock.json`.
 
 ```powershell
-java '-Djava.awt.headless=true' -jar '<ruta a plantuml.jar>' -charset UTF-8 -tpng -o '../latex/imagenes' 'documentos/diagramas/*.puml'
-python documentos/generar.py
+npm ci --prefix documentos --ignore-scripts
+py -3.14 documentos/restaurar_captura.py
+node documentos/capturar_entrega.cjs
+py -3.14 documentos/generar_entrega.py
+py -3.14 documentos/verificar.py
 ```
 
-El generador produce los Word completados en la raíz y compila cada PDF dos veces para resolver el índice. El índice Word lista las secciones sin números de página; el índice PDF tiene enlaces y paginación calculados por LaTeX.
+Si falta Chromium: `npm exec --prefix documentos -- playwright install chromium`. La captura utiliza la revisión guardada más reciente de `data/` y `chat_cache/`; también acepta una carpeta explícita como argumento. Ejecuta la interfaz real, con peticiones limitadas al servidor local, sin iniciar el chat ni los modelos. Guarda siete capturas y comprueba sus conteos y huellas en `evidencias_entrega.json`.
 
-Las cifras corresponden al corte 10/10/2026. Los costos y el cronograma son referenciales; no representan pagos, horas ni fechas reales de ejecución. Las señales de madurez no acreditan despliegues. No se incluyen aprobaciones o firmas inventadas.
+`preparar_entrega.py`, invocado por el generador, consulta SQLite en modo de solo lectura, prepara el diccionario y representa fragmentos reales de código con archivo y líneas. El catálogo local y los datos de las capturas pueden pertenecer a cortes distintos: ambos se identifican. No se crean tablas operativas ni se modifica el catálogo para documentarlo.
 
-El análisis económico de FD01 plantea un escenario académico hipotético de tres años: S/ 820 de inversión, cinco horas mensuales de ahorro valorizadas a S/ 15, una hora mensual de mantenimiento y descuento supuesto del 10% anual. FD05 y FD06 resumen los mismos resultados. VAN, TIR y B/C se calculan sobre tiempo valorizado, no sobre ingresos comprobados. `python documentos/verificar.py` comprueba los cálculos y los documentos generados.
+`evidencias/datos_captura.zip` conserva únicamente los cuatro JSON públicos usados en las capturas. `restaurar_captura.py` verifica sus hashes y los restaura en la carpeta ignorada de caché; no incluye tesis PDF, credenciales ni pesos. Si falta `data/catalogo.sqlite`, puede reconstruirse con `python etl/research_pipeline.py --desde-json data/origen.json` antes de generar o validar los documentos.
+
+El generador conserva portada, secciones, márgenes y cuadros de versiones; sustituye campos de ejemplo y añade contenido en el orden de las plantillas. Los anexos adoptan la presentación de FD04 con título e índice propios. FD05 incorpora siete capturas del sistema, tres fragmentos de código y el diagrama de componentes. Todas las imágenes están incrustadas.
+
+## Diagramas y alternativa LaTeX
+
+Las fuentes PlantUML están en `diagramas/` y los PNG, en `latex/imagenes/`. `diagramas_srs_sad.py` prepara los diagramas del SRS/SAD y el SQL desde el catálogo local. Para renderizar se utiliza Java con el JAR PlantUML local. `generar_srs_sad.py` permite regenerar solo esos dos informes.
+
+`generar.py` utiliza las fuentes actuales de los seis formatos y compila mediante XeLaTeX. Es una composición alternativa cuya paginación puede diferir del Word. Las fuentes `.tex` de los anexos también se conservan; los PDF de esta entrega se exportaron desde Word.
+
+## Verificación y paquete
+
+`verificar.py` comprueba SRS/SAD y los ocho documentos: estructura, portadas, índices, columnas del diccionario, figuras, límites de página, ausencia de páginas vacías, hashes y cálculos del escenario económico. Los resultados están en `verificacion_entrega.json` y `verificacion_srs_sad.json`.
+
+`entrega/Documentacion_Dashboard_de_investigacion.zip` contiene ocho Word, ocho PDF, textos fuente, esquema SQL y registros de evidencia. Es una entrega local: estos documentos académicos no se publican en el repositorio público de datos.
+
+Las evaluaciones de modelo citadas son antecedentes guardados y fechados; no se repitió inferencia para documentar. El presupuesto es hipotético: S/ 820 iniciales, cinco horas conjuntas mensuales de ahorro y una hora mensual de mantenimiento a S/ 15. No acredita gastos ni beneficios observados y no financia inferencia pública permanente.
+

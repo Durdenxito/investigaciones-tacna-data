@@ -4,12 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['documentos/**', 'web/**', 'etl/modelo.py', 'data/manifest.json', 'data/modelo_web.json', 'docs/modelo_datos.md', 'docs/diagrama_clases_diseno.md', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
+    paths: ['FD*.docx', 'documentos/**', 'etl/**', 'web/**', 'scripts/**', '.github/workflows/documentacion.yml']
   pull_request:
-    paths: ['documentos/**', 'web/**', 'etl/**', 'data/manifest.json', 'data/modelo_web.json', 'docs/diagrama_clases_diseno.md', 'powerquery/**', 'dax/**', '.github/workflows/documentacion.yml']
-  workflow_run:
-    workflows: [Actualizar Investigaciones Tacna]
-    types: [completed]
+    paths: ['FD*.docx', 'documentos/**', 'etl/**', 'web/**', 'scripts/**', '.github/workflows/documentacion.yml']
 
 permissions:
   contents: read
@@ -20,63 +17,31 @@ concurrency:
 
 jobs:
   documentos:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    permissions:
-      contents: write
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Dependencias de documentos
-        run: |
-          python -m pip install --only-binary=:all: --require-hashes -r requirements.lock.txt -r documentos/requirements.lock.txt
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended fonts-liberation default-jre-headless graphviz
-          curl --fail --location --retry 3 https://github.com/plantuml/plantuml/releases/download/v1.2026.8/plantuml-1.2026.8.jar --output "${RUNNER_TEMP}/plantuml.jar"
-          echo "5e1ecfa8ecd32c90b03bbf3b1eb6f020943f98ab0fcf4032be31a0002ee2c462  ${RUNNER_TEMP}/plantuml.jar" | sha256sum --check
-      - name: Actualizar diccionario y diagramas
-        run: |
-          python documentos/actualizar_modelo.py
-          java -Djava.awt.headless=true -jar "${RUNNER_TEMP}/plantuml.jar" -charset UTF-8 -tpng -o '../latex/imagenes' documentos/diagramas/*.puml
-          java -Djava.awt.headless=true -jar "${RUNNER_TEMP}/plantuml.jar" -charset UTF-8 -tsvg -o '../latex/imagenes' documentos/diagramas/*.puml
-      - name: Capturar y comprobar los seis reportes web
-        run: |
-          npm ci --prefix documentos --ignore-scripts
-          npm exec --prefix documentos -- playwright install --with-deps chromium
-          node tests/test_web.cjs
-          node documentos/capturar_reportes.cjs
-      - name: Generar y verificar seis Word y PDF
-        run: |
-          python documentos/generar.py
-          python documentos/verificar.py
+      - name: Dependencias de verificacion
+        run: python -m pip install --only-binary=:all: --require-hashes -r requirements.lock.txt -r documentos/requirements.lock.txt
+      - name: Reconstruir el catalogo local sin consultar fuentes
+        run: python etl/research_pipeline.py --desde-json data/origen.json
+      - name: Restaurar los datos fijados de las capturas
+        run: python documentos/restaurar_captura.py
+      - name: Verificar la entrega revisada sin regenerar los Word ni los PDF
+        run: python documentos/verificar.py
       - uses: actions/upload-artifact@v4
         with:
-          name: documentos-modelo-estrella
+          name: entrega-documental-verificada
           path: |
             FD*.docx
+            documentos/Anexo*.docx
             documentos/pdf/FD*.pdf
-            docs/modelo_datos.md
-            docs/diagrama_clases_diseno.md
-            documentos/diagramas/*.puml
-            documentos/latex/imagenes/*.png
-            documentos/latex/imagenes/*.svg
-            documentos/reportes_web.json
+            documentos/pdf/Anexo*.pdf
+            documentos/entrega/Documentacion_Dashboard_de_investigacion.zip
+            documentos/verificacion_entrega.json
+            documentos/verificacion_srs_sad.json
           retention-days: 14
-      - name: Versionar documentos generados
-        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event.workflow_run.head_branch == 'main')
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add docs/modelo_datos.md documentos/contenido/modelo_datos.md documentos/contenido/resumen_modelo.md documentos/contenido/reportes_web.md documentos/reportes_web.json documentos/diagramas documentos/latex documentos/pdf/FD*.pdf FD*.docx
-          if git diff --staged --quiet; then exit 0; fi
-          git commit -m 'docs: actualizar modelo y entregables [skip ci]'
-          git pull --rebase origin main
-          git push origin HEAD:main
+

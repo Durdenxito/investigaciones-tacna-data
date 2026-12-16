@@ -1,0 +1,30 @@
+@startuml sad_vistas
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+rectangle "Escenarios: CU01–CU05" as C
+rectangle "Vista lógica\nServicios, módulos y contratos" as L
+rectangle "Vista de desarrollo\nDirectorios y componentes" as D
+rectangle "Vista de procesos\nETL, análisis y consultas" as P
+rectangle "Vista física\nPages, Actions, Colab y equipo local" as F
+C --> L
+C --> D
+L --> P
+D --> F
+@enduml

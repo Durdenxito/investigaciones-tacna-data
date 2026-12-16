@@ -1,0 +1,35 @@
+@startuml srs_actividades_objetos
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+start
+:Reunir referencias universitarias;
+:Referencias reunidas <<objeto>>;
+:Comprobar procedencia y selección;
+:Catálogo consultable <<objeto>>;
+if (¿Hay documento para revisar?) then (Sí)
+ :Examinar acciones, contexto y resultados;
+ :Resultado de revisión <<objeto>>;
+ :Conservar sustento y su ubicación;
+ :Evidencia disponible <<objeto>>;
+else (No)
+ :Mantener investigación pendiente;
+endif
+:Mostrar catálogo y cobertura de revisión;
+stop
+@enduml

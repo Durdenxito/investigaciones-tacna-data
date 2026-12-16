@@ -1,0 +1,64 @@
+{
+  "application_status": "observational_study",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p94_1",
+      "execution": "p96_1",
+      "context": "p94_2",
+      "outcome": "p158_1",
+      "operation": null,
+      "contradiction": "p94_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 94,
+      "quote": "93 3.2.2.1 Indicadores Compra Lealtad Recordación 3.2.2.2 Escala para la Medición de la Variable De razón Nominal, binaria Ordinal, escala Likert 3.3 Tipo de investigación Básica. 3.4 Diseño de la Investigación No experimental. 3.5 Ámbito de estudio Ámbito: Ciudad de Tacna. 3.6 Tiempo social Tiempo social: Estudio Transversal correspondiente al año",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 96,
+      "quote": "95 En el caso del tamaño de muestra para la disposición a pagar se consideró como variable principal la respuesta dicotómica del consumidor, que fue de tipo cualitativo y, la técnica DAP requiere muestras relativamente grandes. Así los parámetros de interés fueron de P=0,50 con un error del 9,36% y una confianza del 95%, por lo que result ó un",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 94,
+      "quote": "2014. 3.7 Población y Muestra 3.7.1 Unidades de Estudio Familias urbanas de la ciudad Tacna, conectados al sistema y con medidor de agua funcionando. 3.7.2 Población La población estuvo conformada por las familias de Tacna. La población proyectada del área urbana de Tacna para el año 2013 es de 28 8781 habitantes y el promedio de miembros por",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 158,
+      "quote": "157 CAPITULO V 5. CONCLUSIONES Y SUGERENCIAS 5.1 Conclusiones 1. Al analizar las características de las variables de influencia se aprecia que existe correlación entre las variables biológicas Edad del padre, Edad de la Madre y Hogares con miembros de un solo género con el Consumo de agua potable en la ciudad de Tacna. Solamente se ha podido",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 94,
+      "quote": "93 3.2.2.1 Indicadores Compra Lealtad Recordación 3.2.2.2 Escala para la Medición de la Variable De razón Nominal, binaria Ordinal, escala Likert 3.3 Tipo de investigación Básica. 3.4 Diseño de la Investigación No experimental. 3.5 Ámbito de estudio Ámbito: Ciudad de Tacna. 3.6 Tiempo social Tiempo social: Estudio Transversal correspondiente al año",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "elapsed": 98.7,
+  "record_id": "hdl:20.500.12969/48"
+}

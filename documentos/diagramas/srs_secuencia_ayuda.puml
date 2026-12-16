@@ -1,0 +1,31 @@
+@startuml srs_secuencia_ayuda
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+actor Visitante as V
+boundary "Conversación de consulta" as H
+control "Preparar respuesta" as C
+entity "Investigaciones y sustento" as I
+V -> H : Preguntar por una comparación o evidencia
+H -> C : Delimitar la pregunta
+C -> C : Comprobar si la pregunta corresponde al ámbito
+C -> I : Consultar información solo si corresponde
+I --> C : Entregar datos y sustento disponibles
+C --> H : Preparar respuesta o indicar que está fuera del ámbito
+H --> V : Presentar respuesta sin completar datos ausentes
+@enduml

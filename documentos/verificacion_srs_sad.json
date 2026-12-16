@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "SRS": {
+      "word": "FD03-EPIS-Informe Especificación Requerimientos.docx",
+      "pdf_pages": 23,
+      "diagrams": 12,
+      "word_sha256": "5e3408b19eafe998c47b62e532f7a412997b4ece0153ecb35a59e8b8a6ec9eed",
+      "pdf_sha256": "653cd60b2a4bfa76d08093ea5a76d3fb8a6959f32a8949e8e59091f3ae254ca0"
+    },
+    "SAD": {
+      "word": "FD04-EPIS-Informe Arquitectura de Software.docx",
+      "pdf_pages": 25,
+      "diagrams": 17,
+      "word_sha256": "306832b50d34a53936d2a4b9f73576e77468f0df46adf325a51b9fa39bd5ae2e",
+      "pdf_sha256": "c4440032115142e783282a5cf8dc968521015b45e8f5ef09e5d5c5b7ebaecab3"
+    }
+  },
+  "checks": [
+    "Estructura y formato de plantillas",
+    "Portadas y cuadros de versión",
+    "Figuras incrustadas en Word y PDF",
+    "PDF sin recortes ni páginas vacías",
+    "SRS sin términos de implementación",
+    "Diez tablas fieles a SQLite",
+    "Clases documentadas presentes en el código"
+  ]
+}

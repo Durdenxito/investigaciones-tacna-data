@@ -1,0 +1,83 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p51_1",
+      "execution": "p73_1",
+      "context": "p45_1",
+      "outcome": "p73_4",
+      "operation": "p73_3",
+      "contradiction": "p45_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 51,
+      "quote": "37 CAPITULO IV: RESULTADOS 4.1. Integración de Especialidades La realización del modelo arquitectónico del proyecto Mejoramiento de la Institución Educativa Capitán Samuel Alcázar que se obtuvieron de la sub gerencia de estudios, se consideraron los cortes, elevaciones y detalles del expediente teniendo en consideración las especificaciones",
+      "section": "results",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 73,
+      "quote": "59 CONCLUSIONES Se concluye que, utilizando una nueva metodología de trabajo como el BIM, mejora la elaboración de los planos y por ende del presupuesto. Las interferencias y las incompatibilidades se pudieron corregir a nivel de expediente técnico utilizando la metodología BIM ya que se verificó en el Navisworks 48 interferencias y 33",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 45,
+      "quote": "31 CAPITULO III: MARCO METODOLOGICO 3.1. Tipo de Estudio y Nivel de Investigación El presente trabajo se trata de una investigación explicativo y correlacional; es explicativo debido a que e ste tipo de estudio permite explicar, comprender e interpretar el por qué ocurre un fenóme no y en qué condiciones. Con este tipo de investigación se busca",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 73,
+      "quote": "de la Alianza – Provincia Tacna – Departamento de Tacna” obteniendo una diferencia de S/ 175,523.32 siendo esta un incremento del 32% del presupuesto estimado en el expedien",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 73,
+      "quote": "que cualquier involucrado en el proyecto puede entender la información sin complicaciones. Se realizó la comparación del presupuesto estimado en el expediente técnico vs presupuesto de Revit de las especialidades de arquitectura y estructuras del proyecto “Mejoramiento de los servicios de educativos I.E.I. Capitán Samuel Alcázar en el Distrito Alto",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 45,
+      "quote": "encontrar las causas del problema. y es correlacional porque nos permite medir el grado de asociación entre variables dependientes. El nivel de esta investigación s erá aprehensivo puesto que pretende analizar un problema actual con la implementación de BIM en una circun stancia y lugar determinado; y también el nivel de esta investigación es",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [
+    "real_context_not_supported_by_decision"
+  ],
+  "review_status": "pending",
+  "pdf_sha256": "ea52244c81d934fc6258874b7de06ec47e1b5d43a93479fb7de4c7cd778e81c6",
+  "pdf_pages": 78,
+  "packet_pages": [
+    45,
+    51,
+    73
+  ],
+  "extraction_flagged_ocr": false,
+  "record_id": "hdl:20.500.12969/2525",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 9.95
+}

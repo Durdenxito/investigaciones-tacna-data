@@ -1,0 +1,6 @@
+# Los manifiestos y firmas usan hashes de bytes; conservarlos en todos los sistemas.
+/etl/** -text
+/web/** -text
+/data/** -text
+/documentos/** -text
+/.github/** text eol=lf

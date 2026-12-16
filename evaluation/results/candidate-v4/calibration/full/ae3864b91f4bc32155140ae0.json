@@ -1,0 +1,94 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p52_1",
+      "execution": "p55_1",
+      "context": "p55_2",
+      "outcome": "p84_1",
+      "operation": null,
+      "contradiction": "p84_4"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 52,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 4.1. DISEÑO DE LA INVESTIGACIÓN: a. Tipo de investigación: Por el nivel de manipulación el estudio será cuasi experimental. Por el tiempo de intervención será prospectivo Por el número de observaciones será de corte longitudinal. Según el trato de la variable será de causa y efecto. b. Nivel de investigación:",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 55,
+      "quote": "55 CAPÍTULO V PROCESO DE RECOJO DE DATOS Y PROCEDIMIENTOS DE ANALISIS DE DATOS ANÁLISIS DE DATOS. Primero nos dirigimos al Hospital Militar Central y solicitamos el permiso para obtener los pacientes con EPOC, luego nos dirigimos al departamento de neumología para poder solicitar el ingreso al area de rehabilitación, una ves en el programa de",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 55,
+      "quote": "rehabilitación procedemos a seleccionar los pacientes de acuerdo a la inclusion y exclusion de la tesis, obtivimos una poblacion de 20 pacientes aceptando participar en la tesis, recalcando que sus datos y resultados seran anonimos. Estando en el programa de rehabilitación respiratoria comenzamos a evaluar a los pacientes con EPOC y entrevistarlos",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 84,
+      "quote": "rmedad tiene en la vida de estos pacientes. Continuando con nuestra investigación tenemos que en la actividad física mejoró un (20,77%), en la Sintomatología hubo una disminución de un (14,9%) de los síntomas y en el impacto que la enfermedad tiene en la vida de estos pacientes tenemos que existe una disminución de un (16, 57%).Donde se demuestra",
+      "section": "results",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 84,
+      "quote": "respiratoria para mejorar la calidad de vida de los pacientes con EPOC a través del Cuestionario Respiratorio Saint George (SGRQ).La muestra estuvo compuesta por 16 individuos de ambos sexos, con diagnóstico de EPOC, del Programa de Rehabilitación Respiratoria en el Hospital de Messejana. El SGRQ se realizó en dos etapas, separadas por tres meses.",
+      "section": "results",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p52_1": {
+      "page": 52,
+      "section": "methodology",
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN 4.1. DISEÑO DE LA INVESTIGACIÓN: a. Tipo de investigación: Por el nivel de manipulación el estudio será cuasi experimental. Por el tiempo de intervención será prospectivo Por el número de observaciones será de corte longitudinal. Según el trato de la variable será de causa y efecto. b. Nivel de investigación:"
+    },
+    "p55_1": {
+      "page": 55,
+      "section": "methodology",
+      "text": "55 CAPÍTULO V PROCESO DE RECOJO DE DATOS Y PROCEDIMIENTOS DE ANALISIS DE DATOS ANÁLISIS DE DATOS. Primero nos dirigimos al Hospital Militar Central y solicitamos el permiso para obtener los pacientes con EPOC, luego nos dirigimos al departamento de neumología para poder solicitar el ingreso al area de rehabilitación, una ves en el programa de"
+    },
+    "p55_2": {
+      "page": 55,
+      "section": "methodology",
+      "text": "rehabilitación procedemos a seleccionar los pacientes de acuerdo a la inclusion y exclusion de la tesis, obtivimos una poblacion de 20 pacientes aceptando participar en la tesis, recalcando que sus datos y resultados seran anonimos. Estando en el programa de rehabilitación respiratoria comenzamos a evaluar a los pacientes con EPOC y entrevistarlos"
+    },
+    "p84_1": {
+      "page": 84,
+      "section": "results",
+      "text": "rmedad tiene en la vida de estos pacientes. Continuando con nuestra investigación tenemos que en la actividad física mejoró un (20,77%), en la Sintomatología hubo una disminución de un (14,9%) de los síntomas y en el impacto que la enfermedad tiene en la vida de estos pacientes tenemos que existe una disminución de un (16, 57%).Donde se demuestra"
+    },
+    "p84_4": {
+      "page": 84,
+      "section": "results",
+      "text": "respiratoria para mejorar la calidad de vida de los pacientes con EPOC a través del Cuestionario Respiratorio Saint George (SGRQ).La muestra estuvo compuesta por 16 individuos de ambos sexos, con diagnóstico de EPOC, del Programa de Rehabilitación Respiratoria en el Hospital de Messejana. El SGRQ se realizó en dos etapas, separadas por tres meses."
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "record_id": "hdl:20.500.12969/362",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

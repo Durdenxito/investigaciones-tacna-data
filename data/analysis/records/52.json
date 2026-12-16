@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12969/4483": {
+    "record_id": "hdl:20.500.12969/4483",
+    "application_status": "real_application_documented",
+    "analysis_status": "partial_ocr",
+    "pdf_sha256": "66bb74789d4093c29a296a055ccd8615a1d63802942e53a77f39f625cfc03b70",
+    "pdf_pages": 168,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:26:12.857642+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "efadf0ccbb5214cf81e309823a577b5eb64ff4d9dbeb1097dc8d37f196603894",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "real_application_documented",
+        "page": 74,
+        "quote": "alizó bajo la supervisión de docentes y monitores de\nla Academia Semillero Bolito, así como también se contó con los materiales\nconsignados para la ejecución de cada prueba o test motriz, en relación a las\nsesiones de aplicación se cuenta con las 15 sesiones planificadas para solucionar las\ndeficiencias observadas en el pre test, no existió ningún incidente que se tenga de\ndeclarar o precisar al momento de realizar la sesiones, y se contó siempre con la\nasistencia de los niños en las diferentes sesiones realizadas; la aplicación de las\nsesiones generó valores positivos en el grupo experimental y se evidencia que el\nprograma FUTPARES, cumple con los objetivos de la presente",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 66,
+        "quote": "Metodología\n4.1. Enunciado de la Hipótesis.\n4.1.1. Hipótesis General\nCon la aplicación del Programa FUTPARES se eleva el nivel de los\nfundamentos básicos del futbol en los niños de 8 años de la Academia Semillero\nBolito en Tacna, 2024.\n4.1.2. Hipótesis específicas\nCon la aplicación del programa FUTPARES mejora significativamente los\nfundamentos básicos medidos, respecto a los momentos antes y después, en la\nprueba de conducción del balón en fútbol en los niños de 8 años de la Academia\nSemillero Bolito de Tacna, 2024\nCon la aplicación del programa FUTPARES mejora significativamente los\nfundamentos básicos medidos, respecto a los momentos antes y después, en la\nprueba de ejecución de pases del balón en fútbol en los niños de 8 años de la\nAcademia Semillero Bolito de Tacna, 2024\nCon de la aplicación del programa FUTPARES mejora significativamente\nlos fundamentos básicos medidos, respecto a ",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 100,
+        "quote": "upo experimental son\nsignificativamente superiores a los obtenidos por el grupo de control.\nEl grado de cambio ocurrido en el grupo experimental con la aplicación del\nprograma FUTPARES, se muestra a continuación en los resultados logrados en los\nmomentos antes y después.",
+        "section": "methodology",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 114,
+        "quote": "6.1 Conclusiones\nPrimera\nSe determinó que el programa de entrenamiento FUTPARES mejora los\nfundamentos básicos del futbol en los niños de 8 años de la Academia Semillero\nBolito en Tacna, 2024 con un valor sig. de 0,00 de probabilidad calculada lo que\ndemuestra que los resultados son significativamente superiores al concluir el\nprograma.\nSegunda\nSe determinó que la conducción del balón mejoró significativamente luego\nde haber aplicado el programa de entrenamiento FUTPARES mejora los\nfundamentos básicos del futbol en los niños de 8 años de la Academia Semillero\nBolito en Tacna, 2024.\nTercera\nSe determinó que la precisión de pases cortos mejoró significativamente\nluego de haber aplicado el programa de entrenamiento FUTPARES mejora los",
+        "section": "conclusions",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

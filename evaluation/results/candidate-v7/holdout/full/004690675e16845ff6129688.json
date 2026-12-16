@@ -1,0 +1,170 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study documented the delivery of an educational program to mothers, resulting in improved knowledge and positive attitudes towards infant respiratory infections. Surveys and data collection were conducted before and after the program, showing significant changes in knowledge and attitudes. This indicates the actual delivery of the primary intervention to its intended recipients.",
+    "delivery": "real_world",
+    "execution": "s3",
+    "context": "s4",
+    "outcome": "s5",
+    "limitation": "s7"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 127,
+      "quote": "las madres con actitud negativa hacia las IRAs son: amas de casa \n(p=0,031 ), edad ::;; 30 años, casadas y/o convivientes, educación \nsecundaria o superior, con hijo único (p>O, 05). \n5. Las madres con niños menores de 5 años incrementan \nsignificativamente su nivel de conocimientos sobre las IRAs \ndespués de aplicar el programa educativo, que logró incrementar \nla frecuencia de madres con alto nivel de conocimientos sobre las \nIRAs de 7,4% hasta 77,9% (p=O,OOO) \n6. Las madres con niños menores de 5 años mejoran \nsignificativamente su actitud hacia las IRAs después de aplicar el \nprograma educativo, que logró incrementar la frecuencia de \nmadres con actitud positiva de hacia las IRAs de 92,6% hasta \n100,0% (p=O,OOO). \n119 ",
+      "section": "conclusions",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 100,
+      "quote": "TABLAS \nTIPO DE ACTITUD MATERNA HACIA LAS IRAS ANTES DEL \nPROGRAMA EDUCATIVO EN EL C.S. LEONCIO PRADO \nNOVIEMBRE 2012 \nACTITUD FRENTE LAS FRECUENCIA \n!RASANTES DEL \nPROGRAMA EDUCATIVO N % \nNEGATIVA 7 7,4 \nPOSITIVA 88 92,6 \nTotal 95 100,0 \nFuente: Fichas de datos. C.S. Leoncio Prado Noviembre 2012 \nEn la tabla observamos que la mayoría de las madres (92,6%) \ntenía actitud positiva frente a las IRAS (voluntad de actuar ante un \ncaso de IRAs en su menor hijo) desde antes de implementar el \nprograma educativo, sin embargo, había 7,4% de madres con actitud \nnegativa hacia las IRAs. \n92 ",
+      "section": "results",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 122,
+      "quote": "antes de participar en el programa educativo disminuyeron a 0% \nluego .de participar en las sesiones del programa educativo. Estos \nresultados evidencian el impacto favorable sobre el nivel de \nconocimientos de las IRAs en las madres con hijos menores de \ncinco años, pues tal como se ha explicado, el programa educativo \nincrementa significativamente los conocimientos de las madres. \nEn la tabla 16, se da a conocer el incremento promedio en el en \nel cuestionario tipo Likert evaluar la actitud hacia las IRAs. Las \nmadres evidenciaron un incremento promedio de 16 puntos después \nde participar en el programa educativo, este resultado· resultó \naltamente significativo (p=O,OOO). En la tabla 17 se observa que \nantes del programa educativo, la frecuencia de actitud negativa \nhacia las IRAs en las madres de familia representaba el 7.4%, y que \ndespués de participar en el programa educativo la t",
+      "section": "results",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 113,
+      "quote": "ipar en \nel estudio con más frecuencia que las madres adultas. Cabe \nrecordar que la principal limitación de nuestro estudio es que la \nmuestra no fue probabilística, y esto se debe principalmente a la \nnegativa de las madres a participar en el estudio, sin embargo \n105 ",
+      "section": "results",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 80,
+      "section": "methodology",
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN \n3.1.- MATERIAL Y MÉTODOS \nEl diseño de estudio según Alejandro Vela Quico se clasifica en ( 48): \n• Según objetivos del estudio: analítico \n• Según la orientación del estudio: Longitudinal. \n• Según el tiempo: Prospectivo. \n• Según la intervención: cuasi experimental con diseño pre­\ntest y post -test. \n3.2.- POBLACIÓN Y MUESTRA \nLa población está conformada por 126 madres de familia \nprogramadas para qué acudan al consultorio de CREO del C.S. \nLeoncio Prado con su hijo menor de 5 años durante el mes de \nNoviembre del 2012. \n72 "
+    },
+    "s2": {
+      "page": 126,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n1. Las principales características de las madres de familia que \nacuden al consultorio de CREO del C.S. Leoncio Prado son: edad \nentre 20-30 años (84,2%), con estado civil conviviente o \nsecundaria (81,1%), nivel educativo secundario (50,5%), \nocupación ama de casa (62,1%) y con hijo único (50,5%) \n2. La mayoría de las madres, antes del programa educativo, \npresentaba regular nivel de conocimientos sobre las IRAs (72,6%) \nmientras que 20, O% presentaba bajo nivel de conocimientos. \n3. La mayoría de las madres, antes del programa educativo, \npresentaban actitud positiva frente a las IRAs (92,6%) mientras \nque 7,4% presentaba actitud negativa. \n4. Las principales características epidemiológicas de las madres con \nbajo nivel de conocimientos son: edad s 30 años (p=0,041), con \nhijo único (p=0,037), solteras, educación secundaria, ocupación \nfuera de casa (p>0,05). y las caract"
+    },
+    "s3": {
+      "page": 127,
+      "section": "conclusions",
+      "text": "las madres con actitud negativa hacia las IRAs son: amas de casa \n(p=0,031 ), edad ::;; 30 años, casadas y/o convivientes, educación \nsecundaria o superior, con hijo único (p>O, 05). \n5. Las madres con niños menores de 5 años incrementan \nsignificativamente su nivel de conocimientos sobre las IRAs \ndespués de aplicar el programa educativo, que logró incrementar \nla frecuencia de madres con alto nivel de conocimientos sobre las \nIRAs de 7,4% hasta 77,9% (p=O,OOO) \n6. Las madres con niños menores de 5 años mejoran \nsignificativamente su actitud hacia las IRAs después de aplicar el \nprograma educativo, que logró incrementar la frecuencia de \nmadres con actitud positiva de hacia las IRAs de 92,6% hasta \n100,0% (p=O,OOO). \n119 "
+    },
+    "s4": {
+      "page": 100,
+      "section": "results",
+      "text": "TABLAS \nTIPO DE ACTITUD MATERNA HACIA LAS IRAS ANTES DEL \nPROGRAMA EDUCATIVO EN EL C.S. LEONCIO PRADO \nNOVIEMBRE 2012 \nACTITUD FRENTE LAS FRECUENCIA \n!RASANTES DEL \nPROGRAMA EDUCATIVO N % \nNEGATIVA 7 7,4 \nPOSITIVA 88 92,6 \nTotal 95 100,0 \nFuente: Fichas de datos. C.S. Leoncio Prado Noviembre 2012 \nEn la tabla observamos que la mayoría de las madres (92,6%) \ntenía actitud positiva frente a las IRAS (voluntad de actuar ante un \ncaso de IRAs en su menor hijo) desde antes de implementar el \nprograma educativo, sin embargo, había 7,4% de madres con actitud \nnegativa hacia las IRAs. \n92 "
+    },
+    "s5": {
+      "page": 122,
+      "section": "results",
+      "text": "antes de participar en el programa educativo disminuyeron a 0% \nluego .de participar en las sesiones del programa educativo. Estos \nresultados evidencian el impacto favorable sobre el nivel de \nconocimientos de las IRAs en las madres con hijos menores de \ncinco años, pues tal como se ha explicado, el programa educativo \nincrementa significativamente los conocimientos de las madres. \nEn la tabla 16, se da a conocer el incremento promedio en el en \nel cuestionario tipo Likert evaluar la actitud hacia las IRAs. Las \nmadres evidenciaron un incremento promedio de 16 puntos después \nde participar en el programa educativo, este resultado· resultó \naltamente significativo (p=O,OOO). En la tabla 17 se observa que \nantes del programa educativo, la frecuencia de actitud negativa \nhacia las IRAs en las madres de familia representaba el 7.4%, y que \ndespués de participar en el programa educativo la t"
+    },
+    "s6": {
+      "page": 108,
+      "section": "results",
+      "text": "TABLA 15 \nCOMPARACIÓN DEL NIVEL DE CONOCIMIENTO MATERNO SOBRE \nLAS IRAS ANTES Y DESPUES DEL PROGRAMA EDUCATIVO EN EL \nC.S. LEONCIO PRADO NOVIEMBRE 2012 \nANTES DEL DESPUESDEL NIVEL DE PROGRAMA PROGRAMA CONOCIMIENTOS EDUCATIVO EDUCATIVO SOBRE IRAs N % N % \nBAJO 19 20,0% o 0% \nREGULAR 69 72,6% 21 22,1% \nALTO 7 7,4% 74 77,9% \nTotal 95 100,0 95 100,0 \nFuente: Fichas de datos. C.S. Leoncio Prado Noviembre 2012 \nEn la tabla comparamos los niveles de conocimiento sobre las \nIRAs antes y después de aplicar el programa educativo. \nObservamos que las madres mejoran el nivel de conocimientos, el \nbajo nivel de conocimientos que representan el 20% antes del \nprograma educativo desaparece (0%) después del programa. \nAsimismo la frecuencia de madres con alto nivel de conocimientos \nsobre IRAs incrementa de 7,4% hasta 77,9% después de \nimplementarse el programa educativo. \nlOO "
+    },
+    "s7": {
+      "page": 113,
+      "section": "results",
+      "text": "ipar en \nel estudio con más frecuencia que las madres adultas. Cabe \nrecordar que la principal limitación de nuestro estudio es que la \nmuestra no fue probabilística, y esto se debe principalmente a la \nnegativa de las madres a participar en el estudio, sin embargo \n105 "
+    },
+    "s8": {
+      "page": 93,
+      "section": "results",
+      "text": "TABLA2 \nNIVEL DE CONOCIMIENTO MATERNO SOBRE LAS IRAS ANTES DEL \nPROGRAMA EDUCATIVO EN EL C.S. LEONCIO PRADO \nNOVIEMBRE 2012 \nNIVEL DE CONOCIMIENTOS FRECUENCIA \nSOBRE IRAS ANTES DEL N % PROGRAMA EDUCATIVO \nBAJO 19 20,0% \nREGULAR 69 72,6% \nALTO 7 7,4% \nTotal 95 100,0% \nFuente: Fichas de datos. C.S. Leoncio Prado Noviembre 2012 \nAl evaluar el nivel de conocimientos sobre las IRAs antes de \naplicar el programa educativo encontramos que el 20% de las \nmadres de familia con niños menores de cinco años tenían bajo nivel \nde conocimientos sobre las IRAs. Mientras que la mayoría de \nmadres presentaba regular nivel de conocimientos, representando el \n72, 6%. Sólo el 7, 4% de las madres tenía alto nivel de \nconocimientos sobre las IRAs. \n85 "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "end_use_review": {
+    "explanation": "The study documented the delivery of an educational program to mothers, resulting in improved knowledge and positive attitudes towards infant respiratory infections. Surveys and data collection were conducted before and after the program, showing significant changes in knowledge and attitudes. This indicates the actual delivery of the primary intervention to its intended recipients.",
+    "verdict": "end_use_documented",
+    "execution": "s3",
+    "context": "s4",
+    "outcome": "s5",
+    "limitation": "s7"
+  },
+  "inference": {
+    "prompt_eval_count": 2473,
+    "eval_count": 108,
+    "done_reason": "stop"
+  },
+  "initial_audit": {
+    "decision": {
+      "assessment": "The study evaluated the impact of an educational program on the knowledge and attitude of mothers towards infant respiratory infections (IRAs) at the Leoncio Prado Children's Hospital in Tacna, Peru. The program was delivered to 72 mothers of children under 5 years old. Pre- and post-tests showed significant improvements in both knowledge and attitude, with the percentage of mothers with high knowledge increasing from 7.4% to 77.9%, and the percentage with positive attitudes rising to 100%. The study used a quasi-experimental design with a pre-test and post-test.",
+      "delivery": "real_world",
+      "execution": "s1",
+      "context": "s2",
+      "outcome": "s3",
+      "limitation": "s7"
+    },
+    "inference": {
+      "prompt_eval_count": 2660,
+      "eval_count": 167,
+      "done_reason": "stop"
+    },
+    "application_status": "real_application_documented"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/542",
+  "pdf_sha256": "88dec3c5b3868e35236dc5a2283c4b3d652ff54c92f4cff759df78d174030508",
+  "pdf_pages": 166,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+  "retrieval": {
+    "indexed_chunks": 272,
+    "indexed_pages": 165,
+    "retrieved_chunks": 8,
+    "retrieved_characters": 5571,
+    "retrieved_pages": [
+      80,
+      93,
+      100,
+      108,
+      113,
+      122,
+      126,
+      127
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "partial_ocr",
+  "unresolved_ocr_pages": [
+    138,
+    159,
+    161
+  ],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:28:32.998611+00:00",
+  "packet_pages": [
+    80,
+    84,
+    126,
+    127
+  ],
+  "extraction_flagged_ocr": true,
+  "elapsed_seconds": 140.14
+}

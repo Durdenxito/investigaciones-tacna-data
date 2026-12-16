@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/1261": {
+    "record_id": "hdl:20.500.12510/1261",
+    "application_status": "real_application_documented",
+    "analysis_status": "partial_ocr",
+    "pdf_sha256": "e05f439014ca439175e0be58a965de37788ecda4bc3c60c2fee38f16dd4b34f5",
+    "pdf_pages": 120,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:30:32.486711+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "5b3540da188d7c8f1078c1e440707150c0c76889797496e738bf441aedd5c32c",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "real_application_documented",
+        "page": 101,
+        "quote": "94 \nde 4, 71 frutos por racimo, con una dosis óptima de 281,756 kg/ha y la \nmejor cantidad para el factor fósforo fue de 1 00 kg/ha. \n4. En lo referente al peso de frutos por planta, el nivel óptimo para el factor \nnitrógeno fue de 303,925 kglha y para el factor fósforo la mejor cantidad \nfue de 100kg/ha, con lo que se logró alcanzar un promedio de 6,31 kg de \nfrutos por planta. ",
+        "section": "conclusions",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 52,
+        "quote": "IL MATERIALES Y MÉTODOS \n3.1. UBICACIÓN DEL CAMPO EXPERIMENTAL \nEl presente trabajo de investigación se ejecutó en el Centro \nExperimental Agrícola 111 \"Los Pichones\" de propiedad de la Universidad \nNacional \"Jorge Basadre Grohmann\" y que se encuentra ubicada en la parte \nSur-Este de la ciudad de Tacna. \nPolíticamente se encuentra ubicada en el departamento de Tacna; \nprovincia de Tacna y distrito de Tacna. El cual geográficamente está a 17° \n59' 38\" de latitud sur y 70° 14'22\" de longitud oeste; con una altitud de 508 \nm.s.n.m. \n3.1.1. Características edáficas. \nPara la determinación de las características físico-químicas se realizó el ",
+        "section": "methodology",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 100,
+        "quote": "V. CONCLUSIONES \nEn base a los objetivos planteados en el experimento se llegó a las \nsiguientes conclusiones: \n1. Se concluye que bajo las condiciones climáticas y edáficas del lugar del \nexperimento, el nivel óptimo de fertilización para el factor nitrógeno fue de \n334,279 kg/ha y en el factor fósforo la mejor cantidad fue de 1 00 kg/ha \ncon lo que se logró alcanzar un rendimiento de 73,99 tlha. \n2. Respecto a la variable evaluada de peso unitario de fruto, el nivel de \nfertilización óptima para el factor nitrógeno fue de 306,51 kglha y la \ncantidad más adecuada para el factor fósforo fue de 1 00 kg/ha con lo que \nse logró alcanzar un peso de 175,45 g por fruto. \n3. En la variable evaluada de número de frutos por racimo se encontraron \ndiferencias estadísticas para el factor nitrógeno, resultando un promedio ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 61,
+        "quote": "54 \n3.3. MÉTODOS. \n3.3.1. Diseño experimental. \nEl diseño experimental utilizado en el presente trabajo de investigación \nes el diseño completamente aleatorizado, con un arreglo factorial de 9 \ntratamientos correspondientes a las dosis de nitrógeno y fosforo, con 3 \nrepeticiones. \n3.3.2. Análisis estadístico. \nPara el análisis de los factores en estudio se utilizó la técnica del \nanálisis de varianza, usando la prueba Fa un nivel de significación de 0,05 y \n0,01. Asimismo se utilizó la técnica de polinomios ortogonales para el factor \nA (Nitrógeno) y el factor B (fosforo), ajustando a una función de respuesta \npara hallar el óptimo. ",
+        "section": "methodology",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/5074": {
+    "record_id": "hdl:20.500.12510/5074",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d",
+    "pdf_pages": 173,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:24:19.063199+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "a17584e57a0f1f4b0c2da8d06d5f88e7c7860759a41c96763a6900730a9ca745",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 52,
+        "quote": "MARCO METODOLÓGICO \n3.1 TIPO Y DISEÑO DE INVESTIGACIÓN \n3.1.1 Tipo de investigación \nAplicada, se orienta a la solución de problemas concretos y prácticos, en \neste caso, la optimización del flujo vehicular en intersecciones clave de Tacna. \nSegún Hernández  et al. (2014), la investigación aplicada busca generar \nconocimientos que pueden ser utilizados de manera inmediata para resolver \nsituaciones específicas. Este estudio, al centrarse en la mejora del tráfico mediante \nsimulaciones, tiene un objetivo práctico: implementar estrategias que mejoren la \nmovilidad vehicular, lo que lo encuadra en este tipo de investigación (Maldonado, \n2015). \n3.1.2 Diseño de la investigación \nEl diseño de investigación fue no experimental con enfoque cuantitativo, \ndonde: El diseño no experimental se caracteriza por la observación de variables en \nsu estado natural, sin intervención directa o manipulación",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 144,
+        "quote": "CONCLUSIONES \nPrimera.  La simulación de tráfico, utilizando el Synchro Trafficware, es \nfundamental para evaluar y proponer mejoras en el flujo vehicular en \nlas intersecciones críticas de la Av. Tarapacá, con Av. Antúnez de \nMayolo, Av. Humboldt, Pasaje San Hilarión y Av. Billinghurst. Este \nenfoque permite identificar problemas específicos y diseñar soluciones \nefectivas que optimizan el nivel de servicio en estas áreas. \nSegunda.  Existen múltiples factores que afectan el flujo vehicular, incluyendo el \naumento del volumen de tráfico, la falta de infraestructura adecuada y \nla escasa cultura vial entre los conductores. Estos elementos son \ncruciales para entender las dinámicas del tráfico y pa ra implementar \nmedidas correctivas efectivas. \nTercera.  Los niveles de servicio en las intersecciones estudiadas son \ninadecuados, nivel F en situación actual y nivel F en situación a largo \n",
+        "section": "conclusions",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 145,
+        "quote": "125 \n \nCuarta.  La implementación de medidas de optimización basadas en \nsimulaciones, incremento de carril, incremento de carril de giro \nexclusivo, optimización de tiempos semafóricos e instalación de \nsemáforos podría no solo mejorar el flujo vehicular, sino también \nreducir las emisiones contaminantes y el consumo de combustible. Esto \nrepresenta una oportunidad para contribuir a un entorno urbano más \nsostenible y eficiente en toda la Av. Tarapacá. \n \n \n \n \n \n \n \n \n \n \n ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 53,
+        "quote": "e la Av. \nTarapacá con Av. Humboldt, C. San Hilarión y Av. Billinghurst en Tacna. \n3.2.2 Muestra \nEl tránsito vehicular durante horas punta en un período de observación de \ntres días en una semana. \n \n \n ",
+        "section": "methodology",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

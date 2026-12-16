@@ -16,12 +16,12 @@ Los elementos con estereotipo «módulo» agrupan funciones ya implementadas. Cl
 | TacnaData | web/core.js: valida y reconstruye los registros del JSON, aplica filtros, calcula indicadores y valida enlaces. |
 | RegistroVista | Objeto devuelto por fromStar: combina el registro y sus dimensiones con autores/materias para mostrar una fila por hecho. |
 | Indicadores | Objeto devuelto por stats: total, applied, production y rate. |
-| EjecutorETL | etl/main_oaipmh.py: elige recolección o captura local y coordina construir/publicar. |
-| Recolector | Funciones de etl/fuentes.py: completa ambas universidades y contrasta UPT contra su listado HTML. |
-| Cliente | Clase de etl/fuentes.py: sesión HTTP, espera entre solicitudes, reintentos y timeout. |
-| Pagina | Clase de etl/fuentes.py que hereda de HTMLParser; obtiene enlaces y filas de metadatos del HTML. |
-| OaiPmh | etl/extract_oaipmh.py: paginación OAI-PMH y lectura del XML; recibe get como función para acceder a la red. |
-| ModeloDatos | etl/modelo.py: normaliza, identifica, clasifica, construye tablas, valida referencias y publica salidas preparadas previamente. |
+| EjecutorETL | etl/research_pipeline.py: elige recolección o captura local y coordina construir/publicar. |
+| Recolector | Funciones de etl/repository_metadata.py: completa ambas universidades y contrasta UPT contra su listado HTML. |
+| Cliente | Clase de etl/repository_metadata.py: sesión HTTP, espera entre solicitudes, reintentos y timeout. |
+| Pagina | Clase de etl/repository_metadata.py que hereda de HTMLParser; obtiene enlaces y filas de metadatos del HTML. |
+| OaiPmh | etl/oai_metadata.py: paginación OAI-PMH y lectura del XML; recibe get como función para acceder a la red. |
+| ModeloDatos | etl/research_model.py: normaliza, identifica, clasifica, construye tablas, valida referencias y publica salidas preparadas previamente. |
 | ModeloEstrella | Estructura producida por construir; su proyección web conserva las claves y selecciona menciones de Tacna. |
 
 ## Entidades y cardinalidades

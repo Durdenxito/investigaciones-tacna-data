@@ -1,0 +1,72 @@
+{
+  "application_status": "development_documented",
+  "claims": [
+    {
+      "label": "applied",
+      "section": "methodology",
+      "dimension": "purpose",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "quantitative",
+      "section": "methodology",
+      "dimension": "approach",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "improvement_proposal",
+      "section": "methodology",
+      "dimension": "contribution",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "engineering_and_technology",
+      "section": "methodology",
+      "dimension": "topic",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "development_documented",
+      "section": "methodology",
+      "dimension": "application_stage",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "context_documented",
+      "section": "methodology",
+      "dimension": "context",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "procedure_documented",
+      "section": "methodology",
+      "dimension": "procedure",
+      "page": 49,
+      "quote": "CAPÍTULO III METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables;"
+    },
+    {
+      "label": "outcome_documented",
+      "section": "conclusions",
+      "dimension": "outcome",
+      "page": 77,
+      "quote": "CONCLUSIONES  Antes de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento Medio (68,6%) seguido de un conocimiento Bajo (21,4%) y finalmente el conocimiento Alto (10.0%).  Después de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento"
+    }
+  ],
+  "pdf_sha256": "3b3fd98e6fb137627690fe33781b1a98f952ddbb567310664d0382feaada6cd4",
+  "pdf_pages": 144,
+  "packet_pages": [
+    49,
+    55,
+    77
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/3521",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 5.51
+}

@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const categories=require('../web/categories.js');
+const base=[{registro_id:'a',titulo:'Ingeniería civil en Tacna',materias_lista:['http://purl.org/pe-repo/ocde/ford#2.01.01','https://purl.org/pe-repo/ocde/ford#2.01.01','http://purl.org/pe-repo/ocde/ford#5.02.01']},{registro_id:'b',materias_lista:['Ingeniería civil','https://example.com/ocde/ford#2.01.01']}];
+const rows=categories.enrich(base,{schema_version:1,records:{a:{dimensions:{program:'Ingeniería Civil',faculty:'Facultad de Ingeniería',enlace:'https://bad.test'},document_types:['info:eu-repo/semantics/bachelorThesis']}}});
+assert.deepEqual(rows[0].area_codes,['2','5']);assert.deepEqual(rows[0].subarea_codes,['2.01','5.02']);assert.equal(rows[0].enlace,undefined);
+assert.deepEqual(rows[1].area_codes,[]);assert.equal(rows[1].faculty,undefined);assert.equal(rows[0].document_type,'Tesis de pregrado');
+assert.equal(categories.groups(rows,'area').find(row=>row.value==='2').count,1);
+assert.equal(categories.filter(rows,{area:'2',subarea:'2.01'}).length,1);assert.equal(categories.filter(rows,{area:'__unknown'}).length,1);
+assert.equal(categories.groups(rows,'faculty',false).length,1);
+assert.equal(categories.label('quantitative'),'Cuantitativo');assert.equal(categories.label('2.01'),'Ingeniería civil');
+console.log('OK: qualified academic categories, OCDE hierarchy, distinct counts and category filters.');

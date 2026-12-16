@@ -1,0 +1,55 @@
+@startuml srs_clases
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+hide circle
+class Universidad {
+ Nombre
+}
+class Repositorio {
+ Procedencia
+}
+class Investigación {
+ Título
+ Resumen
+ Referencia de origen
+}
+class Autoría {
+ Nombre mencionado
+ Orden de aparición
+}
+class Tema {
+ Denominación
+}
+class Revisión {
+ Resultado sobre aplicación
+ Finalidad y enfoque identificados
+ Fecha de revisión
+}
+class Evidencia {
+ Pasaje del documento
+ Ubicación
+}
+Universidad -- Repositorio : aporta repositorios
+Repositorio -- Investigación : publica investigaciones
+Investigación -- Autoría : menciona autorías
+Investigación -- Tema : aborda temas
+Investigación -- Revisión : recibe revisiones
+Revisión -- Evidencia : conserva pasajes
+@enduml

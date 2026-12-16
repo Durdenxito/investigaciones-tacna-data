@@ -1,0 +1,4 @@
+# Optional PDF rendering dependencies for the local validation/catalog pipeline.
+# tesserocr and Spanish language data are installed on D: by setup_thesis_ocr.ps1.
+PyMuPDF==1.27.2.3
+Pillow==12.2.0

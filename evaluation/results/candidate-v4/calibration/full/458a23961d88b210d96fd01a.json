@@ -1,0 +1,89 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p18_1",
+      "execution": "p89_1",
+      "context": "p17_1",
+      "outcome": "p89_1",
+      "operation": null,
+      "contradiction": "p18_5"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 18,
+      "quote": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "lab_or_simulation",
+      "page": 89,
+      "quote": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 17,
+      "quote": "1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix.",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 89,
+      "quote": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 18,
+      "quote": "tiene muchas limitaciones, por lo que no es recomendable en tales casos.",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p18_1": {
+      "page": 18,
+      "section": "methodology",
+      "text": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con"
+    },
+    "p89_1": {
+      "page": 89,
+      "section": "conclusions",
+      "text": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la"
+    },
+    "p17_1": {
+      "page": 17,
+      "section": "methodology",
+      "text": "1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix."
+    },
+    "p18_5": {
+      "page": 18,
+      "section": "methodology",
+      "text": "tiene muchas limitaciones, por lo que no es recomendable en tales casos."
+    }
+  },
+  "stage_candidate": "lab_or_simulation",
+  "record_id": "hdl:20.500.12969/348",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

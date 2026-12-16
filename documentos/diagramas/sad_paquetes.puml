@@ -1,0 +1,48 @@
+@startuml sad_paquetes
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+package "web/" {
+ [Dashboard y chat opcional] as W
+}
+package "scripts/" {
+ [research_chat_server.py] as S
+}
+package "etl/" {
+ [Captura y modelo] as E
+ [Análisis documental] as A
+ [Servicios de consulta] as C
+ [Publicación progresiva] as P
+}
+package "data/" {
+ [Catálogo, dimensiones y resultados] as D
+}
+package "colab/ y .github/workflows/" {
+ [Ejecutores y programación] as X
+}
+W --> S : chat local
+S --> C
+W --> D : JSON público
+X --> E
+X --> A
+A --> P
+E --> D
+P --> D
+C --> D : lectura
+@enduml

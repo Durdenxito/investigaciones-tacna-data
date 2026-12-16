@@ -1,0 +1,78 @@
+{
+  "documents": {
+    "FD01": {
+      "word": "FD01-EPIS-Informe de Factibilidad.docx",
+      "pdf": "documentos\\pdf\\FD01.pdf",
+      "pages": 8,
+      "figures": 1,
+      "word_sha256": "f149314be403933703574dff42223239512ee4e775fdd5a33882fb2ea471fa4a",
+      "pdf_sha256": "7eb41747c7e263b7b7b075a43de0ba752cae44d2562658d81823ac1147148494"
+    },
+    "FD02": {
+      "word": "FD02-EPIS-Informe Vision.docx",
+      "pdf": "documentos\\pdf\\FD02.pdf",
+      "pages": 9,
+      "figures": 1,
+      "word_sha256": "997759f8f592980fc294bf2a12c3ff6fb45551a288a68389a737d20bd642110c",
+      "pdf_sha256": "48ecfaaa65c2445ee62e98b54af26659697b3cb75fbed0a29d96e6f13a3ecbb8"
+    },
+    "FD03": {
+      "word": "FD03-EPIS-Informe Especificación Requerimientos.docx",
+      "pdf": "documentos\\pdf\\FD03.pdf",
+      "pages": 23,
+      "figures": 12,
+      "word_sha256": "5e3408b19eafe998c47b62e532f7a412997b4ece0153ecb35a59e8b8a6ec9eed",
+      "pdf_sha256": "653cd60b2a4bfa76d08093ea5a76d3fb8a6959f32a8949e8e59091f3ae254ca0"
+    },
+    "FD04": {
+      "word": "FD04-EPIS-Informe Arquitectura de Software.docx",
+      "pdf": "documentos\\pdf\\FD04.pdf",
+      "pages": 25,
+      "figures": 17,
+      "word_sha256": "306832b50d34a53936d2a4b9f73576e77468f0df46adf325a51b9fa39bd5ae2e",
+      "pdf_sha256": "c4440032115142e783282a5cf8dc968521015b45e8f5ef09e5d5c5b7ebaecab3"
+    },
+    "FD05": {
+      "word": "FD05-EPIS-Informe ProyectoFinal.docx",
+      "pdf": "documentos\\pdf\\FD05.pdf",
+      "pages": 16,
+      "figures": 11,
+      "word_sha256": "d911777d3a6f5ee317562ec31f812f5128d7a6bc66d13f98224cc1651128b6d7",
+      "pdf_sha256": "7e333910923cb7a78ca41c4d8ead2726513b3876269f8b94e5019d837b609403"
+    },
+    "FD06": {
+      "word": "FD06-EPIS-PropuestaProyecto.docx",
+      "pdf": "documentos\\pdf\\FD06.pdf",
+      "pages": 7,
+      "figures": 0,
+      "word_sha256": "8dc2c82b03b52b90b1b6b64c67b18a27bd4ba6b79a5fe1d66fccbe03208c5d82",
+      "pdf_sha256": "fd8498af3a346714741b979c6f3fde3ec2b97c9e684ebf077fc7c3529d121f16"
+    },
+    "AN01": {
+      "word": "documentos\\Anexo 01 - Diccionario de Datos.docx",
+      "pdf": "documentos\\pdf\\Anexo 01 - Diccionario de Datos.pdf",
+      "pages": 15,
+      "figures": 3,
+      "word_sha256": "ba5d7e70a77561fef912dbdd923eb01dcc071c4d7720cc38bf120e2fca06595d",
+      "pdf_sha256": "868f00b6d3a1f5bb3807d13962fa025fc526d4b7d1c13016e351f4870d87af18"
+    },
+    "AN02": {
+      "word": "documentos\\Anexo 02 - Estandar de Programacion.docx",
+      "pdf": "documentos\\pdf\\Anexo 02 - Estandar de Programacion.pdf",
+      "pages": 9,
+      "figures": 3,
+      "word_sha256": "01330c7730a239d869664374f064f562152942db3274f291615a2a843010424d",
+      "pdf_sha256": "a14225d951295879030116b1b2907240c055fb83f886df31cd173c226552ed3b"
+    }
+  },
+  "checks": [
+    "Ocho portadas con ambos integrantes, docente y curso",
+    "Estructura de los formatos originales y fuentes vigentes",
+    "Índices y versión 3.0",
+    "Figuras incrustadas y PDF sin recortes",
+    "Siete capturas reales con conteos y hashes",
+    "Tres fragmentos de código con archivo y líneas",
+    "Diez tablas y todas sus columnas",
+    "Coherencia aritmética del escenario económico hipotético"
+  ]
+}

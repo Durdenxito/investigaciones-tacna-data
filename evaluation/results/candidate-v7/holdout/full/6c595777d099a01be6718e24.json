@@ -1,0 +1,160 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the impact of the 'Arquímedes' self-instruction module on students' logical-mathematical reasoning. It involved pre- and post-evaluations of students' reasoning skills, with a control and experimental group. The experimental group showed improved reasoning scores post-intervention, indicating the module's effectiveness in enhancing logical-mathematical reasoning among students.",
+    "delivery": "real_world",
+    "execution": "s6",
+    "context": "s4",
+    "outcome": "s5",
+    "limitation": "s3"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 103,
+      "quote": "os en el presente estudio \nde investigación.  \n \nHaciendo una comparación objetiva  entre las evaluaciones de entrada con \nlas de salida al grupo  experimental, se evidencia que hay prog resos en el nivel de \nrazonamiento lógico matemático ; un 58% de estudiantes se encontraban en el \nnivel de inicio antes de la aplicación del Módulo Autoinstructivo, este porcentaje \ndisminuye hasta un 0% de estudiantes , mientras que los estudiantes que se \nencontraban en el nivel de proceso aumentó de  42% a 86% . Con lo que se \nconcluye que aplicando el Módulo Autoinstructivo Arquímedes, hay tendencias \nen el incremento  del aprendizaje de los alumnos del Instituto Superior \nTecnológico Público Francisco de Paula Gonzales Vigil de la ciudad de Tacna. \n \nComparando los resultados de la evaluación de entrada y salida del grupo de \ncontrol, se evidencia que no hay progresos en el nivel de razonamiento ló",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 85,
+      "quote": " \n75 \n \n \n \n \n \n \nCAPÍTULO IV \n \n \n4.1 DESCRIPCIÓN DEL TRABAJO DE CAMPO \n \nSe ha considerado como grupo control a los estudiantes del II semestre de la \ncarrera de Contabilidad del turno noche, mientras el grupo experimental estuvo \nrepresentado por los estudiantes del II semestre del turno diurno. Los criterios de \ninclusión establecidos en la clasificación de los datos de la muestra f ueron los \nestudiantes regulares, matriculados en el II semestre, el estudio se desarrolló entre \nel mes de agosto a diciembre del año 2016. \n \n4.2 DISEÑO DE LA PRESENTACIÓN DE LOS RESULTADOS \n \nPara una mejor comprensión de los resultados obtenidos se ha considerado cuatro \nmomentos: \n \nEl primero , se refiere al análisis e interpretación de la clasificación de las \nnotas de entrada y salida del grupo control y el grupo experimental. \n \nEl segundo, se refiere a la verificación de la distribución de norma",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 107,
+      "quote": " \n97 \n \n \n \nCuarta: El aprendizaje mediante el módulo autoinstructivo “Arquímedes”, \nda la oportunidad al estudiante para generar el análisis acerca de la nueva \ninformación que le brinda el docente, subsanando ellos mismos sus propios \nerrores. A su vez, es de gran importancia pa ra que el estudiante aprenda \nanalizando el procedimiento que lo llevó a alcanzar un resultado.   \n \nQuinta: En la última evaluación que se hace a ambos grupos de estudio, se \nverificó un incremento significativo en el aprendizaje de los estudiantes del grupo \nexperimental con una media de 12,17 a 14, 31. En  general, los  estudiantes del \ngrupo experimental demostraron un mejor nivel de razonamiento lógico \nmatemático que el de los estudiantes del grupo de control , después de la \naplicación del módulo  autoinstructivo  “Arquímedes”. \n \n \n ",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 108,
+      "quote": "rno a los elementos influyentes en el rendimiento  académico de los \nestudiantes, particularmente se brinda la presente investigación a modo de aporte \nsobre el empleo d el módulo autoinstructivo “Arquímedes”, para mejorar \nsignificativamente el nivel de razonamiento lógico de los estudiantes ; existen \nmuchos factores más, y sólo con una mayor cantidad de investigaciones se podrá \nestar en  condiciones de ampliar el conocimiento de las personas responsables del \nbuen rendimiento estudiantil.  \n \nCuarta: Se sugiere ajustar el modelo propuesto en esta  investigación, para \nimplementarlo en la educación secundaria , todo ello a fin de generar una mejor \nbase en el área lógico – matemática, de modo que los estudiantes al momento de \ncomenzar sus estudios superiores, no tengan dificultades. \n  ",
+      "section": "conclusions",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 80,
+      "section": "methodology",
+      "text": " \n70 \n \n \n \n3.2 VARIABLES \n3.2.1 VARIABLE DEPENDIENTE \n \n3.2.1.1 Denominación De La Variable \n \nNivel de razonamiento lógico matemático.  \n \n3.2.1.2 Indicadores \n \na) Evaluación 1,  \n Reconoce relaciones explicitas en el lenguaje común y lo convierte en símbolos. \n Describe todos los procedimientos empleados para encontrar el valor de verdad \nde una formula lógica. \n Emplea estrategias para determinar el valor de verdad de las proposiciones. \n \nb) Evaluación 2  \n Reconoce relaciones explicitas en el lenguaje común y lo convierte en símbolos. \n Describe todos los procedimientos empleados para encontrar el valor de verdad \nde una formula lógica \n Emplea estrategias para determinar el valor de verdad de las proposiciones. \n \n3.2.1.3 Escalas De Medición  \n Previo al inicio : 00 - 08 \n Inicio  : 09 - 12 \n Proceso  : 13 - 16 \n Satisfactorio : 17 - 20 \n \n3.2.2 VARIABLE INDEPENDIENTE  "
+    },
+    "s2": {
+      "page": 106,
+      "section": "conclusions",
+      "text": "5.1 CONCLUSIONES \nEl desarrollo de l presente estudio nos permite arribar a las siguientes \nconclusiones: \n \nPrimera: En base a los resultados analizados en el grupo de control se \npuede afirmar que los estudiantes tienen una media de 12,32 en el área de \nrazonamiento lógico matemático, mientras que los estudiantes del grupo \nexperimental tienen una media de 12,17, lo que indica, que Los estudiantes del II \nsemestre del grupo de control y del grupo experimental, presentan bajo nivel de \nrazonamiento lógico matemático \n \nSegunda: Luego del análisis estadístico de l os resultados obtenidos al haber \nempleado el módulo autoinstructivo “Arquímedes” a un grupo experimental, en \ncontra posición con la enseñanza tradicional que se impart ió en un grupo de \ncontrol, se puede afirmar el rendimiento académico de los estudiantes del grupo \nexperimental es superior al del grupo de control. \n \nTercer"
+    },
+    "s3": {
+      "page": 108,
+      "section": "conclusions",
+      "text": "rno a los elementos influyentes en el rendimiento  académico de los \nestudiantes, particularmente se brinda la presente investigación a modo de aporte \nsobre el empleo d el módulo autoinstructivo “Arquímedes”, para mejorar \nsignificativamente el nivel de razonamiento lógico de los estudiantes ; existen \nmuchos factores más, y sólo con una mayor cantidad de investigaciones se podrá \nestar en  condiciones de ampliar el conocimiento de las personas responsables del \nbuen rendimiento estudiantil.  \n \nCuarta: Se sugiere ajustar el modelo propuesto en esta  investigación, para \nimplementarlo en la educación secundaria , todo ello a fin de generar una mejor \nbase en el área lógico – matemática, de modo que los estudiantes al momento de \ncomenzar sus estudios superiores, no tengan dificultades. \n  "
+    },
+    "s4": {
+      "page": 85,
+      "section": "methodology",
+      "text": " \n75 \n \n \n \n \n \n \nCAPÍTULO IV \n \n \n4.1 DESCRIPCIÓN DEL TRABAJO DE CAMPO \n \nSe ha considerado como grupo control a los estudiantes del II semestre de la \ncarrera de Contabilidad del turno noche, mientras el grupo experimental estuvo \nrepresentado por los estudiantes del II semestre del turno diurno. Los criterios de \ninclusión establecidos en la clasificación de los datos de la muestra f ueron los \nestudiantes regulares, matriculados en el II semestre, el estudio se desarrolló entre \nel mes de agosto a diciembre del año 2016. \n \n4.2 DISEÑO DE LA PRESENTACIÓN DE LOS RESULTADOS \n \nPara una mejor comprensión de los resultados obtenidos se ha considerado cuatro \nmomentos: \n \nEl primero , se refiere al análisis e interpretación de la clasificación de las \nnotas de entrada y salida del grupo control y el grupo experimental. \n \nEl segundo, se refiere a la verificación de la distribución de norma"
+    },
+    "s5": {
+      "page": 107,
+      "section": "conclusions",
+      "text": " \n97 \n \n \n \nCuarta: El aprendizaje mediante el módulo autoinstructivo “Arquímedes”, \nda la oportunidad al estudiante para generar el análisis acerca de la nueva \ninformación que le brinda el docente, subsanando ellos mismos sus propios \nerrores. A su vez, es de gran importancia pa ra que el estudiante aprenda \nanalizando el procedimiento que lo llevó a alcanzar un resultado.   \n \nQuinta: En la última evaluación que se hace a ambos grupos de estudio, se \nverificó un incremento significativo en el aprendizaje de los estudiantes del grupo \nexperimental con una media de 12,17 a 14, 31. En  general, los  estudiantes del \ngrupo experimental demostraron un mejor nivel de razonamiento lógico \nmatemático que el de los estudiantes del grupo de control , después de la \naplicación del módulo  autoinstructivo  “Arquímedes”. \n \n \n "
+    },
+    "s6": {
+      "page": 103,
+      "section": "results",
+      "text": "os en el presente estudio \nde investigación.  \n \nHaciendo una comparación objetiva  entre las evaluaciones de entrada con \nlas de salida al grupo  experimental, se evidencia que hay prog resos en el nivel de \nrazonamiento lógico matemático ; un 58% de estudiantes se encontraban en el \nnivel de inicio antes de la aplicación del Módulo Autoinstructivo, este porcentaje \ndisminuye hasta un 0% de estudiantes , mientras que los estudiantes que se \nencontraban en el nivel de proceso aumentó de  42% a 86% . Con lo que se \nconcluye que aplicando el Módulo Autoinstructivo Arquímedes, hay tendencias \nen el incremento  del aprendizaje de los alumnos del Instituto Superior \nTecnológico Público Francisco de Paula Gonzales Vigil de la ciudad de Tacna. \n \nComparando los resultados de la evaluación de entrada y salida del grupo de \ncontrol, se evidencia que no hay progresos en el nivel de razonamiento ló"
+    },
+    "s7": {
+      "page": 82,
+      "section": "methodology",
+      "text": "uno de control 34 estudiantes y otro experimental \ncompuesta por 3 6 estudiantes del Instituto de Educación Superior Tecnológico \nPúblico \"Francisco de Paula Gonzáles Vigil\" de la ciudad de Tacna.  Para el grupo \nControl se consideró a los estudiantes del segundo semestre de contabilidad del "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "end_use_review": {
+    "explanation": "The study evaluated the impact of the 'Arquímedes' self-instruction module on students' logical-mathematical reasoning. It involved pre- and post-evaluations of students' reasoning skills, with a control and experimental group. The experimental group showed improved reasoning scores post-intervention, indicating the module's effectiveness in enhancing logical-mathematical reasoning among students.",
+    "verdict": "end_use_documented",
+    "execution": "s6",
+    "context": "s4",
+    "outcome": "s5",
+    "limitation": "s3"
+  },
+  "inference": {
+    "prompt_eval_count": 2175,
+    "eval_count": 129,
+    "done_reason": "stop"
+  },
+  "initial_audit": {
+    "decision": {
+      "assessment": "The study evaluated the impact of the 'Arquímedes' self-instruction module on the logical-mathematical reasoning of second-semester accounting students at the Francisco de Paula Gonzáles Vigil Public Technological Higher Education Institute in Tacna, Peru. The research involved two groups: a control group of 34 night shift students and an experimental group of 36 day shift students. The study measured the students' logical-mathematical reasoning through two evaluations before and after the module's application. The results showed that the experimental group demonstrated a higher level of logical-mathematical reasoning after using the module, while the control group showed no significant improvement.",
+      "delivery": "real_world",
+      "execution": "s4",
+      "context": "s1",
+      "outcome": "s6",
+      "limitation": "s2"
+    },
+    "inference": {
+      "prompt_eval_count": 2362,
+      "eval_count": 181,
+      "done_reason": "stop"
+    },
+    "application_status": "real_application_documented"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/1084",
+  "pdf_sha256": "7ea17c72e48866b3c3f2c416cff1aa5c910b77794455b0252819bc158af5b0cb",
+  "pdf_pages": 268,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+  "retrieval": {
+    "indexed_chunks": 584,
+    "indexed_pages": 268,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 5523,
+    "retrieved_pages": [
+      80,
+      82,
+      85,
+      103,
+      106,
+      107,
+      108
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:20:51.804171+00:00",
+  "packet_pages": [
+    81,
+    82,
+    106,
+    107
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 145.0
+}

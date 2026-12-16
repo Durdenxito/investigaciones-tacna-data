@@ -1,0 +1,196 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p52_1",
+      "execution": "p154_2",
+      "context": "p157_1",
+      "outcome": "p169_1",
+      "operation": null,
+      "contradiction": "p52_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 52,
+      "quote": "METODOLOGÍA 3.1. TIPO DE INVESTIGACIÓN. El tipo de investigación que se presenta es de tipo aplicada , la presente investigación se distingue por ser de propósito practico inmediato para producir cambios en el sector de la realidad investigada como la es la educación superior tecnológica. 3.2. DISEÑO DE INVESTIGACIÓN. El tipo de diseño de",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 154,
+      "quote": "administración académica de los institutos de Educación Superior Tecnológico Público de la DRE Puno en el año 2015”, se procedió a recolectar información utilizando el instrumento de investigación de la encuesta con la escala de Likert en dos momentos específicos; Una antes de aplicar el sistema web (PRE TEST) y otra luego de aplicar el sistema web",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 157,
+      "quote": "de qué manera influye el impacto de un sistema web empleando la arquitectura MVC en la gestión de procesos académicos de la secretaria académica, jefe de unidad académica, docente y alumno en los institutos de educación superior tecnológico público de la DRE Puno en el año 2015. Luego de procesar los resultados obtenidos del pre test y post test,",
+      "section": "results",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 169,
+      "quote": "CONCLUSIONES  Luego de consumar la implementación de un sistema web empleando la arquitectura MVC, el impacto logrando en los procesos de gestión y administración académica de los IESTP de la DRE Puno en el año 2015 permitió conseguir una considerable eficiencia de en todos los procesos mencionados, ya que se constató la existencia de una",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 52,
+      "quote": "METODOLOGÍA 3.1. TIPO DE INVESTIGACIÓN. El tipo de investigación que se presenta es de tipo aplicada , la presente investigación se distingue por ser de propósito practico inmediato para producir cambios en el sector de la realidad investigada como la es la educación superior tecnológica. 3.2. DISEÑO DE INVESTIGACIÓN. El tipo de diseño de",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p52_1": {
+      "page": 52,
+      "text": "METODOLOGÍA 3.1. TIPO DE INVESTIGACIÓN. El tipo de investigación que se presenta es de tipo aplicada , la presente investigación se distingue por ser de propósito practico inmediato para producir cambios en el sector de la realidad investigada como la es la educación superior tecnológica. 3.2. DISEÑO DE INVESTIGACIÓN. El tipo de diseño de",
+      "section": "methodology"
+    },
+    "p52_2": {
+      "page": 52,
+      "text": "investigación que se utilizará para el presente proyecto es Pre-Experimental y de un solo grupo con pre y post de prueba, debido a que al grupo en el que se realizara el proyecto no se lo puede dividir y tomar pruebas distintas, ya que en el trabajo es complementario y sería muy molesto y confuso. GE: O1 ––––––––– X ––––––––– O2 Donde: GE: Grupo",
+      "section": "methodology"
+    },
+    "p52_3": {
+      "page": 52,
+      "text": "experimental O1: medición de la variable dependiente en el pre-test O2: Medición de la variable dependiente en el post-test X: Tratamiento que se aplica al grupo en estudio.",
+      "section": "methodology"
+    },
+    "p169_1": {
+      "page": 169,
+      "text": "CONCLUSIONES  Luego de consumar la implementación de un sistema web empleando la arquitectura MVC, el impacto logrando en los procesos de gestión y administración académica de los IESTP de la DRE Puno en el año 2015 permitió conseguir una considerable eficiencia de en todos los procesos mencionados, ya que se constató la existencia de una",
+      "section": "conclusions"
+    },
+    "p169_2": {
+      "page": 169,
+      "text": "diferencia significativa ent re los resultados obtenidos en el pre-test frente al post -test, teniendo mayor incidencia en valores buenos y muy buenos.  Con la implementación del sistema web empleando la arquitectura MVC se logró optimizar los procesos de gestión y administración académica en los Institutos de Educación Superior Tecnológico",
+      "section": "conclusions"
+    },
+    "p169_3": {
+      "page": 169,
+      "text": "Publico de la DRE Puno en el año 2015, ya que en los resultados obtenidos en la investigación existe diferencia significativa entre los resultados obtenidos en el pre-test frente al post-test teniendo",
+      "section": "conclusions"
+    },
+    "p157_1": {
+      "page": 157,
+      "text": "de qué manera influye el impacto de un sistema web empleando la arquitectura MVC en la gestión de procesos académicos de la secretaria académica, jefe de unidad académica, docente y alumno en los institutos de educación superior tecnológico público de la DRE Puno en el año 2015. Luego de procesar los resultados obtenidos del pre test y post test,",
+      "section": "results"
+    },
+    "p157_2": {
+      "page": 157,
+      "text": "se procede a analizar la manera en que influye el impacto de un sistema web en los procesos de gestión y administración académica, teniendo los resultados siguientes:",
+      "section": "results"
+    },
+    "p168_1": {
+      "page": 168,
+      "text": "pleando la arquitectura MVC influye significativamente de manera favorable en los procesos de gestión y administración académica de los institutos de educación superior tecnológico público de la DRE Puno en el año 2015.",
+      "section": "results"
+    },
+    "p169_4": {
+      "page": 169,
+      "text": "mayor incidencia en valores positivos.  Evidentemente el impacto de un sistema web empleando la arquitectura MVC influye significativamente con una mayor rapidez de atención al usuario y una alta disponibilidad de la información académica las 24 horas al d ía, l ogrado con ello acortar de forma considerable los lapsos de tiempo en la gestión de",
+      "section": "conclusions"
+    },
+    "p169_5": {
+      "page": 169,
+      "text": "procesos académicos de la secretaria académica, jefe de unidad académica, docente y alumno en los institutos de educación superior tecnológico público de la DRE Puno en el año 2015, ya que en cada una de estas dimensiones existen diferencias significativas entre los resultados obtenidos en el pre-test frente al post-test teniendo mayor realce los",
+      "section": "conclusions"
+    },
+    "p169_6": {
+      "page": 169,
+      "text": "valores positivos en el trabajo de investigación.",
+      "section": "conclusions"
+    },
+    "p154_1": {
+      "page": 154,
+      "text": "RESULTADOS Y DISCUSIÓN 5.1. TRATAMIENTO ESTADÍSTICO E INTERPRETACIÓN DE CUADROS. 5.1.1. IMPACTO DE UN SISTEMA WEB EN PROCESOS DE GESTIÓN Y ADMINISTRACIÓN ACADÉMICA A NIVEL GENERAL. Guiándome por el objetivo general “Determinar en qué medida el impacto de un sistema web empleando la arquitectura MVC influye en los procesos de gestión y",
+      "section": "results"
+    },
+    "p154_2": {
+      "page": 154,
+      "text": "administración académica de los institutos de Educación Superior Tecnológico Público de la DRE Puno en el año 2015”, se procedió a recolectar información utilizando el instrumento de investigación de la encuesta con la escala de Likert en dos momentos específicos; Una antes de aplicar el sistema web (PRE TEST) y otra luego de aplicar el sistema web",
+      "section": "results"
+    },
+    "p154_3": {
+      "page": 154,
+      "text": "(POS T TEST), llegando a los siguientes resultados:",
+      "section": "results"
+    },
+    "p62_1": {
+      "page": 62,
+      "text": "d operativa en los IESTP, se procedió con la realización de entrevistas a los agentes educativos involucrados en el proceso de gestión y",
+      "section": "methodology"
+    }
+  },
+  "setting_resolution": {
+    "setting": "real_world",
+    "source_id": "p154_2"
+  },
+  "stage_candidate": "real_application_documented",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/162",
+  "pdf_sha256": "fc300a3fb6f7ff766c1a96100cdb6fba8b3e83918887b7f64e7135f12410c5a6",
+  "pdf_pages": 220,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 372,
+    "indexed_pages": 219,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4233,
+    "retrieved_pages": [
+      52,
+      62,
+      154,
+      157,
+      168,
+      169
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:24:42.412757+00:00",
+  "packet_pages": [
+    52,
+    53,
+    169
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 73.73
+}

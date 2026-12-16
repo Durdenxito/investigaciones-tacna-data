@@ -1,0 +1,48 @@
+@startuml sad_fisico_chat
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+hide methods
+hide circle
+entity "research\nSQLite :memory: / query_only" {
+  record_id : TEXT
+  title : TEXT
+  abstract : TEXT
+  subjects : TEXT
+  university : TEXT
+  publication_year : INTEGER
+  url : TEXT
+  faculty : TEXT
+  school : TEXT
+  program : TEXT
+  degree_level : TEXT
+  purpose : TEXT
+  approach : TEXT
+  contribution : TEXT
+  execution_start_year : INTEGER
+  execution_end_year : INTEGER
+  application_status : TEXT
+  processing_status : TEXT
+  categorization_status : TEXT
+  review_status : TEXT
+}
+note bottom
+ Sin PK/FK declaradas en esta proyección.
+ Se reconstruye a partir de archivos compatibles.
+end note
+@enduml

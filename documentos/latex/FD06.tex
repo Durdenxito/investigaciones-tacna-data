@@ -16,7 +16,7 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
-\hypersetup{pdftitle={Dashboard de investigación — Propuesta del Proyecto},pdfauthor={Enzo Leonel Laqui Luyo}}
+\hypersetup{pdftitle={Dashboard de investigación — Propuesta del Proyecto},pdfauthor={Enzo Leonel Laqui Luyo (2022073907); RICHARD ALEXIS PODESTA CONDORI (2022075743)}}
 \begin{document}
 \begin{titlepage}\centering
 \includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
@@ -31,11 +31,11 @@
 \vspace{0.8cm}
 {\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
 \vspace{0.65cm}
-{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+{\fontsize{16}{20}\selectfont Docente: Ing. PATRICK CUADROS QUIROGA\par}
 \vspace{0.65cm}
 {\fontsize{16}{20}\selectfont Integrantes:\par}
 \vspace{0.25cm}
-{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par RICHARD ALEXIS PODESTA CONDORI (2022075743)\par}
 \vfill
 {\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
 \end{titlepage}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Propuesta del Proyecto\par}
 \vspace{0.5cm}
-Versión 2.0\par
+Versión 3.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
+3.0 & E. Laqui / R. Podesta & Pendiente & Pendiente & 15/12/2026 & Propuesta actualizada \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 15/12/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -67,94 +67,70 @@ Documento académico basado en la versión implementada al 11/11/2026. La revisi
 \clearpage
 
 
-\section*{Estado de la implementación vigente}
-\addcontentsline{toc}{section}{Estado de la implementación vigente}
+\section*{RESUMEN EJECUTIVO}
+\addcontentsline{toc}{section}{RESUMEN EJECUTIVO}
 
-La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
+Nombre del proyecto propuesto: Dashboard de investigación, Tacna, 2026. Su propósito es facilitar la consulta de investigaciones de UNJBG y UPT que mencionan Tacna y el examen del sustento disponible sobre su aplicación. La población objetivo está compuesta por estudiantes, docentes y personas interesadas en ese ámbito académico.\par
 
-La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
+Se dispone de una implementación con catálogo, seis vistas, categorías, revisión documental progresiva y asistente local. La propuesta organiza su continuidad académica y no presenta capacidades futuras como implementadas. El presupuesto referencial valorizado es S/ 820 para una entrega acotada con recursos existentes y un plan de cuatro semanas; no acredita gasto real ni costo de una operación de inferencia permanente.\par
 
-Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
+\section*{I Propuesta narrativa}
+\addcontentsline{toc}{section}{I Propuesta narrativa}
 
-\section*{Resumen ejecutivo}
-\addcontentsline{toc}{section}{Resumen ejecutivo}
+\subsection*{1. Planteamiento del Problema}
+\addcontentsline{toc}{subsection}{1. Planteamiento del Problema}
 
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Elemento} & \textbf{Descripción} \\ \hline\endhead
-Nombre del proyecto & Dashboard de investigación, Tacna, 2026 \\ \hline
-Propósito & Facilitar la exploración de investigaciones que mencionan Tacna \\ \hline
-Resultados esperados & CSV actualizado, PBIX, sitio público y documentación \\ \hline
-Población objetivo & Estudiantes, docentes e investigadores \\ \hline
-Inversión referencial & S/ 820 valorizados; S/ 100 operativos estimados \\ \hline
-Duración referencial & Un mes, organizado en cuatro semanas \\ \hline
-\end{longtable}
-\endgroup
-
-Presentado por Enzo Leonel Laqui Luyo (2022073907), estudiante responsable del proyecto académico. Curso: Inteligencia de negocios. Docente: Patrick Cuadros Quiroga. Fecha de la propuesta documentada: 10/10/2026. La entrega actual ya cuenta con prototipo publicado; este documento explica su planteamiento y no acredita gastos ni aprobaciones formales.\par
-
-\section*{I. Propuesta narrativa}
-\addcontentsline{toc}{section}{I. Propuesta narrativa}
-
-\subsection*{1. Planteamiento del problema}
-\addcontentsline{toc}{subsection}{1. Planteamiento del problema}
-
-Los metadatos del repositorio permiten acceder a estudios, pero el trabajo académico requiere consolidar publicaciones, filtrar y observar su evolución. La revisión manual es difícil de repetir y no deja una salida común para el análisis.\par
+La información se distribuye entre repositorios y no siempre incluye categorías académicas homogéneas. Identificar si un trabajo se aplicó requiere revisar el documento: una intención o simulación puede contener las mismas palabras que una ejecución real. Las comparaciones necesitan un catálogo coherente, cobertura visible y acceso al sustento.\par
 
 \subsection*{2. Justificación del proyecto}
 \addcontentsline{toc}{subsection}{2. Justificación del proyecto}
 
-La propuesta transforma metadatos públicos en un CSV reproducible y visualizaciones sencillas. Se mantiene el enlace a cada documento para no reemplazar su lectura por una interpretación automática.\par
+La integración facilita búsquedas repetibles y permite pasar de gráficos a investigaciones concretas. La revisión de evidencia mejora el criterio frente a señales textuales aisladas. La asistencia complementa la exploración, sin certificar calidad científica ni completar datos ausentes por invención.\par
 
 \subsection*{3. Objetivo general}
 \addcontentsline{toc}{subsection}{3. Objetivo general}
 
-Facilitar la consulta y análisis descriptivo de investigaciones de UNJBG que mencionan Tacna, mediante integración de datos, indicadores y exploración web.\par
+Facilitar la consulta, comparación y revisión de investigaciones vinculadas con Tacna mediante un catálogo integrado, categorías, filtros y evidencia trazable de aplicación.\par
 
 \subsection*{4. Beneficios}
 \addcontentsline{toc}{subsection}{4. Beneficios}
 
-Se espera reducir la recopilación repetitiva y facilitar el descubrimiento de estudios. Los entregables concretos son ETL, dataset, PBIX y dashboard. No se han medido ingresos, ahorro monetario ni reducción de tiempos en una muestra de usuarios.\par
+Se espera reducir esfuerzo de recopilación, mejorar claridad de las comparaciones y permitir revisión de las fuentes. Los entregables son código, catálogo, visualizaciones, PBIX y documentación. No se afirman ingresos, ahorro monetario medido, aceptación institucional ni impacto social demostrado.\par
 
 \subsection*{5. Alcance}
 \addcontentsline{toc}{subsection}{5. Alcance}
 
-El planteamiento inicial consideró UNJBG y la entrega amplía la integración a UPT. Se conserva el catálogo y se selecciona Tacna como palabra completa en título, resumen o materias. La web ofrece seis reportes con filtros de universidad, año, mes, día, señales y búsqueda, resúmenes y enlaces. El manifiesto declara la cobertura por fuente. Se excluyen mapa por distrito, autenticación propia y verificación científica o productiva de las investigaciones.\par
+Se incluyen UNJBG y UPT con selección por mención de Tacna en título, resumen o materias. Las seis vistas comparten criterios de procedencia, temas, metodología y periodos. Se ofrecen fichas, descarga y resultados de revisión progresiva. El chat consulta datos procesados en un entorno local. No se incluye la modificación de tesis originales ni se atribuye un despliegue Azure al código existente.\par
 
 \subsection*{6. Requerimientos del sistema}
 \addcontentsline{toc}{subsection}{6. Requerimientos del sistema}
 
-Extraer OAI-PMH y completar UPT mediante HTML, conservar catálogo y estrella, seleccionar Tacna, calcular indicadores y compartir filtros entre seis reportes. Mantener tablas para Power BI y CSV compatible, paginar resultados, abrir documentos y actualizar semanalmente. La integridad de las salidas, contenido seguro y límites visibles son requisitos transversales.\par
+Los quince requisitos funcionales y ocho requisitos de calidad del SRS abarcan captura, selección, consulta visual, fechas, categorías, examen de aplicación, sustento, exportación, actualización, continuidad y asistencia. Las reglas separan finalidad y ejecución, publicación y periodo de trabajo, y catálogo total y análisis concluyentes.\par
 
 \subsection*{7. Restricciones}
 \addcontentsline{toc}{subsection}{7. Restricciones}
 
-La clasificación utiliza patrones del resumen y puede tener falsos positivos. Las fechas sin publicación válida se excluyen. La fuente y las plataformas externas pueden estar temporalmente indisponibles. El año en curso es parcial. No se presenta una cobertura regional exhaustiva.\par
+La cobertura depende de fuentes, campos disponibles y legibilidad de documentos. Los modelos examinan pasajes recuperados y no necesariamente todas las páginas. Una aplicación histórica no demuestra funcionamiento actual. El sitio público estático no ejecuta Python ni Ollama; el asistente requiere servidor local. No hay editor de revisión humana incluido en la interfaz.\par
 
 \subsection*{8. Supuestos}
 \addcontentsline{toc}{subsection}{8. Supuestos}
 
-Se utiliza equipo y conectividad existentes. UNJBG conserva su endpoint de metadatos. El responsable puede mantener las cuentas y revisar Actions. La continuidad y condiciones de uso de los servicios deben revisarse si se amplía el proyecto.\par
+Se reutilizan computadora, conectividad y pesos existentes. El equipo puede mantener sus cuentas y revisar los flujos de actualización. El análisis dispone de un entorno de cómputo cuando se inicia, sin garantizar GPU continua. Los resultados compatibles pueden reanudarse y la publicación mantiene un conjunto válido.\par
 
-\subsection*{9. Resultados esperados y obtenidos}
-\addcontentsline{toc}{subsection}{9. Resultados esperados y obtenidos}
+\subsection*{9. Resultados esperados}
+\addcontentsline{toc}{subsection}{9. Resultados esperados}
 
-En el corte inicial se obtuvieron 4.016 registros seleccionados, 31 señales de aplicación y 7 señales de producción. El dashboard público contiene las páginas Panorama y Explorar investigaciones. Estos resultados describen el prototipo disponible y no constituyen una garantía de cifras futuras.\par
+Catálogo coherente de ambas fuentes, filtros académicos y temporales, comparaciones por investigación única, evidencia identificable y respuestas limitadas a información disponible. El informe FD05 muestra las cifras verificadas del corte de entrega; esos valores no se convierten en cantidades fijas exigidas a futuras actualizaciones.\par
 
 \subsection*{10. Metodología de implementación}
 \addcontentsline{toc}{subsection}{10. Metodología de implementación}
 
-Desarrollo incremental: delimitar fuente, preparar ETL, validar esquema y fecha, construir el PBIX y la web, verificar filtros y publicar. Se mantiene código pequeño, sin un framework o servidor innecesario.\par
+Trabajar por incrementos verificables: revisar necesidades y fuentes, conservar contratos e integridad, comprobar categorías y evidencia, mantener consulta visual y asistencia y documentar los resultados. Visión, SRS y SAD proporcionan trazabilidad. El proceso no supone una metodología formal con reuniones, actas o dedicaciones no registradas.\par
 
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/flujo.png}
-\caption{Flujo de información de la propuesta}\end{figure}
+\subsection*{11. Actores claves}
+\addcontentsline{toc}{subsection}{11. Actores claves}
 
-\subsection*{11. Actores clave}
-\addcontentsline{toc}{subsection}{11. Actores clave}
-
-El docente evalúa y orienta; el estudiante implementa y mantiene; el visitante consulta. UNJBG proporciona el origen académico, sin relación contractual declarada. GitHub y Microsoft son plataformas utilizadas, no integrantes del equipo.\par
+Ing. PATRICK CUADROS QUIROGA participa como docente de Inteligencia de negocios. Enzo Leonel Laqui Luyo (2022073907) y RICHARD ALEXIS PODESTA CONDORI (2022075743) son integrantes. Los visitantes consultan y los repositorios universitarios aportan las fuentes, sin atribuirles patrocinio o aprobación.\par
 
 \subsection*{12. Papel y responsabilidades del personal}
 \addcontentsline{toc}{subsection}{12. Papel y responsabilidades del personal}
@@ -162,81 +138,89 @@ El docente evalúa y orienta; el estudiante implementa y mantiene; el visitante 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{Responsable} & \textbf{Función} & \textbf{Dedicación referencial} \\ \hline\endhead
-Enzo Leonel Laqui Luyo & Análisis, ETL, visualización, pruebas y documentación & 48 horas en cuatro semanas \\ \hline
-Patrick Cuadros Quiroga & Evaluación académica del curso & No se presupuesta remuneración \\ \hline
+\textbf{Integrante o rol} & \textbf{Participación prevista} & \textbf{Dedicación hipotética} \\ \hline\endhead
+Enzo Leonel Laqui Luyo & Desarrollo, revisión de integración y documentación en coordinación con el equipo. & 24 horas del ejercicio presupuestal. \\ \hline
+RICHARD ALEXIS PODESTA CONDORI & Revisión de datos, pruebas y documentación en coordinación con el equipo. & 24 horas del ejercicio presupuestal. \\ \hline
+Docente & Orientación y evaluación académica. & Sin contratación presupuestada. \\ \hline
 \end{longtable}
 \endgroup
 
-El horario de 12 horas semanales es una planificación orientativa y no un registro de asistencia.\par
+La distribución es una planificación de la propuesta; no acredita contribuciones retrospectivas ni horas efectivamente registradas. El total supuesto es 48 horas conjuntas.\par
 
 \subsection*{13. Plan de monitoreo y evaluación}
 \addcontentsline{toc}{subsection}{13. Plan de monitoreo y evaluación}
 
-Revisar semanalmente el estado del workflow, comprobar que el CSV conserve ocho columnas y verificar una muestra de enlaces. Ante un fallo, conservar el archivo anterior y revisar la causa. Evaluar la consulta con filtros, resultados vacíos y reintento. No atribuir impacto científico a la clasificación de madurez.\par
+Revisar semanalmente la ejecución de captura, la cobertura por fuente y la integridad de la publicación. Comprobar campos académicos no identificados y estados pendientes, fallidos o insuficientes. Contrastar muestras de citas con sus páginas y evaluar configuraciones antes de procesar. Verificar filtros, exportación y límites del asistente sin convertir una muestra de regresión en precisión poblacional.\par
 
 \subsection*{14. Cronograma del proyecto}
 \addcontentsline{toc}{subsection}{14. Cronograma del proyecto}
 
-Se propone un mes: semana 1, análisis; semana 2, ETL; semana 3, visualización; semana 4, validación y entrega. El diagrama es referencial y no expresa un cronograma contractual.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Semana referencial} & \textbf{Trabajo} & \textbf{Control} \\ \hline\endhead
+1 & Alcance y documentos de necesidades. & Requisitos y límites coherentes. \\ \hline
+2 & Revisión de captura, modelo y evidencia. & Identificadores, integridad y cobertura. \\ \hline
+3 & Consulta visual y asistencia local. & Filtros y respuestas sustentadas. \\ \hline
+4 & Verificación, anexos y entrega. & Word/PDF, índices y figuras revisados. \\ \hline
+\end{longtable}
+\endgroup
 
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/cronograma.png}
-\caption{Plan referencial de cuatro semanas}\end{figure}
+El plan organiza una entrega acotada y no es un registro histórico ni un plazo contractual de toda la implementación.\par
 
-\subsection*{15. Hitos y entregables}
-\addcontentsline{toc}{subsection}{15. Hitos y entregables}
+\subsection*{15. Hitos de entregables}
+\addcontentsline{toc}{subsection}{15. Hitos de entregables}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{Hito} & \textbf{Evidencia} & \textbf{Criterio de revisión} \\ \hline\endhead
-Fuente y alcance & FD01 y FD02 & UNJBG y filtro Tacna definidos \\ \hline
-Datos integrados & ETL y CSV & Esquema completo y pruebas aprobadas \\ \hline
-Consulta visual & PBIX y web & Indicadores y filtros coherentes \\ \hline
-Publicación & URL del sitio y Actions & Acceso público y ejecución exitosa \\ \hline
-Entrega documental & FD03 a FD06, LaTeX y PDF & Contenido y diagramas consistentes \\ \hline
+\textbf{Hito} & \textbf{Evidencia} & \textbf{Criterio} \\ \hline\endhead
+Alcance & Factibilidad, Visión y SRS. & Fuentes, usuarios y reglas definidos. \\ \hline
+Datos & Catálogo, esquema y diccionario. & Relaciones y estados coherentes. \\ \hline
+Consulta & Dashboard, PBIX y chat local. & Selecciones consistentes y límites visibles. \\ \hline
+Verificación & Capturas y registros de revisión. & Cifras reproducibles para su corte. \\ \hline
+Documentación & Seis formatos y dos anexos independientes. & Portadas, índice y contenidos completos. \\ \hline
 \end{longtable}
 \endgroup
 
-\section*{II. Presupuesto}
-\addcontentsline{toc}{section}{II. Presupuesto}
+\section*{II Presupuesto}
+\addcontentsline{toc}{section}{II Presupuesto}
 
 \subsection*{1. Planteamiento de aplicación del presupuesto}
 \addcontentsline{toc}{subsection}{1. Planteamiento de aplicación del presupuesto}
 
-Se reutilizan equipo y servicios existentes. El presupuesto no considera servidor propio, dominio comprado ni licencias adicionales para el visitante web. Se diferencia esfuerzo académico valorizado de desembolso operativo estimado.\par
+Se reutilizan recursos y servicios disponibles. El presupuesto se aplica a una entrega académica acotada y distingue asignaciones operativas de esfuerzo valorizado. No contempla compra de equipo, servidor Azure ni inferencia pública continua.\par
 
-\subsection*{2. Presupuesto referencial}
-\addcontentsline{toc}{subsection}{2. Presupuesto referencial}
+\subsection*{2. Presupuesto}
+\addcontentsline{toc}{subsection}{2. Presupuesto}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{Concepto} & \textbf{Importe} & \textbf{Naturaleza} \\ \hline\endhead
-Materiales & S/ 20 & Estimación operativa \\ \hline
-Internet & S/ 60 & Asignación referencial \\ \hline
-Electricidad & S/ 20 & Asignación referencial \\ \hline
-Trabajo académico & S/ 720 & 48 horas valorizadas a S/ 15 \\ \hline
-Total & S/ 820 & No acredita gasto real \\ \hline
+\textbf{Concepto} & \textbf{Cálculo supuesto} & \textbf{Total} \\ \hline\endhead
+Materiales & Preparación. & S/ 20 \\ \hline
+Conectividad & Asignación al periodo. & S/ 60 \\ \hline
+Electricidad & Asignación al periodo. & S/ 20 \\ \hline
+Trabajo académico & 48 horas conjuntas × S/ 15. & S/ 720 \\ \hline
+Total valorizado & Sin costo histórico acreditado. & S/ 820 \\ \hline
 \end{longtable}
 \endgroup
 
-\subsection*{3. Análisis de factibilidad}
-\addcontentsline{toc}{subsection}{3. Análisis de factibilidad}
+\subsection*{3. Análisis de Factibilidad}
+\addcontentsline{toc}{subsection}{3. Análisis de Factibilidad}
 
-La ejecución y publicación del prototipo respaldan la factibilidad técnica y operativa. La reutilización de recursos favorece el alcance académico. Se requiere conservar atribución, revisar condiciones de la fuente y no reproducir documentos con derechos no autorizados. No hay estudio legal formal ni medición ambiental.\par
+La implementación respalda la viabilidad técnica del alcance disponible. La operación requiere supervisión y recursos de análisis; la reutilización favorece el presupuesto académico. La factibilidad legal permanece condicionada a derechos y condiciones de reutilización, sin dictamen de cumplimiento. No se afirma aceptación social medida ni ahorro ambiental cuantificado. FD01 desarrolla las seis dimensiones de evaluación.\par
 
-\subsection*{4. Evaluación financiera}
-\addcontentsline{toc}{subsection}{4. Evaluación financiera}
+\subsection*{4. Evaluación Financiera}
+\addcontentsline{toc}{subsection}{4. Evaluación Financiera}
 
-Se propone un escenario académico hipotético de tres años, con inversión inicial valorizada de S/ 820. Cinco usuarios, dos consultas mensuales cada uno y un ahorro supuesto de 30 minutos por consulta darían cinco horas de ahorro conjunto al mes. A S/ 15 por hora, el beneficio económico estimado es S/ 900 anuales. El mantenimiento se valora en una hora mensual: S/ 180 al año. El flujo económico neto sería S/ 720 por año.\par
+Se plantea un escenario hipotético de tres años con inversión valorizada de S/ 820, cinco horas conjuntas mensuales de ahorro a S/ 15 y una hora mensual de mantenimiento. El beneficio sería S/ 900 al año, el mantenimiento S/ 180 y el flujo neto S/ 720. Con descuento supuesto del 10\%, VAN = S/ 970,53, B/C = 1,77 y TIR económica = 69,90\%.\par
 
-Con tasa de descuento supuesta del 10\% anual, el VAN es S/ 970,53, la relación B/C es 1,77 y la TIR económica es 69,90\%. La recuperación simple se estima en 14 meses. Si el ahorro baja a tres horas mensuales, el VAN sería S/ 75,27; el equilibrio requiere unas 2,83 horas mensuales. Los cálculos detallados se presentan en FD01. Estos valores proceden de supuestos de planificación y tiempo valorizado, no de ingresos, gastos o ahorros comprobados; deben validarse mediante mediciones antes de ampliar el proyecto.\par
+La recuperación simple sería aproximadamente catorce meses. Con tres horas mensuales de ahorro, el VAN baja a S/ 75,27 y el equilibrio se sitúa en 2,83 horas mensuales. Son hipótesis de tiempo valorizado, no rentabilidad real. Contratar cómputo o inferencia continua exige rehacer el presupuesto y la evaluación.\par
 
-\section*{Anexo 01. Requerimientos del Dashboard de investigación}
-\addcontentsline{toc}{section}{Anexo 01. Requerimientos del Dashboard de investigación}
+\section*{Anexo 01 – Requerimientos del Sistema Dashboard de investigación}
+\addcontentsline{toc}{section}{Anexo 01 – Requerimientos del Sistema Dashboard de investigación}
 
-RF01 a RF10 y RNF01 a RNF06 se desarrollan en FD03. Su aceptación combina pruebas del ETL, lectura del CSV real y navegación de las dos páginas. El sitio público es \url{https://durdenxito.github.io/investigaciones-tacna-data/} y el origen de datos está en \url{https://github.com/Durdenxito/investigaciones-tacna-data.}\par
+El SRS desarrolla RF01–RF15, RNF01–RNF08 y RN01–RN13 en lenguaje natural. La aceptación debe comprobar identificación, integridad, selección de Tacna, filtros, estados, cobertura y sustento de respuestas. El diccionario y el estándar de programación se entregan como dos archivos independientes y precisan el contrato actual sin introducir tablas ni componentes inexistentes.\par
 
 \end{document}

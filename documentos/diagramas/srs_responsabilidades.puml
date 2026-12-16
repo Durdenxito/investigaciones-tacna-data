@@ -1,0 +1,28 @@
+@startuml srs_responsabilidades
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+rectangle "Docente del curso" as D
+rectangle "Responsable del proyecto" as R
+rectangle "Responsable de actualización" as A
+rectangle "Visitante" as V
+D --> R : orienta y evalúa
+R --> A : organiza el trabajo
+A --> V : facilita información comprobable
+@enduml

@@ -1,0 +1,94 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p49_4",
+      "execution": "p50_1",
+      "context": "p45_1",
+      "outcome": "p73_1",
+      "operation": null,
+      "contradiction": "p45_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 49,
+      "quote": "minador, se procederá a sustentar con una presentación la investigación realizada. Los instrumentos usados o herramientas son ( Autodesk Revit, y Navisworks y Excel 2020). Para la aplicación de la metodología BIM se usará la siguiente técnica e instrumento: - Expediente técnico del proyecto: fue l utilizado para o btener información del proyecto",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 50,
+      "quote": "36 Figura 12 Etapas de la Investigación Nota. Se visualiza las fases a seguir en la presente investigación para poder alcanzar los objetivos proyectados, el cual inicia con el modelamiento del expediente técnico utilizando herramienta Bim como el Revit, para luego identificar incompatibilidades en los planos, interferencias de las distintas",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 45,
+      "quote": "CAPITULO III: MARCO METODOLOGICO 3.1. Tipo de Estudio y Nivel de Investigación El presente trabajo se trata de una investigación explicativo y correlacional; es explicativo debido a que e ste tipo de estudio permite explicar, comprender e interpretar el por qué ocurre un fenóme no y en qué condiciones. Con este tipo de investigación se busca",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 73,
+      "quote": "CONCLUSIONES Se concluye que, utilizando una nueva metodología de trabajo como el BIM, mejora la elaboración de los planos y por ende del presupuesto. Las interferencias y las incompatibilidades se pudieron corregir a nivel de expediente técnico utilizando la metodología BIM ya que se verificó en el Navisworks 48 interferencias y 33",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 45,
+      "quote": "encontrar las causas del problema. y es correlacional porque nos permite medir el grado de asociación entre variables dependientes. El nivel de esta investigación s erá aprehensivo puesto que pretende analizar un problema actual con la implementación de BIM en una circun stancia y lugar determinado; y también el nivel de esta investigación es",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p49_4": {
+      "page": 49,
+      "section": "methodology",
+      "text": "minador, se procederá a sustentar con una presentación la investigación realizada. Los instrumentos usados o herramientas son ( Autodesk Revit, y Navisworks y Excel 2020). Para la aplicación de la metodología BIM se usará la siguiente técnica e instrumento: - Expediente técnico del proyecto: fue l utilizado para o btener información del proyecto"
+    },
+    "p50_1": {
+      "page": 50,
+      "section": "methodology",
+      "text": "36 Figura 12 Etapas de la Investigación Nota. Se visualiza las fases a seguir en la presente investigación para poder alcanzar los objetivos proyectados, el cual inicia con el modelamiento del expediente técnico utilizando herramienta Bim como el Revit, para luego identificar incompatibilidades en los planos, interferencias de las distintas"
+    },
+    "p45_1": {
+      "page": 45,
+      "section": "methodology",
+      "text": "CAPITULO III: MARCO METODOLOGICO 3.1. Tipo de Estudio y Nivel de Investigación El presente trabajo se trata de una investigación explicativo y correlacional; es explicativo debido a que e ste tipo de estudio permite explicar, comprender e interpretar el por qué ocurre un fenóme no y en qué condiciones. Con este tipo de investigación se busca"
+    },
+    "p73_1": {
+      "page": 73,
+      "section": "conclusions",
+      "text": "CONCLUSIONES Se concluye que, utilizando una nueva metodología de trabajo como el BIM, mejora la elaboración de los planos y por ende del presupuesto. Las interferencias y las incompatibilidades se pudieron corregir a nivel de expediente técnico utilizando la metodología BIM ya que se verificó en el Navisworks 48 interferencias y 33"
+    },
+    "p45_2": {
+      "page": 45,
+      "section": "methodology",
+      "text": "encontrar las causas del problema. y es correlacional porque nos permite medir el grado de asociación entre variables dependientes. El nivel de esta investigación s erá aprehensivo puesto que pretende analizar un problema actual con la implementación de BIM en una circun stancia y lugar determinado; y también el nivel de esta investigación es"
+    }
+  },
+  "stage_candidate": "observational_study",
+  "record_id": "hdl:20.500.12969/2525",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

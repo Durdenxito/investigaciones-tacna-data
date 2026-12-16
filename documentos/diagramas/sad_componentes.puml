@@ -1,0 +1,42 @@
+@startuml sad_componentes
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+[Dashboard web/] as W
+[API local scripts/] as S
+[Chat: servicios etl/] as C
+[Captura: research_pipeline] as E
+[Análisis: thesis_processing] as A
+[Publicación: progressive_analysis] as P
+[Ollama] as O
+artifact "JSON / CSV públicos\ncatálogo, dimensiones y ledger" as D
+database "catalogo.sqlite\n10 tablas persistentes" as B
+database "SQLite :memory:\nresearch, solo lectura" as M
+W --> D : descarga y valida
+W --> S : POST /api/chat, local
+S --> C
+C --> M : plan parametrizado
+C --> O : ruta y selección de citas
+C --> D : catálogo y evidencia
+E --> B
+E --> D
+A --> O
+A --> P
+P --> D
+@enduml

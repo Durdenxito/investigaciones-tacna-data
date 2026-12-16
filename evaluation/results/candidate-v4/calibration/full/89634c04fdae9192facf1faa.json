@@ -1,0 +1,94 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p59_1",
+      "execution": "p80_1",
+      "context": "p60_1",
+      "outcome": "p81_1",
+      "operation": null,
+      "contradiction": "p80_4"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 59,
+      "quote": "Marco metodológico Fase 1 Recopilación de Información - Elaboración de línea de base o diagnóstico inicial. - Búsqueda bibliográfica. - Obtención de: - Situación del proceso de fundición. - Normas, leyes y estándares SG-SST. Fase 2 Análisis de información recolectada - Brecha. - Identificación de riesgos y mapeo. - Medidas de control de riesgos. -",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "development_documented",
+      "page": 80,
+      "quote": "CONCLUSIONES Y RECOMENDACIONES 6.1 Conclusiones 1. Partimos de la premisa que, la presente investigación se iba realizar en una fundición amiga, que no contaba con ningún proceso ni sistema de gestión de seguridad; por lo tanto, era necesar io diseñar la e implementarla, a fin de estar acorde con las normas legales del país y de las exigencias",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 60,
+      "quote": "46 En esta fase detallamos los procesos de operación de la fundición “ Industrias Nieto” E.I.R.L., identificamos los insumos y materiales que se requiere para ello, los sistemas de co ntrol implementados, tipo de piezas fundidas producidas, información de la organización y del personal que la componen. Todo este trabajo es in situ, a fin de dar",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 81,
+      "quote": "67 4. Se observaron que los puntos críticos a implementar eran: - La manipulación con las arenas y otros materiales (Proceso de moldeo y desmoldeo) debido a la aspiración de los polvos. - Los trabajos de la fundición propiamente dicha y la colada del material fundido a los moldes por cercanía a altas temperaturas. - Estos hechos ameritaban, no",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 80,
+      "quote": "fundición. 3. Para efecto de tener un orden para el diseño e inicio del trabajo de investigación se tenía que conocer si existía un plano de distribución y un Flujograma del proceso que se desarrollaba, documentos que no existían. Esto ameritaba desarrollarlo; porque, solo así se puede ordenar la fundición y desarrollar nuevos proyectos de desarrollo.",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p59_1": {
+      "page": 59,
+      "section": "methodology",
+      "text": "Marco metodológico Fase 1 Recopilación de Información - Elaboración de línea de base o diagnóstico inicial. - Búsqueda bibliográfica. - Obtención de: - Situación del proceso de fundición. - Normas, leyes y estándares SG-SST. Fase 2 Análisis de información recolectada - Brecha. - Identificación de riesgos y mapeo. - Medidas de control de riesgos. -"
+    },
+    "p80_1": {
+      "page": 80,
+      "section": "conclusions",
+      "text": "CONCLUSIONES Y RECOMENDACIONES 6.1 Conclusiones 1. Partimos de la premisa que, la presente investigación se iba realizar en una fundición amiga, que no contaba con ningún proceso ni sistema de gestión de seguridad; por lo tanto, era necesar io diseñar la e implementarla, a fin de estar acorde con las normas legales del país y de las exigencias"
+    },
+    "p60_1": {
+      "page": 60,
+      "section": "methodology",
+      "text": "46 En esta fase detallamos los procesos de operación de la fundición “ Industrias Nieto” E.I.R.L., identificamos los insumos y materiales que se requiere para ello, los sistemas de co ntrol implementados, tipo de piezas fundidas producidas, información de la organización y del personal que la componen. Todo este trabajo es in situ, a fin de dar"
+    },
+    "p81_1": {
+      "page": 81,
+      "section": "conclusions",
+      "text": "67 4. Se observaron que los puntos críticos a implementar eran: - La manipulación con las arenas y otros materiales (Proceso de moldeo y desmoldeo) debido a la aspiración de los polvos. - Los trabajos de la fundición propiamente dicha y la colada del material fundido a los moldes por cercanía a altas temperaturas. - Estos hechos ameritaban, no"
+    },
+    "p80_4": {
+      "page": 80,
+      "section": "conclusions",
+      "text": "fundición. 3. Para efecto de tener un orden para el diseño e inicio del trabajo de investigación se tenía que conocer si existía un plano de distribución y un Flujograma del proceso que se desarrollaba, documentos que no existían. Esto ameritaba desarrollarlo; porque, solo así se puede ordenar la fundición y desarrollar nuevos proyectos de desarrollo."
+    }
+  },
+  "stage_candidate": "development_documented",
+  "record_id": "hdl:20.500.12510/4475",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

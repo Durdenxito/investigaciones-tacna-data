@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12969/607": {
+    "record_id": "hdl:20.500.12969/607",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "cd5cf19ea6e2751eb1f51759d019f5fc35ce9c1ec1a9090e0979584302c6d90b",
+    "pdf_pages": 98,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:38:20.938780+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "5673ed27fb0a69b92a265ca54c4492dd32d282620bc3b511308dbcb5192fb5ff",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 53,
+        "quote": "ologix 1200 . Estos si \ncuentan con puertos de salida para el control de máquinas eléctricas \ncon tensión y corriente alterna. M ás su cantidad es insuficiente para \natender los cursos de especialidad de la carrera.  \n El laboratorio de Automatización y Control de la Escuela Profesional \nde Ingeniería Electrónica cuenta con módulos de entrenamiento para \nel control automático eléctrico de máquinas eléctricas. \n El laboratorio de Automatización y Control de la Escuela Profesional \nde Ingeniería Electrónica no cuenta con módulos de entrenamiento \npara el control electrónico de máquinas eléctricas rotativas. \n Del análisis, se prop uso implementar e instalar  04 módulos de \nentrenamiento para el control automático electrónico de máquinas \neléctricas rotativas con características de accionamiento de tensión y \ncorriente alterna.  \n Diseñar e implementar 04 módulos de entrenamiento con \nc",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 79,
+        "quote": "CONCLUSIONES \n \n Se concretó el diseño e implementación de los módulos con PLC  \nLOGO! Siemens, de acuerdo al objetivo propuesto. \n Se verificó la operatividad de los  04 módulos de entrenamiento para \nel control automático ele ctrónico de máquinas eléctricas, lo que \npermitirá que la carrera de ingeniería electrónica de la Universidad \nPrivada de Tacna esté en condiciones de complementar la formación \nteórico práctico de los alumnos de pregrado  en la especialidad de \nautomatización y control de procesos industriales. \n Se ha mejorado las prestaciones del laboratorio de máquinas \neléctricas de la  carrera de ingeniería electrónica, mediante la \nintegración de módulos de entrenamiento para el control de máquinas \neléctricas con características de alimentación alterna. \n El desarrollo de experiencias de laboratorio con los módulos de \nentrenamiento, permitió verificar la facilidad en ",
+        "section": "conclusions",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 79,
+        "quote": "la configuración, \nprogramación y la operación  de procesos de planteados. \n Se implementó el arranque delta estrella, ampliamente utilizado en la \nindustria, como ejemplo principal demostrando la versatilidad de los \ndispositivos. Al utilizar e l programa de la aplicación en lenguaje \nLADDER se pudo modificar cualquier instrucción al instante, ya que el \nPLC LOGO lo compila como formato FUP el cual podrá ser modificado \nen pantalla con la botonera. \n \n \n \n  ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 78,
+        "quote": "64 \n \n4.4.1 Evaluación de la operatividad de los módulos de entrenamiento \n Al momento de implementar el módulo hemos podido darnos cuenta \nque nos faltaban elementos de conexión por lo que hemos tenido que \ncomplementar con ciertos dispositivos. \n El modo de alimentación de los LOGO!  en la presente investigación \nes de 230 voltios, no se hizo énfasis en la alimentación de 12v DC y \n24v DC. \n Al armar el módulo de inversión de giro nos damos cuenta que  si \nconectamos el relé térmico tendríam os mucha cantidad de \nconexiones. Por lo que se analizó la necesidad de tener un relé \ntérmico para este módulo en específico y se llegó a la conclusió n de \nque no se requiere ya que la exigencia de los motores en el laboratorio \nno supondrían un riesgo a los mismos. \n Al probar la botonera del PLC LOGO! nos damos cuenta de que si ya \ntenemos un programa en dicho PLC puede ser modificado media",
+        "section": "methodology",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

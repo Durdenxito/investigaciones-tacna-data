@@ -1,0 +1,46 @@
+@startuml sad_secuencia_chat
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+actor Usuario as U
+participant "ChatHandler" as H
+participant "ResearchChatService" as C
+participant "Ollama" as O
+participant "ResearchQueryService" as Q
+database "ResearchDataStore\nSQLite :memory:" as D
+U -> H : POST /api/chat
+H -> H : validar entrada y disponibilidad
+H -> C : ChatRuntime.ask(...)
+alt Saludo o bloqueo inmediato
+ C --> H : respuesta determinista
+else Pregunta del dominio
+ C -> O : proponer ruta y plan restringido
+ O --> C : JSON del esquema
+ C -> C : validate_route + validar filtros
+ C -> Q : execute(plan)
+ Q -> D : SELECT parametrizado
+ D --> Q : filas y evidencia compatible
+ Q --> C : agregados y fuentes
+ opt Petición de evidencia
+  C -> O : seleccionar IDs de citas permitidas
+  O --> C : selección de evidencia
+ end
+ C --> H : cifras o citas construidas en Python
+end
+H --> U : JSON de respuesta
+@enduml

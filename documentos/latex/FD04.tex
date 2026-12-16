@@ -16,7 +16,7 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
-\hypersetup{pdftitle={Dashboard de investigación — Documento de Arquitectura de Software},pdfauthor={Enzo Leonel Laqui Luyo}}
+\hypersetup{pdftitle={Dashboard de investigación — Documento de Arquitectura de Software},pdfauthor={Enzo Leonel Laqui Luyo (2022073907); RICHARD ALEXIS PODESTA CONDORI (2022075743)}}
 \begin{document}
 \begin{titlepage}\centering
 \includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
@@ -31,11 +31,11 @@
 \vspace{0.8cm}
 {\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
 \vspace{0.65cm}
-{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+{\fontsize{16}{20}\selectfont Docente: Ing. PATRICK CUADROS QUIROGA\par}
 \vspace{0.65cm}
 {\fontsize{16}{20}\selectfont Integrantes:\par}
 \vspace{0.25cm}
-{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par RICHARD ALEXIS PODESTA CONDORI (2022075743)\par}
 \vfill
 {\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
 \end{titlepage}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Arquitectura de Software\par}
 \vspace{0.5cm}
-Versión 2.0\par
+Versión 3.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
+3.0 & E. Laqui / R. Podesta & Pendiente & Pendiente & 15/12/2026 & Arquitectura implementada \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 15/12/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -67,403 +67,369 @@ Documento académico basado en la versión implementada al 11/11/2026. La revisi
 \clearpage
 
 
-\section*{1. Introducción}
-\addcontentsline{toc}{section}{1. Introducción}
+\section*{1. INTRODUCCIÓN}
+\addcontentsline{toc}{section}{1. INTRODUCCIÓN}
 
-\subsection*{1.1. Propósito}
-\addcontentsline{toc}{subsection}{1.1. Propósito}
+\subsection*{1.1. Propósito (Diagrama 4+1)}
+\addcontentsline{toc}{subsection}{1.1. Propósito (Diagrama 4+1)}
 
-Documentar la arquitectura implementada mediante vistas 4+1 y distinguirla del modelo de datos. La interfaz web tiene prioridad; Power BI consume las mismas claves y tablas.\par
+Documentar el Dashboard de investigación tal como está programado, mediante vistas 4+1 y un modelo específico de plataforma. El sistema integra un ETL bibliográfico, análisis documental con modelos preentrenados, publicación progresiva, un dashboard estático y un chatbot de ejecución local. El SRS describe el problema y el comportamiento; este SAD identifica los módulos, contratos, almacenamiento y procesos que los realizan.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_vistas.png}
+\caption{Vistas de la arquitectura implementada}\end{figure}
 
 \subsection*{1.2. Alcance}
 \addcontentsline{toc}{subsection}{1.2. Alcance}
 
-Se integran los repositorios de UNJBG y UPT. OAI-PMH se complementa con el listado y las fichas HTML de UPT. El catálogo completo disponible se conserva y la selección Tacna se publica como una proyección.\par
+Se inspeccionaron etl/, web/, scripts/, colab/, data/, tests/, evaluation/ y .github/workflows/. La implementación utiliza Python, JavaScript sin framework de interfaz, archivos JSON y CSV, SQLite y Ollama. El sitio público se sirve mediante GitHub Pages y el chat mediante un servidor local separado. Power BI conserva consultas y medidas como consumidor complementario.\par
 
-\subsection*{1.3. Restricciones y cobertura}
-\addcontentsline{toc}{subsection}{1.3. Restricciones y cobertura}
+La carpeta contiene diagramas anteriores de una propuesta Azure, pero no contiene Dockerfile, configuración de App Service, infraestructura declarativa ni adaptador Azure de persistencia. Por fidelidad al programa, no se representa Azure Websites como un despliegue implementado ni un contenedor conjunto de aplicación y modelo. Ese objetivo requiere trabajo posterior. Tampoco se incorpora como existente una base relacional para categorías y evidencias que actualmente se publican en archivos.\par
 
-Las fuentes externas pueden fallar. La captura inicial integrada conserva UNJBG histórica filtrada por Tacna y UPT completa; el manifiesto declara esa diferencia. La actualización en vivo exige completar ambas fuentes antes de publicar. La institución del repositorio no prueba ubicación del estudio ni afiliación de cada autor.\par
+\subsection*{1.3. Definición, siglas y abreviaturas}
+\addcontentsline{toc}{subsection}{1.3. Definición, siglas y abreviaturas}
 
-\section*{2. Decisiones arquitectónicas}
-\addcontentsline{toc}{section}{2. Decisiones arquitectónicas}
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Término} & \textbf{Significado en la implementación} \\ \hline\endhead
+ETL & Extracción, transformación y carga de metadatos y resultados. \\ \hline
+CIM, PIM, PSM & Descripción del problema, modelo independiente de plataforma y modelo específico de plataforma. El SRS corresponde a los dos primeros niveles; este documento concreta el tercero. \\ \hline
+Handle & Identificador persistente del documento. El sistema utiliza claves canónicas, normalmente con prefijo hdl:. \\ \hline
+OAI-PMH & Protocolo de recolección de metadatos de los repositorios universitarios. \\ \hline
+OCR & Recuperación de texto de páginas insuficientemente legibles mediante extracción nativa. \\ \hline
+Ollama & Servicio local de inferencia. Ejecuta Qwen2.5:7b-instruct y embeddinggemma; no constituye entrenamiento propio sobre el catálogo. \\ \hline
+Ledger, snapshot y manifiesto & Análisis individuales con evidencia, resumen compacto y descripción de versiones e integridad de lo publicado. \\ \hline
+PK y FK & Clave primaria y clave foránea del esquema relacional. \\ \hline
+Frontera, control, entidad & Acceso externo, coordinación del caso y estructuras de información. Son responsabilidades; no convierten todos los módulos funcionales en clases. \\ \hline
+\end{longtable}
+\endgroup
 
-\subsection*{2.1. Subsistemas}
-\addcontentsline{toc}{subsection}{2.1. Subsistemas}
+\subsection*{1.4. Organización del documento}
+\addcontentsline{toc}{subsection}{1.4. Organización del documento}
 
-El ETL usa extracción compartida OAI-PMH, complemento HTML UPT, normalización, validación y publicación. La web estática consume modelo\_web.json y reconstruye una fila por hecho. Power BI importa los CSV relacionados de data/estrella. No hay servidor de aplicación propio.\par
+Se presentan prioridades y restricciones; escenarios y vistas lógicas; secuencias, objetos, clases y datos; estructura de desarrollo y componentes; procesos y despliegue real; y escenarios de calidad. La vista física distingue la base persistente, la proyección en memoria del chat y los archivos de categorías y evidencia. Los nombres técnicos corresponden a archivos, clases o funciones existentes.\par
 
-\subsection*{2.2. Contrato compartido}
-\addcontentsline{toc}{subsection}{2.2. Contrato compartido}
+\section*{2. OBJETIVOS Y RESTRICCIONES ARQUITECTONICAS}
+\addcontentsline{toc}{section}{2. OBJETIVOS Y RESTRICCIONES ARQUITECTONICAS}
 
-Las claves de universidad, año, madurez y registro son comunes a SQLite, CSV y JSON. Los puentes de autores y materias no expanden la tabla central. El CSV antiguo conserva ocho columnas para compatibilidad.\par
+\subsection*{2.1. Priorización de requerimientos}
+\addcontentsline{toc}{subsection}{2.1. Priorización de requerimientos}
 
-\subsection*{2.3. Reglas verificables}
-\addcontentsline{toc}{subsection}{2.3. Reglas verificables}
+La prioridad alta corresponde a integridad, trazabilidad y diferenciación entre información pendiente y conclusión sustentada. La recolección bibliográfica y el análisis de tesis son procesos independientes: ejecutar la actualización semanal no ejecuta el modelo sobre todo el catálogo.\par
 
-Un identificador es Handle o URL canónica; no el título. La fecha de publicación conserva su precisión y valor original. La clasificación indica evidencia textual, no implementación real. Una ausencia de coincidencias no se denomina teoría en la web.\par
+\subsubsection*{2.1.1. Requerimientos Funcionales}
+\addcontentsline{toc}{subsubsection}{2.1.1. Requerimientos Funcionales}
 
-\section*{3. Representación mediante vistas 4+1}
-\addcontentsline{toc}{section}{3. Representación mediante vistas 4+1}
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{ID del SRS} & \textbf{Realización en el programa} & \textbf{Prioridad} \\ \hline\endhead
+RF01, RF02 & Captura UNJBG/UPT, normalización por identificador y proyección con mención de Tacna. & Alta \\ \hline
+RF03–RF06, RF10, RF11 & Seis vistas, filtros, gráficos, catálogo y exportación en web/. & Alta \\ \hline
+RF07–RF09 & Extracción documental, recuperación de pasajes, auditoría de aplicación y clasificación metodológica con evidencia. & Alta \\ \hline
+RF12, RF13 & Workflows de catálogo, checkpoints reanudables y publicación progresiva. & Alta \\ \hline
+RF14, RF15 & Chat local con planes restringidos, agregación determinista y citas guardadas. No está publicado como servicio en Pages. & Media \\ \hline
+\end{longtable}
+\endgroup
 
-\subsection*{3.1. Escenarios}
-\addcontentsline{toc}{subsection}{3.1. Escenarios}
+\subsubsection*{2.1.2. Requerimientos No Funcionales – Atributos de Calidad}
+\addcontentsline{toc}{subsubsection}{2.1.2. Requerimientos No Funcionales – Atributos de Calidad}
 
-El visitante consulta seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo. Selecciona universidad, año, mes, día y señales, busca texto, lee el resumen completo y abre el documento original. Los filtros mantienen el mismo estado al cambiar de reporte. El mantenedor revisa la cobertura y ejecuta la actualización. El docente consulta los entregables reproducibles.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{ID del SRS} & \textbf{Decisión implementada} & \textbf{Prioridad} \\ \hline\endhead
+RNF01, RNF08 & Validación de referencias y grano, publicación de conjuntos válidos y conteos independientes de los puentes. & Alta \\ \hline
+RNF02, RNF05 & Fuente, páginas, firmas y huella documental; estados de cobertura diferenciados. & Alta \\ \hline
+RNF03, RNF04 & Navegación compartida y contraíble, diseño adaptable, controles accesibles y texto seguro. & Alta \\ \hline
+RNF06 & Plan permitido, consultas parametrizadas, modelo sin herramientas de ejecución y acceso local al servidor. & Alta \\ \hline
+RNF07 & Checkpoint por tesis y comprobaciones de compatibilidad antes de reutilizar. & Alta \\ \hline
+\end{longtable}
+\endgroup
 
-\subsection*{3.2. Vista lógica y datos}
-\addcontentsline{toc}{subsection}{3.2. Vista lógica y datos}
+\subsection*{2.2. Restricciones}
+\addcontentsline{toc}{subsection}{2.2. Restricciones}
 
-\subsubsection*{3.2.1. Clases de diseño: responsabilidades}
-\addcontentsline{toc}{subsubsection}{3.2.1. Clases de diseño: responsabilidades}
+Las fuentes pueden omitir campos, fallar durante la paginación u ofrecer PDF ilegibles. UPT se completa mediante listado y fichas HTML además de OAI-PMH. La escuela y facultad proceden de datos expresos y correspondencias verificadas en academic\_units.json, no del tema del trabajo.\par
 
-El diseño separa presentación web, procesamiento ETL y contrato compartido. Los elementos marcados como módulo agrupan funciones existentes; Cliente y Pagina son clases Python. Los DTO y las entidades describen estructuras de datos. Esta notación no presupone una implementación orientada a objetos ni un MVC estricto.\par
+El análisis genera un índice de texto del documento y recupera pasajes pertinentes. El modelo generativo no lee necesariamente cada página. Una ausencia de evidencia no demuestra que nunca hubiera aplicación. Los modelos son preentrenados y utilizados mediante inferencia; no se presenta un entrenamiento o ajuste fino propio.\par
+
+El servidor de chat está limitado a la máquina local y no inicia Ollama al arrancar. El modo --ram configura inferencia en CPU; los pesos existentes están en el disco D del entorno del usuario. El programa no implementa autenticación pública multiusuario ni persistencia de conversaciones. No se infiere un acuerdo de disponibilidad ni un tiempo garantizado de respuesta.\par
+
+La publicación del catálogo prepara y valida archivos en un directorio temporal y luego reemplaza cada salida. No implementa una transacción única con reversión de todos los archivos ante un fallo de disco a mitad del reemplazo. La publicación Git agrupa los cambios en un commit y la lectura de análisis comprueba el manifiesto, pero no debe confundirse con una transacción relacional global.\par
+
+\section*{3. REPRESENTACIÓN DE LA ARQUITECTURA DEL SISTEMA}
+\addcontentsline{toc}{section}{3. REPRESENTACIÓN DE LA ARQUITECTURA DEL SISTEMA}
+
+\subsection*{3.1. Vista de Caso de uso}
+\addcontentsline{toc}{subsection}{3.1. Vista de Caso de uso}
+
+CU01 y CU02 consumen el catálogo y evidencia publicados. CU03 analiza documentos en un entorno con modelos disponibles. CU04 recolecta y publica un catálogo coherente. CU05 consulta resultados existentes; una pregunta no lanza por defecto un nuevo análisis de tesis. Los perfiles del SRS no son cuentas gestionadas por la aplicación.\par
+
+\subsubsection*{3.1.1. Diagramas de Casos de uso}
+\addcontentsline{toc}{subsubsection}{3.1.1. Diagramas de Casos de uso}
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/clases_diseno.png}
-\caption{Clases de diseño: responsabilidades y colaboración}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_casos.png}
+\caption{Escenarios y actores de la implementación}\end{figure}
 
-DashboardWeb coordina carga y presentación; TacnaData reconstruye los registros, filtra y calcula indicadores. EjecutorETL coordina Recolector y ModeloDatos. Recolector usa OAI-PMH y el complemento HTML UPT con Cliente y Pagina. ModeloDatos valida y publica el modelo; web y ETL se comunican por archivos, sin llamadas directas entre procesos.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Caso} & \textbf{Objetos participantes y resultado} \\ \hline\endhead
+CU01 Consultar & app.js coordina carga; core.js reconstruye y filtra registros; categories.js y analysis.js incorporan dimensiones; charts.js representa gráficos. \\ \hline
+CU02 Abrir ficha & La interfaz localiza la investigación, presenta sus metadatos y obtiene la evidencia compatible del fragmento público correspondiente. \\ \hline
+CU03 Revisar & process\_document coordina adquisición, recuperación de texto, recuperación de pasajes, auditoría y metodología. Guarda assessment.json antes de continuar. \\ \hline
+CU04 Actualizar & research\_pipeline.py completa ambas fuentes, construye y valida el modelo y lo publica conservando resultados compatibles. \\ \hline
+CU05 Preguntar & ChatRuntime usa ResearchChatService; ResearchQueryService ejecuta el plan y ResearchDataStore aporta registros y evidencia. Python construye cantidades y citas. \\ \hline
+\end{longtable}
+\endgroup
 
-\subsubsection*{3.2.2. Clases de diseño: entidades}
-\addcontentsline{toc}{subsubsection}{3.2.2. Clases de diseño: entidades}
+\subsection*{3.2. Vista Lógica}
+\addcontentsline{toc}{subsection}{3.2. Vista Lógica}
+
+\subsubsection*{3.2.1. Diagrama de Subsistemas (paquetes)}
+\addcontentsline{toc}{subsubsection}{3.2.1. Diagrama de Subsistemas (paquetes)}
+
+La separación real agrupa captura y modelado, análisis documental, publicación y consulta. La organización es modular y mayormente funcional, sin suponer MVC. Los paquetes del diagrama se identifican por sus directorios y responsabilidades reales.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/clases_entidades.png}
-\caption{Clases de diseño: entidades y cardinalidades}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_paquetes.png}
+\caption{Subsistemas y directorios}\end{figure}
 
-RegistroInvestigacion conserva el catálogo y HechoRegistro mantiene el grano de un registro. Universidad, Anio y NivelMadurez permiten su análisis. Autoria y AsignacionMateria resuelven las asociaciones sin duplicar hechos. MencionAutor conserva una mención por registro y posición, sin identificar personas por el nombre. Los detalles y el mapeo a código y tablas están en docs/diagrama\_clases\_diseno.md.\par
+\subsubsection*{3.2.2. Diagrama de Secuencia (vista de diseño)}
+\addcontentsline{toc}{subsubsection}{3.2.2. Diagrama de Secuencia (vista de diseño)}
 
-\subsubsection*{3.2.3. Modelo dimensional y diccionario}
-\addcontentsline{toc}{subsubsection}{3.2.3. Modelo dimensional y diccionario}
-
-\subsection*{Modelo de datos implementado}
-\addcontentsline{toc}{subsection}{Modelo de datos implementado}
-
-El catálogo normalizado alimenta una estrella de conteo. El grano es un registro público identificado por Handle o URL canónica cuando no hay Handle. Autores son menciones conservadas; sus nombres no prueban identidad personal.\par
-
-El modelo conserva 9312 registros y publica 7683 menciones de Tacna. Generación del modelo: 2026-11-11T07:46:31.611022+00:00. Este momento no sustituye la fecha de publicación ni de extracción de cada fuente.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|>{\raggedright\arraybackslash}p{3.31cm}|}
-\hline
-\textbf{Universidad} & \textbf{Catálogo conservado} & \textbf{Selección Tacna} & \textbf{Cobertura declarada} \\ \hline\endhead
-UNJBG & 4016 & 4016 & captura\_historica\_filtrada\_tacna \\ \hline
-UPT & 5296 & 3667 & catalogo\_completo\_captura \\ \hline
-\end{longtable}
-\endgroup
-
-La captura histórica UNJBG está filtrada; no se compara su catálogo total con el catálogo completo UPT. Ambas selecciones web usan la misma regla de mención de Tacna.\par
-
-\subsubsection*{Estrella compartida}
-\addcontentsline{toc}{subsubsection}{Estrella compartida}
+La actualización bibliográfica, el procesamiento documental y la consulta conversacional tienen secuencias independientes y cooperan mediante identificadores y artefactos publicados.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/estrella.png}
-\caption{Estrella de conteo compartida}\end{figure}
-
-FactRegistro tiene una fila por registro\_id. DimUniversidad, DimAnio y DimMadurez filtran el hecho mediante claves. El catálogo DimRegistro aporta título, resumen, fechas y procedencia. Los puentes conservan autores y materias sin multiplicar las filas del hecho.\par
-
-\subsubsection*{Base normalizada}
-\addcontentsline{toc}{subsubsection}{Base normalizada}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_secuencia_etl.png}
+\caption{Secuencia de actualización del catálogo}\end{figure}
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
-\caption{Modelo normalizado y puentes}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_secuencia_analisis.png}
+\caption{Secuencia de análisis documental y publicación}\end{figure}
 
-Repositorio pertenece a universidad; registro pertenece a repositorio. Las asociaciones de autor y materia usan claves compuestas. SQLite valida claves foráneas; los CSV relacionados y el JSON conservan los mismos identificadores.\par
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_secuencia_chat.png}
+\caption{Secuencia del chat local}\end{figure}
 
-\subsubsection*{Diccionario generado}
-\addcontentsline{toc}{subsubsection}{Diccionario generado}
+quality\_gate.require\_gate impide continuar con una configuración incompatible con la evaluada. processing\_signature incluye código, modelos y entorno; la política de análisis permite comprobar compatibilidad de resultados entre entornos. research\_dimensions mantiene una firma separada para la categorización metodológica. Si el documento no cambió y solo faltan categorías vigentes, se completa esa parte conservando el resultado de aplicación compatible.\par
 
-\subsubsection*{dim\_universidad}
-\addcontentsline{toc}{subsubsection}{dim\_universidad}
+\subsubsection*{3.2.3. Diagrama de Colaboración (vista de diseño)}
+\addcontentsline{toc}{subsubsection}{3.2.3. Diagrama de Colaboración (vista de diseño)}
 
-Filas: 2.\par
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_colaboracion.png}
+\caption{Colaboración numerada del procesamiento documental}\end{figure}
+
+Las invocaciones numeradas describen funciones y módulos reales. El publicador y el flujo del catálogo no comparten una memoria ni una transacción de base de datos; coordinan cambios por identificador, revisión de fuente y versión de publicación.\par
+
+\subsubsection*{3.2.4. Diagrama de Objetos}
+\addcontentsline{toc}{subsubsection}{3.2.4. Diagrama de Objetos}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_objetos.png}
+\caption{Instancias y estructuras participantes}\end{figure}
+
+RepositoryClient y el manejador HTTP del servidor representan fronteras. ChatRuntime y los servicios de consulta son controles. Las investigaciones, resultados y pasajes son estructuras de entidad. El diagrama muestra una ejecución ilustrativa sin asignar un resultado ficticio a una tesis real. Las sesiones de conversación pertenecen a memoria y no a una tabla persistente.\par
+
+\subsubsection*{3.2.5. Diagrama de Clases}
+\addcontentsline{toc}{subsubsection}{3.2.5. Diagrama de Clases}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_clases.png}
+\caption{Clases implementadas y módulos funcionales}\end{figure}
+
+ResearchDataStore, ResearchQueryService, ResearchChatService, ChatRuntime y RepositoryClient son clases existentes. research\_model y thesis\_processing son módulos de funciones y aparecen con ese estereotipo. Los elementos Registro, Resultado y Pasaje describen estructuras de datos, no clases Python inventadas.\par
+
+El ETL transforma colecciones y publica contratos; por ello se representan dependencias y flujos, además de asociaciones. No se agregan operaciones de mantenimiento de tesis originales ni clases de negocio ajenas al alcance. Las responsabilidades de frontera, control y entidad adaptan el análisis al ETL y no implican una reescritura orientada a objetos.\par
+
+\subsubsection*{3.2.6. Diagrama de Base de datos (relacional o no relacional)}
+\addcontentsline{toc}{subsubsection}{3.2.6. Diagrama de Base de datos (relacional o no relacional)}
+
+data/catalogo.sqlite es generado por publish\_research\_model en etl/research\_model.py. Su grano es una investigación por registro\_id y contiene diez tablas. La web consume su representación JSON; no abre directamente SQLite. Los CSV de data/estrella/ usan alias como dim\_registro y fact\_registro, que no son tablas adicionales de la base.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_fisico_catalogo.png}
+\caption{Esquema relacional persistente del catálogo}\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_fisico_estrella.png}
+\caption{Hecho y dimensiones de la base persistente}\end{figure}
+
+La tabla madurez conserva señales textuales heredadas. No representa el resultado documental application\_status ni acredita producción real. La fecha original y su precisión permanecen en registros; no se inventan meses o días. Los puentes de autores y materias evitan convertir relaciones múltiples en investigaciones adicionales.\par
+
+\subsubsection*{3.2.7. Diagrama físico y tablas de la base de datos}
+\addcontentsline{toc}{subsubsection}{3.2.7. Diagrama físico y tablas de la base de datos}
+
+Este apartado amplía la plantilla e identifica el almacenamiento real. El esquema completo, leído de SQLite, se adjunta en esquema\_fisico\_actual.sql. Las relaciones que no se declaran como FK no se presentan como restricciones implementadas.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Tabla persistente} & \textbf{Claves y columnas principales} & \textbf{Concepto del SRS} \\ \hline\endhead
+universidades & PK universidad\_id TEXT; sigla, nombre TEXT. & Universidad. \\ \hline
+repositorios & PK repositorio\_id TEXT; FK universidad\_id; url TEXT. & Repositorio de procedencia. \\ \hline
+anios & PK anio\_id INTEGER; nombre TEXT. El valor 0 identifica año no conocido. & Agrupación anual. \\ \hline
+madurez & PK madurez\_id TEXT; nombre TEXT; orden INTEGER. & Señal preliminar heredada, distinta de la revisión documental. \\ \hline
+registros & PK registro\_id; FK repositorio\_id; handle, titulo, abstract, enlace y campos bibliográficos, de fecha y clasificación heredada. & Investigación y periodo de publicación. \\ \hline
+hechos & PK y FK registro\_id; FK universidad\_id, anio\_id, madurez\_id; menciona\_tacna, coincide\_titulo, coincide\_resumen, coincide\_materias INTEGER. & Grano y selección de investigaciones. \\ \hline
+autores & PK autor\_id TEXT; nombre, nombre\_normalizado y orcid TEXT. & Mención de autoría. \\ \hline
+materias & PK materia\_id TEXT; nombre, esquema y codigo TEXT. & Tema o clasificación declarada. \\ \hline
+registro\_autor & PK compuesta registro\_id, autor\_id; ambas FK; orden INTEGER. & Autoría de cada investigación. \\ \hline
+registro\_materia & PK compuesta registro\_id, materia\_id; ambas FK. & Temas de cada investigación. \\ \hline
+\end{longtable}
+\endgroup
+
+Los campos restantes de registros son fecha\_original, fecha\_publicacion, anio\_id, precision\_fecha, estado\_fecha, fecha\_ingreso\_repositorio, fecha\_extraccion, metodo, fuente, madurez\_id, regla, evidencia, version\_reglas y fecha\_clasificacion. anio\_id es INTEGER; el resto es TEXT. En registros solo repositorio\_id tiene FK declarada; las FK de año y madurez están en hechos. El anexo SQL conserva exactamente nombres, tipos y restricciones existentes.\par
+
+ResearchDataStore construye una segunda base SQLite en memoria con la tabla research. Después de cargarla activa PRAGMA query\_only=ON. No es un almacén histórico ni una base compartida por el ETL y el chat. Sus filas combinan catálogo, dimensiones académicas y resultados mediante record\_id.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_fisico_chat.png}
+\caption{Proyección física en memoria del chatbot}\end{figure}
+
+research contiene record\_id, title, abstract, subjects, university, publication\_year, url, faculty, school, program, degree\_level, purpose, approach, contribution, execution\_start\_year, execution\_end\_year, application\_status, processing\_status, categorization\_status y review\_status. Los tres campos terminados en \_year son INTEGER; los demás son TEXT. La sentencia actual no declara PK ni FK para esta proyección; su unicidad procede de la colección de registros antes de insertarla.\par
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
 \hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-universidad\_id & texto \\ \hline
-sigla & texto \\ \hline
-nombre & texto \\ \hline
+\textbf{Información del SRS no persistida en esas tablas} & \textbf{Artefacto existente y acceso} \\ \hline\endhead
+Procedencia académica & academic\_dimensions.json y su versión comprimida; academic\_metadata.json conserva enriquecimiento de origen y academic\_units.json las correspondencias verificadas. \\ \hline
+Resultado, metodología y ejecución & assessment.json en el almacén de análisis; resumen en analysis\_snapshot.json y exportaciones research\_features.csv y analysis\_features.csv. \\ \hline
+Evidencia y ubicación & Pasajes de cada resultado; colección pública data/analysis/records/ dividida por fragmentos; exportación research\_evidence.csv. \\ \hline
+Vigencia e integridad & analysis\_manifest.json registra revisión del snapshot y de los fragmentos; cada análisis conserva firmas y huella del documento. \\ \hline
+Continuidad de procesamiento & Checkpoints por identificador en Drive; PDF, páginas extraídas e índices permanecen en la caché del entorno de procesamiento mientras exista. \\ \hline
+Conversación & Sesiones en memoria de ChatRuntime con caducidad; no existe tabla persistente de mensajes ni historial público de conversaciones. \\ \hline
 \end{longtable}
 \endgroup
 
-\subsubsection*{repositorio}
-\addcontentsline{toc}{subsubsection}{repositorio}
+El modelo lógico del SRS no exige que toda entidad sea una tabla. Aquí se explicita el mapeo real: investigación y temas son relacionales; revisión, metodología y evidencia son estructuras publicadas; preguntas y sesiones son transitorias. No se introducen tablas nuevas para hacer coincidir artificialmente el diagrama con una base que el programa no crea.\par
 
-Filas: 2.\par
+\subsection*{3.3. Vista de Implementación (vista de desarrollo)}
+\addcontentsline{toc}{subsection}{3.3. Vista de Implementación (vista de desarrollo)}
+
+\subsubsection*{3.3.1. Diagrama de arquitectura software (paquetes)}
+\addcontentsline{toc}{subsubsection}{3.3.1. Diagrama de arquitectura software (paquetes)}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_paquetes_desarrollo.png}
+\caption{Paquetes según el entorno de desarrollo}\end{figure}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
 \hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-repositorio\_id & texto \\ \hline
-universidad\_id & texto \\ \hline
-url & texto \\ \hline
+\textbf{Directorio} & \textbf{Responsabilidad y archivos representativos} \\ \hline\endhead
+etl/ & research\_pipeline.py orquesta; repository\_metadata.py y oai\_metadata.py extraen; research\_model.py modela y publica; research\_features.py integra dimensiones; academic\_metadata.py enriquece. \\ \hline
+etl/ & thesis\_catalog.py adquiere; thesis\_processing.py coordina; thesis\_ocr.py recupera texto; thesis\_sections.py y thesis\_retrieval.py preparan pasajes; application\_assessment.py audita; research\_dimensions.py clasifica metodología. \\ \hline
+etl/ & progressive\_analysis.py publica resultados; quality\_gate.py valida vigencia; research\_data\_store.py, research\_query\_service.py, research\_chat\_service.py y research\_chat\_policy.py realizan la consulta asistida. \\ \hline
+web/ & index.html, styles.css, app.js, core.js, categories.js, analysis.js, charts.js y chat.js. Presentación estática y panel de conversación opcional. \\ \hline
+scripts/ & research\_chat\_server.py contiene ChatRuntime, servidor HTTP y API local. \\ \hline
+colab/ & Notebook de preparación; session\_runner.py reanuda y procesa; github\_publisher.py publica lotes; model\_verification.py verifica modelos. \\ \hline
+data/ & Captura normalizada, catálogo, estrella, SQLite, dimensiones y resultados públicos. No incluye todos los PDF originales. \\ \hline
+.github/workflows/ & Actualización del catálogo y categorías, comprobaciones del modelo y producción documental. \\ \hline
+tests/ y evaluation/ & Pruebas automáticas y evaluaciones con resultados; no participan como pantallas del usuario. \\ \hline
+powerquery/ y dax/ & Consultas y medidas del consumidor Power BI. \\ \hline
+documentos/ & Plantillas, texto de informes, PlantUML, imágenes, Word, PDF y generadores. \\ \hline
 \end{longtable}
 \endgroup
 
-\subsubsection*{dim\_anio}
-\addcontentsline{toc}{subsubsection}{dim\_anio}
+En el repositorio público, docs/ aloja la copia desplegada por Pages. En el directorio de trabajo también hay guías en docs/; no se consideran carpetas intercambiables ni un segundo módulo funcional.\par
 
-Filas: 24.\par
+\subsubsection*{3.3.2. Diagrama de arquitectura del sistema (Diagrama de componentes)}
+\addcontentsline{toc}{subsubsection}{3.3.2. Diagrama de arquitectura del sistema (Diagrama de componentes)}
 
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-anio\_id & entero \\ \hline
-nombre & texto \\ \hline
-\end{longtable}
-\endgroup
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_componentes.png}
+\caption{Componentes y contratos implementados}\end{figure}
 
-\subsubsection*{dim\_madurez}
-\addcontentsline{toc}{subsubsection}{dim\_madurez}
+modelo\_web.json representa el catálogo en estrella; academic\_dimensions.json aporta procedencia; analysis\_snapshot.json resume revisiones; analysis\_manifest.json controla integridad y versiones; data/analysis/records/ conserva citas. El CSV compatible mantiene titulo, autores, anio, abstract, enlace, materias, universidad y nivel\_madurez. Esa última columna es heredada y no sustituye la clasificación documental.\par
 
-Filas: 4.\par
+El servidor implementa GET /api/chat/status y POST /api/chat. La petición contiene una pregunta y opcionalmente un identificador de sesión. El servicio clasifica la consulta como investigación, concepto admitido o fuera de contexto. El modelo propone un plan restringido; ResearchQueryService usa SQL parametrizado. Python produce estadísticas y, para evidencia, incorpora pasajes guardados seleccionados por identificador. El modelo no puede ejecutar SQL libre ni comandos.\par
 
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-madurez\_id & texto \\ \hline
-nombre & texto \\ \hline
-orden & entero \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{dim\_registro}
-\addcontentsline{toc}{subsubsection}{dim\_registro}
-
-Filas: 9312.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-registro\_id & texto \\ \hline
-handle & texto \\ \hline
-repositorio\_id & texto \\ \hline
-titulo & texto \\ \hline
-abstract & texto \\ \hline
-enlace & texto \\ \hline
-fecha\_original & texto \\ \hline
-fecha\_publicacion & texto \\ \hline
-anio\_id & entero \\ \hline
-precision\_fecha & texto \\ \hline
-estado\_fecha & texto \\ \hline
-fecha\_ingreso\_repositorio & texto \\ \hline
-fecha\_extraccion & texto \\ \hline
-metodo & texto \\ \hline
-fuente & texto \\ \hline
-madurez\_id & texto \\ \hline
-regla & texto \\ \hline
-evidencia & texto \\ \hline
-version\_reglas & texto \\ \hline
-fecha\_clasificacion & texto \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{fact\_registro}
-\addcontentsline{toc}{subsubsection}{fact\_registro}
-
-Filas: 9312.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-registro\_id & texto \\ \hline
-universidad\_id & texto \\ \hline
-anio\_id & entero \\ \hline
-madurez\_id & texto \\ \hline
-menciona\_tacna & booleano \\ \hline
-coincide\_titulo & booleano \\ \hline
-coincide\_resumen & booleano \\ \hline
-coincide\_materias & booleano \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{dim\_autor}
-\addcontentsline{toc}{subsubsection}{dim\_autor}
-
-Filas: 10100.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-autor\_id & texto \\ \hline
-nombre & texto \\ \hline
-nombre\_normalizado & texto \\ \hline
-orcid & texto \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{dim\_materia}
-\addcontentsline{toc}{subsubsection}{dim\_materia}
-
-Filas: 15504.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-materia\_id & texto \\ \hline
-nombre & texto \\ \hline
-esquema & texto \\ \hline
-codigo & texto \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{puente\_registro\_autor}
-\addcontentsline{toc}{subsubsection}{puente\_registro\_autor}
-
-Filas: 10100.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-registro\_id & texto \\ \hline
-autor\_id & texto \\ \hline
-orden & entero \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{puente\_registro\_materia}
-\addcontentsline{toc}{subsubsection}{puente\_registro\_materia}
-
-Filas: 44485.\par
-
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Campo} & \textbf{Tipo lógico} \\ \hline\endhead
-registro\_id & texto \\ \hline
-materia\_id & texto \\ \hline
-\end{longtable}
-\endgroup
-
-\subsubsection*{Reglas y calidad}
-\addcontentsline{toc}{subsubsection}{Reglas y calidad}
-
-Las fechas originales se conservan junto a su precisión. Un año sin mes ni día permanece como año; las fechas inválidas usan el miembro desconocido. La fecha 2026-05-8 se normaliza a 2026-05-08 sin perder su valor original.\par
-
-Reglas de clasificación: versión 2.0. Cada coincidencia conserva patrón y fragmento normalizado. Sin coincidencias significa Sin evidencia textual detectada; un resumen ausente se distingue expresamente. No se verifica implementación real.\par
-
-Se conservan datos completos y se filtra solamente la proyección web. Esta descarga modelo\_web.json, valida claves y referencias, y reconstruye una fila por hecho. Power BI importa los CSV de estrella. El CSV antiguo conserva ocho columnas para compatibilidad; su etiqueta Teorico es heredada y no debe interpretarse como resultado verificado.\par
-
-Las tablas puente requieren conteos distintos y recorridos de filtros definidos. Dos autores y tres materias no representan seis investigaciones. No se fusionan registros por título ni autores por nombre.\par
-
-\subsubsection*{Ejecución y automatización}
-\addcontentsline{toc}{subsubsection}{Ejecución y automatización}
-
-etl/main\_oaipmh.py recolecta ambas fuentes y completa UPT con HTML. Ante fallo de una fuente no publica resultados parciales. Para reproducir el modelo sin red se usa python etl/main\_oaipmh.py --desde-json data/origen.json.\par
-
-El workflow de documentación genera este diccionario desde manifest.json, renderiza PlantUML, produce los seis Word y PDF y ejecuta su verificador. En pull requests valida y adjunta artefactos; los commits automáticos se restringen a main.\par
-
-El PBIX binario anterior se mantiene como entregable compatible; sus relaciones no se modifican automáticamente. La migración a la estrella se reproduce con powerquery/ModeloEstrella.pq, las consultas de referencia, el DAX y la guía de relaciones.\par
-
-\subsection*{3.3. Vista de implementación}
-\addcontentsline{toc}{subsection}{3.3. Vista de implementación}
-
-etl/extract\_oaipmh.py interpreta XML y pagina con resumptionToken. etl/fuentes.py valida el listado UPT y recupera sus fichas ausentes. etl/modelo.py construye entidades, puentes, dimensiones y hecho, comprueba integridad y prepara todos los archivos antes de reemplazarlos.\par
-
-web/core.js valida el JSON y sus referencias y calcula filtros e indicadores. web/app.js coordina carga, eventos y renderizado seguro. index.html y styles.css definen la presentación. La separación actual es modular; no se declara una implementación MVC estricta.\par
+La búsqueda textual del chat consulta título, resumen y temas; no se presenta como búsqueda semántica libre sobre el texto completo de todas las tesis. La recuperación semántica de pasajes pertenece al procesamiento documental previo. El chat carga evidencia por fragmento cuando hace falta, comprobando su compatibilidad.\par
 
 \subsection*{3.4. Vista de procesos}
 \addcontentsline{toc}{subsection}{3.4. Vista de procesos}
 
-La extracción completa ocurre antes de generar salidas. Los errores de red, paginación o claves abortan la publicación. Los workflows ejecutan pruebas Python y JavaScript. Un commit Git agrupa las salidas validadas; no se publica una universidad nueva junto a la extracción parcial de la otra.\par
-
-La documentación se actualiza desde el manifiesto: genera diccionario y diagramas, compila Word y PDF, comprueba metadatos y límites de página y adjunta artefactos. Los commits automáticos de documentos se restringen a main.\par
-
-\subsection*{3.5. Vista de despliegue}
-\addcontentsline{toc}{subsection}{3.5. Vista de despliegue}
-
-El repositorio público Durdenxito/investigaciones-tacna-data aloja datos, tablas y el sitio en docs/. GitHub Pages sirve esa carpeta y el navegador consulta los datos públicos. El repositorio privado UPT-FAING-EPIS/si885-2026-ii-si885-2026-ii-proyecto-group-9 conserva código académico, PBIX y documentación.\par
-
-Power BI Service no está configurado. El PBIX anterior se mantiene compatible mediante el CSV antiguo; el modelo estrella nuevo se incorpora con las consultas M y relaciones documentadas.\par
-
-\section*{4. Atributos de calidad}
-\addcontentsline{toc}{section}{4. Atributos de calidad}
-
-\subsection*{4.1. Integridad}
-\addcontentsline{toc}{subsection}{4.1. Integridad}
-
-Se validan identificadores únicos, referencias, pares de los puentes y una fila por registro. SQLite usa claves foráneas. Las pruebas verifican que un modelo inválido no sustituya el JSON previo.\par
-
-\subsection*{4.2. Usabilidad y seguridad}
-\addcontentsline{toc}{subsection}{4.2. Usabilidad y seguridad}
-
-Se presentan seis reportes con filtros compartidos, catálogo de 25 filas por página y resúmenes completos. Mes se habilita al elegir año; día se habilita al elegir mes. Los registros con solo año conservan esa precisión. La interfaz informa exclusiones al pedir detalle mensual o diario. Se usa textContent para metadatos y solo se permiten enlaces HTTP/HTTPS.\par
-
-\subsection*{4.3. Rendimiento}
-\addcontentsline{toc}{subsection}{4.3. Rendimiento}
-
-La proyección excluye registros sin mención de Tacna y evita campos de auditoría redundantes en el JSON web. Los resúmenes permanecen disponibles para búsqueda. La tabla renderiza 25 filas. No se declara un SLA ni disponibilidad garantizada de los proveedores.\par
-
-\subsection*{4.4. Mantenibilidad}
-\addcontentsline{toc}{subsection}{4.4. Mantenibilidad}
-
-Las pruebas cubren fechas incompletas, formato corregible, años bisiestos, homónimos, títulos repetidos, relaciones inválidas, CSV compatible, filtros temporales y conservación de salidas. La generación documental usa las tablas y columnas publicadas. El workflow abre la web local con Chromium, comprueba los filtros y captura los seis reportes antes de compilar los documentos. Se registran hashes del modelo, código e imágenes para detectar capturas desactualizadas.\par
-
-\section*{5. Arquitectura de datos e infraestructura Azure}
-\addcontentsline{toc}{section}{5. Arquitectura de datos e infraestructura Azure}
-
-\subsection*{5.1. Data Lake y Data Mart dimensional}
-\addcontentsline{toc}{subsection}{5.1. Data Lake y Data Mart dimensional}
-
-El diseño Azure conserva las respuestas originales en la capa Bronce de Data Lake Storage Gen2 y el catálogo normalizado en Plata. La tarea Python de Container Apps Jobs extrae y transforma los metadatos y carga la estrella validada en Azure SQL Database, capa Oro. Azure Functions ofrece las consultas y Azure Static Web Apps sirve la interfaz. Power BI importa la misma estrella.\par
+\subsubsection*{3.4.1. Diagrama de Procesos del sistema (diagrama de actividad)}
+\addcontentsline{toc}{subsubsection}{3.4.1. Diagrama de Procesos del sistema (diagrama de actividad)}
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/arquitectura_azure.png}
-\caption{Arquitectura de datos Azure: Data Lake y Data Mart}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_procesos.png}
+\caption{Procesos de captura, revisión y consulta}\end{figure}
 
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
-\hline
-\textbf{Capa o servicio} & \textbf{Responsabilidad} \\ \hline\endhead
-Bronce en Data Lake & Respuestas XML OAI, fichas HTML y JSON, identificados por fuente, fecha y ejecución \\ \hline
-Plata en Data Lake & Catálogo normalizado, fechas y asociaciones con identificadores estables \\ \hline
-Oro en Azure SQL & Dimensiones, hecho y puentes publicados para consulta \\ \hline
-Container Apps Jobs & Extracción, normalización, validación y carga periódica \\ \hline
-Azure Functions y Static Web Apps & API de consulta y presentación web \\ \hline
-Power BI & Modelo semántico e informes sobre la estrella \\ \hline
-\end{longtable}
-\endgroup
+actualizar\_investigaciones.yml inicia la captura semanal el domingo a las 00:17 de Lima y admite ejecución manual. actualizar\_categorias.yml programa enriquecimiento a la 01:17. La recolección completa ambas fuentes antes de publicar. La reconstrucción se combina con la revisión más reciente de la rama para preservar lotes de análisis concurrentes.\par
 
-\subsection*{5.2. Carga periódica automatizada}
-\addcontentsline{toc}{subsection}{5.2. Carga periódica automatizada}
+La revisión documental requiere un entorno con modelos disponibles y configuración validada. En Colab se prioriza el orden sin excluir el resto del catálogo; hay adquisición anticipada y procesamiento secuencial de inferencia. Cada resultado terminado se copia a Drive. La publicación en GitHub se realiza por lotes si existe credencial; sin ella los resultados quedan en Drive. No se configura inferencia continua por el solo hecho de programar la captura semanal.\par
 
-El proceso inicia cada domingo a las 00:17 de Perú y admite ejecución manual. Completa ambas fuentes antes de publicar. Si falla la extracción o la validación, registra el error y conserva la versión válida. En Azure SQL, una carga correcta confirma la transacción; un error la deshace. La web consulta la versión publicada en su siguiente petición y Power BI la incorpora en su próxima actualización programada.\par
+process\_document obtiene el PDF, recupera texto con alternativas y OCR, identifica secciones y recupera pasajes mediante embeddinggemma. audit\_delivery utiliza Qwen para comprobar ejecución, contexto y resultados. classify\_dimensions extrae finalidad, enfoque, contribución y periodo cuando hay sustento. Páginas críticas ilegibles fuerzan evidencia insuficiente. Se conservan fuente, fecha, huella, páginas y firmas.\par
+
+La interfaz revisa el manifiesto aproximadamente cada dos minutos mientras está visible, comprueba hashes y conserva la última versión válida si falla la descarga. El chat fija sus archivos a una revisión Git al cargar; no se presume que una sesión local recargue automáticamente cada lote nuevo. Para incorporar datos posteriores se vuelve a cargar el servicio.\par
+
+ChatRuntime usa un único ejecutor para la conexión SQLite y una inferencia simultánea. Conserva hasta veinte sesiones, que caducan tras treinta minutos sin uso. La cobertura y tasa se calculan sobre la población filtrada; la selección por resultado no redefine su denominador. Las preguntas estadísticas no recuperan todos los PDF ni vuelven a analizarlos.\par
+
+\subsection*{3.5. Vista de Despliegue (vista física)}
+\addcontentsline{toc}{subsection}{3.5. Vista de Despliegue (vista física)}
+
+\subsubsection*{3.5.1. Diagrama de despliegue}
+\addcontentsline{toc}{subsubsection}{3.5.1. Diagrama de despliegue}
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/proceso_carga_periodica.png}
-\caption{Proceso de carga periódica: horario, validación y publicación}\end{figure}
-
-\subsection*{5.3. Infraestructura y conexiones}
-\addcontentsline{toc}{subsection}{5.3. Infraestructura y conexiones}
-
-La infraestructura agrupa sitio, API, tarea Python, almacenamiento y base de datos en recursos Azure. La imagen Python se distribuye mediante Container Registry. Microsoft Entra ID proporciona identidades y permisos; la tarea escribe y la API lee. Azure Monitor centraliza registros, métricas y alertas. El visitante accede al sitio y a la API mediante HTTPS; Power BI establece su conexión de lectura con Azure SQL.\par
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_despliegue.png}
+\caption{Nodos y conexiones del despliegue existente}\end{figure}
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/infraestructura_azure.png}
-\caption{Infraestructura Azure: recursos y conexiones del dashboard}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_despliegue_local.png}
+\caption{Despliegue del chatbot en el equipo local}\end{figure}
 
-\section*{Referencias}
-\addcontentsline{toc}{section}{Referencias}
+El repositorio público Durdenxito/investigaciones-tacna-data conserva código público, datos y la carpeta docs/ del sitio. GitHub Pages entrega HTML, CSS y JavaScript al navegador, que descarga los artefactos públicos. GitHub Actions ejecuta actualización y comprobaciones. El entorno Colab, cuando se inicia, ejecuta modelos y procesamiento con GPU disponible y conserva checkpoints en Drive.\par
 
-\noindent\textbullet\enspace Microsoft. Esquema estrella: \url{https://learn.microsoft.com/power-bi/guidance/star-schema}\par
+En la máquina local, scripts/research\_chat\_server.py sirve la interfaz y el chat en 127.0.0.1:8765. La aplicación consulta Ollama en 127.0.0.1:11434; los pesos están en D y pueden ejecutarse en RAM con --ram. Son procesos distintos del sistema operativo, no un contenedor implementado. El servidor no inicia el modelo por sí solo.\par
 
-\noindent\textbullet\enspace Kimball. Grano: \url{https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/}\par
+El botón del chat se habilita cuando el servidor local marca la página para ese entorno. Pages no aloja Python ni Ollama y no publica esta API. Power BI Desktop consume los datos mediante las consultas disponibles; no se afirma que Power BI Service esté configurado. Los Word y el PBIX pertenecen al repositorio académico privado, no al repositorio público de datos.\par
 
-\noindent\textbullet\enspace Open Archives Initiative. OAI-PMH: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+No hay recurso Azure ni conexión con Azure SQL materializados por el código inspeccionado. Los diagramas Azure anteriores se consideran antecedentes de diseño y no forman parte de este diagrama de despliegue real. Para migrar sería necesario empaquetado, configuración de red y origen, persistencia, supervisión y evaluación del acceso público; esta documentación no realiza esa migración.\par
 
-\noindent\textbullet\enspace GitHub. Pages: \url{https://docs.github.com/pages}\par
+\section*{4. ATRIBUTOS DE CALIDAD DEL SOFTWARE}
+\addcontentsline{toc}{section}{4. ATRIBUTOS DE CALIDAD DEL SOFTWARE}
+
+\subsection*{Escenario de Funcionalidad}
+\addcontentsline{toc}{subsection}{Escenario de Funcionalidad}
+
+Ante una selección de universidad, facultad y periodo, las seis vistas y la descarga deben contar las mismas investigaciones. La comprobación contrasta identificadores y verifica que finalidad aplicada no se use como resultado de ejecución real. La tabla del catálogo conserva una fila por investigación. Requisitos: RF03–RF11 y RNF08.\par
+
+\subsection*{Escenario de Usabilidad}
+\addcontentsline{toc}{subsection}{Escenario de Usabilidad}
+
+Ante navegación con teclado o una pantalla pequeña, el visitante puede recorrer filtros, contraer la navegación, abrir una ficha y cerrar la ayuda conservando el foco y los criterios. La comprobación recorre la consulta sin ratón y verifica que los controles esenciales sean accesibles. Requisitos: RNF03 y RNF04.\par
+
+\subsection*{Escenario de confiabilidad}
+\addcontentsline{toc}{subsection}{Escenario de confiabilidad}
+
+Ante fallo de una página de origen o de la integridad de un archivo descargado, se rechaza el conjunto inválido y se conserva la última versión válida. La comprobación verifica que no se mezclen capturas parciales ni se pierdan resultados terminados compatibles. Requisitos: RNF01, RNF02 y RNF07.\par
+
+\subsection*{Escenario de rendimiento}
+\addcontentsline{toc}{subsection}{Escenario de rendimiento}
+
+Ante peticiones de chat simultáneas, ChatRuntime mantiene un límite de inferencia y un único ejecutor propietario de SQLite. La comprobación debe medir espera, memoria y tiempo de respuesta con el equipo disponible. Las mediciones locales no se convierten en un compromiso para un despliegue diferente. Requisitos: RNF03 y RNF06.\par
+
+\subsection*{Escenario de mantenibilidad}
+\addcontentsline{toc}{subsection}{Escenario de mantenibilidad}
+
+Ante cambios de código, modelos o criterio de análisis, las firmas permiten detectar incompatibilidad y la validación bloquea reanudaciones no vigentes. Las pruebas deben cubrir la reutilización compatible y la actualización independiente de metodología. La notación de los diagramas distingue clases existentes de módulos funcionales. Requisitos: RNF02 y RNF07.\par
+
+\subsection*{Otros Escenarios}
+\addcontentsline{toc}{subsection}{Otros Escenarios}
+
+Seguridad: el servidor restringe Host y Origin locales, rutas estáticas permitidas, tamaño de cuerpo, longitud de pregunta, tiempos de lectura y frecuencia de peticiones. Aplica cabeceras de seguridad y presenta los datos como texto. Las consultas son de solo lectura y las sesiones no se publican. Una instrucción para inventar resultados, revelar secretos o ejecutar acciones se rechaza; estas medidas reducen riesgo sin constituir una garantía absoluta frente a toda entrada posible.\par
+
+Honestidad: los conteos y porcentajes se calculan en Python. Las explicaciones de tesis se apoyan en citas guardadas; cuando faltan, el servicio comunica la limitación. Las preguntas ajenas al catálogo o a los conceptos admitidos reciben una indicación de fuera de contexto. Un resultado histórico no se presenta como confirmación de operación actual.\par
+
+Recuperación: el procesamiento restaura checkpoints compatibles de Drive. La caché de PDF y texto del entorno temporal puede perderse al reiniciarlo; los resultados terminados y publicados son independientes de esa caché. La reanudación no debe omitir la verificación de configuración ni convertir errores en clasificaciones negativas.\par
+
+Referencias de implementación: etl/research\_pipeline.py; etl/repository\_metadata.py; etl/research\_model.py; etl/thesis\_processing.py; etl/progressive\_analysis.py; etl/research\_data\_store.py; etl/research\_query\_service.py; etl/research\_chat\_service.py; scripts/research\_chat\_server.py; colab/session\_runner.py; web/; y .github/workflows/. El esquema físico adjunto se obtiene de data/catalogo.sqlite; las fuentes PlantUML acompañan las figuras.\par
 
 \end{document}

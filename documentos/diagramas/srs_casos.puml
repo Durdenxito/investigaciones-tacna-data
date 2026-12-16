@@ -1,0 +1,38 @@
+@startuml srs_casos
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+left to right direction
+actor Visitante as V
+actor "Responsable de actualización" as R
+actor "Fuentes universitarias" as F
+rectangle "Dashboard de investigación" {
+ usecase "Consultar y comparar" as C1
+ usecase "Revisar ficha y sustento" as C2
+ usecase "Examinar aplicación" as C3
+ usecase "Actualizar información" as C4
+ usecase "Preguntar sobre investigaciones" as C5
+}
+V --> C1
+V --> C2
+V --> C5
+R --> C3
+R --> C4
+F --> C3 : aporta documentos
+F --> C4 : aporta referencias
+@enduml

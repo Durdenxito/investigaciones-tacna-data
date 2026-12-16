@@ -1,0 +1,35 @@
+@startuml sad_casos
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+left to right direction
+actor Visitante as V
+actor Mantenedor as M
+rectangle "Sistema implementado" {
+ usecase "CU01 Filtrar y comparar\nweb/" as C1
+ usecase "CU02 Abrir ficha\nweb/ + fragmento público" as C2
+ usecase "CU03 Analizar documento\netl/ + colab/" as C3
+ usecase "CU04 Actualizar catálogo\nworkflow + etl/" as C4
+ usecase "CU05 Preguntar\nscripts/ + servicios etl/" as C5
+}
+V --> C1
+V --> C2
+V --> C5 : entorno local
+M --> C3
+M --> C4
+@enduml

@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/1899": {
+    "record_id": "hdl:20.500.12510/1899",
+    "application_status": "no_real_application_documented",
+    "analysis_status": "completed",
+    "pdf_sha256": "cad935aede34c86dbbde5fc8a7f8bf105a315873a324f379d4c299cfd8062f32",
+    "pdf_pages": 156,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:56:37.316618+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "9a79cd7a958ba86d2e3d621881781b39c68e41bcbb50098934bb733cda5d62d8",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "no_real_application_documented",
+        "page": 86,
+        "quote": "MARCO METODOLÓGICO \n \n3.1 Tipo y diseño de investigación \n3.1.1 Tipo de investigación  \nEl presente trabajo de investigación es de tipo básico, debido a \nque es una investigación que se dirige para someter a prueba la \nteoría, para estudiar relaciones entre fenómenos, para poder \ncomprenderlos, pensando poco  o nada sobre las aplicaciones \nque lo s resultados de la investigación puedan tener para los \nproblemas prácticos y específicos.   \n3.1.2 Diseño de investigación \nEl  presente estudio se considera de diseño no experimental, \ntransversal, descriptivo- explicativo. \n \n \n \n ",
+        "section": "methodology",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 132,
+        "quote": "CONCLUSIONES \n \nPRIMERA  \nLa influencia de la gestión financiera en la rentabilidad de las MYPES, en el \nsector hotelero en la ciudad de Tacna, año 2014, es significativa, debido a \nque la gestión financiera en relación con los clientes es poco eficiente en un \n67,8 %; asimismo, la gestión financiera en relación con las entidades \nfinancieras es poco eficiente en un 72,7 % y la gestión financiera con relación \na los proveedores en un 65,7 %; siendo las dimensiones de la  rentabilidad \npoco eficiente. \n \nEl impacto de la gestión financiera en la rentabilidad de las MYPES, en el \nsector hotelero en la ciudad de Tacna, año 2014, es sign ificativa, debido a \nque el coeficiente de Spearman Rho, es 0,640 y el p-valor es 0,00 menor que \nel nivel de significancia 0,05.  \n \n \n \n ",
+        "section": "conclusions",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 135,
+        "quote": " \n \n121 \n \nejecución financiera con las entidades financieras en un 66,4 % y el control \nfinanciero con las entidades financieras en un 82,5 %; afectando la \nrentabilidad, siendo poco favorable. \n \nLa gestión financiera en relación con las entidades financieras en la \nrentabilidad de las MYPES,  en el sector hotelero en la ciudad de Tacna, año \n2014, es muy significativa, debido a que el coeficiente de Spearman Rho, es \n0,465 y el p-valor es 0,00 menor que el nivel de significancia 0,05.  \n. \n \n ",
+        "section": "conclusions",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 134,
+        "quote": " \n \n120 \n \nTERCERA  \nLa gestión financiera en relación con los clientes en la rentabilidad de las \nMYPES es significativa, debido a que la planificación financiera en relación \ncon los clientes es poco eficiente en un 67,1 %; asimismo, la ejecución \nfinanciera en relación con los  clientes es poco eficiente en un 74,8 % y el \ncontrol financiero en relación con los clientes es poco eficiente en un       \n76,90 %; repercutiendo en las  dimensiones de la rentabilidad; siendo poco \nfavorable.  \n   \nLa gestión financiera en relación con los clientes en la rentabilidad de las \nMYPES, en el sector hotelero en la ciudad de Tacna, año 2014, es  \nsignificativa, debido a que el coeficiente de Spearman Rho, es 0,511 y el p -\nvalor es 0,00 menor que el nivel de significancia 0,05.  \n \nCUARTA  \nLa gestión financiera en relación con las entidades financieras en la \nrentabilidad de las MYPES,  en el sec",
+        "section": "conclusions",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

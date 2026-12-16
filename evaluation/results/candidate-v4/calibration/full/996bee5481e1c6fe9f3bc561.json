@@ -1,0 +1,74 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "insufficient_evidence",
+    "setting": "none",
+    "target_matches_primary": false,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p10_1",
+      "execution": "p10_1",
+      "context": "p10_1",
+      "outcome": "p10_1",
+      "operation": null,
+      "contradiction": "p10_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 10,
+      "quote": "CAPÍTULO VI DISCUSIÓN DE RESULTADOS 6. Discusión de resultados 187 6.1. Discusión global de la investigación 187 6.2. Contrastación de hipótesis 191 6.3. Contrastación de la hipótesis principal 191 6.4. Contrastación de la hipótesis secundaria 193 CONCLUSIONES 195 RECOMENDACIONES 196 REFERENCIAS BIBLIOGRÁFICAS 197",
+      "section": "results",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 10,
+      "quote": "CAPÍTULO VI DISCUSIÓN DE RESULTADOS 6. Discusión de resultados 187 6.1. Discusión global de la investigación 187 6.2. Contrastación de hipótesis 191 6.3. Contrastación de la hipótesis principal 191 6.4. Contrastación de la hipótesis secundaria 193 CONCLUSIONES 195 RECOMENDACIONES 196 REFERENCIAS BIBLIOGRÁFICAS 197",
+      "section": "results",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 10,
+      "quote": "CAPÍTULO VI DISCUSIÓN DE RESULTADOS 6. Discusión de resultados 187 6.1. Discusión global de la investigación 187 6.2. Contrastación de hipótesis 191 6.3. Contrastación de la hipótesis principal 191 6.4. Contrastación de la hipótesis secundaria 193 CONCLUSIONES 195 RECOMENDACIONES 196 REFERENCIAS BIBLIOGRÁFICAS 197",
+      "section": "results",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 10,
+      "quote": "CAPÍTULO VI DISCUSIÓN DE RESULTADOS 6. Discusión de resultados 187 6.1. Discusión global de la investigación 187 6.2. Contrastación de hipótesis 191 6.3. Contrastación de la hipótesis principal 191 6.4. Contrastación de la hipótesis secundaria 193 CONCLUSIONES 195 RECOMENDACIONES 196 REFERENCIAS BIBLIOGRÁFICAS 197",
+      "section": "results",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 10,
+      "quote": "CAPÍTULO VI DISCUSIÓN DE RESULTADOS 6. Discusión de resultados 187 6.1. Discusión global de la investigación 187 6.2. Contrastación de hipótesis 191 6.3. Contrastación de la hipótesis principal 191 6.4. Contrastación de la hipótesis secundaria 193 CONCLUSIONES 195 RECOMENDACIONES 196 REFERENCIAS BIBLIOGRÁFICAS 197",
+      "section": "results",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p10_1": {
+      "page": 10,
+      "section": "results",
+      "text": "CAPÍTULO VI DISCUSIÓN DE RESULTADOS 6. Discusión de resultados 187 6.1. Discusión global de la investigación 187 6.2. Contrastación de hipótesis 191 6.3. Contrastación de la hipótesis principal 191 6.4. Contrastación de la hipótesis secundaria 193 CONCLUSIONES 195 RECOMENDACIONES 196 REFERENCIAS BIBLIOGRÁFICAS 197"
+    }
+  },
+  "stage_candidate": "insufficient_evidence",
+  "record_id": "hdl:20.500.12510/2509",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

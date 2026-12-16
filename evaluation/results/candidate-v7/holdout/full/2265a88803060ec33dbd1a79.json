@@ -1,0 +1,166 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "assessment": "The study involved traffic simulation using Synchro Trafficware to evaluate and propose solutions for improving traffic flow at key intersections in Tacna. While the simulation was conducted, no evidence of actual implementation or delivery of proposed solutions to the traffic flow in the field is documented. The text focuses on methodology, results, and conclusions but does not describe the actual delivery of the proposed interventions to the traffic system. Therefore, the primary intervention was not end-use documented.",
+    "delivery": "laboratory_or_simulation",
+    "execution": "s1",
+    "context": "s2",
+    "outcome": "s3",
+    "limitation": "s4"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 52,
+      "quote": "MARCO METODOLÓGICO \n3.1 TIPO Y DISEÑO DE INVESTIGACIÓN \n3.1.1 Tipo de investigación \nAplicada, se orienta a la solución de problemas concretos y prácticos, en \neste caso, la optimización del flujo vehicular en intersecciones clave de Tacna. \nSegún Hernández  et al. (2014), la investigación aplicada busca generar \nconocimientos que pueden ser utilizados de manera inmediata para resolver \nsituaciones específicas. Este estudio, al centrarse en la mejora del tráfico mediante \nsimulaciones, tiene un objetivo práctico: implementar estrategias que mejoren la \nmovilidad vehicular, lo que lo encuadra en este tipo de investigación (Maldonado, \n2015). \n3.1.2 Diseño de la investigación \nEl diseño de investigación fue no experimental con enfoque cuantitativo, \ndonde: El diseño no experimental se caracteriza por la observación de variables en \nsu estado natural, sin intervención directa o manipulación",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 144,
+      "quote": "CONCLUSIONES \nPrimera.  La simulación de tráfico, utilizando el Synchro Trafficware, es \nfundamental para evaluar y proponer mejoras en el flujo vehicular en \nlas intersecciones críticas de la Av. Tarapacá, con Av. Antúnez de \nMayolo, Av. Humboldt, Pasaje San Hilarión y Av. Billinghurst. Este \nenfoque permite identificar problemas específicos y diseñar soluciones \nefectivas que optimizan el nivel de servicio en estas áreas. \nSegunda.  Existen múltiples factores que afectan el flujo vehicular, incluyendo el \naumento del volumen de tráfico, la falta de infraestructura adecuada y \nla escasa cultura vial entre los conductores. Estos elementos son \ncruciales para entender las dinámicas del tráfico y pa ra implementar \nmedidas correctivas efectivas. \nTercera.  Los niveles de servicio en las intersecciones estudiadas son \ninadecuados, nivel F en situación actual y nivel F en situación a largo \n",
+      "section": "conclusions",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 145,
+      "quote": "125 \n \nCuarta.  La implementación de medidas de optimización basadas en \nsimulaciones, incremento de carril, incremento de carril de giro \nexclusivo, optimización de tiempos semafóricos e instalación de \nsemáforos podría no solo mejorar el flujo vehicular, sino también \nreducir las emisiones contaminantes y el consumo de combustible. Esto \nrepresenta una oportunidad para contribuir a un entorno urbano más \nsostenible y eficiente en toda la Av. Tarapacá. \n \n \n \n \n \n \n \n \n \n \n ",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 53,
+      "quote": "e la Av. \nTarapacá con Av. Humboldt, C. San Hilarión y Av. Billinghurst en Tacna. \n3.2.2 Muestra \nEl tránsito vehicular durante horas punta en un período de observación de \ntres días en una semana. \n \n \n ",
+      "section": "methodology",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 52,
+      "section": "methodology",
+      "text": "MARCO METODOLÓGICO \n3.1 TIPO Y DISEÑO DE INVESTIGACIÓN \n3.1.1 Tipo de investigación \nAplicada, se orienta a la solución de problemas concretos y prácticos, en \neste caso, la optimización del flujo vehicular en intersecciones clave de Tacna. \nSegún Hernández  et al. (2014), la investigación aplicada busca generar \nconocimientos que pueden ser utilizados de manera inmediata para resolver \nsituaciones específicas. Este estudio, al centrarse en la mejora del tráfico mediante \nsimulaciones, tiene un objetivo práctico: implementar estrategias que mejoren la \nmovilidad vehicular, lo que lo encuadra en este tipo de investigación (Maldonado, \n2015). \n3.1.2 Diseño de la investigación \nEl diseño de investigación fue no experimental con enfoque cuantitativo, \ndonde: El diseño no experimental se caracteriza por la observación de variables en \nsu estado natural, sin intervención directa o manipulación"
+    },
+    "s2": {
+      "page": 144,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \nPrimera.  La simulación de tráfico, utilizando el Synchro Trafficware, es \nfundamental para evaluar y proponer mejoras en el flujo vehicular en \nlas intersecciones críticas de la Av. Tarapacá, con Av. Antúnez de \nMayolo, Av. Humboldt, Pasaje San Hilarión y Av. Billinghurst. Este \nenfoque permite identificar problemas específicos y diseñar soluciones \nefectivas que optimizan el nivel de servicio en estas áreas. \nSegunda.  Existen múltiples factores que afectan el flujo vehicular, incluyendo el \naumento del volumen de tráfico, la falta de infraestructura adecuada y \nla escasa cultura vial entre los conductores. Estos elementos son \ncruciales para entender las dinámicas del tráfico y pa ra implementar \nmedidas correctivas efectivas. \nTercera.  Los niveles de servicio en las intersecciones estudiadas son \ninadecuados, nivel F en situación actual y nivel F en situación a largo \n"
+    },
+    "s3": {
+      "page": 145,
+      "section": "conclusions",
+      "text": "125 \n \nCuarta.  La implementación de medidas de optimización basadas en \nsimulaciones, incremento de carril, incremento de carril de giro \nexclusivo, optimización de tiempos semafóricos e instalación de \nsemáforos podría no solo mejorar el flujo vehicular, sino también \nreducir las emisiones contaminantes y el consumo de combustible. Esto \nrepresenta una oportunidad para contribuir a un entorno urbano más \nsostenible y eficiente en toda la Av. Tarapacá. \n \n \n \n \n \n \n \n \n \n \n "
+    },
+    "s4": {
+      "page": 53,
+      "section": "methodology",
+      "text": "e la Av. \nTarapacá con Av. Humboldt, C. San Hilarión y Av. Billinghurst en Tacna. \n3.2.2 Muestra \nEl tránsito vehicular durante horas punta en un período de observación de \ntres días en una semana. \n \n \n "
+    },
+    "s5": {
+      "page": 74,
+      "section": "results",
+      "text": "RESULTADOS \n4.1   RESULTADOS DEL AFORO VEHICULAR \nEl conteo de vehículos se realizó de forma manual, asignando personal \ncapacitado con el material necesario, como tableros, formularios y portaminas, para \nregistrar el flujo vehicular en la Av. Tarapacá en el sentido W – E y viceversa E - \nW. Este proceso se llevó a cabo siguiendo las directrices del Manual del MTC, \ndesignando a dos personas por cada esquina donde se producen los giros (aforos \ndireccionales), durante un día laborable, y considerando los horarios de mayor \nafluencia, de 07:00 a 09:00 horas. \nAdemás, se implementaron turnos de 12 horas en la estación de control \ndesignada, utilizando los formatos proporcionados por el MTC para calcular el IMD \ndurante un período de tres días. Estos datos sirvieron como referencia para \ndeterminar la demanda total de vehículos, identificar el día de mayor tránsito y \nestablecer la hora pi"
+    },
+    "s6": {
+      "page": 122,
+      "section": "results",
+      "text": " \nIntersección \nPasaje San \nHilarión \n2,41 534,0 F 178,6 % \nSin \nsemáforo \nIntersección Av. \nBillinghurst \n2,69 585,0 F 162,3 % \nSin \nsemáforo \nNota. Tomado del Synchro Trafficware. "
+    },
+    "s7": {
+      "page": 136,
+      "section": "results",
+      "text": "\nEn la proyección a largo plazo, para 20 años, la situación empeora \nsignificativamente. La intersección de la Av. Antúnez de Mayolo muestra un \naumento en la demora total a 983,4 segundos y un ICU del 169 %, mientras que las \nintersecciones de Humboldt , Billinghurst y pasaje San Hilarión también exhiben \ndemoras considerables, superiores a 500 segundos, y factores de utilización por \nencima del 160  %. Este deterioro en las condiciones del tráfico indica que, sin "
+    },
+    "s8": {
+      "page": 123,
+      "section": "results",
+      "text": "ón de un carril exclusivo para giros a la derecha \nen dirección W – E y E - W en la Av. Tarapacá como una solución propuesta para \nla problemática en análisis , el incremento de un carril de giro a la derecha en las \nintersecciones Av. Antúnez de Mayolo, Av. Humboldt, Pasaje San Hilarión y Av. \nBillinghurst, seguidamente de una optimización de tiempos semafóricos e \ninstalación de un semáforo en intersección Av. Billinghurst de 4 fases, y todo \nnecesariamente de una adecuada señalización horizontal y vertical . Esta medida "
+    }
+  },
+  "stage_candidate": "lab_or_simulation",
+  "end_use_review": {
+    "explanation": "The study involved traffic simulation using Synchro Trafficware to evaluate and propose solutions for improving traffic flow at key intersections in Tacna. While the simulation was conducted, no evidence of actual implementation or delivery of proposed solutions to the traffic flow in the field is documented. The text focuses on methodology, results, and conclusions but does not describe the actual delivery of the proposed interventions to the traffic system. Therefore, the primary intervention was not end-use documented.",
+    "verdict": "bench_only",
+    "execution": "s1",
+    "context": "s2",
+    "outcome": "s3",
+    "limitation": "s4"
+  },
+  "inference": {
+    "prompt_eval_count": 1975,
+    "eval_count": 137,
+    "done_reason": "stop"
+  },
+  "initial_audit": {
+    "decision": {
+      "assessment": "The study applied traffic simulation using Synchro Trafficware to optimize traffic flow at key intersections in Tacna, Peru. The research involved manual vehicle counting and simulation to identify traffic issues and propose solutions. The study concluded that implementing measures such as dedicated right-turn lanes and optimized traffic signals could improve traffic flow and reduce emissions. The results showed significant traffic congestion, particularly at the intersection of Av. Billinghurst, with high delay times and utilization factors.",
+      "delivery": "real_world",
+      "execution": "s1",
+      "context": "s4",
+      "outcome": "s5",
+      "limitation": "s7"
+    },
+    "inference": {
+      "prompt_eval_count": 2162,
+      "eval_count": 134,
+      "done_reason": "stop"
+    },
+    "application_status": "real_application_documented"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/5074",
+  "pdf_sha256": "a5f4005fbb1c5f1de2e98f45f1ae12d27c2fa7d4ef47d460de06c2038d0c836d",
+  "pdf_pages": 173,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+  "retrieval": {
+    "indexed_chunks": 360,
+    "indexed_pages": 173,
+    "retrieved_chunks": 8,
+    "retrieved_characters": 4565,
+    "retrieved_pages": [
+      52,
+      53,
+      74,
+      122,
+      123,
+      136,
+      144,
+      145
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:24:19.063199+00:00",
+  "packet_pages": [
+    52,
+    54,
+    144,
+    145
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 118.59
+}

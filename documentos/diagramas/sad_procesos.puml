@@ -1,0 +1,42 @@
+@startuml sad_procesos
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+start
+fork
+ :GitHub Actions semanal o manual;
+ :Completar UNJBG y UPT;
+ :Validar y publicar catálogo;
+fork again
+ :Colab iniciado y configuración validada;
+ :Restaurar checkpoints compatibles;
+ :Procesar documento y guardar resultado;
+ :Copiar checkpoint a Drive;
+ :Publicar lote si hay credencial;
+fork again
+ :Navegador descarga versión pública;
+ :Filtrar y representar gráficos;
+ :Revisar manifiesto mientras esté visible;
+fork again
+ :Servidor local carga una revisión de datos;
+ :Recibir pregunta y comprobar entrada;
+ :Consultar en modo de solo lectura;
+ :Responder con cifras o citas;
+end fork
+stop
+@enduml

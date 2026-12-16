@@ -1,0 +1,187 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p59_1",
+      "execution": "p90_1",
+      "context": "p92_3",
+      "outcome": "p94_2",
+      "operation": null,
+      "contradiction": "p94_4"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 59,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. TIPO Y DISEÑO DE INVESTIGACIÓN El estudio fue de tipo cuantitativo, por ser susceptible de cuantificación, nivel aplicativo ya que busca mejorar el nivel de conocimiento sobre medidas preventivas ante un evento sísmico. (42) El diseño fue cuasi experimental (un sólo diseño) ya que se aplicó la variable",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 90,
+      "quote": "ento sobre las medidas preventivas ante un evento sísmico antes y después de la aplicación de un programa educativo, en donde más de la mitad 68,8% reportó nivel de conocimiento bueno antes de la aplicación del programa educativo y el 59,4% nivel de conocimiento muy bueno después de la aplicación del programa educativo.",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 92,
+      "quote": "intervención de un enfermero en un desastre puede depender del sitio en que él o ella se encuentren en el momento del suceso (50). Luego de la ejecución del programa el personal de enfermería",
+      "section": "results",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 94,
+      "quote": "condición laboral nombrada; y menos de la mitad (40,6%) con más de 20 años como tiempo de servicio. 2. Más de la mitad (68,8%) del personal de enfermería presentó nivel de conocimiento b ueno sobre medidas preventivas ante un evento sísmico, antes de la aplicación de un programa educativo. 3. El nivel de conocimiento sobre medidas preventivas ante",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 94,
+      "quote": "e; al igual que nivel de conocimiento bueno (59,4%) en la fase antes y más de la mitad nivel de conocimiento regular (53%) en la fase después.",
+      "section": "conclusions",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p59_1": {
+      "page": 59,
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. TIPO Y DISEÑO DE INVESTIGACIÓN El estudio fue de tipo cuantitativo, por ser susceptible de cuantificación, nivel aplicativo ya que busca mejorar el nivel de conocimiento sobre medidas preventivas ante un evento sísmico. (42) El diseño fue cuasi experimental (un sólo diseño) ya que se aplicó la variable",
+      "section": "methodology"
+    },
+    "p59_2": {
+      "page": 59,
+      "text": "independiente (programa educativo) a un grupo experimental (personal de enfermería); y finalmente se mi dió los efectos en el nivel de conocimiento sobre las medidas preventivas ante un evento sísmico (variable dependiente). (42) Representación gráfica: Al grupo se le aplicó una prueba previa al estímulo o tratamiento experimental, después se le",
+      "section": "methodology"
+    },
+    "p59_3": {
+      "page": 59,
+      "text": "administra el tratamiento y finalmente se le aplica una prueba posterior al tratamiento. El diagrama es respectivo: G O1 X O2",
+      "section": "methodology"
+    },
+    "p94_1": {
+      "page": 94,
+      "text": "CONCLUSIONES 1. Dentro de las características sociodemográficas de la población en estudio del Centro de Salud La Esperanza, la mitad (50%) tiene de 25 a 45 años de edad; la mayoría (90,6%) de sexo fe menino; poco más de la mitad (59 ,4%) técnico de enfermería y menos de la mitad (40,6%) profesionales de enfermería; más de la mitad (78,1%) de",
+      "section": "conclusions"
+    },
+    "p94_2": {
+      "page": 94,
+      "text": "condición laboral nombrada; y menos de la mitad (40,6%) con más de 20 años como tiempo de servicio. 2. Más de la mitad (68,8%) del personal de enfermería presentó nivel de conocimiento b ueno sobre medidas preventivas ante un evento sísmico, antes de la aplicación de un programa educativo. 3. El nivel de conocimiento sobre medidas preventivas ante",
+      "section": "conclusions"
+    },
+    "p94_3": {
+      "page": 94,
+      "text": "un evento sísmico: En las fases antes, durante y después; antes de la aplicación de u n programa educativo en más de la mitad fue nivel de conocimiento bueno (62,5%) en la fase durant",
+      "section": "conclusions"
+    },
+    "p89_1": {
+      "page": 89,
+      "text": "o sísmico: en las fases antes, durante y después; posterior a la aplicación de un progra ma educativo en el personal de enfermería en donde: Más de la mitad 59,4% (19) obtuvo un nivel de conocimiento muy bueno en la fase antes; mientras el 65,6% (21) nivel de conocimiento muy bueno en la fase durante y el 65,6% (21) nivel de conocimiento muy bueno en la fase después.",
+      "section": "results"
+    },
+    "p92_1": {
+      "page": 92,
+      "text": "84 pertenecer a brigadas hospitalarias (p=0, 036) con el nivel de conocimiento bajo del plan hospitalario. Comparando nuestros resultados observamos un incremento significativo después de la aplicación del programa educativo. La importancia en conocer si todo el personal de enfermería conoce después de aplicar el programa educativo sobre las",
+      "section": "results"
+    },
+    "p92_2": {
+      "page": 92,
+      "text": "medidas preventivas de un desastre por sismo y cuáles son sus act itudes ante la eventualidad. Lo cual contribuirá a reducir la vulnerabilidad, organizativa - funcional del Centro de Salud para este tipo de desastre. El personal de enfermería debe tener experiencia y amplios conocimientos para valorar, priorizar y decidir. Más aún si la",
+      "section": "results"
+    },
+    "p92_3": {
+      "page": 92,
+      "text": "intervención de un enfermero en un desastre puede depender del sitio en que él o ella se encuentren en el momento del suceso (50). Luego de la ejecución del programa el personal de enfermería",
+      "section": "results"
+    },
+    "p90_1": {
+      "page": 90,
+      "text": "ento sobre las medidas preventivas ante un evento sísmico antes y después de la aplicación de un programa educativo, en donde más de la mitad 68,8% reportó nivel de conocimiento bueno antes de la aplicación del programa educativo y el 59,4% nivel de conocimiento muy bueno después de la aplicación del programa educativo.",
+      "section": "results"
+    },
+    "p92_4": {
+      "page": 92,
+      "text": "se encuentra capacitado para participar en la gestión de riesgo al interior de la institución, en caso de un evento sísmico, de esta forma se disminuirá la vulnerabilidad de los pacientes y los bienes expuestos a los peligros (51).",
+      "section": "results"
+    },
+    "p94_4": {
+      "page": 94,
+      "text": "e; al igual que nivel de conocimiento bueno (59,4%) en la fase antes y más de la mitad nivel de conocimiento regular (53%) en la fase después.",
+      "section": "conclusions"
+    }
+  },
+  "setting_resolution": {
+    "setting": "real_world",
+    "source_id": "p90_1"
+  },
+  "stage_candidate": "real_application_documented",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/2900",
+  "pdf_sha256": "5e7b4d0a6f3773b07d0fe549e6603f5727d98aa331fd255997fdc2358163ce27",
+  "pdf_pages": 162,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 266,
+    "indexed_pages": 162,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 3753,
+    "retrieved_pages": [
+      59,
+      89,
+      90,
+      92,
+      94
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "partial_ocr",
+  "unresolved_ocr_pages": [
+    153,
+    155,
+    156,
+    158,
+    159,
+    160
+  ],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:32:20.529587+00:00",
+  "packet_pages": [
+    59,
+    94,
+    95
+  ],
+  "extraction_flagged_ocr": true,
+  "elapsed_seconds": 71.24
+}

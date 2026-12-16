@@ -1,0 +1,94 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p67_1",
+      "execution": "p106_1",
+      "context": "p153_5",
+      "outcome": "p153_6",
+      "operation": null,
+      "contradiction": "p153_7"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 67,
+      "quote": "CAPITULO III: METODOLOGIA DE LA INVESTIGACIÓN 3.1 HIPÓTESIS 3.1.1 Hipótesis General: La propuesta de un modelo gestión considerando la metodología BIM mejorará la compatibilidad en expedientes técnicos de obras viales del Gobierno Regional de Puno, 2024. 3.1.2 Hipótesis Específicos: a) Realizando el diagnóstico permite identificar la gestión de",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "development_documented",
+      "page": 106,
+      "quote": "DEL MODELO PROPUESTO SEGÚN LO ANALIZADO EN LAS ENCUESTAS El modelo de gestión desarrollado en el marco de esta investigación representa un aporte relevante para la mejora de la gestión de proyectos de infraestructura vial en el ámbito del Gobierno Regional de Puno. La incorporación de la metodología Building Information Modeling (BIM) a lo largo de",
+      "section": "results",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 153,
+      "quote": "servir de referente en otras regiones que afrontan problemáticas semejantes en el desarrollo de infraestructura vial. La evaluación de resultados demostró que la puesta en práctica del modelo basado en BIM impacta positivamente en la compatibilidad técnica de los expedientes, logrando una disminución considerable de interferencias entre disciplinas",
+      "section": "conclusions",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 153,
+      "quote": "y una mejora en el control de plazos y presupuestos. Se concluye que esta metodología no solo contribuye a la eficiencia operativa, sino que también fortalece la transparencia en la ges",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 153,
+      "quote": "tión pública de proyectos. Sin embargo, se resalta la necesidad de consolidar programas de formación continua que aseguren la aplicación uniforme y sostenible del modelo propuesto en el tiempo.",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p67_1": {
+      "page": 67,
+      "section": "methodology",
+      "text": "CAPITULO III: METODOLOGIA DE LA INVESTIGACIÓN 3.1 HIPÓTESIS 3.1.1 Hipótesis General: La propuesta de un modelo gestión considerando la metodología BIM mejorará la compatibilidad en expedientes técnicos de obras viales del Gobierno Regional de Puno, 2024. 3.1.2 Hipótesis Específicos: a) Realizando el diagnóstico permite identificar la gestión de"
+    },
+    "p106_1": {
+      "page": 106,
+      "section": "results",
+      "text": "DEL MODELO PROPUESTO SEGÚN LO ANALIZADO EN LAS ENCUESTAS El modelo de gestión desarrollado en el marco de esta investigación representa un aporte relevante para la mejora de la gestión de proyectos de infraestructura vial en el ámbito del Gobierno Regional de Puno. La incorporación de la metodología Building Information Modeling (BIM) a lo largo de"
+    },
+    "p153_5": {
+      "page": 153,
+      "section": "conclusions",
+      "text": "servir de referente en otras regiones que afrontan problemáticas semejantes en el desarrollo de infraestructura vial. La evaluación de resultados demostró que la puesta en práctica del modelo basado en BIM impacta positivamente en la compatibilidad técnica de los expedientes, logrando una disminución considerable de interferencias entre disciplinas"
+    },
+    "p153_6": {
+      "page": 153,
+      "section": "conclusions",
+      "text": "y una mejora en el control de plazos y presupuestos. Se concluye que esta metodología no solo contribuye a la eficiencia operativa, sino que también fortalece la transparencia en la ges"
+    },
+    "p153_7": {
+      "page": 153,
+      "section": "conclusions",
+      "text": "tión pública de proyectos. Sin embargo, se resalta la necesidad de consolidar programas de formación continua que aseguren la aplicación uniforme y sostenible del modelo propuesto en el tiempo."
+    }
+  },
+  "stage_candidate": "development_documented",
+  "record_id": "hdl:20.500.12969/4853",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

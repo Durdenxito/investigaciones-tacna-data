@@ -1,0 +1,120 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "delivery": "real_world",
+    "execution": "p89_1",
+    "context": "p17_1",
+    "outcome": "p89_2",
+    "limitation": "p18_1"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 89,
+      "quote": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 17,
+      "quote": "1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix.",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 89,
+      "quote": "plataforma de supervisión basada en el software de visualización RSVIew 32, facilitó la implementación de nuestra módulo de control de temperatura . Al mom ento de operativizar el sistema de control, se pudo comprobar que el controlador funcionaba correctamente, en un ambiente amigable para el operador. Se verificó que la interconexión del módulo",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 18,
+      "quote": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con",
+      "section": "methodology",
+      "evidence_role": "limitation"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "p17_1": {
+      "page": 17,
+      "text": "1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix.",
+      "section": "methodology"
+    },
+    "p17_2": {
+      "page": 17,
+      "text": "1.7.2 Diseño de la Investigación Según su propósito Tecnológica Según la naturaleza de la fuente Experimental, Empírica Según el tipo de información Cuantitativa Según el nivel de conocimiento Explicativa 1.7.3 Clase de diseño de investigación La clase de diseño de investigación por la forma en que se realiza la investigación será del tipo",
+      "section": "methodology"
+    },
+    "p17_3": {
+      "page": 17,
+      "text": "experimental. La tarea seguida en esta investigación presenta las siguientes etapas: 1. Reconocimiento y definición del problema. 2. Obtención y an",
+      "section": "methodology"
+    },
+    "p89_1": {
+      "page": 89,
+      "text": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions"
+    },
+    "p89_2": {
+      "page": 89,
+      "text": "plataforma de supervisión basada en el software de visualización RSVIew 32, facilitó la implementación de nuestra módulo de control de temperatura . Al mom ento de operativizar el sistema de control, se pudo comprobar que el controlador funcionaba correctamente, en un ambiente amigable para el operador. Se verificó que la interconexión del módulo",
+      "section": "conclusions"
+    },
+    "p89_3": {
+      "page": 89,
+      "text": "de temperatura que utiliza el Control PID a la plataforma de control CompactLogix mediante la plataforma de red EtherNet/IP, operaba sin ningún problema, La adecuada configuración y prog",
+      "section": "conclusions"
+    },
+    "p89_4": {
+      "page": 89,
+      "text": "ramación del Control PID en el panel del RSLogix5000 y RSView 32 , facilitó el trabajo.",
+      "section": "conclusions"
+    },
+    "p18_1": {
+      "page": 18,
+      "text": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con",
+      "section": "methodology"
+    },
+    "p18_2": {
+      "page": 18,
+      "text": "diferentes marcas, modelos y tipos de PLC en todo el largo camino que nos espera para el que ha decidido seguir esta rama de la electrónica, y nos tocara estud iar cada lenguaje y cada comportamiento que tienen los diferentes tipos de dispositivos. Pero no es tema de preocupación, pues la lógica no está muy alejada en todos estos tipos de PLC´s. El",
+      "section": "methodology"
+    },
+    "p18_3": {
+      "page": 18,
+      "text": "CompactLogix 1769 es un controlador de gama media del fabricante Rockwell Automation que es utilizado en aplicaciones no muy complejas, como es el caso de nuestra aplicación de",
+      "section": "methodology"
+    },
+    "p18_4": {
+      "page": 18,
+      "text": "control de temperatura aquí desarrollado. Como todo producto, este controlador no es la última versión de la serie CompactLogix, pero tiene to do lo básico para poder realizar un proceso óptimo de nuestra aplicación. Para aplicaciones más complejas donde se desea utilizar más de un controlador o desarrollar soluciones integradas, el Compact Logix",
+      "section": "methodology"
+    },
+    "p18_5": {
+      "page": 18,
+      "text": "tiene muchas limitaciones, por lo que no es recomendable en tales casos.",
+      "section": "methodology"
+    },
+    "p17_4": {
+      "page": 17,
+      "text": "álisis de información 3. Evaluación de las alternativas y síntesis de una solución 4. Implementación de la solución 1.8 ALCANCES Y LIMITACIONES 1.8.1 Alcances Con este proyecto los alcances que se pueden obtener son el entender el uso de estos PLC´s, su programación, su control y el proceso que comandan, que mostrados a una pequeña escala lo",
+      "section": "methodology"
+    },
+    "p17_5": {
+      "page": 17,
+      "text": "podemos implementar en cualquier tipo de industria y procedimientos académicos. Tener la información necesaria para entender el funcionamiento de estos dispositivos y saber que pueden ser de mucha ayuda para investigaciones y entrenamiento de futuros profesionales que se dedicaran a este ámbito.",
+      "section": "methodology"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "elapsed_seconds": 39.5
+}

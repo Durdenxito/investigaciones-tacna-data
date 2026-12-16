@@ -1,0 +1,7 @@
+{
+  "application_status": "model_error",
+  "error": "ValueError: Application evidence must come from the study body, not an abstract or introduction",
+  "record_id": "hdl:20.500.12510/4475",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 14.54
+}

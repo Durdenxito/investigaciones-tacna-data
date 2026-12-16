@@ -1,9 +1,9 @@
 @startuml
 skinparam shadowing false
 package "etl/" {
- component "main_oaipmh.py" as main
- component "fuentes.py + extract_oaipmh.py" as fuentes
- component "modelo.py" as modelo
+ component "research_pipeline.py" as main
+ component "repository_metadata.py + oai_metadata.py" as fuentes
+ component "research_model.py" as modelo
 }
 package "data/" {
  artifact "catalogo.sqlite + origen.json" as catalogo
@@ -14,7 +14,7 @@ package "web/" {
  component "app.js + core.js" as web
 }
 component "Power Query + DAX" as bi
-component "documentos/actualizar_modelo.py" as docs
+component "documentos/actualizar_research_model.py" as docs
 main --> fuentes
 main --> modelo
 modelo --> catalogo

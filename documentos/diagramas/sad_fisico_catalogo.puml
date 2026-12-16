@@ -1,0 +1,68 @@
+@startuml sad_fisico_catalogo
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+hide methods
+hide circle
+entity "autores" as autores {
+  autor_id : TEXT <<PK>>
+  nombre : TEXT
+  nombre_normalizado : TEXT
+  orcid : TEXT
+}
+entity "materias" as materias {
+  materia_id : TEXT <<PK>>
+  nombre : TEXT
+  esquema : TEXT
+  codigo : TEXT
+}
+entity "registro_autor" as registro_autor {
+  registro_id : TEXT <<PK>>
+  autor_id : TEXT <<PK>>
+  orden : INTEGER
+}
+entity "registro_materia" as registro_materia {
+  registro_id : TEXT <<PK>>
+  materia_id : TEXT <<PK>>
+}
+entity "registros" as registros {
+  registro_id : TEXT <<PK>>
+  repositorio_id : TEXT
+  titulo : TEXT
+  fecha_publicacion : TEXT
+  precision_fecha : TEXT
+  .. resto de campos: anexo SQL ..
+}
+entity "repositorios" as repositorios {
+  repositorio_id : TEXT <<PK>>
+  universidad_id : TEXT
+  url : TEXT
+}
+entity "universidades" as universidades {
+  universidad_id : TEXT <<PK>>
+  sigla : TEXT
+  nombre : TEXT
+}
+registro_autor --> autores : autor_id
+registro_autor --> registros : registro_id
+registro_materia --> materias : materia_id
+registro_materia --> registros : registro_id
+registros --> repositorios : repositorio_id
+repositorios --> universidades : universidad_id
+@enduml

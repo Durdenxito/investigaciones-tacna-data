@@ -1,0 +1,104 @@
+{
+  "application_status": "development_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p18_1",
+      "execution": "p89_1",
+      "context": "p17_1",
+      "outcome": "p89_1",
+      "operation": null,
+      "contradiction": "p18_5"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 18,
+      "quote": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "development_documented",
+      "page": 89,
+      "quote": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 17,
+      "quote": "1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix.",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 89,
+      "quote": "CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 18,
+      "quote": "tiene muchas limitaciones, por lo que no es recomendable en tales casos.",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/348",
+  "pdf_sha256": "7c1bc428e357333651972412ae381257577e13be90e3246f8b1bc67bb50d79a4",
+  "pdf_pages": 93,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 184,
+    "indexed_pages": 93,
+    "retrieved_chunks": 6,
+    "retrieved_characters": 3897,
+    "retrieved_pages": [
+      17,
+      18,
+      89
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:08:50.474670+00:00",
+  "packet_pages": [
+    17,
+    18,
+    89
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 47.98
+}

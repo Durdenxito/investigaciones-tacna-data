@@ -1,0 +1,73 @@
+{
+  "captured_at": "2026-12-16T04:32:31.945Z",
+  "data_directory": "chat_cache/5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8",
+  "data_generated_at": "2026-12-15T18:08:15.728728+00:00",
+  "public_revision": "5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8",
+  "total": 7860,
+  "processing": {
+    "pending": 7550,
+    "completed": 306,
+    "error": 4
+  },
+  "outcomes": {
+    "not_analyzed": 7554,
+    "no_real_application_documented": 269,
+    "real_application_documented": 19,
+    "insufficient_evidence": 18
+  },
+  "sources": {
+    "web/analysis.js": "02537d06975045e2946e6312b4c1b213aa5324001e92134709eef2dc40e91690",
+    "web/app.js": "4a06841f95398003d740a7e917b85d71e885f41215ef981039585da69d2e4104",
+    "web/categories.js": "2d47178a5d6bfe88db2be2fda482b63ca8f2f62f9067452f0ba0000465cd3db2",
+    "web/charts.js": "26c4a15c609c67bfb29a96965bbfaae341ef87ad85b16422f86750d0788eda6d",
+    "web/chat.js": "46f99578079d19d5fbef46197340c194e866d9eee0136ceb4955d78fd1c7ee8b",
+    "web/core.js": "806681d9639829259bef9a51d53803a444807436b1553dac433bd3aaa4c0dea9",
+    "web/index.html": "cb796435e1c85d63d9f4c33bb3b3dfef8546ceb71138c912b079968071be580c",
+    "web/styles.css": "8517ecd610c491adc1688294c476c05c9ce0735e25231f92322afc016bee06ee",
+    "chat_cache/5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8/modelo_web.json": "9cc89a4dd7e1f83ad888dc5d6fcdebd0b4a866e8d178d56b02b26d28cc0adb83",
+    "chat_cache/5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8/academic_dimensions.json": "8fd3e01894cdb491e569118799df591e05d155cf1de37b1f55f708401739cb4c",
+    "chat_cache/5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8/analysis_manifest.json": "36da3663ad8e15c97a4e55fad30f6ebe6529627d298f9d46dc9caa3315132bb9",
+    "chat_cache/5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8/analysis_snapshot.json": "21e9b25a3cc79602584a3ce44ab15d964d7e17dd5889119847f78988d8727342"
+  },
+  "captures": [
+    {
+      "report": "panorama",
+      "file": "entrega_sistema_panorama.png",
+      "sha256": "70ce1a4f7af35c5116b842d40b17e47fd361c7f487fe1637d497b4b3a06e04cc"
+    },
+    {
+      "report": "temas",
+      "file": "entrega_sistema_temas.png",
+      "sha256": "6758ce526a6b76d38127aa7841510f5a0ab27570b8c8407c2144e7f48dab02b7"
+    },
+    {
+      "report": "universidades",
+      "file": "entrega_sistema_universidades.png",
+      "sha256": "9ce199e3b190df8f9027a37432a3752e8bab60f6725c936e6e262cea58279450"
+    },
+    {
+      "report": "tiempo",
+      "file": "entrega_sistema_tiempo.png",
+      "sha256": "64681ff9b0f97b2507ee8a080fbe4cb7021d9fb40d09fa71fb395a144e171f4e"
+    },
+    {
+      "report": "madurez",
+      "file": "entrega_sistema_madurez.png",
+      "sha256": "3b89d2e9d060cacc92e82b63eaf9c949d3639d1a71bc6852727dc1b4bf958501"
+    },
+    {
+      "report": "explorar",
+      "file": "entrega_sistema_explorar.png",
+      "sha256": "aade737451154f7710acdf7165eb36eeb47d6a7026a7f03df9c84b08e788d7a9"
+    },
+    {
+      "report": "universidades",
+      "filter": "UPT",
+      "count": 3761,
+      "file": "entrega_sistema_filtro_upt.png",
+      "sha256": "a93881be49acf905eb673f33e4661444d90e0ea993581ab0153332d98cc9ba5e"
+    }
+  ],
+  "browser_errors": [],
+  "note": "Capturas de interfaz real, sin iniciar el chat ni activar modelos; datos locales fijados a una revisión."
+}

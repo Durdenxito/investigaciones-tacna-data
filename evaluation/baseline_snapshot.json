@@ -1,0 +1,11 @@
+{
+  "code_sha256": "b1ef077c1121c463cb0c2608bb6c58d208ee589a1a4c451259e490268be6f6ec",
+  "model_config": {
+    "model": "qwen3:1.7b",
+    "context_size": 4096,
+    "chunk_characters": 3500,
+    "request_timeout_seconds": 300
+  },
+  "rubric_version": "1.0",
+  "scope": "real-PDF review packets; full-document metrics reported separately"
+}

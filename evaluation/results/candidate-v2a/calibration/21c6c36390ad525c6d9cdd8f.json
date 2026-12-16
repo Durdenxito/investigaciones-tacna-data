@@ -1,0 +1,83 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p74_1",
+      "execution": "p75_1",
+      "context": "p75_3",
+      "outcome": "p120_1",
+      "operation": "p120_4",
+      "contradiction": "p120_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 74,
+      "quote": "58  Guantes quirúrgicos.  Mascarilla.  Pabilo.  Papel kraff.  Pinza punta plana.  Plumones y marcadores. 2.2. Equipos  Autoclave.  Balanza analítica.  Cocina eléctrica.  Estufa de incubación.  Micropipeta de rango variable 100 uL – 1000 uL.  Refrigeradora. 2.3. Medios de cultivo y reactivos  Agar Citrato de SIMMONS.  Agar Hierro",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 75,
+      "quote": "59  Agar Nutritivo.  Agar para recuento (PCA).  Agar SIM.  Agua peptonada Tamponada.  Caldo urea.  Caldo Tetrationato de Kauffmann.  Placas PetrifilmTM para el recuento de E. coli / Coliformes.  Placas PetrifilmTM para el recuento de Staphylococcus aureus.  Reactivo para la detección del Indol (Reactivo de kova’s).  Agua destilada. ",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 75,
+      "quote": "porque el muestreo se realizó en dos tiempos diferentes, a partir de los cuales se realizó el análisis microbiológico.",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 120,
+      "quote": "104 V. CONCLUSIONES  Los alimentos preparados sin tratamiento térmico por los comedores del distrito Coronel Gregorio A lbarracín de la ciudad de Tacna, presentan contaminación microbiana de riesgo para el consumidor.  En e l recuento de bacterias aerobias mesófilas viables , del total de muestras analizada (34) ninguna sobrepasó los límites",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 120,
+      "quote": "ufc/g analizadas de un total",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 120,
+      "quote": "permisibles establecidos en la NTS N° 071 – MINSA/DIGESA-V.01 del 2008.  Del total de muestras analizadas en el recuento de microorganismos indicadores de higiene , se obtuvieron que coliformes totales se encuentra en el 76 ,47% de las muestras evaluadas, estando estas por encima de 1x10 3 ufc/g y en el recuento de Escherichia coli se obtuvo que",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [
+    "real_context_not_supported_by_decision"
+  ],
+  "review_status": "pending",
+  "pdf_sha256": "a95483047f24e96bfb35cce77ab0a7f719e6574ec044cdad9e2ffe7830b5cc85",
+  "pdf_pages": 162,
+  "packet_pages": [
+    74,
+    75,
+    120
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/3274",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 8.97
+}

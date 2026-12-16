@@ -1,0 +1,29 @@
+@startuml srs_proceso_actual
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+start
+:Buscar en la primera universidad;
+:Buscar en la segunda universidad;
+:Reunir referencias de interés;
+:Comparar procedencia, temas y periodos;
+:Abrir los documentos;
+:Examinar si describen una aplicación;
+:Conservar las referencias y conclusiones;
+stop
+@enduml

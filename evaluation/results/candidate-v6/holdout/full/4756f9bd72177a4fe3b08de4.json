@@ -1,0 +1,134 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effect of hydrogen peroxide at 40% on the adhesion force of brackets at different time intervals after etching. The research was conducted in a laboratory setting at the Faculty of Engineering of the Universidad Católica Santa María de Arequipa, supervised by Emilio Chire and Sulema Hachire. The study involved three groups of brackets adhered at 1, 7, and 14 days after etching, with a control group adhered without etching. The methodology was experimental, prospective, and transversal, with statistical analysis performed to test the hypothesis. The results indicated that delaying the bracket adhesion process for 14 days after etching improved adhesion, as evidenced by the higher adhesion force compared to the control group. No significant differences were found between the groups adhered 1 hour and 7 days after etching. The study concluded that a delay of 2 to 3 weeks might be beneficial for adhesion quality.",
+    "delivery": "laboratory_or_simulation",
+    "execution": "s3",
+    "context": "s4",
+    "outcome": "s2",
+    "limitation": "s1"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 28,
+      "quote": " \na. TIPO DE INVESTIGACIÓN \n \nLa investigación es de tipo: \n \nExperimental, debido a que se realizó una intervención en los \ndistintos grupos de estudio aplicando el agente aclarador, el proceso \nadhesivo y la prueba de resistencia. \nProspectivo, ya que las mediciones son de primera fuente y fueron \nlevantadas luego de realizar la intervención. \nTransversal, debido a que se realizó una sola medición del evento \nestudiado. \nAnalítico, debido a que la evaluación de  las variables se realizó por \nestadística analítica, para comprobar la hipótesis propuesta. \n \n \nb. DISEÑO DE LA INVESTIGACIÓN \n \nSe trata de un diseño experimental ya que se emplearon 3 grupos \nque fueron sometidos al aclaramiento dental y posteriormente fueron  \nadheridos brackets metálicos en distintos intervalos de tiempo para \npoder medir la fuerza de adhesión, se consideró además un grupo \ncontrol al cual se realizó el pr",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 28,
+      "quote": "ocedimiento de adhesión de los \nbrackets sin ser previamente sometido al aclaramiento dental.  \n \nc. AMBITO DE ESTUDIO \nLos procedimientos de laboratorio necesarios para la realización de \nla investigación fueron realizados en el laboratorio de Materiales de \nla Facultad de Ingeniería de la Universidad Católica Santa María de \nArequipa, con la supervisión de los ingenieros Emilio Chire y Sulema \nHachire. ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 45,
+      "quote": "5.1 CONCLUSIONES \n \nDe acuerdo a las limitaciones de este estudio in vitro, las siguientes \nconclusiones pueden ser establecidas. \n \n Todos los grupos sometidos al aclaramiento dental previo a la \nadhesión de los brackets presentaron una disminución en las \nfuerzas de adhesión por medio de las pruebas de \ncizallamiento. \n Posponer el proceso de adhesión de los brackets luego del \naclaramiento dental parece ser necesario para mejorar la \nadhesión, consideramos que una espera de 14 días promueve \nun comportamiento similar de la adhesión al ser comparada \ncon la adhesión sobre el esmalte que no fue sometido al \naclaramiento dental. \n El lugar donde se produjo la falla de adhesión en el grupo \ncontrol fue a nivel de la inter fase bracket/adhesivo, se sugiere \nque esta sería la situación más adecuada con fines de \nproteger al esmalte dental de posibles alteraciones en su \nsuperficie; los g",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 27,
+      "quote": "3. MARCO METODOLÓGICO \n \n3.1. HIPÓTESIS \n \nH0: A mayor tiempo post aclaramiento con Peróxido de hidrógeno al \n40% menor o igual fuerza de adhesión de los brackets metálicos al \nsustrato dentario. \n \nH1: A mayor tiempo post aclaramiento con peróxido de hidrógeno al \n40% mayor fuerza de adhesión de los brackets metálicos al sustrato \ndentario. \n \n3.2. VARIABLES \n \nVariable  Indicador  Categoría  Escala de \nmedición \nFuerza de \nadhesión \nResistencia al \ndescementado \ncon máquina \nde prueba \nuniversal \nmedida en \nNewtons \n \nValor en MPa Numérica/razón \nÍndice \nremanente \nadhesivo  \n0/1/2/3 categórica/ordinal \nAdhesión de \nlos brackets \nTiempo en el \ncual se \nadhieren los \nbrackets \nposterior al \naclaramiento \n1. 1 hora después \n2. 7 días después \n3. 14 días después \nCategórica/ordinal ",
+      "section": "methodology",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 27,
+      "section": "methodology",
+      "text": "3. MARCO METODOLÓGICO \n \n3.1. HIPÓTESIS \n \nH0: A mayor tiempo post aclaramiento con Peróxido de hidrógeno al \n40% menor o igual fuerza de adhesión de los brackets metálicos al \nsustrato dentario. \n \nH1: A mayor tiempo post aclaramiento con peróxido de hidrógeno al \n40% mayor fuerza de adhesión de los brackets metálicos al sustrato \ndentario. \n \n3.2. VARIABLES \n \nVariable  Indicador  Categoría  Escala de \nmedición \nFuerza de \nadhesión \nResistencia al \ndescementado \ncon máquina \nde prueba \nuniversal \nmedida en \nNewtons \n \nValor en MPa Numérica/razón \nÍndice \nremanente \nadhesivo  \n0/1/2/3 categórica/ordinal \nAdhesión de \nlos brackets \nTiempo en el \ncual se \nadhieren los \nbrackets \nposterior al \naclaramiento \n1. 1 hora después \n2. 7 días después \n3. 14 días después \nCategórica/ordinal "
+    },
+    "s2": {
+      "page": 45,
+      "section": "conclusions",
+      "text": "5.1 CONCLUSIONES \n \nDe acuerdo a las limitaciones de este estudio in vitro, las siguientes \nconclusiones pueden ser establecidas. \n \n Todos los grupos sometidos al aclaramiento dental previo a la \nadhesión de los brackets presentaron una disminución en las \nfuerzas de adhesión por medio de las pruebas de \ncizallamiento. \n Posponer el proceso de adhesión de los brackets luego del \naclaramiento dental parece ser necesario para mejorar la \nadhesión, consideramos que una espera de 14 días promueve \nun comportamiento similar de la adhesión al ser comparada \ncon la adhesión sobre el esmalte que no fue sometido al \naclaramiento dental. \n El lugar donde se produjo la falla de adhesión en el grupo \ncontrol fue a nivel de la inter fase bracket/adhesivo, se sugiere \nque esta sería la situación más adecuada con fines de \nproteger al esmalte dental de posibles alteraciones en su \nsuperficie; los g"
+    },
+    "s3": {
+      "page": 28,
+      "section": "methodology",
+      "text": " \na. TIPO DE INVESTIGACIÓN \n \nLa investigación es de tipo: \n \nExperimental, debido a que se realizó una intervención en los \ndistintos grupos de estudio aplicando el agente aclarador, el proceso \nadhesivo y la prueba de resistencia. \nProspectivo, ya que las mediciones son de primera fuente y fueron \nlevantadas luego de realizar la intervención. \nTransversal, debido a que se realizó una sola medición del evento \nestudiado. \nAnalítico, debido a que la evaluación de  las variables se realizó por \nestadística analítica, para comprobar la hipótesis propuesta. \n \n \nb. DISEÑO DE LA INVESTIGACIÓN \n \nSe trata de un diseño experimental ya que se emplearon 3 grupos \nque fueron sometidos al aclaramiento dental y posteriormente fueron  \nadheridos brackets metálicos en distintos intervalos de tiempo para \npoder medir la fuerza de adhesión, se consideró además un grupo \ncontrol al cual se realizó el pr"
+    },
+    "s4": {
+      "page": 28,
+      "section": "methodology",
+      "text": "ocedimiento de adhesión de los \nbrackets sin ser previamente sometido al aclaramiento dental.  \n \nc. AMBITO DE ESTUDIO \nLos procedimientos de laboratorio necesarios para la realización de \nla investigación fueron realizados en el laboratorio de Materiales de \nla Facultad de Ingeniería de la Universidad Católica Santa María de \nArequipa, con la supervisión de los ingenieros Emilio Chire y Sulema \nHachire. "
+    },
+    "s5": {
+      "page": 38,
+      "section": "methodology",
+      "text": "idos 1 hora después del proceso \nde aclaramiento dental. La prueba post hoc HSD de Tukey encontró que existen \ndiferencias significativas entre las medias de los grupos control y grupos I y II (p= \n0,000) pero no hubo diferencias significativas cuando se comparó las medias del \ngrupo control con el grupo III (p= 1,000) donde los brackets fueron adheridos 14 \ndías después del aclaramiento dental; los grupos  I y II se comportaron de \nmanera similar no existiendo diferencias significativas entre sus medias (p= \n0,994). \n \n \n "
+    },
+    "s6": {
+      "page": 41,
+      "section": "results",
+      "text": "la, sugiriendo \nque el proceso de adhesión debería ser pospuesto entre 2 a 3 \nsemanas.  \n "
+    },
+    "s7": {
+      "page": 43,
+      "section": "results",
+      "text": "ortado diferencias significativas en cuando a la asociación del \nsitio de falla con la aplicación previa de un agente aclarador  \n(9)(66). \n \nFinalmente podemos señalar que los estudios de fuerza de \nadhesión contribuyen como un control de calidad de los "
+    }
+  },
+  "stage_candidate": "lab_or_simulation",
+  "inference": {
+    "prompt_eval_count": 1923,
+    "eval_count": 252,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/374",
+  "pdf_sha256": "e804ba6c4a61c484decac00fa5d83aa934446b6c68a31f5578dc21fed772d34b",
+  "pdf_pages": 69,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 136,
+    "indexed_pages": 69,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 3874,
+    "retrieved_pages": [
+      27,
+      28,
+      38,
+      41,
+      43,
+      45
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:57:06.222649+00:00",
+  "packet_pages": [
+    28,
+    29,
+    45
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 71.0
+}

@@ -1,0 +1,203 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p101_1",
+      "execution": "p153_1",
+      "context": "p152_1",
+      "outcome": "p165_1",
+      "operation": null,
+      "contradiction": "p101_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 101,
+      "quote": "MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN 3.1.1 Tipo de Investigación El presente trabajo de investigación es básica, descriptiva y correlacional; ello implica que se desarrolló un análisis descriptivo del comportamiento de cada una de las variables analizadas, para luego efectuar una relación entre ellas; lo cual se tiene en cuenta",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 153,
+      "quote": "141 Al relacionar ambas variables se ha verificado que el diseño e implementación de una auditoría académica puede mejorar significativamente la Gestión y aseguramiento de la Calidad de la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna. La verificación de esta hipótesis general se ha estimado mediante la prueba de Pearson,",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 152,
+      "quote": "140 5.2 DISCUSIÓN DE RESULTADOS De acuerdo con los resu ltados estadísticos se evidenció que la implementación de la auditoría académica influye significativamente en la Gestión y Aseguramiento de la calidad de la F acultad de Ciencias Empresariales, debido a que la auditoría Académica que se venía aplicando ha sido regular ya que no se ha estado",
+      "section": "results",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 165,
+      "quote": "CONCLUSIONES Primera Existe influencia entre las variables implementación de la auditoria académica y la gestión y aseguramiento de la calidad en la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna. Segunda La evaluación de la formación académica influye en la calidad del desempeño profesional de los alumnos de la Facultad de",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 101,
+      "quote": "MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN 3.1.1 Tipo de Investigación El presente trabajo de investigación es básica, descriptiva y correlacional; ello implica que se desarrolló un análisis descriptivo del comportamiento de cada una de las variables analizadas, para luego efectuar una relación entre ellas; lo cual se tiene en cuenta",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p101_1": {
+      "page": 101,
+      "text": "MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN 3.1.1 Tipo de Investigación El presente trabajo de investigación es básica, descriptiva y correlacional; ello implica que se desarrolló un análisis descriptivo del comportamiento de cada una de las variables analizadas, para luego efectuar una relación entre ellas; lo cual se tiene en cuenta",
+      "section": "methodology"
+    },
+    "p101_2": {
+      "page": 101,
+      "text": "la apreciación dada por Hernández, Fernández y Baptista (2014) en cuanto a que “Este tipo de estudios busca especificar propiedades y características importantes de cualquier fenómeno que se analice, describe situaciones, tendencias y eventos, esto es detallar, cómo son y se manifiestan” (p. 92). 3.1.2 Diseño de Investigación El diseño de",
+      "section": "methodology"
+    },
+    "p101_3": {
+      "page": 101,
+      "text": "investigación del presente trabajo es el siguiente: según (Hernandez Sampieri, Fernandez Collado, & Baptista Lucio, 2014).",
+      "section": "methodology"
+    },
+    "p165_1": {
+      "page": 165,
+      "text": "CONCLUSIONES Primera Existe influencia entre las variables implementación de la auditoria académica y la gestión y aseguramiento de la calidad en la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna. Segunda La evaluación de la formación académica influye en la calidad del desempeño profesional de los alumnos de la Facultad de",
+      "section": "conclusions"
+    },
+    "p165_2": {
+      "page": 165,
+      "text": "Ciencias Empresariales de la Universidad Privada de Tacna. Tercera Existe una influencia significativa entre la evaluación de la formación investigativa y la calidad de los proyectos de investigación presentados por los alumnos de la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna. Cuarta La evaluación a los procesos de",
+      "section": "conclusions"
+    },
+    "p165_3": {
+      "page": 165,
+      "text": "gestión influye en el cumplimiento de objetivos de la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna.",
+      "section": "conclusions"
+    },
+    "p153_1": {
+      "page": 153,
+      "text": "141 Al relacionar ambas variables se ha verificado que el diseño e implementación de una auditoría académica puede mejorar significativamente la Gestión y aseguramiento de la Calidad de la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna. La verificación de esta hipótesis general se ha estimado mediante la prueba de Pearson,",
+      "section": "results"
+    },
+    "p153_2": {
+      "page": 153,
+      "text": "cuyo coeficiente r es 0,74, es decir que existe un alto grado de correlación entre las variable por lo que resulta necesario implementar la auditoria Académica para mejorar la Gestión y Aseguramiento de la Calidad de la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna. De acuerdo a los resultados sobre la formación académica",
+      "section": "results"
+    },
+    "p153_3": {
+      "page": 153,
+      "text": "que reciben los alumnos de la facultad de Ciencias Empresariales de la UPT, se determinó que es moderado en un 59, 2 % y es alto en un 23,4 %. Por lo tanto, se concluye que la facultad d",
+      "section": "results"
+    },
+    "p141_1": {
+      "page": 141,
+      "text": "cir que existe un alto grado de correlación. Por tanto, la implementación de la Auditorí a Académica influye significativamente en la Gestión y Asegur amiento de la Calidad de la Facultad de Ciencias Empresariales de l a Universidad Privada de Tacna.",
+      "section": "results"
+    },
+    "p152_1": {
+      "page": 152,
+      "text": "140 5.2 DISCUSIÓN DE RESULTADOS De acuerdo con los resu ltados estadísticos se evidenció que la implementación de la auditoría académica influye significativamente en la Gestión y Aseguramiento de la calidad de la F acultad de Ciencias Empresariales, debido a que la auditoría Académica que se venía aplicando ha sido regular ya que no se ha estado",
+      "section": "results"
+    },
+    "p152_2": {
+      "page": 152,
+      "text": "evaluando adecuadamente la formación académica, investigativa y los procesos de gestión que son indicadores muy importantes para conseguir la calidad en el desempeño profesional, en los proyectos de investigación y alcanzar los objetivos establecidos de la Universidad Privada de Tacna. Este resultado se puede explicar por el hecho de que los",
+      "section": "results"
+    },
+    "p152_3": {
+      "page": 152,
+      "text": "estudiantes, reconocen, en su mayoría, que la ausencia de la evaluación académica de la Facultad de Ciencias Empresariales está afectando seriamente la Gestión y Aseguramiento de la ca",
+      "section": "results"
+    },
+    "p157_1": {
+      "page": 157,
+      "text": "CAPÍTULO VI PROPUESTA DE EVALUACIÓN DE CONTROL INTERNO PARA AUDITORÍA ACADÉMICA 6.1 PROPUESTA DE MODELO La Gestión y Aseguramiento de la Calidad es significativamente influenciada por la aplicación de la auditorí a académica, por lo que se propone evaluar dimensiones para identificar los progresos académicos de la universidad. El presente modelo se",
+      "section": "results"
+    },
+    "p157_2": {
+      "page": 157,
+      "text": "basa en a plicar procedimientos con el objeto de evaluar la efectividad de su diseño e implementación, estos procedimientos son: a) Verificar que la formación académica que se brinda se sujeta a las normas académicas, cuyo fin es la calidad del desempeño profesional de los alumnos. b) Determinar que la formación investigativa que se brinda está de",
+      "section": "results"
+    },
+    "p157_3": {
+      "page": 157,
+      "text": "acuerdo a la normatividad, cuyo fin es la calidad de los proyectos de investigación presentados por los alumnos. c) Determinar el cumplimiento de objetivos de la Facultad de",
+      "section": "results"
+    },
+    "p156_1": {
+      "page": 156,
+      "text": "encontrando que la auditoría académica es muy importante en la gestión académica y administrativa de la universidad ya que evalúa un conjunto de proposiciones académicas y administrativas con la finalidad de determinar si las metas, objetivos, políticas, estrategias, presupuestos, programas y proyectos se están cumpliendo de acuerdo a lo previsto,",
+      "section": "results"
+    },
+    "p156_2": {
+      "page": 156,
+      "text": "además la auditoria académic a prevé la protección de los recursos, incrementa la eficiencia operativa y optimiza la calidad de la información.",
+      "section": "results"
+    }
+  },
+  "stage_candidate": "observational_study",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/2211",
+  "pdf_sha256": "6a2f2264bc27209f2aa32661190012c52553f38acf52e9d0175da15a9807bd54",
+  "pdf_pages": 179,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 326,
+    "indexed_pages": 179,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 5165,
+    "retrieved_pages": [
+      101,
+      141,
+      152,
+      153,
+      156,
+      157,
+      165
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:29:58.473116+00:00",
+  "packet_pages": [
+    101,
+    102,
+    166
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 62.86
+}

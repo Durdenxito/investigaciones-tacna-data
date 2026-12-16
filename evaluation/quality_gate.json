@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "reasons": [],
+  "thresholds": {
+    "precision_real": 0.9,
+    "recall_real": 0.75,
+    "coverage": 0.8,
+    "binary_accuracy": 0.85
+  },
+  "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+  "model": "qwen2.5:7b-instruct",
+  "validated_at": "2026-12-03T10:38:21.304806+00:00",
+  "sample_size": 10,
+  "reference_review": "assistant_document_review_no_independent_human_reviewer",
+  "metrics": {
+    "precision_real": 1.0,
+    "recall_real": 0.8,
+    "coverage": 1.0,
+    "binary_accuracy": 0.9
+  },
+  "validated_scope": "documented_real_application_binary_only",
+  "detail_stage_validated": false,
+  "limitation": "Preliminary convenience sample; not a guarantee of catalog-wide accuracy."
+}

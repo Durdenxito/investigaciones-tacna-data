@@ -1,0 +1,94 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p77_1",
+      "execution": "p81_1",
+      "context": "p81_2",
+      "outcome": "p120_1",
+      "operation": null,
+      "contradiction": "p120_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 77,
+      "quote": "diferentes (Cuadro 07), muestras que fueron seleccionadas al azar y fueron transportadas al Laboratorio de Microbiología , Facultad",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 81,
+      "quote": "17 comedores, sacando un promedio entre los dos valores, obteniendo al f inal un solo resultado por cada muestreo.",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 81,
+      "quote": "65 realizados; de esta manera se estableció el siguiente método de muestreo:  Se realizó muestreos (dos en cada comedor elegido del distrito) con un espacio de tiempo (Cuadro 07), con lo que se obtuvieron 34 muestras de alimentos preparados sin tratamiento térmico de los 17 comedores analizados.  Las muestras se colocaron en vasos precipitados",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 120,
+      "quote": "V. CONCLUSIONES  Los alimentos preparados sin tratamiento térmico por los comedores del distrito Coronel Gregorio A lbarracín de la ciudad de Tacna, presentan contaminación microbiana de riesgo para el consumidor.  En e l recuento de bacterias aerobias mesófilas viables , del total de muestras analizada (34) ninguna sobrepasó los límites",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 120,
+      "quote": "permisibles establecidos en la NTS N° 071 – MINSA/DIGESA-V.01 del 2008.  Del total de muestras analizadas en el recuento de microorganismos indicadores de higiene , se obtuvieron que coliformes totales se encuentra en el 76 ,47% de las muestras evaluadas, estando estas por encima de 1x10 3 ufc/g y en el recuento de Escherichia coli se obtuvo que",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p77_1": {
+      "page": 77,
+      "section": "methodology",
+      "text": "diferentes (Cuadro 07), muestras que fueron seleccionadas al azar y fueron transportadas al Laboratorio de Microbiología , Facultad"
+    },
+    "p81_1": {
+      "page": 81,
+      "section": "methodology",
+      "text": "17 comedores, sacando un promedio entre los dos valores, obteniendo al f inal un solo resultado por cada muestreo."
+    },
+    "p81_2": {
+      "page": 81,
+      "section": "methodology",
+      "text": "65 realizados; de esta manera se estableció el siguiente método de muestreo:  Se realizó muestreos (dos en cada comedor elegido del distrito) con un espacio de tiempo (Cuadro 07), con lo que se obtuvieron 34 muestras de alimentos preparados sin tratamiento térmico de los 17 comedores analizados.  Las muestras se colocaron en vasos precipitados"
+    },
+    "p120_1": {
+      "page": 120,
+      "section": "conclusions",
+      "text": "V. CONCLUSIONES  Los alimentos preparados sin tratamiento térmico por los comedores del distrito Coronel Gregorio A lbarracín de la ciudad de Tacna, presentan contaminación microbiana de riesgo para el consumidor.  En e l recuento de bacterias aerobias mesófilas viables , del total de muestras analizada (34) ninguna sobrepasó los límites"
+    },
+    "p120_2": {
+      "page": 120,
+      "section": "conclusions",
+      "text": "permisibles establecidos en la NTS N° 071 – MINSA/DIGESA-V.01 del 2008.  Del total de muestras analizadas en el recuento de microorganismos indicadores de higiene , se obtuvieron que coliformes totales se encuentra en el 76 ,47% de las muestras evaluadas, estando estas por encima de 1x10 3 ufc/g y en el recuento de Escherichia coli se obtuvo que"
+    }
+  },
+  "stage_candidate": "observational_study",
+  "record_id": "hdl:20.500.12510/3274",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

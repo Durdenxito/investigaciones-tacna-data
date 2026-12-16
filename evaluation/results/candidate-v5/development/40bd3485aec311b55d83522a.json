@@ -1,0 +1,127 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "delivery": "real_world",
+    "execution": "p62_1",
+    "context": "p49_1",
+    "outcome": "p77_1",
+    "limitation": "p68_1"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 62,
+      "quote": "56 TABLA N° 03 EFICACIA DEL PROGRAMA EDUCATIVO SOBRE LA PREVENCIÓN DE ANEMIA FERROPÉNICA EN EL CUIDADOR FAMILIAR DE NIÑOS DE 3 A 8 MESES DEL CENTRO DE SALUD AUGUSTO B. LEGUÍA TACNA - 2019 NIVEL DE CONOCIMIENTO PRE TEST POST TEST N° % N° % BAJO 15 21,4 3 4,3 MEDIO 48 68,6 14 20,0 ALTO 7 10,0 53 75,7 Total 70 100,0 70 100,0 t de Student: t=8,5;",
+      "section": "results",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 49,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables; y",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 77,
+      "quote": "CONCLUSIONES  Antes de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento Medio (68,6%) seguido de un conocimiento Bajo (21,4%) y finalmente el conocimiento Alto (10.0%).  Después de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 68,
+      "quote": "62 conocimientos y sus prácticas de alimentación asegurando que las personas encargadas del cuidado y salud de los niños reciban una orientación apropiada sobre las medidas preventivas de la anemia ferropénica. Porque según nuestra experiencia profesional influye las costumbres, hábitos y creencias de las familias y aunado a ello , el Centro de",
+      "section": "results",
+      "evidence_role": "limitation"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "p49_1": {
+      "page": 49,
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables; y",
+      "section": "methodology"
+    },
+    "p49_2": {
+      "page": 49,
+      "text": "retrospectivo, porque se midió en dos tiempos, pre y post (35). 3.2. POBLACIÓN Y MUESTRA Población: La población que se ha considerado para este trabajo de investigación ha sido conformada por los cuidadores familiares de niños de 3 a 8 meses que acuden al consultorio de Crecimiento y Desarrollo del Centro de Salud Augusto B. Leguía. Muestra: Se",
+      "section": "methodology"
+    },
+    "p49_3": {
+      "page": 49,
+      "text": "trabajó con 70 cuidadores familiares de niños de 3 a 8 meses aquellos que acudieron al consulto rio de Crecimiento y",
+      "section": "methodology"
+    },
+    "p77_1": {
+      "page": 77,
+      "text": "CONCLUSIONES  Antes de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento Medio (68,6%) seguido de un conocimiento Bajo (21,4%) y finalmente el conocimiento Alto (10.0%).  Después de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento",
+      "section": "conclusions"
+    },
+    "p77_2": {
+      "page": 77,
+      "text": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66.",
+      "section": "conclusions"
+    },
+    "p62_1": {
+      "page": 62,
+      "text": "56 TABLA N° 03 EFICACIA DEL PROGRAMA EDUCATIVO SOBRE LA PREVENCIÓN DE ANEMIA FERROPÉNICA EN EL CUIDADOR FAMILIAR DE NIÑOS DE 3 A 8 MESES DEL CENTRO DE SALUD AUGUSTO B. LEGUÍA TACNA - 2019 NIVEL DE CONOCIMIENTO PRE TEST POST TEST N° % N° % BAJO 15 21,4 3 4,3 MEDIO 48 68,6 14 20,0 ALTO 7 10,0 53 75,7 Total 70 100,0 70 100,0 t de Student: t=8,5;",
+      "section": "results"
+    },
+    "p62_2": {
+      "page": 62,
+      "text": "8,5<1,66; Fuente: Encuesta aplicada al cuidador familiar de los niños de 3 a 8 meses del Centro de Salud Augusto B. Leguía Tacna - 2019. Elaborado por: Lic. Manrique, J. y modificado por Lic. García, S. y Gutiérrez, F. DESCRIPCIÓN: En la tabla N°3, se muestra la eficacia del programa educativo, en el pre test, el nivel de conocimientos de los",
+      "section": "results"
+    },
+    "p62_3": {
+      "page": 62,
+      "text": "encuestados es Medio en un 68,6% y al aplicar el programa educativo sobre la prevención de la anemia ferropénica se redujo al 20%; así mismo el 10% de los encuestados tuvo",
+      "section": "results"
+    },
+    "p72_1": {
+      "page": 72,
+      "text": "cuestados es Medio en un 68,6% y al aplicar el programa educativo sobre la prevención de la anemia ferropénica se redujo al 20%; así mismo el 10% de los encuestados tuvo un conocimiento Alto en el pre test y que ascendió en un 75,7 %; evidenciando la eficacia del programa.",
+      "section": "results"
+    },
+    "p63_1": {
+      "page": 63,
+      "text": "57 GRÁFICO N° 03 EFICACIA DEL PROGRAMA EDUCATIVO SOBRE LA PREVENCIÓN DE ANEMIA FERROPÉNICA EN EL CUIDADOR FAMILIAR DE NIÑOS DE 3 A 8 MESES DEL CENTRO DE SALUD AUGUSTO B. LEGUÍA TACNA - 2019 Fuente: Tabla 3 0,0 10,0 20,0 30,0 40,0 50,0 60,0 70,0 80,0 Bajo Medio Alto 21,4 68,6 10,0 4,3 20,0 75,7 Nivel de Conocimiento Pre test Post test",
+      "section": "results"
+    },
+    "p68_1": {
+      "page": 68,
+      "text": "62 conocimientos y sus prácticas de alimentación asegurando que las personas encargadas del cuidado y salud de los niños reciban una orientación apropiada sobre las medidas preventivas de la anemia ferropénica. Porque según nuestra experiencia profesional influye las costumbres, hábitos y creencias de las familias y aunado a ello , el Centro de",
+      "section": "results"
+    },
+    "p68_2": {
+      "page": 68,
+      "text": "Salud Augusto B. Leguía no estaban realizando continuamente las sesiones demostrativas , muy poca promoción sobre la sensibilización, motivación y convocatoria a encuentros de salud para la prevención de anemia; que permita al cuidador familiar participar y realizar la demostración de la preparación los alimentos para sus niños. A su vez el",
+      "section": "results"
+    },
+    "p68_3": {
+      "page": 68,
+      "text": "profesional de enfermería por la demanda de atención a los niños, dispone de tiempo limitado para brindar información sobre la suplementación y alimentación ricos en hierro. Por lo tanto, es",
+      "section": "results"
+    },
+    "p60_1": {
+      "page": 60,
+      "text": "54 TABLA N° 02 NIVEL DE CONOCIMIENTO SOBRE PREVENCIÓN DE LA ANEMIA FERROPÉNICA DESPUÉS DE APLICAR EL PROGRAMA EDUCATIVO EN EL CUIDADOR FAMILIAR DE LOS NIÑOS DE 3 A 8 MESES DEL CENTRO DE SALUD AUGUSTO B. LEGUÍA TACNA - 2019 Nivel de conocimiento N° % BAJO 3 4,3 MEDIO 14 20,0 ALTO 53 75,7 Total 70 100,0 Fuente: Encuesta aplicada al cuidador familiar",
+      "section": "results"
+    },
+    "p60_2": {
+      "page": 60,
+      "text": "de los niños de 3 a 8 meses del Centro de Salud Augusto B. Leguía Tacna – 2019. Elaborado por: Lic. Manrique, J. y modificado por Lic. García, S. y Gutiérrez, F. DESCRIPCIÓN: En la tabl a N°2, s e muestra que después de aplicar el programa educativo, los cuidadores familiares tienen conocimiento Alto en un 76,0%, Medio en un 20,0% y Bajo en un 4,0%.",
+      "section": "results"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "record_id": "hdl:20.500.12510/3521",
+  "elapsed_seconds": 46.6,
+  "scope": "development_full_document_retrieval"
+}

@@ -1,0 +1,39 @@
+@startuml sad_secuencia_analisis
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+participant "session_runner.py" as S
+participant "thesis_processing.py" as P
+participant "Documento y recuperación" as D
+participant "Ollama" as O
+database "Drive / GitHub" as G
+S -> S : require_gate(...)
+S -> P : process_document(...)
+P -> D : acquire + OCR + retrieve_evidence
+D -> O : embeddinggemma
+D --> P : pasajes con páginas
+P -> O : audit_delivery: Qwen
+O --> P : resultado con claims
+P -> O : classify_dimensions: Qwen
+O --> P : metodología y sustento
+P --> S : assessment.json compatible
+S -> G : checkpoint en Drive
+opt Lote y credencial disponibles
+ S -> G : GitHubPublisher.publish(...)
+end
+@enduml

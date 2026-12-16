@@ -1,0 +1,32 @@
+[
+  {
+    "source": "etl/research_model.py",
+    "lines": [
+      130,
+      140
+    ],
+    "source_sha256": "e61647c0668ed9f1683f5523abe90112a92bf5405035d6cdb46f701f0822ccaf",
+    "file": "entrega_codigo_modelo.png",
+    "image_sha256": "a1bd7b3b7370deddd954676f79d8f63d8cd70044299b3c77142fdb1a602a2643"
+  },
+  {
+    "source": "etl/thesis_processing.py",
+    "lines": [
+      102,
+      113
+    ],
+    "source_sha256": "d31da4d290e8f187a5f0010f7b528066cbab9f7b8514b97faf1d813e4653a961",
+    "file": "entrega_codigo_analisis.png",
+    "image_sha256": "ea86606c168af74f7da31d1631ac92f96461d1a23f1382e3453bfde7341915a9"
+  },
+  {
+    "source": "etl/research_query_service.py",
+    "lines": [
+      108,
+      121
+    ],
+    "source_sha256": "fd64fe5fc847818c24af178a977bece37abbfba62ba3bcfb698514625a141b53",
+    "file": "entrega_codigo_consulta.png",
+    "image_sha256": "bdbae7a2c65784c07260011991149270eadb94a4a47dc100544a53d93618a9e8"
+  }
+]

@@ -16,7 +16,7 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
-\hypersetup{pdftitle={Dashboard de investigación — Documento de Especificación de Requerimientos de Software},pdfauthor={Enzo Leonel Laqui Luyo}}
+\hypersetup{pdftitle={Dashboard de investigación — Documento de Especificación de Requerimientos de Software},pdfauthor={Enzo Leonel Laqui Luyo (2022073907); RICHARD ALEXIS PODESTA CONDORI (2022075743)}}
 \begin{document}
 \begin{titlepage}\centering
 \includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
@@ -31,11 +31,11 @@
 \vspace{0.8cm}
 {\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
 \vspace{0.65cm}
-{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+{\fontsize{16}{20}\selectfont Docente: Ing. PATRICK CUADROS QUIROGA\par}
 \vspace{0.65cm}
 {\fontsize{16}{20}\selectfont Integrantes:\par}
 \vspace{0.25cm}
-{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par RICHARD ALEXIS PODESTA CONDORI (2022075743)\par}
 \vfill
 {\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
 \end{titlepage}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Especificación de Requerimientos de Software\par}
 \vspace{0.5cm}
-Versión 2.0\par
+Versión 3.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
+3.0 & E. Laqui / R. Podesta & Pendiente & Pendiente & 15/12/2026 & Requisitos y comportamiento \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 15/12/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -67,217 +67,347 @@ Documento académico basado en la versión implementada al 11/11/2026. La revisi
 \clearpage
 
 
-\section*{Estado de la implementación vigente}
-\addcontentsline{toc}{section}{Estado de la implementación vigente}
+\section*{INTRODUCCION}
+\addcontentsline{toc}{section}{INTRODUCCION}
 
-La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
+El Dashboard de investigación reúne investigaciones de la Universidad Nacional Jorge Basadre Grohmann y la Universidad Privada de Tacna que mencionan Tacna en su título, resumen o temas. Permite comparar su procedencia, contenido y periodos, y consultar el sustento disponible sobre su aplicación en un contexto real.\par
 
-La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
+La especificación describe primero el problema y los procesos de trabajo y después el comportamiento y la información que requiere la solución. Todos sus modelos se expresan mediante conceptos y acciones del dominio, sin elegir herramientas de construcción. La finalidad aplicada de una investigación no demuestra por sí sola que sus resultados se hayan aplicado. La revisión automática orienta la consulta y no reemplaza una comprobación humana cuando se necesite una conclusión definitiva.\par
 
-Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
+\section*{I. Generalidades de la Empresa}
+\addcontentsline{toc}{section}{I. Generalidades de la Empresa}
 
-\section*{Introducción}
-\addcontentsline{toc}{section}{Introducción}
+\subsection*{1. Nombre de la Empresa}
+\addcontentsline{toc}{subsection}{1. Nombre de la Empresa}
 
-Este documento especifica requisitos verificables del Dashboard de investigación. La versión actual integra metadatos de UNJBG y UPT, conserva un catálogo normalizado y ofrece una estrella compartida por web y Power BI. No presupone una empresa contratante.\par
+Universidad Privada de Tacna, Facultad de Ingeniería, Escuela Profesional de Ingeniería de Sistemas, como contexto académico del curso Inteligencia de negocios. Ambas universidades aportan fuentes públicas; no se atribuye a ninguna la contratación ni la aprobación del producto.\par
 
-\section*{I. Generalidades de la organización}
-\addcontentsline{toc}{section}{I. Generalidades de la organización}
+\subsection*{2. Vision}
+\addcontentsline{toc}{subsection}{2. Vision}
 
-\subsection*{1. Nombre de la organización}
-\addcontentsline{toc}{subsection}{1. Nombre de la organización}
+Facilitar una visión comprensible y verificable de las investigaciones vinculadas con Tacna y de las aplicaciones descritas en sus documentos. Esta es la visión del proyecto y no una declaración institucional de las universidades.\par
 
-Universidad Privada de Tacna, Facultad de Ingeniería, Escuela Profesional de Ingeniería de Sistemas, como contexto académico del curso. UNJBG es la fuente de datos y no se presenta como cliente contratado.\par
+\subsection*{3. Mision}
+\addcontentsline{toc}{subsection}{3. Mision}
 
-\subsection*{2. Visión y misión para el proyecto}
-\addcontentsline{toc}{subsection}{2. Visión y misión para el proyecto}
+Reunir, organizar y presentar investigaciones de ambas universidades, conservando su procedencia y permitiendo contrastar el sustento de sus clasificaciones. Esta misión corresponde al proyecto académico.\par
 
-La visión del producto es facilitar el descubrimiento de investigaciones que mencionan Tacna. Su misión operativa es integrar metadatos públicos con criterios reproducibles. Estas formulaciones corresponden al proyecto; no reemplazan ni atribuyen declaraciones oficiales a las universidades.\par
+\subsection*{4. Organigrama}
+\addcontentsline{toc}{subsection}{4. Organigrama}
 
-\subsection*{3. Organización y responsabilidades}
-\addcontentsline{toc}{subsection}{3. Organización y responsabilidades}
-
-El docente Patrick Cuadros Quiroga evalúa el trabajo; Enzo Leonel Laqui Luyo realiza análisis, implementación y documentación. El usuario final consulta el sitio. No existen áreas administrativas adicionales dentro de la solución.\par
-
-\section*{II. Visionamiento del proyecto}
-\addcontentsline{toc}{section}{II. Visionamiento del proyecto}
-
-\subsection*{1. Descripción del problema}
-\addcontentsline{toc}{subsection}{1. Descripción del problema}
-
-La consulta manual dificulta consolidar publicaciones por año y localizar estudios vinculados con un tema. La solución requiere una estructura común y navegación desde el agregado hasta el documento.\par
-
-\subsection*{2. Objetivos de negocio}
-\addcontentsline{toc}{subsection}{2. Objetivos de negocio}
-
-Disponer de una consulta pública, trazable y periódicamente actualizada para uso académico. No se fija una meta de ingresos ni una reducción de personal.\par
-
-\subsection*{3. Objetivos de diseño}
-\addcontentsline{toc}{subsection}{3. Objetivos de diseño}
-
-Usar un contrato común para ambas universidades y un frontend estático con seis reportes. Mantener filtros compartidos por universidad, año, mes, día, señales y búsqueda; conservar identificadores, enlaces, fechas y evidencia. Los CSV de estrella, SQLite y JSON comparten las mismas claves.\par
-
-\subsection*{4. Alcance y viabilidad}
-\addcontentsline{toc}{subsection}{4. Alcance y viabilidad}
-
-El alcance corresponde a las 4.016 investigaciones seleccionadas en el corte inicial. La viabilidad se demuestra con la ejecución del ETL y la publicación del dashboard. La madurez es una señal textual, no una prueba del funcionamiento de un producto.\par
-
-\subsection*{5. Información obtenida}
-\addcontentsline{toc}{subsection}{5. Información obtenida}
-
-Se revisó la estructura OAI-PMH, el orden de las fechas y los ocho campos de salida. No se realizaron entrevistas ni encuestas; los requisitos provienen de la necesidad del curso y de la verificación del prototipo con datos reales.\par
-
-\section*{III. Análisis de procesos}
-\addcontentsline{toc}{section}{III. Análisis de procesos}
-
-\subsection*{1. Proceso actual}
-\addcontentsline{toc}{subsection}{1. Proceso actual}
-
-El usuario busca en el repositorio, abre documentos y construye comparaciones manualmente. La repetición del análisis requiere volver a reunir la información.\par
+Ing. PATRICK CUADROS QUIROGA participa como docente del curso Inteligencia de negocios. Enzo Leonel Laqui Luyo (2022073907) y RICHARD ALEXIS PODESTA CONDORI (2022075743) son los integrantes del proyecto académico. El responsable de actualización mantiene la información; el visitante consulta los resultados. Estos son roles del proyecto y no cargos institucionales atribuidos a las universidades.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/proceso_actual.png}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_responsabilidades.png}
+\caption{Responsabilidades del proyecto}\end{figure}
+
+\section*{II. Visionamiento de la Empresa}
+\addcontentsline{toc}{section}{II. Visionamiento de la Empresa}
+
+\subsection*{1. Descripcion del Problema}
+\addcontentsline{toc}{subsection}{1. Descripcion del Problema}
+
+Las investigaciones se encuentran repartidas entre repositorios y expresan su procedencia académica de distintas formas. Comparar universidades, facultades, escuelas, temas y periodos requiere reunir información. Reconocer una aplicación exige revisar el documento: una expresión aislada puede describir una intención, recomendación o simulación y no una ejecución real. Los campos ausentes y los documentos ilegibles limitan las conclusiones.\par
+
+\subsection*{2. Objetivos de Negocios}
+\addcontentsline{toc}{subsection}{2. Objetivos de Negocios}
+
+Facilitar la localización de investigaciones; comparar su distribución académica, temática y temporal; mostrar la cobertura real de revisión; y permitir que una afirmación sobre aplicación se contraste con su fuente. El beneficio esperado es reducir el esfuerzo de consulta y mejorar la claridad de las comparaciones. No se afirman ingresos ni ahorros económicos comprobados.\par
+
+\subsection*{3. Objetivos de Diseño}
+\addcontentsline{toc}{subsection}{3. Objetivos de Diseño}
+
+Organizar un único módulo de consulta con seis vistas: Vista general, Categorías, Procedencia, Evolución, Aplicación y Catálogo. Compartir criterios de selección al navegar y permitir pasar de los gráficos a las investigaciones que los explican. Facilitar una ficha con información y sustento y una conversación de ayuda sobre los resultados disponibles.\par
+
+\subsection*{4. Alcance del proyecto}
+\addcontentsline{toc}{subsection}{4. Alcance del proyecto}
+
+La consulta incluye autores, universidad, facultad, escuela, programa, grado, tipo de documento, área, subárea, temas, fecha de publicación, periodo de ejecución, finalidad, enfoque, contribución y situación de revisión, cuando la información permite identificarlos. Comprende búsqueda, gráficos, fichas, descarga de la selección, actualización periódica y asistencia de consulta.\par
+
+Mencionar Tacna no demuestra que el trabajo se ejecutara allí. Una aplicación descrita en el pasado no demuestra que siga funcionando hoy. Quedan fuera la modificación de tesis originales, la certificación de su calidad científica y la identificación de personas por simple coincidencia de nombres. La consulta no incluye una pantalla de administración de revisiones humanas.\par
+
+\subsection*{5. Viabilidad del Sistema}
+\addcontentsline{toc}{subsection}{5. Viabilidad del Sistema}
+
+Existen referencias públicas y documentos consultables de ambas universidades. La disponibilidad y legibilidad de las fuentes condicionan la cobertura. La entrega puede ser progresiva: una investigación aparece en el catálogo antes de terminar su revisión, sin recibir por ello un resultado negativo. Una actualización incompleta debe conservar la información válida publicada anteriormente.\par
+
+\subsection*{6. Informacion obtenida del Levantamiento de Informacion}
+\addcontentsline{toc}{subsection}{6. Informacion obtenida del Levantamiento de Informacion}
+
+Los requisitos proceden de los acuerdos del proyecto, la revisión de las fuentes y el examen del panel existente. No se realizaron entrevistas ni encuestas formales. Se encontraron fechas con distinta precisión, campos académicos ausentes y clasificaciones anteriores basadas en expresiones aisladas. Por ello se separan dato desconocido, revisión pendiente, error, falta de evidencia y conclusión sustentada.\par
+
+\section*{III.  Análisis de Procesos}
+\addcontentsline{toc}{section}{III.  Análisis de Procesos}
+
+\subsection*{a) Diagrama del Proceso Actual – Diagrama de actividades}
+\addcontentsline{toc}{subsection}{a) Diagrama del Proceso Actual – Diagrama de actividades}
+
+El visitante consulta por separado las universidades, reúne referencias, compara información y abre los documentos para comprobar su contenido. Si repite la consulta, debe volver a organizar parte de la información.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_proceso_actual.png}
 \caption{Proceso de consulta manual}\end{figure}
 
-\subsection*{2. Proceso propuesto}
-\addcontentsline{toc}{subsection}{2. Proceso propuesto}
+\subsection*{b) Diagrama del Proceso Propuesto – Diagrama de actividades Inicial}
+\addcontentsline{toc}{subsection}{b) Diagrama del Proceso Propuesto – Diagrama de actividades Inicial}
 
-El ETL centraliza la recolección y publica un CSV. El visitante abre el sitio, aplica filtros y consulta el estudio seleccionado. El documento original sigue siendo la fuente para confirmar resultados.\par
+El responsable incorpora y comprueba referencias de ambas universidades. Los documentos disponibles pasan a revisión y los resultados terminados se añaden progresivamente. El visitante consulta la última información válida y contrasta el sustento de las investigaciones de su interés.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/actividad.png}
-\caption{Proceso automatizado de extracción}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_proceso_propuesto.png}
+\caption{Proceso de consulta y actualización}\end{figure}
 
-\section*{IV. Especificación de requisitos}
-\addcontentsline{toc}{section}{IV. Especificación de requisitos}
+\section*{IV Especificacion de Requerimientos de Software}
+\addcontentsline{toc}{section}{IV Especificacion de Requerimientos de Software}
 
-\subsection*{1. Requisitos funcionales iniciales y finales}
-\addcontentsline{toc}{subsection}{1. Requisitos funcionales iniciales y finales}
-
-Los requisitos iniciales son los mismos que delimitan la entrega. La publicación web complementa el PBIX frente a la restricción de publicación anónima en Power BI; no modifica el criterio del dataset.\par
+\subsection*{a) Cuadro de Requerimientos funcionales Inicial}
+\addcontentsline{toc}{subsection}{a) Cuadro de Requerimientos funcionales Inicial}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{ID} & \textbf{Requisito final} & \textbf{Prioridad} \\ \hline\endhead
-RF01 & Extraer OAI-PMH de ambas universidades y completar UPT mediante su listado HTML & Alta \\ \hline
-RF02 & Conservar solo menciones completas de Tacna en título, resumen o materias & Alta \\ \hline
-RF03 & Conservar catálogo normalizado, dimensiones, hecho y puentes; mantener CSV compatible & Alta \\ \hline
-RF04 & Clasificar señales de madurez por patrones del resumen & Alta \\ \hline
-RF05 & Mostrar seis reportes: panorama, evolución temporal, universidades, madurez, temas y catálogo & Alta \\ \hline
-RF06 & Compartir filtros de universidad, año, mes, día, señales y búsqueda entre los seis reportes & Alta \\ \hline
-RF07 & Paginar 25 registros, leer resúmenes y abrir el enlace original & Alta \\ \hline
-RF08 & Actualizar semanalmente y permitir ejecución manual del ETL & Alta \\ \hline
-RF09 & Mostrar error de descarga y permitir reintentar & Alta \\ \hline
-RF10 & Mantener PBIX, consultas M, DAX y documentación & Media \\ \hline
+\textbf{Identificación} & \textbf{Necesidad inicial} & \textbf{Prioridad} \\ \hline\endhead
+RI01 & Reunir investigaciones vinculadas con Tacna de ambas universidades. & Alta \\ \hline
+RI02 & Comparar investigaciones por procedencia, tema y periodo. & Alta \\ \hline
+RI03 & Reconocer aplicaciones sustentadas en los documentos. & Alta \\ \hline
+RI04 & Llegar desde una comparación hasta la investigación original. & Alta \\ \hline
+RI05 & Mantener la información actualizada y conservar el trabajo terminado. & Alta \\ \hline
+RI06 & Resolver preguntas sobre la información reunida. & Media \\ \hline
 \end{longtable}
 \endgroup
 
-\subsection*{2. Requisitos no funcionales}
-\addcontentsline{toc}{subsection}{2. Requisitos no funcionales}
+\subsection*{b) Cuadro de Requerimientos No funcionales}
+\addcontentsline{toc}{subsection}{b) Cuadro de Requerimientos No funcionales}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{ID} & \textbf{Requisito} & \textbf{Criterio verificable} \\ \hline\endhead
-RNF01 & Integridad & No publicar CSV parcial por error de extracción \\ \hline
-RNF02 & Transparencia & Fuente y límites de madurez visibles \\ \hline
-RNF03 & Compatibilidad & Página usable a 390 px y en escritorio \\ \hline
-RNF04 & Seguridad de contenido & Texto sin ejecución HTML; enlaces HTTP/HTTPS \\ \hline
-RNF05 & Mantenibilidad & Código versionado y pruebas reproducibles \\ \hline
-RNF06 & Rendimiento & Tabla renderiza 25 filas por página; no se fija SLA no medido \\ \hline
+\textbf{Identificación} & \textbf{Requisito} & \textbf{Comprobación esperada} \\ \hline\endhead
+RNF01 & Confiabilidad. & Una actualización incompleta conserva el conjunto válido anterior y comunica el fallo al responsable. \\ \hline
+RNF02 & Trazabilidad. & Un resultado sobre aplicación permite identificar su fuente y consultar el sustento disponible. \\ \hline
+RNF03 & Facilidad de uso. & Las seis vistas son reconocibles, comparten selecciones y permiten restablecerlas. \\ \hline
+RNF04 & Accesibilidad. & La navegación admite teclado y consulta en pantalla pequeña y de escritorio. \\ \hline
+RNF05 & Claridad de la incertidumbre. & Se distinguen valores desconocidos, pendientes, errores y evidencia insuficiente. \\ \hline
+RNF06 & Protección de la consulta. & La asistencia no permite modificar información, revelar credenciales ni realizar acciones ajenas a la consulta. \\ \hline
+RNF07 & Continuidad. & Una interrupción conserva revisiones terminadas compatibles y permite continuar con las pendientes. \\ \hline
+RNF08 & Coherencia. & Gráficos, descarga y respuestas cuentan la misma selección sin multiplicar investigaciones por sus autores o temas. \\ \hline
 \end{longtable}
 \endgroup
 
-\subsection*{3. Reglas de negocio}
-\addcontentsline{toc}{subsection}{3. Reglas de negocio}
-
-\noindent\textbullet\enspace RB01: los orígenes académicos son UNJBG y UPT. El manifiesto declara cobertura por fuente; no se confunde una captura filtrada con un catálogo completo.\par
-
-\noindent\textbullet\enspace RB02: Tacna debe aparecer como palabra completa en uno de los tres campos; no se usa la universidad como sustituto del filtro.\par
-
-\noindent\textbullet\enspace RB03: publicación, ingreso y extracción son fechas distintas. Se conservan original y precisión; fechas desconocidas se mantienen en el catálogo y la estrella, y se excluyen solo del CSV compatible que exige año.\par
-
-\noindent\textbullet\enspace RB04: producción se evalúa antes que prototipo; sin coincidencias se muestra Sin evidencia textual detectada. Resumen ausente es una categoría separada. Patrón, fragmento y versión quedan auditados.\par
-
-\noindent\textbullet\enspace RB05: señales de aplicación suman prototipo/piloto y producción; porcentaje = señales / total, o cero si no hay resultados.\par
-
-\noindent\textbullet\enspace RB06: sin registros válidos o ante fallo de extracción se conserva el CSV anterior.\par
-
-\noindent\textbullet\enspace RB07: mes requiere año y día requiere mes. No se completan fechas parciales. Los reportes indican cuántos registros carecen de la precisión solicitada.\par
-
-\noindent\textbullet\enspace RB08: el ranking de materias cuenta una investigación una vez por tema, excluye URI OCDE y no multiplica los hechos por los puentes.\par
-
-\section*{V. Fase de desarrollo}
-\addcontentsline{toc}{section}{V. Fase de desarrollo}
-
-\subsection*{1. Perfiles de usuario}
-\addcontentsline{toc}{subsection}{1. Perfiles de usuario}
-
-Visitante: explora información pública sin autenticación. Mantenedor: ejecuta ETL y revisa Actions usando su cuenta de GitHub. Usuario de Power BI: abre el PBIX y utiliza las medidas. La aplicación no administra esos usuarios.\par
-
-\subsection*{2. Modelo conceptual}
-\addcontentsline{toc}{subsection}{2. Modelo conceptual}
-
-\subsubsection*{2.1. Paquetes y casos de uso}
-\addcontentsline{toc}{subsubsection}{2.1. Paquetes y casos de uso}
-
-La solución se divide en ETL, dataset y presentación. El caso principal es consultar investigaciones; los casos de soporte son abrir documentos y actualizar datos.\par
-
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/paquetes.png}
-\caption{Paquetes del proyecto}\end{figure}
-
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/casos_uso.png}
-\caption{Casos de uso del dashboard}\end{figure}
-
-\subsubsection*{2.2. Escenarios de caso de uso}
-\addcontentsline{toc}{subsubsection}{2.2. Escenarios de caso de uso}
+\subsection*{c) Cuadro de Requerimientos funcionales Final}
+\addcontentsline{toc}{subsection}{c) Cuadro de Requerimientos funcionales Final}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{Caso} & \textbf{Flujo principal} & \textbf{Alternativa} \\ \hline\endhead
-CU01 Consultar & Abrir sitio, cargar JSON estrella y elegir uno de seis reportes & Si falla la carga, mostrar error y reintento \\ \hline
-CU02 Filtrar & Seleccionar universidad, año/mes/día, señales o texto; recalcular & Si no hay resultados, mostrar cero y mensaje \\ \hline
-CU03 Abrir estudio & Seleccionar enlace HTTP/HTTPS & Si el enlace es inválido, mostrar No disponible \\ \hline
-CU04 Actualizar & Ejecutar pruebas, extraer, transformar y publicar & Si falla una página, terminar sin reemplazar CSV \\ \hline
+\textbf{Identificación} & \textbf{Requisito final} & \textbf{Necesidad de origen} \\ \hline\endhead
+RF01 & Reunir referencias de ambas universidades y conservar la identificación y procedencia de cada investigación. & RI01 \\ \hline
+RF02 & Incluir solo investigaciones que mencionen Tacna en título, resumen o temas. & RI01 \\ \hline
+RF03 & Presentar las seis vistas previstas con indicadores y gráficos del conjunto seleccionado. & RI02 \\ \hline
+RF04 & Permitir buscar por texto y seleccionar universidad, facultad, escuela, programa, grado, tipo de documento, área, subárea y tema disponibles. & RI02 \\ \hline
+RF05 & Consultar la publicación por año o intervalo, mes y día conocidos, distinguiéndola del periodo de ejecución del trabajo. & RI02 \\ \hline
+RF06 & Seleccionar finalidad, enfoque, contribución, estado de revisión y resultado de aplicación, conservando los valores no identificados. & RI02, RI03 \\ \hline
+RF07 & Examinar el contenido disponible de la tesis para reconocer acciones realizadas, contexto y resultados, diferenciándolos de propuestas o simulaciones. & RI03 \\ \hline
+RF08 & Distinguir aplicación documentada, sin aplicación documentada y evidencia insuficiente; presentar por separado pendientes y errores. & RI03 \\ \hline
+RF09 & Presentar una ficha con información bibliográfica, procedencia, fechas, resultado, sustento disponible y acceso a la fuente. & RI04 \\ \hline
+RF10 & Conservar los criterios al cambiar de vista, seleccionar desde los gráficos y restablecer la consulta. & RI02, RI04 \\ \hline
+RF11 & Descargar la selección y recorrer el catálogo por grupos de resultados. & RI04 \\ \hline
+RF12 & Actualizar el catálogo semanalmente o por solicitud del responsable e incorporar progresivamente las revisiones terminadas. & RI05 \\ \hline
+RF13 & Reanudar revisiones interrumpidas comprobando la vigencia de los resultados conservados. & RI05 \\ \hline
+RF14 & Responder preguntas de conteo, comparación y evidencia sobre la información disponible, indicando la selección y su cobertura. & RI06 \\ \hline
+RF15 & Explicar conceptos de investigación y uso del panel e indicar falta de sustento o pregunta fuera de su contexto cuando corresponda. & RI06 \\ \hline
 \end{longtable}
 \endgroup
 
-\subsection*{3. Modelo lógico}
-\addcontentsline{toc}{subsection}{3. Modelo lógico}
+\subsection*{d) Reglas de Negocio}
+\addcontentsline{toc}{subsection}{d) Reglas de Negocio}
 
-El grano es un registro público por Handle o URL canónica. Universidad, repositorio, registro, autor y materia se relacionan mediante claves y puentes. La estrella usa dimensiones de universidad, año y madurez y un hecho por registro; la web valida esas referencias y reconstruye el catálogo de consulta.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Identificación} & \textbf{Regla} \\ \hline\endhead
+RN01 & Una investigación se reconoce por su referencia de origen; un título coincidente no demuestra identidad. \\ \hline
+RN02 & La selección de Tacna depende de su mención en título, resumen o temas, no de la ubicación de la universidad. \\ \hline
+RN03 & Facultad, escuela y programa proceden de información expresa o correspondencias institucionales comprobadas; no se deducen del tema. \\ \hline
+RN04 & Finalidad aplicada y aplicación realizada son dimensiones distintas. Una aplicación exige sustento de acciones ejecutadas y su contexto. \\ \hline
+RN05 & Intenciones, recomendaciones y simulaciones no demuestran por sí solas aplicación real. Una prueba en contexto real puede considerarse, indicando sus límites. \\ \hline
+RN06 & Sin aplicación documentada expresa lo encontrado en el material revisado; no prueba que nunca existiera aplicación. Evidencia insuficiente indica que no se puede concluir. \\ \hline
+RN07 & La tasa de aplicación usa solo resultados concluyentes: aplicaciones documentadas frente a aplicaciones documentadas más resultados sin aplicación documentada. Excluye insuficientes, pendientes y errores; sin concluyentes no se calcula. \\ \hline
+RN08 & Publicación y ejecución son periodos distintos. Si solo se conoce un año, no se inventan mes ni día. El periodo de ejecución requiere sustento expreso. \\ \hline
+RN09 & Varios autores o temas no multiplican el total de investigaciones. Nombres iguales no identifican automáticamente a una misma persona. \\ \hline
+RN10 & La clasificación automática es orientativa. No se considera validada por una persona por defecto ni acredita que una solución siga funcionando hoy. \\ \hline
+RN11 & Los datos ausentes permanecen no identificados; no se completan por suposición. \\ \hline
+RN12 & Las respuestas se limitan al conjunto y evidencia disponibles. Ante una pregunta sin sustento o fuera del ámbito, se comunica ese límite. \\ \hline
+RN13 & Una actualización fallida no reemplaza información válida. Si cambia la fuente o el criterio de revisión, se comprueba compatibilidad antes de reutilizar un resultado. \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{V Fase de Desarrollo}
+\addcontentsline{toc}{section}{V Fase de Desarrollo}
+
+\subsection*{1. Perfiles de Usuario}
+\addcontentsline{toc}{subsection}{1. Perfiles de Usuario}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Perfil} & \textbf{Necesidad y responsabilidad} \\ \hline\endhead
+Visitante & Consultar, comparar, abrir investigaciones, examinar evidencia, descargar su selección y preguntar. No modifica el catálogo. \\ \hline
+Responsable de actualización & Incorporar información, iniciar o supervisar revisiones, atender fallos y comprobar la cobertura. \\ \hline
+Revisor de resultados & Contrastar el sustento con la tesis. Sus observaciones se gestionan fuera de la interfaz de consulta de esta entrega. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{2. Modelo Conceptual}
+\addcontentsline{toc}{subsection}{2. Modelo Conceptual}
+
+El modelo describe las necesidades de consulta sin elegir herramientas. Los paquetes planifican la interfaz actual de un único módulo: seis vistas y funciones compartidas. No representan directorios ni procesos de construcción.\par
+
+\subsection*{a) Diagrama de Paquetes}
+\addcontentsline{toc}{subsection}{a) Diagrama de Paquetes}
+
+Las vistas comparten búsqueda, filtros, indicadores y ficha. Vista general resume; Categorías distribuye por tema y metodología; Procedencia compara unidades académicas; Evolución presenta periodos; Aplicación muestra resultados y cobertura; Catálogo permite localizar y examinar investigaciones. La navegación puede contraerse y la ayuda acompaña la consulta.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/modelo.png}
-\caption{Modelo de datos conceptual}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_paquetes.png}
+\caption{Planificación del módulo de consulta y sus vistas}\end{figure}
+
+\subsection*{b) Diagrama de Casos de Uso}
+\addcontentsline{toc}{subsection}{b) Diagrama de Casos de Uso}
+
+El visitante consulta, compara, abre fuentes y pregunta. El responsable actualiza información y supervisa revisiones. Los repositorios universitarios actúan como fuentes externas.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/secuencia.png}
-\caption{Secuencia de consulta web}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_casos.png}
+\caption{Casos de uso del panel}\end{figure}
 
-\subsection*{4. Criterios de aceptación}
-\addcontentsline{toc}{subsection}{4. Criterios de aceptación}
+\subsection*{c) Escenarios de Caso de Uso (narrativa)}
+\addcontentsline{toc}{subsection}{c) Escenarios de Caso de Uso (narrativa)}
 
-En el corte del 10/10/2026 se esperan 4.016 registros, 31 señales de aplicación y 7 de producción. Filtrar producción debe mostrar 7 y buscar un término inexistente, cero. El CSV real debe conservar ocho columnas. Se prueba paginación, búsqueda con acentos, enlaces inseguros y error con reintento. Los valores iniciales son evidencia del corte, no constantes exigidas a futuras actualizaciones.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Caso} & \textbf{Condición previa} & \textbf{Resultado} \\ \hline\endhead
+CU01 Consultar y comparar & Existe un conjunto de información publicado. & Gráficos y totales corresponden a una selección conservada entre vistas. \\ \hline
+CU02 Revisar una ficha & Existe una investigación seleccionada. & Información y sustento disponibles, con acceso a la fuente. \\ \hline
+CU03 Examinar aplicación & Existe una investigación pendiente y material para revisar. & Resultado y categorías sustentadas, o una limitación expresamente registrada. \\ \hline
+CU04 Actualizar información & El responsable inicia la tarea prevista o solicitada. & Nuevo conjunto válido o conservación del anterior si la tarea falla. \\ \hline
+CU05 Preguntar & El visitante plantea una consulta sobre el ámbito permitido. & Comparación o sustento de datos disponibles, o indicación de sus límites. \\ \hline
+\end{longtable}
+\endgroup
 
-La versión de seis reportes debe conservar filtros al cambiar de vista. Cambiar año limpia mes y día; cambiar mes limpia día. Una fecha anual no debe aparecer como enero ni como día 1. El gráfico temporal y el ranking deben conservar el grano del registro. El workflow comprueba los valores del sitio contra su JSON y genera las imágenes incorporadas en FD05.\par
+CU01. El visitante abre Procedencia, selecciona universidad, facultad y periodo y obtiene gráficos. Cambia a Categorías y mantiene sus criterios. Puede seleccionar una escuela desde un gráfico, descargar las coincidencias o limpiar los criterios. Si no existen resultados, se muestra la selección vacía. Una facultad desconocida no se atribuye a Ingeniería.\par
 
-\section*{Conclusiones y recomendaciones}
-\addcontentsline{toc}{section}{Conclusiones y recomendaciones}
+CU02. El visitante abre una ficha y revisa título, autores, resumen, procedencia y situación de análisis. Si existe evidencia, lee los pasajes y su ubicación. Puede abrir el documento original para contrastarlos. Si falta el documento o el sustento, se comunica la limitación sin completar información por suposición.\par
 
-La especificación cubre la consulta y actualización de la versión entregada. Se recomienda verificar ejemplos de clasificación y ampliar cobertura solo con nuevos requisitos y fuentes justificadas.\par
+CU03. Se examinan partes pertinentes del documento y se buscan acciones realizadas, contexto, resultados y posibles indicios de una propuesta. Finalidad y enfoque se registran solo si el texto lo permite. Se conserva el resultado terminado antes de continuar. Un documento ilegible o una interrupción no produce un resultado negativo por defecto.\par
 
-\section*{Bibliografía y webgrafía}
-\addcontentsline{toc}{section}{Bibliografía y webgrafía}
+CU04. Se reúnen referencias de ambas universidades y se comprueba que la obtención de información se completó para esa ejecución. Se evitan duplicados y se conservan revisiones compatibles. Si la comprobación termina correctamente, se publica el conjunto y su fecha; si falla, se mantiene la publicación anterior. Las revisiones pueden incorporarse en entregas sucesivas.\par
 
-\noindent\textbullet\enspace OAI-PMH: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+CU05. Ante una comparación, se delimita universidad, periodo u otros criterios y se indican cantidades y cobertura. Ante una petición de ejemplos se presentan investigaciones con sustento disponible. Si la pregunta es ajena al ámbito o pretende inventar resultados, se indica el límite. Sin evidencia reciente no se confirma que una aplicación continúe operativa.\par
 
-\noindent\textbullet\enspace Fuente UNJBG: \url{https://repositorio.unjbg.edu.pe/}\par
+\subsection*{3. Modelo Logico}
+\addcontentsline{toc}{subsection}{3. Modelo Logico}
 
-\noindent\textbullet\enspace Código y datos públicos: \url{https://github.com/Durdenxito/investigaciones-tacna-data}\par
+Se describen responsabilidades e información mediante objetos de frontera, control y entidad. Esta clasificación distingue la interacción con el visitante y las fuentes, las tareas de coordinación y la información que se consulta.\par
+
+\subsection*{a) Analisis de Objetos}
+\addcontentsline{toc}{subsection}{a) Analisis de Objetos}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Tipo} & \textbf{Objetos y responsabilidad} \\ \hline\endhead
+Frontera & Panel de consulta: recibe selecciones. Ficha de investigación: muestra detalle y sustento. Conversación de consulta: recibe preguntas. Fuente universitaria: entrega referencias y documentos. \\ \hline
+Control & Organizar investigaciones: reúne y comprueba. Revisar investigación: coordina el examen y conserva resultados. Preparar consulta: aplica criterios y calcula comparaciones. Preparar respuesta: delimita la pregunta y reúne cifras o sustento. \\ \hline
+Entidad & Investigación, Universidad, Repositorio, Autoría, Tema, Procedencia académica, Periodo, Revisión y Evidencia: representan la información consultada o contrastada. \\ \hline
+\end{longtable}
+\endgroup
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_objetos.png}
+\caption{Objetos participantes}\end{figure}
+
+\subsection*{b) Diagrama de Actividades con objetos}
+\addcontentsline{toc}{subsection}{b) Diagrama de Actividades con objetos}
+
+Las referencias comprobadas forman el catálogo. Una revisión terminada produce un resultado y puede reunir evidencia. El catálogo admite investigaciones revisadas y pendientes, claramente diferenciadas.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_actividades_objetos.png}
+\caption{Actividades y objetos de información}\end{figure}
+
+\subsection*{c) Diagrama de Secuencia}
+\addcontentsline{toc}{subsection}{c) Diagrama de Secuencia}
+
+Las solicitudes y respuestas expresan acciones de consulta, revisión y ayuda. Los participantes conservan sus nombres del dominio.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_secuencia_consulta.png}
+\caption{Secuencia de consulta y comparación}\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_secuencia_revision.png}
+\caption{Secuencia de revisión progresiva}\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_secuencia_ayuda.png}
+\caption{Secuencia de consulta asistida}\end{figure}
+
+\subsection*{d) Diagrama de Clases}
+\addcontentsline{toc}{subsection}{d) Diagrama de Clases}
+
+Las clases representan conceptos de la investigación. Una referencia procede de un repositorio universitario, menciona autorías y temas y puede tener procedencia académica y revisiones. Una evidencia sustenta una revisión concreta; no se atribuye automáticamente a otras investigaciones de su categoría.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_clases.png}
+\caption{Clases del dominio}\end{figure}
+
+\subsection*{e) Diagrama lógico de la información}
+\addcontentsline{toc}{subsection}{e) Diagrama lógico de la información}
+
+Este apartado amplía la plantilla para precisar las relaciones de la información. Se diferencia del diagrama de clases porque presenta su recorrido desde la procedencia hasta una conclusión sustentada.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_logico.png}
+\caption{Relaciones lógicas de la información}\end{figure}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Información} & \textbf{Relación y condición} \\ \hline\endhead
+Universidad y repositorio & La investigación se publica en un repositorio de una universidad. Esa procedencia no certifica la afiliación de todos sus autores. \\ \hline
+Investigación y autoría & Un trabajo puede mencionar varias autorías, conservando su orden y sin resolver homónimos por el nombre. \\ \hline
+Investigación y temas & Un trabajo puede abordar varios temas, sin duplicarse en el total general. \\ \hline
+Investigación y procedencia académica & Facultad, escuela, programa y grado se conservan cuando se identifican; pueden desconocerse. \\ \hline
+Investigación y periodos & Publicación describe la referencia; ejecución describe el trabajo realizado y puede no conocerse. \\ \hline
+Investigación y revisión & Puede haber sucesivas revisiones. Se consulta el resultado vigente compatible, sin multiplicar investigaciones. \\ \hline
+Revisión y evidencia & La revisión puede conservar varios pasajes con ubicación. La conclusión se limita a lo que el material permite afirmar. \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{CONCLUSIONES}
+\addcontentsline{toc}{section}{CONCLUSIONES}
+
+La especificación organiza un módulo de consulta con seis vistas y asistencia contextual. Distingue finalidad aplicada, ejecución sustentada y cobertura de revisión. Los modelos permiten comprender necesidades, comportamiento y relaciones sin imponer decisiones de construcción.\par
+
+\section*{RECOMENDACIONES}
+\addcontentsline{toc}{section}{RECOMENDACIONES}
+
+Contrastar muestras con las tesis originales, revisar resultados inciertos y comparar universidades considerando la cobertura. Incorporar procedencia y periodos solo cuando existan fuentes que los sustenten. Comprobar los requisitos y reglas sin exigir una cantidad fija de investigaciones.\par
+
+\section*{BIBLIOGRAFIA}
+\addcontentsline{toc}{section}{BIBLIOGRAFIA}
+
+Plantillas académicas proporcionadas para los informes de Especificación de Requerimientos y Arquitectura de Software. Acuerdos del proyecto Dashboard de investigación y revisión de su panel de consulta. No se atribuyen entrevistas ni validaciones institucionales no realizadas.\par
+
+\section*{WEBGRAFIA}
+\addcontentsline{toc}{section}{WEBGRAFIA}
+
+\noindent\textbullet\enspace Universidad Nacional Jorge Basadre Grohmann: \url{https://repositorio.unjbg.edu.pe/}\par
+
+\noindent\textbullet\enspace Universidad Privada de Tacna: \url{https://repositorio.upt.edu.pe/}\par
+
+\noindent\textbullet\enspace Dashboard de investigación: \url{https://durdenxito.github.io/investigaciones-tacna-data/}\par
 
 \end{document}

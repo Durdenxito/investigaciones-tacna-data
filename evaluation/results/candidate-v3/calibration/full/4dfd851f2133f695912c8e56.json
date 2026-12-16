@@ -1,0 +1,106 @@
+{
+  "application_status": "development_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p67_1",
+      "execution": "p106_1",
+      "context": "p153_5",
+      "outcome": "p153_6",
+      "operation": null,
+      "contradiction": "p153_7"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 67,
+      "quote": "CAPITULO III: METODOLOGIA DE LA INVESTIGACIÓN 3.1 HIPÓTESIS 3.1.1 Hipótesis General: La propuesta de un modelo gestión considerando la metodología BIM mejorará la compatibilidad en expedientes técnicos de obras viales del Gobierno Regional de Puno, 2024. 3.1.2 Hipótesis Específicos: a) Realizando el diagnóstico permite identificar la gestión de",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "development_documented",
+      "page": 106,
+      "quote": "DEL MODELO PROPUESTO SEGÚN LO ANALIZADO EN LAS ENCUESTAS El modelo de gestión desarrollado en el marco de esta investigación representa un aporte relevante para la mejora de la gestión de proyectos de infraestructura vial en el ámbito del Gobierno Regional de Puno. La incorporación de la metodología Building Information Modeling (BIM) a lo largo de",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 153,
+      "quote": "servir de referente en otras regiones que afrontan problemáticas semejantes en el desarrollo de infraestructura vial. La evaluación de resultados demostró que la puesta en práctica del modelo basado en BIM impacta positivamente en la compatibilidad técnica de los expedientes, logrando una disminución considerable de interferencias entre disciplinas",
+      "section": "conclusions",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 153,
+      "quote": "y una mejora en el control de plazos y presupuestos. Se concluye que esta metodología no solo contribuye a la eficiencia operativa, sino que también fortalece la transparencia en la ges",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 153,
+      "quote": "tión pública de proyectos. Sin embargo, se resalta la necesidad de consolidar programas de formación continua que aseguren la aplicación uniforme y sostenible del modelo propuesto en el tiempo.",
+      "section": "conclusions",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/4853",
+  "pdf_sha256": "0541c2881fc0c48e77f58cc6f7e263a9a5c943e79399da164878607b2c4a5542",
+  "pdf_pages": 158,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 323,
+    "indexed_pages": 158,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4248,
+    "retrieved_pages": [
+      67,
+      106,
+      107,
+      152,
+      153
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:11:38.007217+00:00",
+  "packet_pages": [
+    69,
+    73,
+    153
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 51.48
+}

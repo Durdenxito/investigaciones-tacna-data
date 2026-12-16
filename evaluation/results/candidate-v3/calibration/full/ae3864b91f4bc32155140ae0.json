@@ -1,0 +1,111 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p52_1",
+      "execution": "p55_1",
+      "context": "p55_2",
+      "outcome": "p84_1",
+      "operation": null,
+      "contradiction": "p84_4"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 52,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 4.1. DISEÑO DE LA INVESTIGACIÓN: a. Tipo de investigación: Por el nivel de manipulación el estudio será cuasi experimental. Por el tiempo de intervención será prospectivo Por el número de observaciones será de corte longitudinal. Según el trato de la variable será de causa y efecto. b. Nivel de investigación:",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 55,
+      "quote": "55 CAPÍTULO V PROCESO DE RECOJO DE DATOS Y PROCEDIMIENTOS DE ANALISIS DE DATOS ANÁLISIS DE DATOS. Primero nos dirigimos al Hospital Militar Central y solicitamos el permiso para obtener los pacientes con EPOC, luego nos dirigimos al departamento de neumología para poder solicitar el ingreso al area de rehabilitación, una ves en el programa de",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 55,
+      "quote": "rehabilitación procedemos a seleccionar los pacientes de acuerdo a la inclusion y exclusion de la tesis, obtivimos una poblacion de 20 pacientes aceptando participar en la tesis, recalcando que sus datos y resultados seran anonimos. Estando en el programa de rehabilitación respiratoria comenzamos a evaluar a los pacientes con EPOC y entrevistarlos",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 84,
+      "quote": "rmedad tiene en la vida de estos pacientes. Continuando con nuestra investigación tenemos que en la actividad física mejoró un (20,77%), en la Sintomatología hubo una disminución de un (14,9%) de los síntomas y en el impacto que la enfermedad tiene en la vida de estos pacientes tenemos que existe una disminución de un (16, 57%).Donde se demuestra",
+      "section": "results",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 84,
+      "quote": "respiratoria para mejorar la calidad de vida de los pacientes con EPOC a través del Cuestionario Respiratorio Saint George (SGRQ).La muestra estuvo compuesta por 16 individuos de ambos sexos, con diagnóstico de EPOC, del Programa de Rehabilitación Respiratoria en el Hospital de Messejana. El SGRQ se realizó en dos etapas, separadas por tres meses.",
+      "section": "results",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [
+    "observational_intervention_conflict"
+  ],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/362",
+  "pdf_sha256": "c1353a6f05c577ac6b5b29036ea693d05ce98b35bf13a5775e679d2507ee7ef4",
+  "pdf_pages": 106,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 190,
+    "indexed_pages": 105,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 5456,
+    "retrieved_pages": [
+      52,
+      55,
+      75,
+      84,
+      85,
+      86
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "partial_ocr",
+  "unresolved_ocr_pages": [
+    104
+  ],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:09:51.275555+00:00",
+  "packet_pages": [
+    52,
+    55,
+    85
+  ],
+  "extraction_flagged_ocr": true,
+  "elapsed_seconds": 60.8
+}

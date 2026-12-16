@@ -1,9 +1,10 @@
 {
   "proyecto": "Dashboard de investigación",
   "curso": "Inteligencia de negocios",
-  "docente": "Patrick Cuadros Quiroga",
-  "integrante": "Enzo Leonel Laqui Luyo (2022073907)",
-  "fecha": "11/11/2026",
-  "version": "2.0",
+  "docente": "Ing. PATRICK CUADROS QUIROGA",
+  "integrante": "Enzo Leonel Laqui Luyo (2022073907)\nRICHARD ALEXIS PODESTA CONDORI (2022075743)",
+  "integrantes": ["Enzo Leonel Laqui Luyo (2022073907)", "RICHARD ALEXIS PODESTA CONDORI (2022075743)"],
+  "fecha": "15/12/2026",
+  "version": "3.0",
   "anio": "2026"
 }

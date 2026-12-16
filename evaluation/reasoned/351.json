@@ -1,0 +1,90 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The primary study involved the implementation of an open-source web-based ERP system for administrative management in two schools, 'Santísima Niña María y Miguel Pro' in Tacna, Peru. The research was conducted in 2017 and involved the deployment of the ERP system to the administrative staff of these schools. The study aimed to evaluate the effectiveness of the ERP system in reducing the time required for administrative processes and minimizing data redundancy. The implementation was successful, as evidenced by the acceptance of the system by the users and the reduction in the time needed to register administrative information compared to the manual process. The study also considered the operational and economic viability of the system, highlighting its cost-effectiveness and ease of use. The results showed that the ERP system improved the administrative process, reducing the time for record-keeping and minimizing data redundancy.",
+    "delivery": "real_world",
+    "execution": "s2",
+    "context": "s6",
+    "outcome": "s3",
+    "limitation": "s1"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 121,
+      "quote": "CONCLUSIONES \n \nPRIMERA  \nSe desarrolló la implantación  de un Sistema web ERP de manera satisfactoria en las \ninstituciones educativas santísima Niña María  y Miguel Pro de jornada escolar \ncompleta de Tacna logrando la aceptación por el personal usuario. \nSEGUNDA \nSe logró la Implantación un sistema  Web ERP  para la gestión de procesos \nadministrativos de ambas instituciones, y así mantener la información centr alizada \nminimizando  la redundancia de datos y perdidas de información, cumpliendo la \nfuncionalidad requerida por el personal usuario del sistema de ambas instituciones, \n \nTERCERA \nSe determinó que el tiempo en realizar el registro de la información de los p roceso de \ngestión administrativa usando el sistema ERP, fue menor que en la forma manual usan \nlos colegios Santísima Niña María y Miguel Pro. \n \nCUARTA \nEl uso de un Sistema Web ERP  por su característica de adaptabili",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 67,
+      "quote": "67 \n \n \n \n4.1.2 Viabilidad Operativa  \nLa posibilidad de éxito que tendrá el sistema de información al momento \nde ser implementado y operado por los administrativos y directivos del \ncolegio Miguel Pro y Santísima Niña María , porque los usuarios están \nde acuerdo con la implementación nuevo sistema, y se muestran  \ndispuestos a utilizarlo, A través de las capacitaciones y manuales \nusuario, el nuevo sistema incrementara la productividad de trabajo en el \nproceso administrativo, por lo que la automatización de estos proceso \npermitirá el manejo de la información en todo s los niveles, actualmente \nel control de los registros se lleva manualmente en hojas impresas , \nalmacenada en un archivador.  \n \n4.1.3 Viabilidad Económica  \nCon el presente análisis se determinará la totalidad de los gastos que se \nrequieren para la implantación del sistema web ERP para el Proceso de \ngestión administ",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 109,
+      "quote": "109 \n \n \n \n5.3 HIPOTESIS GENERAL \n \nEn los colegios Santísima Niña María y Miguel Pro de jornada escolar  \ncompleta de Tacna, el sistema web ERP d e código abierto, mejora  el proceso \nde gestión administrativa, con la disminución de tiempo de registros y   \nredundancia de datos. \n \na) Datos \n \n                Tabla 5.4 Promedios calculados por las variables de investigación \nENCUESTA VARIABLE \nDEPENDIENTE \nVARIABLE \nINDEPENDIENTE \nEN001 17 29 \nEN002 12 24 \nEN003 19 29 \nEN004 20 25 \nEN005 20 27 \nEN006 17 25 \nEN007 24 30 \nEN008 15 29 \nEN009 19 28 \nEN010 18 24 \nEN011 18 27 \nEN012 11 24 \nFuente: Elaboración propia del autor \n \n \nb) Enunciado de la Hipótesis \n \nH0: En los col egios Santísima Niña María y Miguel Pro de jornada escolar  \ncompleta de Tacna, el sistema web ERP de código abierto no mejora el proceso \nde gestión administrativa, con la disminución de tiempo de registros y eficienci",
+      "section": "results",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 52,
+      "quote": "CAPÍTULO III: MARCO METODOLÓGICO \n \n3.1 Tipo y nivel de la investigación:  \nTeniendo en cuenta el punto de vista de Creswell (2003), la investigación puede ser de \nlos siguientes tipos:  \na) Por la forma en que la investigación es usada: Básica o Aplicada.  \nb) Por el propósito del estudio: Exploratoria, Descriptiva, Explicativa o Correlacional.  \nc) Por la técnica de recolección de datos: Cualitativa, Cuantitativa o Mixta.  \nd) Por el tiempo en evaluación de la investigación: Transversal, Longitudinal o Estudio \nde Caso.  \n \nPara la presente tesis se ha determinado que el tipo de investigación es:  \n \na) Por la forma en que la investigación es usada: ―La investigación Fundamental o \nBásica, es la que tiene como objetivo esencial, ampliar, intensificar y aclarar los \ncampos de la ciencia. La investigación Aplica da o Técnica tiende a la resolución de \nproblemas o al desarrollo de ideas, ",
+      "section": "methodology",
+      "evidence_role": "limitation"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 52,
+      "section": "methodology",
+      "text": "CAPÍTULO III: MARCO METODOLÓGICO \n \n3.1 Tipo y nivel de la investigación:  \nTeniendo en cuenta el punto de vista de Creswell (2003), la investigación puede ser de \nlos siguientes tipos:  \na) Por la forma en que la investigación es usada: Básica o Aplicada.  \nb) Por el propósito del estudio: Exploratoria, Descriptiva, Explicativa o Correlacional.  \nc) Por la técnica de recolección de datos: Cualitativa, Cuantitativa o Mixta.  \nd) Por el tiempo en evaluación de la investigación: Transversal, Longitudinal o Estudio \nde Caso.  \n \nPara la presente tesis se ha determinado que el tipo de investigación es:  \n \na) Por la forma en que la investigación es usada: ―La investigación Fundamental o \nBásica, es la que tiene como objetivo esencial, ampliar, intensificar y aclarar los \ncampos de la ciencia. La investigación Aplica da o Técnica tiende a la resolución de \nproblemas o al desarrollo de ideas, "
+    },
+    "s2": {
+      "page": 121,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n \nPRIMERA  \nSe desarrolló la implantación  de un Sistema web ERP de manera satisfactoria en las \ninstituciones educativas santísima Niña María  y Miguel Pro de jornada escolar \ncompleta de Tacna logrando la aceptación por el personal usuario. \nSEGUNDA \nSe logró la Implantación un sistema  Web ERP  para la gestión de procesos \nadministrativos de ambas instituciones, y así mantener la información centr alizada \nminimizando  la redundancia de datos y perdidas de información, cumpliendo la \nfuncionalidad requerida por el personal usuario del sistema de ambas instituciones, \n \nTERCERA \nSe determinó que el tiempo en realizar el registro de la información de los p roceso de \ngestión administrativa usando el sistema ERP, fue menor que en la forma manual usan \nlos colegios Santísima Niña María y Miguel Pro. \n \nCUARTA \nEl uso de un Sistema Web ERP  por su característica de adaptabili"
+    },
+    "s3": {
+      "page": 109,
+      "section": "results",
+      "text": "109 \n \n \n \n5.3 HIPOTESIS GENERAL \n \nEn los colegios Santísima Niña María y Miguel Pro de jornada escolar  \ncompleta de Tacna, el sistema web ERP d e código abierto, mejora  el proceso \nde gestión administrativa, con la disminución de tiempo de registros y   \nredundancia de datos. \n \na) Datos \n \n                Tabla 5.4 Promedios calculados por las variables de investigación \nENCUESTA VARIABLE \nDEPENDIENTE \nVARIABLE \nINDEPENDIENTE \nEN001 17 29 \nEN002 12 24 \nEN003 19 29 \nEN004 20 25 \nEN005 20 27 \nEN006 17 25 \nEN007 24 30 \nEN008 15 29 \nEN009 19 28 \nEN010 18 24 \nEN011 18 27 \nEN012 11 24 \nFuente: Elaboración propia del autor \n \n \nb) Enunciado de la Hipótesis \n \nH0: En los col egios Santísima Niña María y Miguel Pro de jornada escolar  \ncompleta de Tacna, el sistema web ERP de código abierto no mejora el proceso \nde gestión administrativa, con la disminución de tiempo de registros y eficienci"
+    },
+    "s4": {
+      "page": 94,
+      "section": "methodology",
+      "text": "mación digital de sus principales \nprocesos de negocio con Oracle Cloud de Hacienda. \n"
+    },
+    "s5": {
+      "page": 120,
+      "section": "results",
+      "text": "strativos, se realizó la comparación en \nrealizar una fuente de verificación de un proceso critico entre el método tradicional y \nusando el sistema Web ERP  elegido, comprobando que existe una reducción en el \ntiempo de registro. \n \n  "
+    },
+    "s6": {
+      "page": 67,
+      "section": "methodology",
+      "text": "67 \n \n \n \n4.1.2 Viabilidad Operativa  \nLa posibilidad de éxito que tendrá el sistema de información al momento \nde ser implementado y operado por los administrativos y directivos del \ncolegio Miguel Pro y Santísima Niña María , porque los usuarios están \nde acuerdo con la implementación nuevo sistema, y se muestran  \ndispuestos a utilizarlo, A través de las capacitaciones y manuales \nusuario, el nuevo sistema incrementara la productividad de trabajo en el \nproceso administrativo, por lo que la automatización de estos proceso \npermitirá el manejo de la información en todo s los niveles, actualmente \nel control de los registros se lleva manualmente en hojas impresas , \nalmacenada en un archivador.  \n \n4.1.3 Viabilidad Económica  \nCon el presente análisis se determinará la totalidad de los gastos que se \nrequieren para la implantación del sistema web ERP para el Proceso de \ngestión administ"
+    },
+    "s7": {
+      "page": 98,
+      "section": "methodology",
+      "text": "lificara y automatiza ra el proceso de administración de \nescuelas. El sistema de gestión escolar es preciso y fiable y se \naccede desde la intranet de la escuela, así como desde la \nInternet pública. Está totalmente basado en web. \nSistema de gestión escolar que también incluye campus virtual \nque puede ser vinculado con el portal de la escuela y contiene \npoderoso acceso en línea para traer a padres, maestros  y \nestudiantes en una plataforma interactiva común. \nOtra ven taja del sistema ERP es que funciona con hardware \nmínimo. En los usuarios de ERP l os acceso basados en roles \nmodelos existentes jerarquía escuelas. ERP escolar es \ntotalmente personalizable de acuerdo con las necesidades de \nla escuela. "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2130,
+    "eval_count": 215,
+    "done_reason": "stop"
+  }
+}

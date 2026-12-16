@@ -1,0 +1,385 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[left=3cm,right=3cm,top=2.5cm,bottom=2.5cm,headheight=16pt]{geometry}
+\usepackage{graphicx,array,longtable,setspace,fancyhdr,titlesec,xurl,float}
+\usepackage[hidelinks,unicode]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setstretch{1.12}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Universidad Privada de Tacna}
+\fancyhead[R]{\small AN01}
+\fancyfoot[C]{\small\thepage}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
+\hypersetup{pdftitle={Dashboard de investigación — Anexo 01: Diccionario de Datos},pdfauthor={Enzo Leonel Laqui Luyo (2022073907); RICHARD ALEXIS PODESTA CONDORI (2022075743)}}
+\begin{document}
+\begin{titlepage}\centering
+\includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
+\vspace{0.5cm}
+{\fontsize{18}{22}\selectfont\bfseries UNIVERSIDAD PRIVADA DE TACNA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries FACULTAD DE INGENIERIA\par}
+\vspace{0.35cm}
+{\fontsize{16}{20}\selectfont\bfseries Escuela Profesional de Ingeniería de Sistemas\par}
+\vspace{1.1cm}
+{\fontsize{18}{22}\selectfont\bfseries Proyecto\\ Dashboard de investigación\par}
+\vspace{0.8cm}
+{\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Docente: Ing. PATRICK CUADROS QUIROGA\par}
+\vspace{0.65cm}
+{\fontsize{16}{20}\selectfont Integrantes:\par}
+\vspace{0.25cm}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par RICHARD ALEXIS PODESTA CONDORI (2022075743)\par}
+\vfill
+{\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
+\end{titlepage}
+\setcounter{page}{1}
+{\Large\bfseries Dashboard de investigación\par}
+\vspace{0.6cm}
+{\Large\bfseries Anexo 01: Diccionario de Datos\par}
+\vspace{0.5cm}
+Versión 3.0\par
+\vspace{1cm}
+\textbf{CONTROL DE VERSIONES}
+\begingroup\scriptsize\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
+\hline
+\textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
+3.0 & E. Laqui / R. Podesta & Pendiente & Pendiente & 15/12/2026 & Anexo 01: Diccionario de Datos \\ \hline
+\end{longtable}
+\endgroup
+\vspace{0.4cm}
+Documento académico basado en la versión implementada al 15/12/2026. La revisión y aprobación corresponde al docente del curso.
+\clearpage
+\renewcommand{\contentsname}{ÍNDICE GENERAL}
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{0em}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1em}{0em}}
+\makeatother
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+
+
+\section*{1. Propósito y alcance}
+\addcontentsline{toc}{section}{1. Propósito y alcance}
+
+Este diccionario describe los datos tal como están codificados. Distingue el catálogo persistente data/catalogo.sqlite, sus CSV y JSON publicados, la tabla research del chat en memoria y los archivos de procedencia, categorías y evidencia. No propone tablas nuevas ni presenta entidades conceptuales como tablas inexistentes.\par
+
+\section*{2. Fuentes y corte del esquema}
+\addcontentsline{toc}{section}{2. Fuentes y corte del esquema}
+
+El esquema se obtiene mediante sqlite\_master y PRAGMA table\_info/foreign\_key\_list, en modo de solo lectura. Las reglas se contrastan con research\_model.py, research\_features.py, progressive\_analysis.py y research\_data\_store.py. El archivo esquema\_fisico\_actual.sql conserva las sentencias existentes. Las cantidades siguientes corresponden al catálogo local, distinto de la revisión pública empleada para las capturas del informe final.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Tabla SQLite} & \textbf{Archivo CSV de data/estrella/} & \textbf{Filas en el archivo local} \\ \hline\endhead
+anios & dim\_anio.csv & 24 \\ \hline
+autores & dim\_autor.csv & 10.100 \\ \hline
+hechos & fact\_registro.csv & 9.312 \\ \hline
+madurez & dim\_madurez.csv & 4 \\ \hline
+materias & dim\_materia.csv & 15.504 \\ \hline
+registro\_autor & puente\_registro\_autor.csv & 10.100 \\ \hline
+registro\_materia & puente\_registro\_materia.csv & 44.485 \\ \hline
+registros & dim\_registro.csv & 9.312 \\ \hline
+repositorios & repositorio.csv & 2 \\ \hline
+universidades & dim\_universidad.csv & 2 \\ \hline
+\end{longtable}
+\endgroup
+
+La tabla hechos tiene una fila por investigación. El catálogo local conserva 9.312 registros; la proyección local con mención de Tacna conserva 7.683. Estas cifras describen ese archivo, no una cantidad contractual ni la cobertura completa actual de ambas universidades.\par
+
+\section*{3. Convenciones de codificación}
+\addcontentsline{toc}{section}{3. Convenciones de codificación}
+
+Texto y archivos JSON/CSV usan UTF-8; las exportaciones pueden incorporar marca de codificación para herramientas de escritorio. Los identificadores se conservan como texto. SQLite utiliza TEXT e INTEGER y almacena booleanos como 0/1. Las fechas parciales mantienen su precisión; las marcas de procesamiento conservan zona horaria cuando el contrato la exige.\par
+
+Las tablas generadas no declaran NOT NULL para sus columnas. El código valida integridad y claves antes de publicar; no debe interpretarse una clave textual como una restricción NOT NULL adicional que el DDL no declara. Tampoco hay CHECK para todos los dominios o fechas. Los valores vacíos del catálogo son habitualmente texto vacío y el año desconocido es 0. La proyección del chat convierte valores falsos o vacíos a NULL al insertarlos.\par
+
+La codificación de nombres conserva campos históricos en español y contratos de análisis en inglés. Se documentan ambos sin renombrarlos: registro\_id del catálogo corresponde a record\_id en análisis y chat. Un hash de identificación no es cifrado ni una garantía de identidad personal.\par
+
+\section*{4. Modelo físico persistente}
+\addcontentsline{toc}{section}{4. Modelo físico persistente}
+
+Los diagramas muestran FK realmente declaradas. registros no declara FK para anio\_id ni madurez\_id; esas relaciones se declaran en hechos. Las asociaciones de múltiples autores y materias se resuelven mediante puentes y no multiplican el total de investigaciones.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_fisico_catalogo.png}
+\caption{Catálogo, procedencia, autores y materias}\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_fisico_estrella.png}
+\caption{Hecho y dimensiones existentes}\end{figure}
+
+\section*{5. Diccionario de tablas y columnas}
+\addcontentsline{toc}{section}{5. Diccionario de tablas y columnas}
+
+\subsection*{5.1. anios}
+\addcontentsline{toc}{subsection}{5.1. anios}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+anio\_id (INTEGER) & PK, posición 1 & Año de publicación; 0 identifica ausencia de año conocido. \\ \hline
+nombre (TEXT) & Sin restricción adicional & Nombre conservado de la entidad de esta tabla. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.2. autores}
+\addcontentsline{toc}{subsection}{5.2. autores}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+autor\_id (TEXT) & PK, posición 1 & SHA-256 truncado a 24 caracteres del registro y posición del autor. Identifica una mención, no una persona. \\ \hline
+nombre (TEXT) & Sin restricción adicional & Nombre conservado de la entidad de esta tabla. \\ \hline
+nombre\_normalizado (TEXT) & Sin restricción adicional & Nombre con espacios normalizados, minúsculas y sin marcas diacríticas para comparación. \\ \hline
+orcid (TEXT) & Sin restricción adicional & Campo reservado en el contrato; el constructor actual lo escribe vacío y no acredita ORCID verificado. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.3. hechos}
+\addcontentsline{toc}{subsection}{5.3. hechos}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+registro\_id (TEXT) & PK, posición 1; FK → registros.registro\_id & Identificador hdl:<Handle>; si falta Handle, url:<universidad>:<URL canónica>. Grano de la investigación. \\ \hline
+universidad\_id (TEXT) & FK → universidades.universidad\_id & Código de universidad en minúsculas: unjbg o upt. \\ \hline
+anio\_id (INTEGER) & FK → anios.anio\_id & Año de publicación; 0 identifica ausencia de año conocido. \\ \hline
+madurez\_id (TEXT) & FK → madurez.madurez\_id & Señal heredada: sin\_evidencia, piloto, produccion o sin\_resumen. No es application\_status. \\ \hline
+menciona\_tacna (INTEGER) & Sin restricción adicional & Booleano almacenado como INTEGER 0/1; verdadero si coincide título, resumen o materias. \\ \hline
+coincide\_titulo (INTEGER) & Sin restricción adicional & INTEGER 0/1: mención de Tacna en título con límites de palabra. \\ \hline
+coincide\_resumen (INTEGER) & Sin restricción adicional & INTEGER 0/1: mención de Tacna en resumen. \\ \hline
+coincide\_materias (INTEGER) & Sin restricción adicional & INTEGER 0/1: mención de Tacna en las materias. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.4. madurez}
+\addcontentsline{toc}{subsection}{5.4. madurez}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+madurez\_id (TEXT) & PK, posición 1 & Señal heredada: sin\_evidencia, piloto, produccion o sin\_resumen. No es application\_status. \\ \hline
+nombre (TEXT) & Sin restricción adicional & Nombre conservado de la entidad de esta tabla. \\ \hline
+orden (INTEGER) & Sin restricción adicional & Posición o prioridad entera; en registro\_autor conserva la aparición del autor. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.5. materias}
+\addcontentsline{toc}{subsection}{5.5. materias}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+materia\_id (TEXT) & PK, posición 1 & SHA-256 truncado a 24 caracteres del esquema y código o texto de la materia. \\ \hline
+nombre (TEXT) & Sin restricción adicional & Nombre conservado de la entidad de esta tabla. \\ \hline
+esquema (TEXT) & Sin restricción adicional & OCDE si se reconoce el identificador de clasificación; en otro caso palabra\_clave. \\ \hline
+codigo (TEXT) & Sin restricción adicional & Código OCDE extraído cuando existe; vacío para una materia textual ordinaria. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.6. registro\_autor}
+\addcontentsline{toc}{subsection}{5.6. registro\_autor}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+registro\_id (TEXT) & PK, posición 1; FK → registros.registro\_id & Identificador hdl:<Handle>; si falta Handle, url:<universidad>:<URL canónica>. Grano de la investigación. \\ \hline
+autor\_id (TEXT) & PK, posición 2; FK → autores.autor\_id & SHA-256 truncado a 24 caracteres del registro y posición del autor. Identifica una mención, no una persona. \\ \hline
+orden (INTEGER) & Sin restricción adicional & Posición o prioridad entera; en registro\_autor conserva la aparición del autor. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.7. registro\_materia}
+\addcontentsline{toc}{subsection}{5.7. registro\_materia}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+registro\_id (TEXT) & PK, posición 1; FK → registros.registro\_id & Identificador hdl:<Handle>; si falta Handle, url:<universidad>:<URL canónica>. Grano de la investigación. \\ \hline
+materia\_id (TEXT) & PK, posición 2; FK → materias.materia\_id & SHA-256 truncado a 24 caracteres del esquema y código o texto de la materia. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.8. registros}
+\addcontentsline{toc}{subsection}{5.8. registros}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+registro\_id (TEXT) & PK, posición 1 & Identificador hdl:<Handle>; si falta Handle, url:<universidad>:<URL canónica>. Grano de la investigación. \\ \hline
+handle (TEXT) & Sin restricción adicional & Identificador persistente extraído de la fuente; puede ser texto vacío si se usa una URL. \\ \hline
+repositorio\_id (TEXT) & FK → repositorios.repositorio\_id & Código repo\_ seguido de la sigla en minúsculas. \\ \hline
+titulo (TEXT) & Sin restricción adicional & Título normalizado con espacios consecutivos reducidos. No se utiliza como clave. \\ \hline
+abstract (TEXT) & Sin restricción adicional & Resumen de origen normalizado; puede ser texto vacío. \\ \hline
+enlace (TEXT) & Sin restricción adicional & URL canónica de la referencia; para Handle utiliza \url{https://hdl.handle.net/<Handle>.} \\ \hline
+fecha\_original (TEXT) & Sin restricción adicional & Valor elegido de la fuente antes de normalizar la fecha de publicación. \\ \hline
+fecha\_publicacion (TEXT) & Sin restricción adicional & Fecha conocida: AAAA, AAAA-MM o AAAA-MM-DD. Vacía si es desconocida o inválida. \\ \hline
+anio\_id (INTEGER) & Sin restricción adicional & Año de publicación; 0 identifica ausencia de año conocido. \\ \hline
+precision\_fecha (TEXT) & Sin restricción adicional & anio, mes, dia o desconocida. Conserva la precisión real sin completar componentes. \\ \hline
+estado\_fecha (TEXT) & Sin restricción adicional & valida, normalizada, invalida o ausente; describe el tratamiento de la fecha. \\ \hline
+fecha\_ingreso\_repositorio (TEXT) & Sin restricción adicional & Primera fecha de la lista de origen que contiene T; no sustituye la fecha de publicación. \\ \hline
+fecha\_extraccion (TEXT) & Sin restricción adicional & Marca temporal recibida de la captura; texto vacío si el origen guardado no la incluye. \\ \hline
+metodo (TEXT) & Sin restricción adicional & Procedimiento de origen registrado; el valor de respaldo es snapshot\_csv. \\ \hline
+fuente (TEXT) & Sin restricción adicional & Referencia de extracción conservada; respaldo: enlace canónico. \\ \hline
+madurez\_id (TEXT) & Sin restricción adicional & Señal heredada: sin\_evidencia, piloto, produccion o sin\_resumen. No es application\_status. \\ \hline
+regla (TEXT) & Sin restricción adicional & Regla de coincidencia de madurez heredada; vacía si no se detectó patrón. \\ \hline
+evidencia (TEXT) & Sin restricción adicional & Contexto textual de coincidencia en resumen para madurez heredada. No equivale a cita del PDF. \\ \hline
+version\_reglas (TEXT) & Sin restricción adicional & Versión de reglas de madurez heredada, definida por VERSION\_REGLAS. \\ \hline
+fecha\_clasificacion (TEXT) & Sin restricción adicional & Fecha de generación del modelo usada por la clasificación heredada. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.9. repositorios}
+\addcontentsline{toc}{subsection}{5.9. repositorios}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+repositorio\_id (TEXT) & PK, posición 1 & Código repo\_ seguido de la sigla en minúsculas. \\ \hline
+universidad\_id (TEXT) & FK → universidades.universidad\_id & Código de universidad en minúsculas: unjbg o upt. \\ \hline
+url (TEXT) & Sin restricción adicional & Dirección de procedencia del repositorio. \\ \hline
+\end{longtable}
+\endgroup
+
+\subsection*{5.10. universidades}
+\addcontentsline{toc}{subsection}{5.10. universidades}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Restricción declarada} & \textbf{Uso y codificación} \\ \hline\endhead
+universidad\_id (TEXT) & PK, posición 1 & Código de universidad en minúsculas: unjbg o upt. \\ \hline
+sigla (TEXT) & Sin restricción adicional & Denominación abreviada: UNJBG o UPT. \\ \hline
+nombre (TEXT) & Sin restricción adicional & Nombre conservado de la entidad de esta tabla. \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{6. Proyección del chatbot en memoria}
+\addcontentsline{toc}{section}{6. Proyección del chatbot en memoria}
+
+ResearchDataStore crea SQLite :memory: con la tabla research. No declara PK ni FK en su CREATE TABLE; la colección previa conserva un registro por identificador. Tras insertar, activa PRAGMA query\_only=ON. No almacena conversaciones ni modifica el catálogo persistente.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo (tipo)} & \textbf{Origen o significado} \\ \hline\endhead
+record\_id (TEXT) & registro\_id del catálogo. \\ \hline
+title (TEXT) & titulo. \\ \hline
+abstract (TEXT) & abstract del catálogo. \\ \hline
+subjects (TEXT) & Materias asociadas reunidas en texto. \\ \hline
+university (TEXT) & Sigla de universidad. \\ \hline
+publication\_year (INTEGER) & Año de publicación conocido, o NULL. \\ \hline
+url (TEXT) & enlace canónico. \\ \hline
+faculty (TEXT) & Facultad identificada. \\ \hline
+school (TEXT) & Escuela identificada. \\ \hline
+program (TEXT) & Programa identificado. \\ \hline
+degree\_level (TEXT) & Nivel académico codificado. \\ \hline
+purpose (TEXT) & Finalidad sustentada. \\ \hline
+approach (TEXT) & Enfoque sustentado. \\ \hline
+contribution (TEXT) & Tipo de aporte sustentado. \\ \hline
+execution\_start\_year (INTEGER) & Año inicial de ejecución documentado, o NULL. \\ \hline
+execution\_end\_year (INTEGER) & Año final de ejecución documentado, o NULL. \\ \hline
+application\_status (TEXT) & Resultado de revisión documental. \\ \hline
+processing\_status (TEXT) & Estado del procesamiento. \\ \hline
+categorization\_status (TEXT) & Estado separado de metodología. \\ \hline
+review\_status (TEXT) & Situación de revisión humana declarada. \\ \hline
+\end{longtable}
+\endgroup
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_fisico_chat.png}
+\caption{Tabla real del chat en memoria}\end{figure}
+
+\section*{7. Contratos de archivos y mapeo con la base}
+\addcontentsline{toc}{section}{7. Contratos de archivos y mapeo con la base}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Artefacto} & \textbf{Contrato y relación} \\ \hline\endhead
+modelo\_web.json & schema\_version, generated\_at y colecciones de las diez tablas; proyección de las investigaciones que mencionan Tacna. \\ \hline
+investigaciones\_tacna.csv & Ocho columnas compatibles: titulo, autores, anio, abstract, enlace, materias, universidad y nivel\_madurez. No contiene toda la clasificación documental nueva. \\ \hline
+academic\_dimensions.json & records por record\_id; cada entrada contiene dimensions y document\_types. No es una tabla adicional de SQLite. \\ \hline
+academic\_metadata.json & Campos académicos extraídos de las fichas; academic\_units.json conserva correspondencias y fuentes verificadas. \\ \hline
+analysis\_snapshot.json & schema\_version y records; resumen para la interfaz, enlazado con registro\_id mediante record\_id. \\ \hline
+analysis\_manifest.json & schema\_version, generated\_at, revision, snapshot, record\_count y analysis\_policy; revision comprueba SHA-256 del snapshot. \\ \hline
+data/analysis/records/<fragmento>.json & Resultados individuales indexados por record\_id. El fragmento usa los dos primeros caracteres del SHA-256 del identificador. \\ \hline
+assessment.json y checkpoints de Drive & Resultado completo de procesamiento con configuración, huella del PDF y citas; se comprueba compatibilidad antes de reutilizar. \\ \hline
+research\_features.csv, analysis\_features.csv, research\_evidence.csv & Exportaciones de dimensiones, estados y evidencia. Se reconstruyen sin introducir nuevas tablas persistentes por defecto. \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{8. Estados y categorías codificadas}
+\addcontentsline{toc}{section}{8. Estados y categorías codificadas}
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo o familia} & \textbf{Valores y significado} \\ \hline\endhead
+processing\_status & pending: pendiente; completed: terminado; error: fallo. No se mezcla error con resultado negativo. \\ \hline
+application\_status & real\_application\_documented: aplicación documentada; no\_real\_application\_documented: sin aplicación documentada en lo revisado; insufficient\_evidence: no permite concluir; not\_analyzed: sin análisis vigente. error aparece como etiqueta de interfaz, no como resultado publicable de una revisión concluida. \\ \hline
+categorization\_status & not\_attempted, completed, error. Es independiente del resultado sobre aplicación. \\ \hline
+review\_status & El publicador fija pending. No existe por defecto una validación humana ni un editor que permita afirmarla. \\ \hline
+purpose & basic, applied; not\_identified cuando falta sustento y conflicting\_evidence si hay etiquetas incompatibles. \\ \hline
+approach & quantitative, qualitative, mixed; conserva desconocidos o conflicto. \\ \hline
+contribution & diagnosis, improvement\_proposal, software, predictive\_model, prototype, intervention\_evaluation, other; conserva desconocidos o conflicto. \\ \hline
+degree\_level & undergraduate, masters, doctorate, specialization o not\_identified según el mapeo del código. \\ \hline
+academic\_status & explicit\_metadata, metadata\_and\_verified\_mapping o not\_identified. \\ \hline
+madurez\_id & sin\_evidencia, piloto, produccion, sin\_resumen. Son señales heredadas del resumen y no equivalen a application\_status. \\ \hline
+Fechas de publicación & precision\_fecha usa anio/mes/dia/desconocida; el contrato derivado publication\_precision usa year/month/day. No se intercambian sus etiquetas sin conversión. \\ \hline
+\end{longtable}
+\endgroup
+
+\section*{9. Evidencia, versiones y trazabilidad}
+\addcontentsline{toc}{section}{9. Evidencia, versiones y trazabilidad}
+
+Los resultados publicados conservan record\_id, pdf\_sha256, pdf\_pages, model, analyzed\_at, processing\_signature, analysis\_policy y source\_revision. catalog\_revision enlaza el resumen con la versión bibliográfica. La categorización puede añadir su propia fecha, firma y modelo. Cambios incompatibles invalidan la reutilización; no se corrigen simplemente cambiando la etiqueta de versión.\par
+
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Campo de claim} & \textbf{Significado y control} \\ \hline\endhead
+dimension y label & Dimensión y etiqueta sustentadas; los valores deben pertenecer al contrato de esa dimensión. \\ \hline
+page & Número de página física del PDF, entero desde 1 hasta pdf\_pages; no necesariamente coincide con la numeración impresa de la tesis. \\ \hline
+quote & Pasaje guardado, no una cita inventada por el chat. El publicador limita longitud y cantidad. \\ \hline
+section y evidence\_role & Sección identificada y papel del pasaje en la auditoría. \\ \hline
+text\_method y ocr\_confidence & Procedimiento de extracción y confianza OCR cuando están disponibles; no son una probabilidad de aplicación real. \\ \hline
+\end{longtable}
+\endgroup
+
+public\_result admite hasta 16 claims y exige huella PDF de 64 caracteres hexadecimales, fecha con zona horaria y páginas dentro del documento. La evidencia heredada de registros.evidencia es un contexto del resumen; no debe presentarse como claim paginado del PDF.\par
+
+\section*{10. Reglas de consulta y calidad}
+\addcontentsline{toc}{section}{10. Reglas de consulta y calidad}
+
+La tasa documental usa positivos/(positivos + negativos concluyentes). La cobertura usa terminados/total seleccionado. Insuficientes, pendientes y errores no entran en el denominador de la tasa. Sin concluyentes se presenta ausencia de tasa, no cero inventado.\par
+
+El año desconocido del catálogo no se convierte en enero ni día 1. Una selección por ejecución exige años documentados. Actualmente research\_features.filter\_features y la interfaz contemplan solapamiento de periodos, mientras los filtros del servicio conversacional usan límites sobre inicio y fin. Debe revisarse esa semántica por consumidor antes de comparar selecciones de ejecución; el diccionario no afirma que ambas implementaciones sean idénticas.\par
+
+Las FK y puentes deben contrastarse con las validaciones de research\_model. Los valores ausentes no autorizan deducir una facultad a partir del tema ni una aplicación a partir de la finalidad. Las cifras de un corte no se usan como constantes de aceptación para actualizaciones futuras.\par
+
+\section*{11. Fuentes de implementación}
+\addcontentsline{toc}{section}{11. Fuentes de implementación}
+
+etl/research\_model.py; etl/research\_features.py; etl/research\_dimensions.py; etl/progressive\_analysis.py; etl/research\_data\_store.py; etl/research\_query\_service.py; web/core.js; web/categories.js; web/analysis.js. El esquema adjunto procede de data/catalogo.sqlite y se entrega con el documento.\par
+
+\end{document}

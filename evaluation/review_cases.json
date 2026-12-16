@@ -1,0 +1,364 @@
+[
+  {
+    "record_id": "hdl:20.500.12969/48",
+    "university": "UPT",
+    "title": "Relación entre las variables de influencia y variables de resultado del consumidor de agua potable en la ciudad de Tacna - 2014",
+    "split": "calibration",
+    "review_pages": [
+      94,
+      96,
+      158
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "observational_study"
+    ],
+    "review_rationale": "Encuestas y correlaciones; no intervenci?n sobre el abastecimiento de agua.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199878+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/162",
+    "university": "UPT",
+    "title": "Impacto de un Sistema Web Empleando la Arquitectura MVC en los Procesos de Gestión y Administración Académica de los Institutos de Educación Superior Tecnológico Público de la DRE Puno en el Año 2015",
+    "split": "holdout",
+    "review_pages": [
+      52,
+      53,
+      169
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot"
+    ],
+    "review_rationale": "Sistema web aplicado a agentes educativos; comparaci?n pre/post en institutos reales.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199928+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/348",
+    "university": "UPT",
+    "title": "Diseño e Implementación de un Modulo de Control de Temperatura, Empleando el Controlador Logico Programable Allen Bradley Compactlogix 1769-L23E-QBFC1B, para Estudio de Control Proporcional Integral y Derivativo (PID)",
+    "split": "calibration",
+    "review_pages": [
+      17,
+      18,
+      89
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Entrenador PLC y pruebas/simulaci?n; no despliegue industrial documentado.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199944+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/351",
+    "university": "UPT",
+    "title": "Implantación de un Sistema Web ERP de Código Abierto para la Gestión Administrativa en los Colegios Santísima Niña María y Miguel Pro de Jornada Escolar Completa de Tacna 2017",
+    "split": "holdout",
+    "review_pages": [
+      53,
+      54,
+      121
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot"
+    ],
+    "review_rationale": "ERP implantado y medido con personal de dos colegios; no se afirma continuidad actual.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199950+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/362",
+    "university": "UPT",
+    "title": "Programa de Rehabilitación Respiratoria y su Influencia en la Calidad de Vida en Pacientes con Enfermedad Pulmonar Obstructiva Crónica en el Servicio de Rehabilitación del Departamento de Neumología en el Hospital Militar Central en el Año 2017",
+    "split": "calibration",
+    "review_pages": [
+      52,
+      55,
+      85
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot",
+      "existing_intervention_evaluated"
+    ],
+    "review_rationale": "Veinte pacientes recibieron rehabilitaci?n; 35 sesiones m?nimas y mediciones pre/post.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199956+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/1466",
+    "university": "UPT",
+    "title": "Efecto antimicótico del extracto acuoso y etanólico de la Caesalpinia spinosa sobre la Cándida albicans ATCC 10231. Estudio in vitro, Tacna 2019",
+    "split": "holdout",
+    "review_pages": [
+      36,
+      52,
+      67
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Cultivos in vitro y halos de inhibici?n; no tratamiento probado en pacientes.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199961+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/2525",
+    "university": "UPT",
+    "title": "Implementación de la metodología BIM para reducir deficiencias en la elaboración del expediente técnico de la I.E Capitán Samuel Alcazar Tacna, 2022",
+    "split": "calibration",
+    "review_pages": [
+      45,
+      51,
+      73
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "lab_or_simulation"
+    ],
+    "review_rationale": "Modelado BIM y detecci?n virtual de interferencias antes de ejecutar la obra.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199965+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/3576",
+    "university": "UPT",
+    "title": "Aplicativo móvil utilizando Android Studio para el acceso a la información del servicio de transporte público de la provincia de Tacna, 2020",
+    "split": "holdout",
+    "review_pages": [
+      62,
+      68,
+      110
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot"
+    ],
+    "review_rationale": "Aplicativo desplegado a usuarios de transporte con encuestas antes y despu?s.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199969+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/4853",
+    "university": "UPT",
+    "title": "Propuesta de modelo de gestión considerando la metodología BIM para mejorar la compatibilidad en expedientes técnicos de obras viales del Gobierno Regional de Puno, 2024",
+    "split": "calibration",
+    "review_pages": [
+      69,
+      73,
+      153
+    ],
+    "expected_real_context": null,
+    "acceptable_stages": [
+      "insufficient_evidence"
+    ],
+    "review_rationale": "Documento mezcla propuesta/validaci?n de especialistas con una afirmaci?n gen?rica de puesta en pr?ctica; requiere adjudicaci?n externa.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199972+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12969/5164",
+    "university": "UPT",
+    "title": "Falta de implementación de juicios por jurados en procesos penales y el derecho de participación ciudadana en la administración de justicia, Tacna - 2025",
+    "split": "holdout",
+    "review_pages": [
+      80,
+      89,
+      215
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "observational_study"
+    ],
+    "review_rationale": "Encuestas a abogados sobre ausencia de jurados; no se ejecut? un sistema de jurados.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199976+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/296",
+    "university": "UNJBG",
+    "title": "Preeclampsia de inicio temprano y tardío y su relación con problemas perinatales adversos en el Hospital Hipólito Unanue de Tacna 2010 a 2019",
+    "split": "calibration",
+    "review_pages": [
+      53,
+      59,
+      124
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "observational_study"
+    ],
+    "review_rationale": "Revisi?n retrospectiva de historias perinatales, sin intervenci?n terap?utica del estudio.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199980+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/2211",
+    "university": "UNJBG",
+    "title": "La implementación de la auditoría académica en la gestión y aseguramiento de la calidad de la Facultad de Ciencias Empresariales de la Universidad Privada de Tacna, periodo 2015",
+    "split": "holdout",
+    "review_pages": [
+      101,
+      102,
+      166
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "observational_study"
+    ],
+    "review_rationale": "Investigaci?n b?sica correlacional no experimental; recomienda implementar auditor?a, no demuestra ejecuci?n.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199983+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/4475",
+    "university": "UNJBG",
+    "title": "Implementación de un sistema de gestión de seguridad y salud ocupacional en la fundición “Industrias Nieto E.I.R.L.” en la Región Tacna",
+    "split": "calibration",
+    "review_pages": [
+      59,
+      61,
+      80
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "proposal_only"
+    ],
+    "review_rationale": "Diagn?stico de fundici?n y dise?o futuro del sistema de seguridad; no confundir visita in situ con implantaci?n.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199987+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/1553",
+    "university": "UNJBG",
+    "title": "Efecto de bloques minerales en la alimentación de cuyes (cavia porcellus) en la etapa de crecimiento y engorde, Tacna-2017",
+    "split": "holdout",
+    "review_pages": [
+      59,
+      61,
+      90
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot"
+    ],
+    "review_rationale": "Suplementaci?n experimental de cuyes ejecutada en una granja con grupos y resultados medidos.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199990+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/2509",
+    "university": "UNJBG",
+    "title": "Propuesta técnica de procesamiento de minerales utilizando agua de mar para la mejora de la responsabilidad social y sostenibilidad de las comunidades altoandinas de la Región Tacna",
+    "split": "calibration",
+    "review_pages": [
+      125,
+      132,
+      213
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "proposal_only",
+      "lab_or_simulation"
+    ],
+    "review_rationale": "La intervenci?n principal propuesta es procesar minerales con agua de mar; programas sociales de terceros citados no demuestran su aplicaci?n industrial.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199994+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/2900",
+    "university": "UNJBG",
+    "title": "Eficacia de un programa educativo en el nivel de conocimiento sobre medidas preventivas ante un evento sísmico en personal de enfermería del Centro de Salud La Esperanza, Tacna 2018",
+    "split": "holdout",
+    "review_pages": [
+      59,
+      94,
+      95
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot"
+    ],
+    "review_rationale": "Programa educativo aplicado a personal de enfermer?a con evaluaci?n antes/despu?s.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.199999+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/3521",
+    "university": "UNJBG",
+    "title": "Eficacia del programa educativo sobre prevención de anemia ferropénica en el cuidador familiar de niños de 3 a 8 meses del Centro de Salud Augusto B. Leguía Tacna - 2019",
+    "split": "calibration",
+    "review_pages": [
+      49,
+      55,
+      77
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "real_world_pilot"
+    ],
+    "review_rationale": "Programa educativo a cuidadores de ni?os con mediciones antes/despu?s.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.200005+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/709",
+    "university": "UNJBG",
+    "title": "Nivel de conocimiento de diabetes mellitus tipo 2 asociado a la práctica de estilos de vida en pacientes que acuden al programa de diabetes del centro de atención primaria III Metropolitano EsSalud – Tacna, 2018",
+    "split": "holdout",
+    "review_pages": [
+      85,
+      86,
+      133
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "observational_study"
+    ],
+    "review_rationale": "Relaci?n conocimientos/estilos de vida por cuestionarios; acudir a un programa no prueba una intervenci?n de la tesis.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.200010+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/3274",
+    "university": "UNJBG",
+    "title": "Calidad Microbiológica de los alimentos preparados sin tratamiento térmico por el programa de complementación alimentaria de los comedores pertenecientes al distrito Coronel Gregorio Albarracín de la ciudad de Tacna",
+    "split": "calibration",
+    "review_pages": [
+      74,
+      75,
+      120
+    ],
+    "expected_real_context": false,
+    "acceptable_stages": [
+      "observational_study"
+    ],
+    "review_rationale": "Diagn?stico microbiol?gico de alimentos existentes; el ensayo anal?tico no equivale a implementar una soluci?n.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.200015+00:00"
+  },
+  {
+    "record_id": "hdl:20.500.12510/1402",
+    "university": "UNJBG",
+    "title": "Análisis de los impactos generados por la implementación del programa de tecnificación de riego del valle de Sama (Proter sama)",
+    "split": "holdout",
+    "review_pages": [
+      63,
+      65,
+      99
+    ],
+    "expected_real_context": true,
+    "acceptable_stages": [
+      "existing_intervention_evaluated"
+    ],
+    "review_rationale": "Eval?a un programa de riego realmente existente con beneficiarios y comparaci?n; la tesis no es la autora de la implantaci?n.",
+    "reference_review": "assistant_document_review_of_methodology_results_conclusions",
+    "reference_reviewed_at": "2026-12-03T08:37:02.200019+00:00"
+  }
+]

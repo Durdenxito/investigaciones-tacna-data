@@ -1,0 +1,135 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study was an experimental research conducted at the Centro Experimental Agrícola III - Los Pichones, located in Tacna, Peru, at an altitude of 560 meters above sea level. The research aimed to evaluate the effects of nitrogen levels and plant spacing on the yield of chia (Salvia hispánica L.). The experimental design used was the Puebla II matrix, with nine treatments combining different nitrogen levels and plant spacings. The study involved the actual application of these treatments on the chia plants, and the results were measured in terms of grain yield and plant height. The study concluded that the highest grain yield (725 kg/ha) was achieved with a plant spacing of 6 cm and 71.5 kg/ha of nitrogen. The study also noted that the highest plant height (1.32 m) was obtained with a plant spacing of 29 cm and 98 kg/ha of nitrogen.",
+    "delivery": "real_world",
+    "execution": "s4",
+    "context": "s1",
+    "outcome": "s2",
+    "limitation": "s6"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 40,
+      "quote": " \n25 \nFactor B: Distanciamientos de plantación (cm) \nb1: 6 cm \nb2: 14 cm \nb3: 18 cm \nb4: 21 cm \nb5: 29 cm \nEl número de tratamientos fueron 9 como el resultado del diseño matriz \nPlan Puebla II. \nTabla 6. Combinación de factores en estudio \nTratamientos \nValores reales Valores codificados \nNitrógeno (kg) Distanciamiento (cm) Nitrógeno Distanciamiento \nt1 71,5 14 -0,3 -0,3 \nt2 98,5 14 0,3 -0,3 \nt3 71,5 21 -0,3 0,3 \nt4 98,5 21 0,3 0,3 \nt5 85 18 0 0 \nt6 44,5 14 -0,9 -0,3 \nt7 71,5 6 -0,3 -0,9 \nt8 125,5 21 0,9 0,3 \nt9 98,5 29 0,3 0,9 \nFuente: Elaboración propia. ",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 37,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN \n \n4.1. Tipo de investigación \nEl presente trabajo de investigación fue de tipo experimental. \n4.2. Materiales y métodos \n4.2.1. Ubicación del campo experimental \nEl presente traba jo de investigación se realizó  en el Centro \nExperimental Agrícola III  – Los Pichones que pertenece a la Universidad \nNacional Jorge Basadre Grohmann , a una altitud de 560 msnm; las \ncoordenadas fueron: 18°19’29’’ latitud sur; 70°14’54’’ longitud occidente. \n4.2.2. Cultivos anteriores \nLos cultivos que le acontecieron fueron: \nCampaña 2013: cultivo de vainita \nCampaña 2014: cultivo de vainita \n ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 60,
+      "quote": "CONCLUSIONES \nLos resultados  obtenidos en el trabajo  de investigación, nos permiten \nllegar a las siguientes conclusiones: \n1. El mayor rendimiento de grano por hectárea se obtuvo con un \ndistanciamiento de 6 cm entre plantas y 71,5 Kg/ha de nitrógeno  \ncon un rendimiento de 725 kg/ha siendo superior a los demás \ntratamientos.\n2. La mayor altura de planta se obtuvo con un distanciamiento de \n29 cm entre plantas y 98 kg/ha de nitrógeno, alcanzando una altura \nde 1,32 m. ",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 59,
+      "quote": " \n44 \n5.2. Discusión de los resultados \nEn la variable  nitrógeno y distanciamiento de plantación, mostró una \ndosis adecuada de nitrógeno de 71, 5 kg/ha con un distanciamiento de 6 \ncm entre planta se obtuvo una un rendimiento de 725,16 kg/ha de grano. \nAl comparar los resultados con Lobo (2012), quien al estudiar el \n“desarrollo del cultivo de chía en Tucumán Argentina, usando 1;  3; 6 y 9 \nkg/ha de semilla y espacios entre surco de 0,26 y 0,52 (m), sostuvo que al \naumentar los kilogramos de semilla sembrada por hectáre a, aumenta \ntambién el número de  plantas logradas por hectárea pero disminuye las \nespigas. Asimismo, Sostuvo que la chía produce similares cantidades de \ninflorescencia por metro cuadrado con diferentes espaciamientos entre \nsurco, obteniendo el siguiente rendimiento 1  700 kg/ha con un \ndistanciamiento entre surco de 0,26 (m) utilizando 9 kg/ha de semilla. \nSe tomó c",
+      "section": "results",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 37,
+      "section": "methodology",
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN \n \n4.1. Tipo de investigación \nEl presente trabajo de investigación fue de tipo experimental. \n4.2. Materiales y métodos \n4.2.1. Ubicación del campo experimental \nEl presente traba jo de investigación se realizó  en el Centro \nExperimental Agrícola III  – Los Pichones que pertenece a la Universidad \nNacional Jorge Basadre Grohmann , a una altitud de 560 msnm; las \ncoordenadas fueron: 18°19’29’’ latitud sur; 70°14’54’’ longitud occidente. \n4.2.2. Cultivos anteriores \nLos cultivos que le acontecieron fueron: \nCampaña 2013: cultivo de vainita \nCampaña 2014: cultivo de vainita \n "
+    },
+    "s2": {
+      "page": 60,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \nLos resultados  obtenidos en el trabajo  de investigación, nos permiten \nllegar a las siguientes conclusiones: \n1. El mayor rendimiento de grano por hectárea se obtuvo con un \ndistanciamiento de 6 cm entre plantas y 71,5 Kg/ha de nitrógeno  \ncon un rendimiento de 725 kg/ha siendo superior a los demás \ntratamientos.\n2. La mayor altura de planta se obtuvo con un distanciamiento de \n29 cm entre plantas y 98 kg/ha de nitrógeno, alcanzando una altura \nde 1,32 m. "
+    },
+    "s3": {
+      "page": 50,
+      "section": "results",
+      "text": "l 26 0.178040    \nCV.= 26,28 %                           ns= No significativo. \nFuente: Elaboración propia. "
+    },
+    "s4": {
+      "page": 40,
+      "section": "methodology",
+      "text": " \n25 \nFactor B: Distanciamientos de plantación (cm) \nb1: 6 cm \nb2: 14 cm \nb3: 18 cm \nb4: 21 cm \nb5: 29 cm \nEl número de tratamientos fueron 9 como el resultado del diseño matriz \nPlan Puebla II. \nTabla 6. Combinación de factores en estudio \nTratamientos \nValores reales Valores codificados \nNitrógeno (kg) Distanciamiento (cm) Nitrógeno Distanciamiento \nt1 71,5 14 -0,3 -0,3 \nt2 98,5 14 0,3 -0,3 \nt3 71,5 21 -0,3 0,3 \nt4 98,5 21 0,3 0,3 \nt5 85 18 0 0 \nt6 44,5 14 -0,9 -0,3 \nt7 71,5 6 -0,3 -0,9 \nt8 125,5 21 0,9 0,3 \nt9 98,5 29 0,3 0,9 \nFuente: Elaboración propia. "
+    },
+    "s5": {
+      "page": 44,
+      "section": "methodology",
+      "text": " \n29 \nDistanciamiento  entre líneas   : 1,50 cm  \n4.10. Aleatorización campo experiemental \n \nFigura 1. Aleatorización de los tratamientos \nFuente: Elaboración propia. \n"
+    },
+    "s6": {
+      "page": 59,
+      "section": "results",
+      "text": " \n44 \n5.2. Discusión de los resultados \nEn la variable  nitrógeno y distanciamiento de plantación, mostró una \ndosis adecuada de nitrógeno de 71, 5 kg/ha con un distanciamiento de 6 \ncm entre planta se obtuvo una un rendimiento de 725,16 kg/ha de grano. \nAl comparar los resultados con Lobo (2012), quien al estudiar el \n“desarrollo del cultivo de chía en Tucumán Argentina, usando 1;  3; 6 y 9 \nkg/ha de semilla y espacios entre surco de 0,26 y 0,52 (m), sostuvo que al \naumentar los kilogramos de semilla sembrada por hectáre a, aumenta \ntambién el número de  plantas logradas por hectárea pero disminuye las \nespigas. Asimismo, Sostuvo que la chía produce similares cantidades de \ninflorescencia por metro cuadrado con diferentes espaciamientos entre \nsurco, obteniendo el siguiente rendimiento 1  700 kg/ha con un \ndistanciamiento entre surco de 0,26 (m) utilizando 9 kg/ha de semilla. \nSe tomó c"
+    },
+    "s7": {
+      "page": 57,
+      "section": "results",
+      "text": "los \nbloques, pero si se encuentra significancia entre tratamientos, por tanto se \nconsidera el factor nitrógeno como distanciamientos entre plantas, para su \nposterior análisis utilizando regresión múltiple. \nTabla 23. Análisis de regresión de rendimiento de grano por hectárea (kg) \nF de V GL SC CM Fc Sig. \nRegresión 2 365 727,7 182 863,90 8,943769 ** \nError 24 490 702,8 20 445,95   \nTotal 26 856 430,5    \nFuente: Elaboración propia. "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2026,
+    "eval_count": 243,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/1333",
+  "pdf_sha256": "dc485756dd43bdf8321ba769d6f756f5acaff5b61d8961d72274174d6b334386",
+  "pdf_pages": 75,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 119,
+    "indexed_pages": 75,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 3270,
+    "retrieved_pages": [
+      37,
+      40,
+      44,
+      50,
+      57,
+      59,
+      60
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:04:01.487842+00:00",
+  "packet_pages": [
+    37,
+    42,
+    60
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 121.0
+}

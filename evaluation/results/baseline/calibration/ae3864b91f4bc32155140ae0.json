@@ -1,0 +1,7 @@
+{
+  "application_status": "model_error",
+  "error": "ValueError: Execution date is not explicitly supported by its quote",
+  "record_id": "hdl:20.500.12969/362",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 22.75
+}

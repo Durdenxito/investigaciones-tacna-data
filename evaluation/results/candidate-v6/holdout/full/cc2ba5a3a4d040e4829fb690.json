@@ -1,0 +1,137 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effectiveness of a personalized breastfeeding program for postpartum women at the Daniel Alcides Carrión Hospital in Tacna, Peru, from 2010. The research design was a cohort, observational, analytical, longitudinal, and prospective study. The primary intervention involved educating postpartum women on breastfeeding techniques. The study compared two groups: those who received the intervention (third trimester of 2010) and those who did not (second trimester of 2010). The results showed a significant reduction in the rehospitalization rate of neonates due to dehydration and jaundice in the intervention group (2.18%) compared to the non-intervention group (5.82%). The study also noted that more than half of the mothers in the intervention group had a good latch technique and knew about breastfeeding, while these figures were much lower in the non-intervention group. The study concluded that the personalized breastfeeding program was effective and should be continued, as it reduced rehospitalizations and improved breastfeeding practices.",
+    "delivery": "real_world",
+    "execution": "s6",
+    "context": "s1",
+    "outcome": "s6",
+    "limitation": "s7"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 99,
+      "quote": "4.2. DISCUSION \nEste trabajo demuestra que el programa personalizado de lactancia \nmaterna aplicado a las puérperas, es eficaz, porque ha permitido \ndisminuir el número de reingresos de recién nacidos por \ndeshidratación e ictericia (2, 18%) en el Hospital Daniel Alcides \nCarrión Essalud, durante el periodo Julio-Setiembre del año 201 O, \nque comparado a las puérperas atendidas en el segundo trimestre, \nla incidencia de reingresos fue de 5,82% y se mantenía desde el \nprimer trimestre con un porcentaje similar (5,6%). Esta situación era \npreocupante para la salud del niño y la madre, motivando la \nimplementación de este programa y consecuentemente valorando \nsu eficacia (Cuadro 11 ), que resulto estadísticamente significativo \n(p < 0,05) en relacióq a la disminución de la incidencia de \nreingresos hospitalarios de recién nacidos, creando en las madres \n. un vínculo afectivo que les permit",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 54,
+      "quote": "CAPITULO 111: METODOLOGIA DE LA INVESTIGACION \n3.1. DISEÑO DE INVESTIGACIÓN \nEs un estudio de cohortes, observacional, analítico, longitudinal y \nprospectivo. Considerando: \nUn grupo expuesto, que corresponde a las madres que \ningresaron al servicio durante el 2do. trimestre del año 201 O, y \nOtro grupo no expuesto, quienes reciben la intervención, el cual \ncorresponde a las madres que ingresaron servicio durante el \n3er. Trimestre del año 201 O. \n3.2. POBLACION Y MUESTRA \nUniverso: 1 00 % de la población de puérperas que están \nhospitalizadas en el servicio de Maternidad del Hospital Daniel \nAlcides Carrión. Essalud. \nMuestra: Haciendo uso de la fórmula estadística: \nZ 2pqN \nn = 2 2 \nj'fE +Z pq \nDónde: \nZ Es el nivel de confianza: 95 % ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 99,
+      "quote": "4.2. DISCUSION \nEste trabajo demuestra que el programa personalizado de lactancia \nmaterna aplicado a las puérperas, es eficaz, porque ha permitido \ndisminuir el número de reingresos de recién nacidos por \ndeshidratación e ictericia (2, 18%) en el Hospital Daniel Alcides \nCarrión Essalud, durante el periodo Julio-Setiembre del año 201 O, \nque comparado a las puérperas atendidas en el segundo trimestre, \nla incidencia de reingresos fue de 5,82% y se mantenía desde el \nprimer trimestre con un porcentaje similar (5,6%). Esta situación era \npreocupante para la salud del niño y la madre, motivando la \nimplementación de este programa y consecuentemente valorando \nsu eficacia (Cuadro 11 ), que resulto estadísticamente significativo \n(p < 0,05) en relacióq a la disminución de la incidencia de \nreingresos hospitalarios de recién nacidos, creando en las madres \n. un vínculo afectivo que les permit",
+      "section": "results",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 85,
+      "quote": "CUADRO N° 11 \nRECIEN NACIDOS QUE REINGRESARON CON \nDESHIDRATACIÓN E ICTERICIA AL HOSPITAL DANIEL ALCEDES \nCARRION- ESSALUD TACNA- 2010 \nNeonatos Programa \n. Personalizado Reingresantes No reingresantes TOTAL \nde Lactancia Materna NO % No % NO % \nCon intervención 6 2.18. 269 97.82 275 50.00 \nSin intervención 16 5.82 259 94.18 275 \nTotal 22 8.00 528 192.00 550 \nFuente: Guía de observación y entrevista en el H.D.A.C.- Tacna \nPrueba de chi­\ncuadrado \nDESCRIPCION: \nP=0,0296 \n50.00 \n100.00 \nEste cuadro muestra claramente que existe una baja incidencia de recién \nnacidos que reingresaron en el grupo de puérperas intervenidas con la \nAplicación del Programa Personalizado de Lactancia Materna, es decir, de \n275 madres, el 2,18% retornaron por deshidratación e ictericia. \nEn cambio en el grupo sin intervención, la incidencia de reingresos fue \nmayor (5,82%) respecto al grupo intervenido. \nAl análi",
+      "section": "results",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 54,
+      "section": "methodology",
+      "text": "CAPITULO 111: METODOLOGIA DE LA INVESTIGACION \n3.1. DISEÑO DE INVESTIGACIÓN \nEs un estudio de cohortes, observacional, analítico, longitudinal y \nprospectivo. Considerando: \nUn grupo expuesto, que corresponde a las madres que \ningresaron al servicio durante el 2do. trimestre del año 201 O, y \nOtro grupo no expuesto, quienes reciben la intervención, el cual \ncorresponde a las madres que ingresaron servicio durante el \n3er. Trimestre del año 201 O. \n3.2. POBLACION Y MUESTRA \nUniverso: 1 00 % de la población de puérperas que están \nhospitalizadas en el servicio de Maternidad del Hospital Daniel \nAlcides Carrión. Essalud. \nMuestra: Haciendo uso de la fórmula estadística: \nZ 2pqN \nn = 2 2 \nj'fE +Z pq \nDónde: \nZ Es el nivel de confianza: 95 % "
+    },
+    "s2": {
+      "page": 109,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n1 . Se determinó que entre los aspectos socio-demográficos, el \ngrupo etareo de 20-39 años, el estado civil conviviente y grado \nde instrucción superior representaron la mayoría en los dos \n. grupos. De la misma forma, el periodo intergenésico < a 1 año, \ntener 1-2 hijos y haber tenido parto eutócico anterior, \nconstituyeron la mayoría para ambos casos, sin embargo, el \ntener antecedente de lactancia materna fue predominante en el \ngrupo de madres intervenidas y en el otro preferentemente la \nlactancia mixta. \n2. La educación impartida previo al parto en el grupo de puérperas \nintervenidas, evidencia que más de la mitad (53, 1 %) de los \nrecién nacidos tienen buen agarre en la técnica de \namamantamiento, comparado al 14,5% del grupo de madres no \nintervenidas. De igual forma se determinó que el 59,3% de las \nmadres intervenidas, conocen sobre la lactancia materna, \ncontra 3"
+    },
+    "s3": {
+      "page": 90,
+      "section": "results",
+      "text": "CUADRO N° 13 \nCONOCIMIENTO DE LA MADRE SOBRE LA LACTANCIA MATERNA \ny LOS REINGRESOS DE RECIEN NACIDOS AL HOSPITAL DANIEL \nALCIDES CARRION- ESSALUD- TACNA- 2010 \nNeonatós Reingresantes con Deshidratación/ICtericia ---Preparación , Grupo con intervención Grupo sin intervención TOTAL : _antes del parto \nSI. NO -SI NO _, \nOÍo , Total Total ·No- .%· NO . NO o/o NO -% NO % \nConoce sobre LME \nNO 4 1.5 56 20;4 60- 9 3.3 108 39.3 117 177 32.2 \n- sr 2 0.7 213 77.5 '215 7 2.5 151 54.9 158 373 67.8 \n-Total 6 2.2 269 .97.8 275 16 5.8 259 94.2 275 550 100.0 \nPrueba X2: -x2=7 233· P= 0,007 \" . X2=1,305; P= 0,253 \n. ' ' \nFuente: Guía de observación y entrevista en el H.DA.C. - Tacna \n- DESCRIPCION: \nEl presente cuadro, indica que la mayor proporción de puérperas \nintervenidas (77,5%) refirió conocer sobre lactancia materna, de ellos, una \nbaja incidencia (0, 7%) reingresaron con deshidratación e icteric"
+    },
+    "s4": {
+      "page": 108,
+      "section": "results",
+      "text": "personalizado en lactancia materna en el Hospital Daniel Alcides \nCarrión ESSALUD, debe ser permanente. El modelo personalizado \naplicado en este programa contribuye sustancialmente al \nconocimiento técnico- científico en el área de salud materno \nperinatal, ya que ha logrado disminuir los reingresos hospitalarios \npor deshidratación e ictericia en recién nacidos, comparado a los \ntrimestres previos del año 201 O, también indirectamente mejoró la \nprevención del abandono de la lactancia materna que actualmente \nes un problema de salud, de contexto regional, nacional y mundial \ny figura como una prioridad en nuestro medio; mejoró la \npreparación de los pezones y la técnica de amamantamiento con \nbuen agarre en el recién nacido. Estas evidencias son razones \nfundamentales para continuar abordando y fortaleciendo el \nprograma de atención personalizada, en el cual el rol de la \nenfermera es "
+    },
+    "s5": {
+      "page": 107,
+      "section": "results",
+      "text": "a la evidencia de leche en la madre, al \nreingreso, resaltamos que la mayoría del grupo no intervenido \n(68,75%) tenia escasa leche, cuyos neonatos fueron hospitalizados \n(p=0,006). (cuadro 16). \nFinalmente, ante los importantes hallazgos analizados en este \ntrabajo, sustentamos que la necesidad de mantener un programa "
+    },
+    "s6": {
+      "page": 99,
+      "section": "results",
+      "text": "4.2. DISCUSION \nEste trabajo demuestra que el programa personalizado de lactancia \nmaterna aplicado a las puérperas, es eficaz, porque ha permitido \ndisminuir el número de reingresos de recién nacidos por \ndeshidratación e ictericia (2, 18%) en el Hospital Daniel Alcides \nCarrión Essalud, durante el periodo Julio-Setiembre del año 201 O, \nque comparado a las puérperas atendidas en el segundo trimestre, \nla incidencia de reingresos fue de 5,82% y se mantenía desde el \nprimer trimestre con un porcentaje similar (5,6%). Esta situación era \npreocupante para la salud del niño y la madre, motivando la \nimplementación de este programa y consecuentemente valorando \nsu eficacia (Cuadro 11 ), que resulto estadísticamente significativo \n(p < 0,05) en relacióq a la disminución de la incidencia de \nreingresos hospitalarios de recién nacidos, creando en las madres \n. un vínculo afectivo que les permit"
+    },
+    "s7": {
+      "page": 85,
+      "section": "results",
+      "text": "CUADRO N° 11 \nRECIEN NACIDOS QUE REINGRESARON CON \nDESHIDRATACIÓN E ICTERICIA AL HOSPITAL DANIEL ALCEDES \nCARRION- ESSALUD TACNA- 2010 \nNeonatos Programa \n. Personalizado Reingresantes No reingresantes TOTAL \nde Lactancia Materna NO % No % NO % \nCon intervención 6 2.18. 269 97.82 275 50.00 \nSin intervención 16 5.82 259 94.18 275 \nTotal 22 8.00 528 192.00 550 \nFuente: Guía de observación y entrevista en el H.D.A.C.- Tacna \nPrueba de chi­\ncuadrado \nDESCRIPCION: \nP=0,0296 \n50.00 \n100.00 \nEste cuadro muestra claramente que existe una baja incidencia de recién \nnacidos que reingresaron en el grupo de puérperas intervenidas con la \nAplicación del Programa Personalizado de Lactancia Materna, es decir, de \n275 madres, el 2,18% retornaron por deshidratación e ictericia. \nEn cambio en el grupo sin intervención, la incidencia de reingresos fue \nmayor (5,82%) respecto al grupo intervenido. \nAl análi"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2743,
+    "eval_count": 261,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/2844",
+  "pdf_sha256": "04df4969d0139c5bcd1ecf8bbeb2297f98dd65a606afdb912cc022bc450beaa0",
+  "pdf_pages": 191,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 329,
+    "indexed_pages": 191,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 5568,
+    "retrieved_pages": [
+      54,
+      85,
+      90,
+      99,
+      107,
+      108,
+      109
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "partial_ocr",
+  "unresolved_ocr_pages": [
+    122
+  ],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:11:18.732935+00:00",
+  "packet_pages": [
+    54,
+    57,
+    109
+  ],
+  "extraction_flagged_ocr": true,
+  "elapsed_seconds": 97.14
+}

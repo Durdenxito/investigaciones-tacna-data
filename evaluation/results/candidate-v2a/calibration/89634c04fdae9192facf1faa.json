@@ -1,0 +1,83 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p61_1",
+      "execution": "p59_1",
+      "context": "p80_3",
+      "outcome": "p80_4",
+      "operation": "p61_3",
+      "contradiction": "p61_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 61,
+      "quote": "47 Nuestro diseño estará estaría enfocado en los riesgos físicos como: Polvo, Ruido, Temperatura (Estrés térmico). c) Fase 3. Diseño del Sistema de Gestión de Seguridad y Salud en el Trabajo. En esta última fase , se va concluir con el di seño del Sistema de Gestión de Seguridad y Salud Ocupacional, desarrollando los formatos obligados por Ley, a",
+      "section": "introduction",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 59,
+      "quote": "45 CAPÍTULO III MARCO METODOLÓGICO DE LA INVESTIGACIÓN 3.1 Caracterización del diseño de Investigación Para diseñar el Sistema de Gestión de Seguridad y Salud Ocupacional (SG-SSO) en la fundición “Industrias Nieto” E.I.R.L., nos basaremos en el Marco Metodológico de Fases, para el control de prevención de riesgos laborales, tomando como marco",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 80,
+      "quote": "una fortaleza, ya que existía mucho y demasiada experiencia en el trab ajo del proceso de fundición , esto facilitó ubicar los puntos de riesgos y peligros a lo que es expuesto los trabajos en una fundición. 3. Para efecto de tener un orden para el diseño e inicio del trabajo de investigación se tenía que conocer si existía un plano de distribución",
+      "section": "conclusions",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 80,
+      "quote": "y un Flujograma del proceso que se desarrollaba, documentos que no existían. Esto ameritaba desarrollarlo; porque, solo así se puede ordenar la fundición y desarrollar nue",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 61,
+      "quote": "2000 e inscrita con Ficha Registral Nº 05025284, Registro Único de Contribuyente (RUC) Nº 20532285420 y con domicilio Legal y Fiscal en Santa Rita, Calle Villahíta Nº 91, Distrito de Calana, Provincia y Región Tacna, su Titular Gerente el señor Rodolfo Roberto Nieto Chacolla, identificado con DNI Nº 00476823. En la fundición laboran las siguientes",
+      "section": "introduction",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 61,
+      "quote": "fin de que se tomen y se apliquen las medidas correctivas frente a los factores y valoración de riesgos identificados, para su pronta implementación del Sistema de Gestión para la fundación. 3.2 Información Básica de la Fundición 3.2.1 Introducción “Industrias Nieto” E.I.R.L. fue creada por el señor Rodolfo Roberto Nieto Chacolla el 12 de a bril de",
+      "section": "introduction",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [
+    "real_context_not_supported_by_decision"
+  ],
+  "review_status": "pending",
+  "pdf_sha256": "cd1f51977afe865679c86143f20b752e8ee734e9a897b40c7970807126530767",
+  "pdf_pages": 131,
+  "packet_pages": [
+    59,
+    61,
+    80
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/4475",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 8.51
+}

@@ -1,0 +1,141 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effectiveness of 5% sodium hypochlorite on dentinal adhesion with fifth and sixth generation adhesives in vitro. The research was conducted in Tacna, Peru, at the University of Jorge Basadre Grohmann's Faculty of Health Sciences and Engineering School of Metallurgy. Forty human third molars were used, extracted for orthodontic, periodontal, or prosthetic reasons, and free from caries, restorations, or fractures. The study measured the tensile bond strength of adhesives with and without sodium hypochlorite. Results showed that sodium hypochlorite improved adhesion when used with fifth generation adhesives but not with sixth generation adhesives.",
+    "delivery": "laboratory_or_simulation",
+    "execution": "s5",
+    "context": "s1",
+    "outcome": "s2",
+    "limitation": "s7"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 103,
+      "quote": " 94   \n \nSeguidamente colocamos sobre la misma superficie dentinaria   \nhipoclorito de sodio al 5 %  con el auxilio  de un aplicador \ndesechable por 60 segundos, para posteriormente lavarla con un \nspray aire-agua de la jeringa triple por 20 segundos, al final de \nlos cuales se procedió a secar la antes mencionada superficie \ncon un chorro de aire por 5 segundos , evitando resecar  la  \ndentina. (Figura 35 y 36) \n    \n          Figura 35 \n     \n   Figura 36 \n",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 83,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN \n \n3.1 TIPO DE DISEÑO DE INVESTIGACIÓN \nEl tipo de  diseño de la investigación es experimental, comparativo, \ntransversal y relacional. \n \n 3.2 ÁMBITO DE ESTUDIO:  \nEl estudio se realizó en la ciudad de Tacna, en los  laboratorios de la \nFacultad de Ciencias de la Salud, Escuela  Profesional de \nOdontología y la Facultad de ingeniería, Escuela de  Metalurgia de la \nUniversidad  Nacional Jorge Basadre Grohmann. \n \n3.3.  MUESTRA: \nLa muestra estuvo conformada por 40 terceros molares  humanos  \nlos que fueron extraídos por motivos ortodoncicos, periodontales o \nprotéticos, libres de caries, de restauraciones,  y fracturas o fisuras, \nextraídos a pacientes en una faja etárea de 20 a 30 años de edad , \nconservados en formalina al 2% por 24 horas y posteri ormente en ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 138,
+      "quote": "CONCLUSIONES \n                          \nPRIMERA \n• La aplicación del hipoclorito de sodio sobre la dentina resulta \neficaz para la resistencia adhesiva cuando se le utiliza \npreviamente a la aplicac ión del sistema adhesivo de 5ta \ngeneración, ocurriendo lo contrario cuando se le utiliza con un \nadhesivo de 6ta generación. \n \nSEGUNDA \n• Hecha la prueba de resistencia adhesiva a la trac ción, \naplicando sobre la superficie dentinaria un adhesivo de 5ta \ngeneración, se obtuvo un valor promedio de 10,4120 MPa, y \ncuando se em pleó un sistema adhesivo de 6ta g eneración el \nvalor promedio fue de 15,4320 MPa. \nTERCERA  \n• Hecha la prueba de resistencia adhesiva a la tracción, con  la \naplicación de hipoclorito de sodio al 5% sobre la superficie \ndentinaria  asociado a un sistema adhesivo de 5ta g eneración, \nse obtuvo un valor promedio de 17, 1880 MPa, y cuando se ",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 130,
+      "quote": " 121   \n \nDISCUSIÓN \n \nUno de los puntos  importantes  a la hora de comparar  los resultados  de \nla fuerza de adhesión  entre los diferentes estudios, es valorar el tipo  de \nprueba de fuerza  que se ha utilizado. Esta puede  ser de resistencia al \ncorte, tracción,  torsión o una combinación de los  ya mencionados. En \nnuestra investigación, la prueba  que se realizó fue,  de resistencia a la \ntracción  ya que esta es la prueba más común para realizar pruebas de \nadhesión. \nEn el presente estudio se hallaron diferencias significativas  entre cada \nuno de los grupos,  donde la dentina tratada  con hipoclorito de sodio  al \n5% después del grabado ácido  y  un adhesivo de  5ta generación \npresentó mayor resistencia a la tracción, mientras que en el grupo donde \nfue utilizado el hipoclorito de sodio al 5% asociado a un adhesivo  de 6ta  \ngeneración  presentó una disminución de la resistenci",
+      "section": "results",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 83,
+      "section": "methodology",
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN \n \n3.1 TIPO DE DISEÑO DE INVESTIGACIÓN \nEl tipo de  diseño de la investigación es experimental, comparativo, \ntransversal y relacional. \n \n 3.2 ÁMBITO DE ESTUDIO:  \nEl estudio se realizó en la ciudad de Tacna, en los  laboratorios de la \nFacultad de Ciencias de la Salud, Escuela  Profesional de \nOdontología y la Facultad de ingeniería, Escuela de  Metalurgia de la \nUniversidad  Nacional Jorge Basadre Grohmann. \n \n3.3.  MUESTRA: \nLa muestra estuvo conformada por 40 terceros molares  humanos  \nlos que fueron extraídos por motivos ortodoncicos, periodontales o \nprotéticos, libres de caries, de restauraciones,  y fracturas o fisuras, \nextraídos a pacientes en una faja etárea de 20 a 30 años de edad , \nconservados en formalina al 2% por 24 horas y posteri ormente en "
+    },
+    "s2": {
+      "page": 138,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n                          \nPRIMERA \n• La aplicación del hipoclorito de sodio sobre la dentina resulta \neficaz para la resistencia adhesiva cuando se le utiliza \npreviamente a la aplicac ión del sistema adhesivo de 5ta \ngeneración, ocurriendo lo contrario cuando se le utiliza con un \nadhesivo de 6ta generación. \n \nSEGUNDA \n• Hecha la prueba de resistencia adhesiva a la trac ción, \naplicando sobre la superficie dentinaria un adhesivo de 5ta \ngeneración, se obtuvo un valor promedio de 10,4120 MPa, y \ncuando se em pleó un sistema adhesivo de 6ta g eneración el \nvalor promedio fue de 15,4320 MPa. \nTERCERA  \n• Hecha la prueba de resistencia adhesiva a la tracción, con  la \naplicación de hipoclorito de sodio al 5% sobre la superficie \ndentinaria  asociado a un sistema adhesivo de 5ta g eneración, \nse obtuvo un valor promedio de 17, 1880 MPa, y cuando se "
+    },
+    "s3": {
+      "page": 139,
+      "section": "conclusions",
+      "text": " 130   \n \nempleó la asoc iación con el  sistema adhesivo de 6ta \ngeneración el valor promedio fue de 12,8460 MPa. \nCUARTA \n• Comparando l os promedios globales de cada uno de los \ngrupos: G I- 10,4120; G II- 15,4320; G III -17,1880, G IV –  \n12,8460; según el procedimiento utilizado para cada uno de los \ngrupos, observamos  que el grupo I tratado únicamente  con \nácido fosfórico asociado con el sistema adhesivo de 5ta \ngeneración report ó el promedio más bajo de resistencia a la \ntracción con un valor de 10,4120 Mpa,  siguiéndole en orden \ncreciente de valor promedio de resistencia adhesiva a la \ntracción los grupos IV y II,  siendo que el valor promedio mayor \nde resistencia adhesiva a la tracción l o obtuvo el  grupo IIl con \nun promedio de 17, 1880 MPa, grupo este en el que se as oció \nal sistema adhesivo de 5ta generación el hipoclorito de sodio al \n5%. En consecuencia la comparación"
+    },
+    "s4": {
+      "page": 131,
+      "section": "results",
+      "text": "arización  en la \ndistancia de la dentina  hasta la pulpa. De acuerdo a la metodología de \nnuestro trabajo de investigación, utilizamos la superficie de dentina  \nexpuesta luego de la eliminación del esmalte coronal  sin tomar en cuenta  \nla proximidad de la pulpa,  lo cual modificaría la densidad  de los túbulos \ndentinarios por lo que la adhesión podría ser diferente. \nDe otro lado podemos mencionar que el hipoclorito de sodio  es una \nsustancia capaz de remover  completamente el colágeno y en nuestro \nestudio lo hemos utilizado  después del acondicionamiento ácido  en razón "
+    },
+    "s5": {
+      "page": 103,
+      "section": "methodology",
+      "text": " 94   \n \nSeguidamente colocamos sobre la misma superficie dentinaria   \nhipoclorito de sodio al 5 %  con el auxilio  de un aplicador \ndesechable por 60 segundos, para posteriormente lavarla con un \nspray aire-agua de la jeringa triple por 20 segundos, al final de \nlos cuales se procedió a secar la antes mencionada superficie \ncon un chorro de aire por 5 segundos , evitando resecar  la  \ndentina. (Figura 35 y 36) \n    \n          Figura 35 \n     \n   Figura 36 \n"
+    },
+    "s6": {
+      "page": 136,
+      "section": "results",
+      "text": " de disolver \nparcialmente   a las fibras colágenas, y a la desestabilización  de las \nmoléculas que componen  la dentina.  \nEntonces podemos decir que según las observaciones obtenidas se  \nconfirma que el graba do ácido más el empleo de hipoclorito de sodio al \n5% y el adhesivo de 5ta generación empleada en nuestro estudio pueden \ncontribuir a una mejor adhesión dentinaria; mientras que el empleo del \nhipoclorito de sodio al 5%  más el adhesivo autocondicionante empleado \nen nuestro estudio no presento mejoras en la adhesión, contrario al "
+    },
+    "s7": {
+      "page": 130,
+      "section": "results",
+      "text": " 121   \n \nDISCUSIÓN \n \nUno de los puntos  importantes  a la hora de comparar  los resultados  de \nla fuerza de adhesión  entre los diferentes estudios, es valorar el tipo  de \nprueba de fuerza  que se ha utilizado. Esta puede  ser de resistencia al \ncorte, tracción,  torsión o una combinación de los  ya mencionados. En \nnuestra investigación, la prueba  que se realizó fue,  de resistencia a la \ntracción  ya que esta es la prueba más común para realizar pruebas de \nadhesión. \nEn el presente estudio se hallaron diferencias significativas  entre cada \nuno de los grupos,  donde la dentina tratada  con hipoclorito de sodio  al \n5% después del grabado ácido  y  un adhesivo de  5ta generación \npresentó mayor resistencia a la tracción, mientras que en el grupo donde \nfue utilizado el hipoclorito de sodio al 5% asociado a un adhesivo  de 6ta  \ngeneración  presentó una disminución de la resistenci"
+    },
+    "s8": {
+      "page": 106,
+      "section": "methodology",
+      "text": " 97   \n \nGRUPO IV: \n \nPrimero fue aplicado sobre la superficie dentinaria,   hipoclorito \nde sodio al 5 %  con el auxilio  de un aplicador desechable por  \n60 segundos, para posteriormente y por 20 segundos lavar con \nun spray aire- agua de la jeringa triple,  luego proceder a secar  \ncon un chorro de aire por 5 segundos , evitando resecar  la  \ndentina. (Figura 40) \n \n       \n     Figura 40 \n \nA continuación fue aplicado sobre la superficie dentinaria  el \nprimer acídico por 15 segundos con el auxilio de un aplicador \ndesechable, seguido de un chorro de aire  de la jeringa triple  por \n"
+    }
+  },
+  "stage_candidate": "lab_or_simulation",
+  "inference": {
+    "prompt_eval_count": 2628,
+    "eval_count": 201,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/933",
+  "pdf_sha256": "ada71ecb81a8f093ffaed8e8270d56b5743d8b254c88a6c45a4d1162d941a959",
+  "pdf_pages": 152,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+  "retrieval": {
+    "indexed_chunks": 230,
+    "indexed_pages": 152,
+    "retrieved_chunks": 8,
+    "retrieved_characters": 5665,
+    "retrieved_pages": [
+      83,
+      103,
+      106,
+      130,
+      131,
+      136,
+      138,
+      139
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:22:20.465870+00:00",
+  "packet_pages": [
+    83,
+    85,
+    138
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 88.66
+}

@@ -1,0 +1,40 @@
+@startuml sad_objetos
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+object "handler : ChatHandler" as H <<frontera>>
+object "runtime : ChatRuntime" as R <<control>>
+object "chat : ResearchChatService" as C <<control>>
+object "query : ResearchQueryService" as Q <<control>>
+object "store : ResearchDataStore" as D <<entidad / acceso>>
+object "row : dict" as I <<entidad>> {
+ record_id = identificador de origen
+ processing_status = valor conservado
+}
+object "proof : dict" as E <<entidad>> {
+ page = página del PDF
+ quote = pasaje guardado
+}
+H --> R
+R --> C
+C --> Q
+Q --> D
+D --> I : rows
+D --> E : evidence
+@enduml

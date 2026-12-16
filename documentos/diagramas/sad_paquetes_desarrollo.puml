@@ -1,0 +1,44 @@
+@startuml sad_paquetes_desarrollo
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+folder "dashboard-produccion-github-epis/" {
+ folder "web/" as W
+ folder "scripts/" as S
+ folder "etl/" as E
+ folder "colab/" as C
+ folder "data/" as D
+ folder ".github/workflows/" as G
+ folder "tests/ y evaluation/" as T
+ folder "powerquery/ y dax/" as B
+ folder "documentos/ y docs/ (guías)" as A
+ W -[hidden]right-> S
+ E -[hidden]right-> C
+ D -[hidden]right-> G
+ T -[hidden]right-> B
+}
+W --> S : interfaz local de chat
+S --> E : importa servicios
+C --> E : ejecuta análisis
+G --> E : ejecuta ETL
+E --> D : genera artefactos
+T ..> E : verifica
+B --> D : consume
+A ..> E : documenta
+@enduml

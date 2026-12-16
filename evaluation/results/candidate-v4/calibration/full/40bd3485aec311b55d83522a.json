@@ -1,0 +1,94 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p49_1",
+      "execution": "p77_1",
+      "context": "p62_1",
+      "outcome": "p77_2",
+      "operation": null,
+      "contradiction": "p68_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 49,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables; y",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 77,
+      "quote": "CONCLUSIONES  Antes de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento Medio (68,6%) seguido de un conocimiento Bajo (21,4%) y finalmente el conocimiento Alto (10.0%).  Después de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento",
+      "section": "conclusions",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 62,
+      "quote": "56 TABLA N° 03 EFICACIA DEL PROGRAMA EDUCATIVO SOBRE LA PREVENCIÓN DE ANEMIA FERROPÉNICA EN EL CUIDADOR FAMILIAR DE NIÑOS DE 3 A 8 MESES DEL CENTRO DE SALUD AUGUSTO B. LEGUÍA TACNA - 2019 NIVEL DE CONOCIMIENTO PRE TEST POST TEST N° % N° % BAJO 15 21,4 3 4,3 MEDIO 48 68,6 14 20,0 ALTO 7 10,0 53 75,7 Total 70 100,0 70 100,0 t de Student: t=8,5;",
+      "section": "results",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 77,
+      "quote": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66.",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 68,
+      "quote": "62 conocimientos y sus prácticas de alimentación asegurando que las personas encargadas del cuidado y salud de los niños reciban una orientación apropiada sobre las medidas preventivas de la anemia ferropénica. Porque según nuestra experiencia profesional influye las costumbres, hábitos y creencias de las familias y aunado a ello , el Centro de",
+      "section": "results",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p49_1": {
+      "page": 49,
+      "section": "methodology",
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. MÉTODO Y DISEÑO DE LA INVESTIGACIÓN El método es cuantitativo, de diseño cuasi experimental, descriptiva y retrospectivo. Cuasi experimental, porque se realizó intervención antes y después con el grupo a través del programa educativo. Es descriptiva, porque describe el fenómeno según las variables; y"
+    },
+    "p77_1": {
+      "page": 77,
+      "section": "conclusions",
+      "text": "CONCLUSIONES  Antes de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento Medio (68,6%) seguido de un conocimiento Bajo (21,4%) y finalmente el conocimiento Alto (10.0%).  Después de aplicar el programa educativo, los cuidadores familiares en su mayoría reportaron un nivel de conocimiento"
+    },
+    "p62_1": {
+      "page": 62,
+      "section": "results",
+      "text": "56 TABLA N° 03 EFICACIA DEL PROGRAMA EDUCATIVO SOBRE LA PREVENCIÓN DE ANEMIA FERROPÉNICA EN EL CUIDADOR FAMILIAR DE NIÑOS DE 3 A 8 MESES DEL CENTRO DE SALUD AUGUSTO B. LEGUÍA TACNA - 2019 NIVEL DE CONOCIMIENTO PRE TEST POST TEST N° % N° % BAJO 15 21,4 3 4,3 MEDIO 48 68,6 14 20,0 ALTO 7 10,0 53 75,7 Total 70 100,0 70 100,0 t de Student: t=8,5;"
+    },
+    "p77_2": {
+      "page": 77,
+      "section": "conclusions",
+      "text": "Alto (75,7%). Seguido de conocimiento (20,0%) y conocimientos Bajo (4,3%).  El programa educativo sobre prevención de anemia ferropénica tiene efectos positivos en el cuidador familiar, demostrado con la aplicación estadística de t Student t>1,66."
+    },
+    "p68_1": {
+      "page": 68,
+      "section": "results",
+      "text": "62 conocimientos y sus prácticas de alimentación asegurando que las personas encargadas del cuidado y salud de los niños reciban una orientación apropiada sobre las medidas preventivas de la anemia ferropénica. Porque según nuestra experiencia profesional influye las costumbres, hábitos y creencias de las familias y aunado a ello , el Centro de"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "record_id": "hdl:20.500.12510/3521",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

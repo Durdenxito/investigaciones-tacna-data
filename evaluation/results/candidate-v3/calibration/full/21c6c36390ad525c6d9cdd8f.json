@@ -1,0 +1,107 @@
+{
+  "application_status": "observational_study",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p77_1",
+      "execution": "p81_1",
+      "context": "p81_2",
+      "outcome": "p120_1",
+      "operation": null,
+      "contradiction": "p120_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 77,
+      "quote": "diferentes (Cuadro 07), muestras que fueron seleccionadas al azar y fueron transportadas al Laboratorio de Microbiología , Facultad",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 81,
+      "quote": "17 comedores, sacando un promedio entre los dos valores, obteniendo al f inal un solo resultado por cada muestreo.",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 81,
+      "quote": "65 realizados; de esta manera se estableció el siguiente método de muestreo:  Se realizó muestreos (dos en cada comedor elegido del distrito) con un espacio de tiempo (Cuadro 07), con lo que se obtuvieron 34 muestras de alimentos preparados sin tratamiento térmico de los 17 comedores analizados.  Las muestras se colocaron en vasos precipitados",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 120,
+      "quote": "V. CONCLUSIONES  Los alimentos preparados sin tratamiento térmico por los comedores del distrito Coronel Gregorio A lbarracín de la ciudad de Tacna, presentan contaminación microbiana de riesgo para el consumidor.  En e l recuento de bacterias aerobias mesófilas viables , del total de muestras analizada (34) ninguna sobrepasó los límites",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 120,
+      "quote": "permisibles establecidos en la NTS N° 071 – MINSA/DIGESA-V.01 del 2008.  Del total de muestras analizadas en el recuento de microorganismos indicadores de higiene , se obtuvieron que coliformes totales se encuentra en el 76 ,47% de las muestras evaluadas, estando estas por encima de 1x10 3 ufc/g y en el recuento de Escherichia coli se obtuvo que",
+      "section": "conclusions",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/3274",
+  "pdf_sha256": "a95483047f24e96bfb35cce77ab0a7f719e6574ec044cdad9e2ffe7830b5cc85",
+  "pdf_pages": 162,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 253,
+    "indexed_pages": 162,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 3387,
+    "retrieved_pages": [
+      73,
+      77,
+      81,
+      94,
+      114,
+      120
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:16:31.586154+00:00",
+  "packet_pages": [
+    74,
+    75,
+    120
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 52.95
+}

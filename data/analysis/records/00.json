@@ -1,0 +1,58 @@
+{
+  "hdl:20.500.12510/542": {
+    "record_id": "hdl:20.500.12510/542",
+    "application_status": "real_application_documented",
+    "analysis_status": "partial_ocr",
+    "pdf_sha256": "88dec3c5b3868e35236dc5a2283c4b3d652ff54c92f4cff759df78d174030508",
+    "pdf_pages": 166,
+    "model": "qwen2.5:7b-instruct",
+    "analyzed_at": "2026-12-03T10:28:32.998611+00:00",
+    "processing_signature": "a5e8dedd326ee947c7f04851088dc6cc3533161b527c1a186737d02d0755defd",
+    "analysis_policy": "",
+    "source_revision": "c372335f14c78c69f525d55b126959293dcc4641bf142a7a56d6a27756d1d608",
+    "review_status": "pending",
+    "academic": {},
+    "claims": [
+      {
+        "dimension": "application_stage",
+        "label": "real_application_documented",
+        "page": 127,
+        "quote": "las madres con actitud negativa hacia las IRAs son: amas de casa \n(p=0,031 ), edad ::;; 30 años, casadas y/o convivientes, educación \nsecundaria o superior, con hijo único (p>O, 05). \n5. Las madres con niños menores de 5 años incrementan \nsignificativamente su nivel de conocimientos sobre las IRAs \ndespués de aplicar el programa educativo, que logró incrementar \nla frecuencia de madres con alto nivel de conocimientos sobre las \nIRAs de 7,4% hasta 77,9% (p=O,OOO) \n6. Las madres con niños menores de 5 años mejoran \nsignificativamente su actitud hacia las IRAs después de aplicar el \nprograma educativo, que logró incrementar la frecuencia de \nmadres con actitud positiva de hacia las IRAs de 92,6% hasta \n100,0% (p=O,OOO). \n119 ",
+        "section": "conclusions",
+        "evidence_role": "execution",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "context",
+        "label": "context_documented",
+        "page": 100,
+        "quote": "TABLAS \nTIPO DE ACTITUD MATERNA HACIA LAS IRAS ANTES DEL \nPROGRAMA EDUCATIVO EN EL C.S. LEONCIO PRADO \nNOVIEMBRE 2012 \nACTITUD FRENTE LAS FRECUENCIA \n!RASANTES DEL \nPROGRAMA EDUCATIVO N % \nNEGATIVA 7 7,4 \nPOSITIVA 88 92,6 \nTotal 95 100,0 \nFuente: Fichas de datos. C.S. Leoncio Prado Noviembre 2012 \nEn la tabla observamos que la mayoría de las madres (92,6%) \ntenía actitud positiva frente a las IRAS (voluntad de actuar ante un \ncaso de IRAs en su menor hijo) desde antes de implementar el \nprograma educativo, sin embargo, había 7,4% de madres con actitud \nnegativa hacia las IRAs. \n92 ",
+        "section": "results",
+        "evidence_role": "context",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "outcome",
+        "label": "outcome_documented",
+        "page": 122,
+        "quote": "antes de participar en el programa educativo disminuyeron a 0% \nluego .de participar en las sesiones del programa educativo. Estos \nresultados evidencian el impacto favorable sobre el nivel de \nconocimientos de las IRAs en las madres con hijos menores de \ncinco años, pues tal como se ha explicado, el programa educativo \nincrementa significativamente los conocimientos de las madres. \nEn la tabla 16, se da a conocer el incremento promedio en el en \nel cuestionario tipo Likert evaluar la actitud hacia las IRAs. Las \nmadres evidenciaron un incremento promedio de 16 puntos después \nde participar en el programa educativo, este resultado· resultó \naltamente significativo (p=O,OOO). En la tabla 17 se observa que \nantes del programa educativo, la frecuencia de actitud negativa \nhacia las IRAs en las madres de familia representaba el 7.4%, y que \ndespués de participar en el programa educativo la t",
+        "section": "results",
+        "evidence_role": "outcome",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      },
+      {
+        "dimension": "assessment_limitation",
+        "label": "limitation_documented",
+        "page": 113,
+        "quote": "ipar en \nel estudio con más frecuencia que las madres adultas. Cabe \nrecordar que la principal limitación de nuestro estudio es que la \nmuestra no fue probabilística, y esto se debe principalmente a la \nnegativa de las madres a participar en el estudio, sin embargo \n105 ",
+        "section": "results",
+        "evidence_role": "limitation",
+        "text_method": "pdf_text_layer",
+        "ocr_confidence": null
+      }
+    ]
+  }
+}

@@ -93,13 +93,13 @@ Desde la raiz del proyecto:
 
 ```sh
 python -m pip install -r requirements.txt
-python etl/main_oaipmh.py
+python etl/research_pipeline.py
 ```
 
 En este equipo, si el comando `python` abre Microsoft Store, usar el ejecutable instalado:
 
 ```powershell
-& "$env:LOCALAPPDATA/Python/bin/python.exe" etl/main_oaipmh.py
+& "$env:LOCALAPPDATA/Python/bin/python.exe" etl/research_pipeline.py
 ```
 
 Luego pulsar **Actualizar** en Power BI Desktop. Si la extraccion falla o no obtiene registros validos, el ETL termina con error y conserva el CSV anterior.

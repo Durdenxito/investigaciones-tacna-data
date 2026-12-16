@@ -30,13 +30,13 @@ El PBIX binario anterior no se reescribe automáticamente. Puede seguir leyendo 
 
 ## Actualizar y reproducir
 
-- En vivo: `python etl/main_oaipmh.py`. Un fallo de fuente impide el commit de nuevos datos.
-- Sin red: `python etl/main_oaipmh.py --desde-json data/origen.json`.
+- En vivo: `python etl/research_pipeline.py`. Un fallo de fuente impide el commit de nuevos datos.
+- Sin red: `python etl/research_pipeline.py --desde-json data/origen.json`.
 - Pruebas: `python -m unittest discover -s tests -v` y `node tests/test_web.cjs`.
-- Documentación: `python documentos/actualizar_modelo.py`, renderizar PlantUML, `python documentos/generar.py` y `python documentos/verificar.py`.
+- Documentación: `python documentos/actualizar_modelo.py`, renderizar PlantUML, `python documentos/generar.py` y `python documentos/verificar.py`. Para los dos informes actuales: `python documentos/generar_srs_sad.py` y `python documentos/verificar_srs_sad.py`.
 
 `Generar documentacion` ejecuta el proceso en el repositorio académico. En pull requests adjunta artefactos; en main versiona los documentos. `Validar modelo compartido` reproduce el modelo sin depender de las universidades y adjunta SQLite como artefacto; el binario SQLite no se versiona.
 
 CI instala las versiones de `requirements.lock.txt` y `documentos/requirements.lock.txt`, comprueba SHA256 y admite solo wheels. Al cambiar dependencias, actualizar también sus versiones y hashes en esos archivos.
 
-Sonar puede señalar las constantes XML de `etl/extract_oaipmh.py` con S5332. Son identificadores de namespace, no conexiones de red: [la especificación OAI-PMH](https://www.openarchives.org/OAI/openarchivesprotocol.html) exige esos URI con `http://`. Sustituirlos por HTTPS impediría reconocer los documentos. Esa observación requiere revisión como falso positivo en Sonar; no se desactiva la regla global.
+Sonar puede señalar las constantes XML de `etl/oai_metadata.py` con S5332. Son identificadores de namespace, no conexiones de red: [la especificación OAI-PMH](https://www.openarchives.org/OAI/openarchivesprotocol.html) exige esos URI con `http://`. Sustituirlos por HTTPS impediría reconocer los documentos. Esa observación requiere revisión como falso positivo en Sonar; no se desactiva la regla global.

@@ -1,0 +1,37 @@
+@startuml sad_secuencia_etl
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+participant "research_pipeline.py" as P
+participant "repository_metadata.py" as R
+participant "research_model.py" as M
+database "data/" as D
+P -> R : collect_repository_records(config)
+R -> R : OAI-PMH + complemento HTML UPT
+alt Ambas fuentes completas
+ R --> P : raw, coverage
+ P -> M : build_research_model(raw, coverage)
+ M -> M : validate_research_model(model)
+ P -> M : publish_research_model(...)
+ M -> D : preparar SQLite, CSV y JSON
+ M -> D : publicar salidas validadas
+else Captura incompleta
+ R --> P : excepción
+ note over D : Conservar publicación anterior
+end
+@enduml

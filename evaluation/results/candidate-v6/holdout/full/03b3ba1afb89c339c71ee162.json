@@ -1,0 +1,133 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effect of tax planning on the profitability of commercial enterprises in Tacna city in 2014. The research used a non-experimental design, observing existing conditions without manipulating variables. The study involved surveys and statistical analysis of responses from commercial enterprises. The results indicated that tax planning optimizes profitability for 97.52% of the enterprises, and proper tax analysis and accounting contribute to better profitability. The study concluded that tax planning is a valuable tool for commercial enterprises to enhance their financial performance and stability.",
+    "delivery": "real_world",
+    "execution": "s6",
+    "context": "s1",
+    "outcome": "s2",
+    "limitation": "s7"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 151,
+      "quote": "nto, se da por acep tada la hipótesis planteada por el \ninvestigador. La contrastación y verificación de la hipótesis de trabajo \nse llevó a cabo en función del cumplimiento de los objetivos \nespecíficos propuestos. \n ",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 113,
+      "quote": "3.1.1 Diseño metodológico  \n \nEn la presente investigación se utilizó un diseño no \nexperimental porque no se pretendió manipular las variables \nestudiadas, sino observarlas tal y como se presentaron en el \ncontexto empresarial para analizarlas. \n \nEn un estudio no experimental no se construye ninguna \nsituación, sino que se observan situaciones ya existentes, no \nprovocadas intencionalmente por  el investigador. En la \nInvestigación no experimental las variables son independientes \ny no es posible manipularlas. \n \n ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 157,
+      "quote": "CONCLUSIONES \n \n \n1.  Ante la situación siempre complicada para el desempeño  y \npermanencia en el mercado de las empresas comerciales, el \nplaneamiento tributario, se torna en una alternativa para evitar gastos \nque reducen las utilidades y liquidez, lo que redundará en una buena \ngestión y fortalecimiento de las empresas. Como result ado de la \ninvestigación efectuada, se concluye que el planeamiento tributario  en \nel 97,52 % de las empresas, optimiza la rentabilidad de las empresas \ncomerciales de la ciudad de Tacna. \n \n2. De acuerdo a la investigación efectuada, se concluye que el análisi s de \nlos diferentes tributos a los que está sometida la empresa, incide en el \n87,60 % de las empresas, en un adecuado reconocimiento y \ncontabilización de los gastos, y como consecuencia se protege la \nutilidad en las empresas comerciales de la ciudad de Tacna. \n  \n3.  Según el trabajo efectuado,",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 157,
+      "quote": " se demuestra que es conveniente para las \nempresas comerciales, realizar el cálculo correcto de los tributos, más ",
+      "section": "conclusions",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 113,
+      "section": "methodology",
+      "text": "3.1.1 Diseño metodológico  \n \nEn la presente investigación se utilizó un diseño no \nexperimental porque no se pretendió manipular las variables \nestudiadas, sino observarlas tal y como se presentaron en el \ncontexto empresarial para analizarlas. \n \nEn un estudio no experimental no se construye ninguna \nsituación, sino que se observan situaciones ya existentes, no \nprovocadas intencionalmente por  el investigador. En la \nInvestigación no experimental las variables son independientes \ny no es posible manipularlas. \n \n "
+    },
+    "s2": {
+      "page": 157,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n \n \n1.  Ante la situación siempre complicada para el desempeño  y \npermanencia en el mercado de las empresas comerciales, el \nplaneamiento tributario, se torna en una alternativa para evitar gastos \nque reducen las utilidades y liquidez, lo que redundará en una buena \ngestión y fortalecimiento de las empresas. Como result ado de la \ninvestigación efectuada, se concluye que el planeamiento tributario  en \nel 97,52 % de las empresas, optimiza la rentabilidad de las empresas \ncomerciales de la ciudad de Tacna. \n \n2. De acuerdo a la investigación efectuada, se concluye que el análisi s de \nlos diferentes tributos a los que está sometida la empresa, incide en el \n87,60 % de las empresas, en un adecuado reconocimiento y \ncontabilización de los gastos, y como consecuencia se protege la \nutilidad en las empresas comerciales de la ciudad de Tacna. \n  \n3.  Según el trabajo efectuado,"
+    },
+    "s3": {
+      "page": 149,
+      "section": "results",
+      "text": "DISCUSIÓN \n \n \n5.1 DISCUSIÓN DE RESULTADOS \n \nConsiderando la hipótesis principal y las secundarias planteadas en \nel presente trabajo de investigación, con respecto a si el planeamiento \ntributario tiene efecto en la rentabilidad de las empresas comerciales \nde la ciudad de Tacna , cuya variable independ iente es el \nplaneamiento tributario, en donde los ítems según sus indicadores \nfueron tabulados con la aplicación del análisis estadístico en las \nencuestas efectuadas y la variable dependiente es la r entabilidad de \nlas empresas comerciales;  se puede afirmar que existe una tendencia \npor parte de los encuestados a reconocer que el planeamiento \ntributario tiene un efecto positivo en la rentabilidad de las empresas \ncomerciales, en el sentido de analizar el aspecto tributario de la \nempresa, efectuar una correcta determinación de los tributos y cumplir \ncon los pagos oportunos de los"
+    },
+    "s4": {
+      "page": 149,
+      "section": "results",
+      "text": " mismos, contribuye a mejorar la \nsituación de rentabilidad empresarial. Si bien es cierto, que no "
+    },
+    "s5": {
+      "page": 156,
+      "section": "results",
+      "text": "butario optimiza la rentabilidad de las \nempresas comerciales de la ciudad de Tacna, en el año 2014.” \n "
+    },
+    "s6": {
+      "page": 151,
+      "section": "results",
+      "text": "nto, se da por acep tada la hipótesis planteada por el \ninvestigador. La contrastación y verificación de la hipótesis de trabajo \nse llevó a cabo en función del cumplimiento de los objetivos \nespecíficos propuestos. \n "
+    },
+    "s7": {
+      "page": 157,
+      "section": "conclusions",
+      "text": " se demuestra que es conveniente para las \nempresas comerciales, realizar el cálculo correcto de los tributos, más "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 1500,
+    "eval_count": 152,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/1935",
+  "pdf_sha256": "e0789fd4c030d3bb34a2ef1d9564dc7285f87376c1d91f5c726c4da780943aef",
+  "pdf_pages": 176,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 298,
+    "indexed_pages": 176,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 2858,
+    "retrieved_pages": [
+      113,
+      149,
+      151,
+      156,
+      157
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:09:41.582955+00:00",
+  "packet_pages": [
+    113,
+    115,
+    157
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 46.54
+}

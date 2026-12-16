@@ -16,7 +16,7 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
-\hypersetup{pdftitle={Dashboard de investigación — Documento de Visión},pdfauthor={Enzo Leonel Laqui Luyo}}
+\hypersetup{pdftitle={Dashboard de investigación — Documento de Visión},pdfauthor={Enzo Leonel Laqui Luyo (2022073907); RICHARD ALEXIS PODESTA CONDORI (2022075743)}}
 \begin{document}
 \begin{titlepage}\centering
 \includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
@@ -31,11 +31,11 @@
 \vspace{0.8cm}
 {\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
 \vspace{0.65cm}
-{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+{\fontsize{16}{20}\selectfont Docente: Ing. PATRICK CUADROS QUIROGA\par}
 \vspace{0.65cm}
 {\fontsize{16}{20}\selectfont Integrantes:\par}
 \vspace{0.25cm}
-{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par RICHARD ALEXIS PODESTA CONDORI (2022075743)\par}
 \vfill
 {\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
 \end{titlepage}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Documento de Visión\par}
 \vspace{0.5cm}
-Versión 2.0\par
+Versión 3.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
+3.0 & E. Laqui / R. Podesta & Pendiente & Pendiente & 15/12/2026 & Visión actualizada \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 15/12/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -67,52 +67,44 @@ Documento académico basado en la versión implementada al 11/11/2026. La revisi
 \clearpage
 
 
-\section*{Estado de la implementación vigente}
-\addcontentsline{toc}{section}{Estado de la implementación vigente}
-
-La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
-
-La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
-
-Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
-
 \section*{1. Introducción}
 \addcontentsline{toc}{section}{1. Introducción}
 
 \subsection*{1.1. Propósito}
 \addcontentsline{toc}{subsection}{1.1. Propósito}
 
-Definir la visión y el alcance del Dashboard de investigación, relacionando las necesidades de consulta con las capacidades entregadas. El documento sirve al estudiante responsable y al docente del curso Inteligencia de negocios.\par
+Establecer la visión del Dashboard de investigación para el curso Inteligencia de negocios. El documento permite acordar necesidades, capacidades y límites entre los integrantes y el docente Ing. PATRICK CUADROS QUIROGA. Complementa la factibilidad, el SRS y el SAD sin sustituirlos.\par
 
 \subsection*{1.2. Alcance}
 \addcontentsline{toc}{subsection}{1.2. Alcance}
 
-La solución abarca extracción OAI-PMH de UNJBG y UPT, complemento HTML UPT, catálogo normalizado, estrella y selección por la palabra Tacna. Incluye seis reportes web, tablas para Power BI y CSV compatible. No incluye validación científica de las tesis, verificación de implementaciones ni consultas a la API de repositorios de software.\par
+La solución reúne investigaciones de UNJBG y UPT que mencionan Tacna en título, resumen o materias. Permite explorar procedencia, categorías, fechas y evidencia de aplicación. Incluye seis vistas, filtros compartidos, fichas, descarga y un asistente local sobre información ya procesada. La revisión documental se incorpora progresivamente y su cobertura permanece visible.\par
 
-\subsection*{1.3. Definiciones, siglas y abreviaturas}
-\addcontentsline{toc}{subsection}{1.3. Definiciones, siglas y abreviaturas}
+\subsection*{1.3. Definiciones, Siglas y Abreviaturas}
+\addcontentsline{toc}{subsection}{1.3. Definiciones, Siglas y Abreviaturas}
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
 \hline
 \textbf{Término} & \textbf{Significado} \\ \hline\endhead
-ETL & Extracción, transformación y carga de datos \\ \hline
-OAI-PMH & Protocolo para recolectar metadatos de repositorios \\ \hline
-CSV & Archivo de valores separados por comas \\ \hline
-PBIX & Archivo del informe de Power BI Desktop \\ \hline
-Madurez estimada & Clasificación textual del resumen, sin confirmar aplicación real \\ \hline
+Catálogo & Conjunto de referencias disponibles para consulta. \\ \hline
+Aplicación documentada & Resultado de revisión con evidencia de ejecución en un contexto real. \\ \hline
+Finalidad aplicada & Orientación del estudio a un problema práctico; no demuestra ejecución. \\ \hline
+Cobertura de revisión & Proporción del catálogo seleccionado que cuenta con análisis terminado. \\ \hline
+SRS y SAD & Documentos de requisitos y de arquitectura del proyecto. \\ \hline
+ETL & Proceso de extracción, transformación y carga de información. \\ \hline
 \end{longtable}
 \endgroup
 
 \subsection*{1.4. Referencias}
 \addcontentsline{toc}{subsection}{1.4. Referencias}
 
-Los documentos FD01, FD03 y FD04 describen factibilidad, requisitos y arquitectura. Las fuentes son los repositorios UNJBG y UPT; el manifiesto declara la cobertura de cada captura.\par
+FD01 estudia la factibilidad; FD03 expresa requisitos y reglas; FD04 describe el código y el despliegue real; FD05 presenta resultados y capturas; FD06 desarrolla la propuesta. Los anexos independientes precisan diccionario de datos y estándar de programación. Las fuentes académicas son \url{https://repositorio.unjbg.edu.pe/} y \url{https://repositorio.upt.edu.pe/}\par
 
-\subsection*{1.5. Visión general}
-\addcontentsline{toc}{subsection}{1.5. Visión general}
+\subsection*{1.5. Visión General}
+\addcontentsline{toc}{subsection}{1.5. Visión General}
 
-Ofrecer una consulta sencilla y reproducible que permita pasar de un indicador agregado al estudio original, conservando el contexto y las limitaciones de los datos.\par
+Ofrecer un punto de consulta que permita pasar de una comparación visual a la investigación y su sustento, conservando la diferencia entre información disponible, información revisada y datos aún desconocidos.\par
 
 \section*{2. Posicionamiento}
 \addcontentsline{toc}{section}{2. Posicionamiento}
@@ -120,7 +112,7 @@ Ofrecer una consulta sencilla y reproducible que permita pasar de un indicador a
 \subsection*{2.1. Oportunidad de negocio}
 \addcontentsline{toc}{subsection}{2.1. Oportunidad de negocio}
 
-Se identifica una oportunidad de servicio académico: consolidar información ya disponible y facilitar su exploración. No se plantea venta, monetización ni un cliente con contrato.\par
+La oportunidad es académica: reducir búsqueda repetitiva y facilitar comparaciones verificables. No existe una empresa contratante ni una previsión de ventas. El valor del producto procede de integrar fuentes y hacer visibles el contexto, las categorías y la incertidumbre.\par
 
 \subsection*{2.2. Definición del problema}
 \addcontentsline{toc}{subsection}{2.2. Definición del problema}
@@ -129,10 +121,10 @@ Se identifica una oportunidad de servicio académico: consolidar información ya
 \begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
 \hline
 \textbf{Elemento} & \textbf{Descripción} \\ \hline\endhead
-Problema & Consulta dispersa y análisis manual de metadatos \\ \hline
-Afectados & Estudiantes, docentes e investigadores interesados en Tacna \\ \hline
-Efecto & Dificultad para comparar años y localizar estudios relacionados \\ \hline
-Solución & Dataset estructurado e informe con filtros y enlaces \\ \hline
+Problema & Información distribuida y dificultad para reconocer aplicaciones realmente descritas en las tesis. \\ \hline
+Afectados & Estudiantes, docentes y personas interesadas en investigaciones vinculadas con Tacna. \\ \hline
+Consecuencia & Comparaciones manuales difíciles de repetir y riesgo de confundir propuesta con ejecución. \\ \hline
+Solución esperada & Catálogo integrado, filtros comprensibles, gráficos coherentes y sustento accesible. \\ \hline
 \end{longtable}
 \endgroup
 
@@ -142,145 +134,160 @@ Solución & Dataset estructurado e informe con filtros y enlaces \\ \hline
 \subsection*{3.1. Resumen de los interesados}
 \addcontentsline{toc}{subsection}{3.1. Resumen de los interesados}
 
-El estudiante responsable mantiene el proyecto. El docente evalúa los entregables. UNJBG y UPT son fuentes documentales, sin que ello implique participación formal como clientes.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Interesado} & \textbf{Participación} \\ \hline\endhead
+Ing. PATRICK CUADROS QUIROGA & Docente del curso; orienta y evalúa la entrega académica. No se registra aprobación anticipada. \\ \hline
+Enzo Leonel Laqui Luyo (2022073907) & Integrante del proyecto. \\ \hline
+RICHARD ALEXIS PODESTA CONDORI (2022075743) & Integrante del proyecto. \\ \hline
+Universidades de procedencia & Fuentes académicas externas; no se atribuye contratación ni patrocinio. \\ \hline
+\end{longtable}
+\endgroup
 
 \subsection*{3.2. Resumen de los usuarios}
 \addcontentsline{toc}{subsection}{3.2. Resumen de los usuarios}
 
-El usuario visitante consulta indicadores y estudios desde un navegador. El usuario académico puede abrir el PBIX y revisar el modelo. El mantenedor ejecuta y supervisa el ETL.\par
+El visitante consulta, compara y revisa fuentes. El responsable mantiene la actualización y supervisa análisis. El revisor contrasta resultados con las tesis fuera de una pantalla administrativa propia de esta entrega. Estos son roles funcionales y no cuentas gestionadas por el sistema.\par
 
 \subsection*{3.3. Entorno de usuario}
 \addcontentsline{toc}{subsection}{3.3. Entorno de usuario}
 
-El dashboard público se utiliza en navegadores de escritorio o móvil con Internet. Power BI Desktop se utiliza para el informe del curso. La navegación web no requiere una cuenta de Power BI.\par
+El panel público se consulta con un navegador. El asistente funciona en el entorno local con su servidor y modelo disponibles. El responsable necesita acceso al código, datos y entorno de procesamiento; la captura periódica no depende de que un visitante tenga instalada una aplicación de análisis.\par
 
 \subsection*{3.4. Perfiles de los interesados}
 \addcontentsline{toc}{subsection}{3.4. Perfiles de los interesados}
 
-El docente necesita evidencia coherente y reproducible. El estudiante necesita entregar código, diagramas e informes. La fuente académica debe permanecer identificada y sus documentos deben conservar sus derechos originales.\par
+El equipo requiere requisitos claros y fuentes reproducibles para mantener la solución. El docente requiere coherencia entre el problema, las capacidades demostradas y la documentación. La inclusión de los integrantes no atribuye retrospectivamente horas, tareas o aprobaciones no registradas.\par
 
-\subsection*{3.5. Perfiles de los usuarios}
-\addcontentsline{toc}{subsection}{3.5. Perfiles de los usuarios}
+\subsection*{3.5. Perfiles de los Usuarios}
+\addcontentsline{toc}{subsection}{3.5. Perfiles de los Usuarios}
 
-El visitante tiene conocimientos básicos de navegación y lectura de gráficos. El mantenedor requiere manejo elemental de Python y GitHub. Los roles describen el uso del sistema; no existe gestión de cuentas dentro del sitio.\par
+El visitante necesita comprender categorías, cobertura y limitaciones sin conocer el procesamiento interno. El responsable debe poder reconocer fallos y reanudar trabajo terminado. El revisor necesita identificar el documento, su fecha y los pasajes que sustentan una clasificación.\par
 
 \subsection*{3.6. Necesidades de los interesados y usuarios}
 \addcontentsline{toc}{subsection}{3.6. Necesidades de los interesados y usuarios}
 
-\noindent\textbullet\enspace Conocer el volumen de publicaciones y su distribución anual.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Necesidad} & \textbf{Respuesta prevista} \\ \hline\endhead
+Comparar facultades y escuelas & Procedencia académica identificada por fuentes expresas y correspondencias comprobadas. \\ \hline
+Explorar temas y metodología & Categorías separadas, incluyendo valores no identificados. \\ \hline
+Consultar cambios temporales & Publicación por periodos y ejecución solo cuando esté documentada. \\ \hline
+Reconocer aplicaciones & Revisión de acciones, contexto y resultados, con acceso al sustento. \\ \hline
+Conocer límites & Pendientes, errores, cobertura y evidencia insuficiente visibles. \\ \hline
+Formular preguntas & Asistencia sobre el catálogo, sin completar datos por invención. \\ \hline
+\end{longtable}
+\endgroup
 
-\noindent\textbullet\enspace Filtrar por universidad, año, mes, día y señales de madurez; buscar texto y consultar resúmenes.\par
-
-\noindent\textbullet\enspace Abrir el documento original para verificar las señales de aplicación.\par
-
-\noindent\textbullet\enspace Conservar un criterio de selección transparente y actualizar sin rehacer manualmente el dataset.\par
-
-\section*{4. Vista general del producto}
-\addcontentsline{toc}{section}{4. Vista general del producto}
+\section*{4. Vista General del Producto}
+\addcontentsline{toc}{section}{4. Vista General del Producto}
 
 \subsection*{4.1. Perspectiva del producto}
 \addcontentsline{toc}{subsection}{4.1. Perspectiva del producto}
 
-El dashboard complementa los repositorios originales. La web consume JSON estrella y Power BI dispone de los CSV relacionados. El PBIX anterior conserva el CSV compatible de ocho columnas. La publicación pública utiliza GitHub Pages porque no depende de habilitar Publicar en la web en Power BI Service.\par
+El panel complementa los repositorios universitarios y no modifica sus documentos. La presentación pública y el procesamiento documental son independientes. El SRS organiza un único módulo de consulta; el SAD mantiene la división implementada entre ETL, archivos publicados, interfaz y servicios locales.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/contexto.png}
-\caption{Contexto del producto}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/srs_paquetes.png}
+\caption{Planificación de las vistas del producto}\end{figure}
 
 \subsection*{4.2. Resumen de capacidades}
 \addcontentsline{toc}{subsection}{4.2. Resumen de capacidades}
 
-Seis reportes: Panorama, Evolución temporal, Universidades, Madurez, Temas y Catálogo. Comparten filtros y ofrecen indicadores, gráficos, tablas, resúmenes y enlaces. Los indicadores principales son total, señales de aplicación, porcentaje con señales y señales de producción. Mes y día se habilitan según las fechas conocidas.\par
+\begingroup\small\setlength{\tabcolsep}{6pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
+\hline
+\textbf{Capacidad} & \textbf{Entrega} \\ \hline\endhead
+Vista general & Volumen, cobertura y distribución de la selección. \\ \hline
+Categorías & Áreas, temas, finalidad, enfoque y contribución disponibles. \\ \hline
+Procedencia & Universidad, facultad, escuela, programa y nivel académico. \\ \hline
+Evolución & Distribución temporal con precisión de fechas conocida. \\ \hline
+Aplicación & Resultado documental y cobertura; finalidad aplicada separada. \\ \hline
+Catálogo & Búsqueda, fichas, acceso a fuentes y descarga. \\ \hline
+Asistencia & Comparaciones y evidencia mediante el servicio local. \\ \hline
+\end{longtable}
+\endgroup
 
 \subsection*{4.3. Suposiciones y dependencias}
 \addcontentsline{toc}{subsection}{4.3. Suposiciones y dependencias}
 
-Se requiere disponibilidad de las universidades, Internet y GitHub. Se asume continuidad de los metadatos OAI Dublin Core y del listado HTML UPT. El cron puede demorarse o desactivarse por inactividad; el responsable revisa Actions. El sitio lee el JSON al abrirse o recargarse.\par
+Se depende de disponibilidad de los repositorios, legibilidad de documentos y continuidad de los servicios utilizados. Los campos ausentes no se reconstruyen por el tema de la tesis. Las sesiones de análisis requieren recursos disponibles y las clasificaciones automáticas necesitan evaluación y contraste humano cuando se requiera una conclusión definitiva.\par
 
 \subsection*{4.4. Costos y precios}
 \addcontentsline{toc}{subsection}{4.4. Costos y precios}
 
-El presupuesto académico referencial es S/ 820 valorizados, con S/ 100 operativos y S/ 720 de esfuerzo estimado. No existe precio de venta ni cobro al visitante. Los importes no son gastos comprobados.\par
+No se ha definido precio de venta. FD01 plantea un presupuesto hipotético valorizado de S/ 820 para una entrega acotada con recursos existentes. No financia una operación de inferencia pública permanente ni acredita desembolsos.\par
 
 \subsection*{4.5. Licenciamiento e instalación}
 \addcontentsline{toc}{subsection}{4.5. Licenciamiento e instalación}
 
-La consulta web no requiere instalación. Para el PBIX se utiliza Power BI Desktop y para mantenimiento, Python con las dependencias del proyecto. No se declara una licencia propia del código mientras no sea elegida por su autor; los documentos originales conservan sus derechos.\par
+El visitante del sitio público no instala el modelo. El entorno local del asistente requiere sus dependencias y pesos disponibles. La reutilización de código, herramientas, modelos y documentos debe atender sus condiciones particulares; no se supone una licencia institucional global sobre las tesis.\par
 
 \section*{5. Características del producto}
 \addcontentsline{toc}{section}{5. Características del producto}
 
-\noindent\textbullet\enspace Extracción paginada completa, sin publicar resultados parciales ante un error.\par
-
-\noindent\textbullet\enspace Selección por Tacna en título, resumen o materias, sin distinguir mayúsculas.\par
-
-\noindent\textbullet\enspace Año de publicación separado de la fecha de carga al repositorio.\par
-
-\noindent\textbullet\enspace Clasificación heurística en ausencia de evidencia textual, indicios de prototipo/piloto, indicios de producción y resumen no disponible.\par
-
-\noindent\textbullet\enspace Lectura de datos públicos, filtros, paginación y enlaces seguros al estudio.\par
+La consulta conserva criterios entre vistas, navegación contraíble, selección desde gráficos, catálogo por grupos y exportación. El análisis distingue aplicación documentada, sin aplicación documentada y evidencia insuficiente, además de pendientes y errores. El asistente calcula comparaciones sobre datos disponibles y limita sus respuestas a las fuentes y conceptos admitidos.\par
 
 \section*{6. Restricciones}
 \addcontentsline{toc}{section}{6. Restricciones}
 
-Las capturas de UNJBG y UPT tienen cobertura y fechas diferentes, declaradas en el manifiesto. Las fechas parciales conservan su precisión y no se completan con un mes o día inventado. No se dispone de ubicación estructurada por distrito, por lo que no se incluye un mapa. Las señales de madurez pueden contener falsos positivos. No se garantiza actualización en tiempo real.\par
+La mención de Tacna no acredita ejecución en ese lugar. La fecha de publicación no sustituye el periodo de ejecución. Los resultados históricos no confirman funcionamiento actual. GitHub Pages no ejecuta el chat Python ni Ollama. No hay despliegue Azure ni editor público de clasificaciones implementados.\par
 
 \section*{7. Rangos de calidad}
 \addcontentsline{toc}{section}{7. Rangos de calidad}
 
-Se verifica integridad del esquema de ocho columnas, comportamiento correcto de filtros y mantenimiento del CSV anterior si falla el ETL. La vista móvil fue revisada a 390 píxeles de ancho. No se han realizado pruebas de carga masiva ni una auditoría integral de accesibilidad.\par
+Se exige coherencia de cifras para una misma selección, integridad de referencias, conservación de datos válidos frente a fallos, trazabilidad de resultados y uso de la interfaz con teclado y distintos tamaños de pantalla. El SRS define comprobaciones; no se declara disponibilidad garantizada ni una evaluación integral de accesibilidad realizada.\par
 
-\section*{8. Precedencia y prioridad}
-\addcontentsline{toc}{section}{8. Precedencia y prioridad}
+\section*{8. Precedencia y Prioridad}
+\addcontentsline{toc}{section}{8. Precedencia y Prioridad}
 
-\begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
-\hline
-\textbf{Prioridad} & \textbf{Capacidad} & \textbf{Justificación} \\ \hline\endhead
-Alta & ETL y selección Tacna & Define el contenido confiable del informe \\ \hline
-Alta & Indicadores, filtros y enlaces & Resuelve la consulta principal \\ \hline
-Alta & Manejo de errores & Evita mostrar datos incompletos \\ \hline
-Media & PBIX y documentación & Permite evaluar y reproducir la entrega \\ \hline
-\end{longtable}
-\endgroup
+Primero se asegura identificación, cobertura e integridad; después categorías, consulta visual y evidencia; finalmente asistencia y mejoras de interacción. La cantidad de documentos analizados aumenta progresivamente sin impedir consultar el catálogo.\par
 
 \section*{9. Otros requerimientos del producto}
 \addcontentsline{toc}{section}{9. Otros requerimientos del producto}
 
-\subsection*{9.1. Condiciones de reutilización}
-\addcontentsline{toc}{subsection}{9.1. Condiciones de reutilización}
+\subsection*{b) Estandares legales}
+\addcontentsline{toc}{subsection}{b) Estandares legales}
 
-Mantener atribución a UNJBG y UPT y no presentar la clasificación como una evaluación institucional. Cualquier reutilización de los documentos originales exige revisar sus condiciones específicas.\par
+Mantener procedencia, alcance de reutilización y protección de información privada. La referencia normativa se encuentra en FD01; no se presume que la publicación abierta resuelva automáticamente todas las condiciones de derechos de autor y datos personales.\par
 
-\subsection*{9.2. Comunicación y plataforma}
-\addcontentsline{toc}{subsection}{9.2. Comunicación y plataforma}
+\subsection*{c) Estandares de comunicación}
+\addcontentsline{toc}{subsection}{c) Estandares de comunicación}
 
-Usar HTTPS para los orígenes públicos, XML OAI-PMH y HTML en extracción y CSV/JSON UTF-8 en salida. El frontend utiliza HTML, CSS y JavaScript, sin servidor de aplicación propio ni credenciales embebidas.\par
+Usar términos consistentes en las seis vistas y explicar la diferencia entre catálogo, revisión y conclusión. Las respuestas indican selección y límites; un valor desconocido no se etiqueta como un resultado negativo.\par
 
-\subsection*{9.3. Calidad y seguridad}
-\addcontentsline{toc}{subsection}{9.3. Calidad y seguridad}
+\subsection*{d) Estandaraes de cumplimiento de la plataforma}
+\addcontentsline{toc}{subsection}{d) Estandaraes de cumplimiento de la plataforma}
 
-Mostrar errores de descarga y permitir reintentar. Insertar los metadatos mediante nodos de texto, no HTML. Aceptar solamente enlaces HTTP o HTTPS. Proteger las credenciales de mantenimiento fuera del sitio.\par
+Respetar la separación existente entre sitio estático y servicio local. La actualización se realiza mediante procesos previstos y conserva resultados compatibles. El funcionamiento del asistente depende de su entorno, sin atribuir a Pages capacidad de ejecutar modelos.\par
 
-\section*{Conclusiones}
-\addcontentsline{toc}{section}{Conclusiones}
+\subsection*{e) Estandaraes de calidad y seguridad}
+\addcontentsline{toc}{subsection}{e) Estandaraes de calidad y seguridad}
 
-La visión se concreta en una solución modular con dos fuentes y salidas complementarias. Los seis reportes web permiten la consulta pública y Power BI reutiliza el modelo analítico.\par
+Mantener validación de entrada y fuentes, presentación segura, controles de consulta de solo lectura y pruebas de integridad. El Anexo 02 desarrolla las convenciones de programación y distingue prácticas actuales de reglas que deben mantenerse al modificar el proyecto.\par
 
-\section*{Recomendaciones}
-\addcontentsline{toc}{section}{Recomendaciones}
+\section*{CONCLUSIONES}
+\addcontentsline{toc}{section}{CONCLUSIONES}
 
-Revisar periódicamente la automatización, contrastar los casos clasificados como producción con sus documentos y evitar comparaciones que atribuyan al dataset cobertura regional completa.\par
+La visión corresponde a una consulta académica de investigaciones, con categorías y revisión documental progresiva. Las capacidades se presentan según su entorno real y conservan la diferencia entre propósito de un estudio y aplicación sustentada.\par
 
-\section*{Bibliografía y webgrafía}
-\addcontentsline{toc}{section}{Bibliografía y webgrafía}
+\section*{RECOMENDACIONES}
+\addcontentsline{toc}{section}{RECOMENDACIONES}
 
-\noindent\textbullet\enspace UNJBG, repositorio institucional: \url{https://repositorio.unjbg.edu.pe/}\par
+Priorizar cobertura y trazabilidad antes de interpretar tasas. Contrastar muestras con las tesis y medir necesidades de usuarios antes de ampliar fuentes o publicar un servicio de inferencia.\par
 
-\noindent\textbullet\enspace Open Archives Initiative, OAI-PMH 2.0: \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+\section*{BIBLIOGRAFIA}
+\addcontentsline{toc}{section}{BIBLIOGRAFIA}
 
-\noindent\textbullet\enspace Microsoft, conector Texto/CSV: \url{https://learn.microsoft.com/power-query/connectors/textcsv}\par
+Plantillas académicas del proyecto; SRS y SAD vigentes; código y evidencias documentadas en el informe final. No se atribuyen entrevistas ni aprobaciones institucionales no realizadas.\par
 
-\noindent\textbullet\enspace GitHub, GitHub Pages: \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}\par
+\section*{WEBGRAFIA}
+\addcontentsline{toc}{section}{WEBGRAFIA}
+
+\noindent\textbullet\enspace Repositorios académicos: \url{https://repositorio.unjbg.edu.pe/} y \url{https://repositorio.upt.edu.pe/}\par
+
+\noindent\textbullet\enspace Dashboard: \url{https://durdenxito.github.io/investigaciones-tacna-data/}\par
 
 \end{document}

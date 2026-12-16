@@ -17,7 +17,7 @@ jobs:
           python -m pip install --only-binary=:all: --require-hashes -r requirements.lock.txt
       - run: python -m unittest discover -s tests -v
       - name: Reproducir captura sin depender de fuentes externas
-        run: python etl/main_oaipmh.py --desde-json data/origen.json
+        run: python etl/research_pipeline.py --desde-json data/origen.json
       - run: node tests/test_web.cjs
       - uses: actions/upload-artifact@v4
         with:

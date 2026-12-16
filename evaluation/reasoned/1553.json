@@ -1,0 +1,90 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effect of mineral blocks on the weight gain and feed conversion efficiency of guinea pigs (Cavia porcellus) during the growth and fattening stages. The research was conducted in a guinea pig farm in Leguía, Tacna, Peru, at an altitude of 520 msnm. A total of 60 male and female guinea pigs were selected for the experimental study. The guinea pigs were divided into different treatment groups, with some receiving mineral blocks and others not. The study lasted for 6 weeks, with two stages: growth and fattening. The results showed that the addition of mineral blocks had a significant effect on weight gain, with higher gains observed in both males and females. However, the statistical analysis did not show significant differences in feed conversion efficiency between the treatments at the 95% probability level. The study used a mineral block containing various minerals, including calcium, phosphorus, magnesium, sodium, iron, copper, salt, zinc, cobalt, manganese, selenium, and molasses. The results were compared with previous studies, which also found no significant effects on feed conversion efficiency.",
+    "delivery": "real_world",
+    "execution": "s3",
+    "context": "s1",
+    "outcome": "s5",
+    "limitation": "s6"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 64,
+      "quote": " \n51 \n \n3.2.3. Metodología de la Investigación: \n \nLos procesos de la investigación contempla ron diferentes \nactividades antes y durante la ejecución del estudio   con las \nconsideraciones siguientes: \n Se coordinó con el propietario de la granja de cuyes y se precisó \nlas actividades a realizarse. \n Se acondicionó las jaulas de acuerdo al diseño de la investigación. \n Se seleccionó los animales y se formó los grupos experimentales \nentre machos y hembras de la raza Perú. \n Se identificaron cada grupo experimental  y los animales fueron \naretados por sexo. \n Se formuló la ración según el tipo de tratamiento y etapa de \nproducción para el período de crecimiento y engorde. \n Se registraron datos de  ganancia de peso vivo semanal, alimento \nconsumido, costos y control sanitario.  \n Los datos fueron registrados en una base de datos  y se ana lizó \nmediante estadística descriptiva e i",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 59,
+      "quote": "MATERIAL Y MÉTODO \n3.1. Material \n3.1.1 Ubicación Geográfica \nEl presente trabajo de investigación se llevó  a cabo en el centro \npoblado de Leguía CECOAVI, en las instalaciones de la Granja Lucero \nubicado en la en la Mz 39 Lt 12 CECOAVI  Leguía en la Provincia de \nTacna, a una altitud de 520 msnm. Latitud 37°36’ 78.74’’; con un clima \ntemplado subtropical y una temperatura promedio de 18 a 25°C.  \n3.1.2 Población y Muestra \nPoblación: \nLa granja cuenta con una población de 350 cuyes en diferentes etapas \nde producción. \nMuestra: \nLa investigación fue de tipo experimental la determinación de la \nmuestra estuvo sujeto a la decisión del investigador, para el presente \ncaso se seleccion ó un total de 60 cuyes machos y hembras post ",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 69,
+      "quote": " \n56 \n \ncrecimiento los datos  fueron: T0 = 646,55 g; T1= 697,54 g y T2 = 716,11 \ng, existiendo una diferencia en el T1 (con bloq ue mineral), respecto a los \ndemás   tratamientos.  Para  la  etapa  de engorde los datos son: T0 = \n811,32 g; T1 = 8777,79 g y T2 = 875,99 g, en esta etapa los datos son \nsimilares. Para el caso de machos en la etapa de crecimiento los datos \nfueron: T0 = 610 ,82 g; T1 = 6671,39 g y T2 = 640,10 g, mostrando que \nexiste una diferencia entre el T0  sin bloque mineral y T2 con bloque \nmineral. En  el  período de engorde los resultados fueron: T0 = 902,38 g; \nT1 = 916,84 g y T2= 924,88 g, respectivamente. En ambos casos los pesos \nvivos sometidos a la prueba estadística no muestran diferencias \nsignificativas al 95 % de   probabilidad  y  una  significancia  al   0,05 %      \n(P > 0,05). Se puede concluir que la adición del bloque mineral en la \nalimentación de c",
+      "section": "results",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 86,
+      "quote": " \n73 \n \nrespuestas en ganancia de peso e índice de conversión alimenticia, así \ncomo  (González. ,1985), que suplementó con  calcio en forma de c loruro \nsobre una dieta base de rye grass inglés a cuyes de dos meses de edad, \ntampoco hubo efecto, estos resultados pueda que la base forrajera usada \nen el estudio haya suministrado el calcio y fósforo requerido por los \nanimales  (Gamarra et al., 1989) con suplementación con  sulfato de cobre \ny sal de piedra con la finalidad de evaluar los cambios en conversión \nalimenticia como efecto de la suplementación de minerales, al finalizar los \nestudios no encontraron diferencias entre tratamientos, esta diferencia  \nprobablemente se deba que los insumos utilizados contengan los valores \ninsuficientes de nutrientes requeridos por los cuyes, sin embargo estudios \nde investigación realizados por Carlos, C. et al., (2012) quienes, evaluaron \ngananci",
+      "section": "results",
+      "evidence_role": "limitation"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 59,
+      "section": "methodology",
+      "text": "MATERIAL Y MÉTODO \n3.1. Material \n3.1.1 Ubicación Geográfica \nEl presente trabajo de investigación se llevó  a cabo en el centro \npoblado de Leguía CECOAVI, en las instalaciones de la Granja Lucero \nubicado en la en la Mz 39 Lt 12 CECOAVI  Leguía en la Provincia de \nTacna, a una altitud de 520 msnm. Latitud 37°36’ 78.74’’; con un clima \ntemplado subtropical y una temperatura promedio de 18 a 25°C.  \n3.1.2 Población y Muestra \nPoblación: \nLa granja cuenta con una población de 350 cuyes en diferentes etapas \nde producción. \nMuestra: \nLa investigación fue de tipo experimental la determinación de la \nmuestra estuvo sujeto a la decisión del investigador, para el presente \ncaso se seleccion ó un total de 60 cuyes machos y hembras post "
+    },
+    "s2": {
+      "page": 90,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n La adicción de bloque mineral tiene efecto en la ganancia de peso\nen cuyes, en la etapa de crecimiento y engorde en ambos sexos:\nHembras sin bloque mineral 646,55 g; con bloque mineral 716,11 g;\nmachos 610,32 g y con bloque mineral 671,39 g.\n La mortalidad de cuyes en las etapas de crecimiento y engorde en\ntodos los tratamientos fue del 0,00 %, con un manejo adecuado de\nbioseguridad en la crianza.\n El índice de conversión alimenticia con la suplementación de bloque\nmineral mejora para hembras: tratamiento control 4,46; con adición\nde bloque mineral 4,14 y 3,90 en machos, tratamiento control 3,92\ncon adición de bloque mineral 3,32 y 3,56."
+    },
+    "s3": {
+      "page": 64,
+      "section": "methodology",
+      "text": " \n51 \n \n3.2.3. Metodología de la Investigación: \n \nLos procesos de la investigación contempla ron diferentes \nactividades antes y durante la ejecución del estudio   con las \nconsideraciones siguientes: \n Se coordinó con el propietario de la granja de cuyes y se precisó \nlas actividades a realizarse. \n Se acondicionó las jaulas de acuerdo al diseño de la investigación. \n Se seleccionó los animales y se formó los grupos experimentales \nentre machos y hembras de la raza Perú. \n Se identificaron cada grupo experimental  y los animales fueron \naretados por sexo. \n Se formuló la ración según el tipo de tratamiento y etapa de \nproducción para el período de crecimiento y engorde. \n Se registraron datos de  ganancia de peso vivo semanal, alimento \nconsumido, costos y control sanitario.  \n Los datos fueron registrados en una base de datos  y se ana lizó \nmediante estadística descriptiva e i"
+    },
+    "s4": {
+      "page": 65,
+      "section": "methodology",
+      "text": " \n52 \n \nPlan de alimentación según etapa de producción: \n \nEsta investigación contempló cuyes de una edad de 21 días o post \ndestete, cada  etapa (crecimiento y engorde)  fue con una duración de 3 \nsemanas, con un total de 6 semanas que conformó todo el período de \ninvestigación. \nLa alimentación para los dos períodos y para todos los tratamientos \ntuvieron los mismos insumos y valores nutricionales , los mismos que \nfueron balanceados con el uso de software de formulaci ón de balanceo \nde raciones al mínimo costo Zlact. Versión 1.0. \n \nLa adición de bloques minerales en la alimentación de cuyes fue a libre \ndisponibilidad en cada período del experimento según los tratamientos \nplanteados (Tabla 6).  El contenido del bloque mineral fue: calcio, fósforo, \nmagnesio, sodio, hierro, cobre, sal común, zinc, cobalto, manganeso, \nselenio y como agente energético melaza (Sal mineral en bloques “"
+    },
+    "s5": {
+      "page": 69,
+      "section": "results",
+      "text": " \n56 \n \ncrecimiento los datos  fueron: T0 = 646,55 g; T1= 697,54 g y T2 = 716,11 \ng, existiendo una diferencia en el T1 (con bloq ue mineral), respecto a los \ndemás   tratamientos.  Para  la  etapa  de engorde los datos son: T0 = \n811,32 g; T1 = 8777,79 g y T2 = 875,99 g, en esta etapa los datos son \nsimilares. Para el caso de machos en la etapa de crecimiento los datos \nfueron: T0 = 610 ,82 g; T1 = 6671,39 g y T2 = 640,10 g, mostrando que \nexiste una diferencia entre el T0  sin bloque mineral y T2 con bloque \nmineral. En  el  período de engorde los resultados fueron: T0 = 902,38 g; \nT1 = 916,84 g y T2= 924,88 g, respectivamente. En ambos casos los pesos \nvivos sometidos a la prueba estadística no muestran diferencias \nsignificativas al 95 % de   probabilidad  y  una  significancia  al   0,05 %      \n(P > 0,05). Se puede concluir que la adición del bloque mineral en la \nalimentación de c"
+    },
+    "s6": {
+      "page": 86,
+      "section": "results",
+      "text": " \n73 \n \nrespuestas en ganancia de peso e índice de conversión alimenticia, así \ncomo  (González. ,1985), que suplementó con  calcio en forma de c loruro \nsobre una dieta base de rye grass inglés a cuyes de dos meses de edad, \ntampoco hubo efecto, estos resultados pueda que la base forrajera usada \nen el estudio haya suministrado el calcio y fósforo requerido por los \nanimales  (Gamarra et al., 1989) con suplementación con  sulfato de cobre \ny sal de piedra con la finalidad de evaluar los cambios en conversión \nalimenticia como efecto de la suplementación de minerales, al finalizar los \nestudios no encontraron diferencias entre tratamientos, esta diferencia  \nprobablemente se deba que los insumos utilizados contengan los valores \ninsuficientes de nutrientes requeridos por los cuyes, sin embargo estudios \nde investigación realizados por Carlos, C. et al., (2012) quienes, evaluaron \ngananci"
+    },
+    "s7": {
+      "page": 75,
+      "section": "results",
+      "text": " \n62 \n \n \nFigura 2. Pesos promedios de tres tratamientos sin y con suplementos con \nbloque mineral en la alimentación de cuyes hembras en etapa de engorde. \n \nEn la Figura 2, se observa las cifras promedio de ganancia de peso vivo en \ncuyes hembras en la etapa de engorde, el tratamiento T2, muestra una \ndiferencia respecto a los tratamientos T0 y T1, estas diferencias pueden ser \nque el tratamiento T2, fue con la adición del bloque mineral desde la etapa \nde crecimiento, mientras que el tr atamiento T1 sólo fue en la etapa de \ncrecimiento, así como el T0 no fue con adición de bloque mineral, la \ndiferencia  de pesos entre tratamientos son mínimos sin una significancia \nestadística (p>0,05). \n \n \n770\n780\n790\n800\n810\n820\n830\n840\n850\n860\n870\n880\nT0 T1 T2\n811.32\n877.79 875.99\nGanancia de peso (g)\nTratamiento"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2669,
+    "eval_count": 280,
+    "done_reason": "stop"
+  }
+}

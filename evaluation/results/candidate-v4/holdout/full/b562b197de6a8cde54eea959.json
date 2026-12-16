@@ -1,0 +1,187 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "none",
+    "target_matches_primary": false,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p78_1",
+      "execution": "p215_1",
+      "context": "p209_1",
+      "outcome": "p215_2",
+      "operation": null,
+      "contradiction": "p78_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 78,
+      "quote": "CAPÍTULO III: MARCO METODOLÓGICO 3.1 HIPÓTESIS 3.1.1 Hipótesis general La f alta de implementación del sistema de juicios por jurados en los procesos penales vulnera el derecho de participación ciudadana en la administración de justicia en el Distrito Judicial de Tacna, año 2025. 3.1.2 Hipótesis específicas a. La f alta de implementación de l",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 215,
+      "quote": "CONCLUSIONES 1. La falta de implementación del sistema de juicios por jurados en los procesos penales se rela ciona directamente y con una intensidad muy fuerte con el derecho de participación ciudadana en la administración de justicia. A nivel descriptivo, se halló que una proporción mayoritaria de los abogados constitucionalistas encuestados",
+      "section": "conclusions",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 209,
+      "quote": "209 4.6 DISCUSIÓN DE RESULTADOS Al abordar el objetivo general de la investigación, orientado a determinar si la falta de implementación del sistema de juicios por jurados en los procesos penales vulnera el derecho de participación ciudadana en la administración de justicia en el Distrito Judicial de Tacna durante el año 2025, los resultados",
+      "section": "results",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 215,
+      "quote": "percibe la ausencia de este sistema como una limitación concreta para la participación ciudadana, concentrándose las respuestas en las categorías de acuerdo y totalmente de acuerdo. La prueba de correlación de Spearman halló un p = 0,000 y un rs = 0,775, lo que permitió rechazar la hipótesis nula y confirmar que existe una relación positiva,",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 78,
+      "quote": "CAPÍTULO III: MARCO METODOLÓGICO 3.1 HIPÓTESIS 3.1.1 Hipótesis general La f alta de implementación del sistema de juicios por jurados en los procesos penales vulnera el derecho de participación ciudadana en la administración de justicia en el Distrito Judicial de Tacna, año 2025. 3.1.2 Hipótesis específicas a. La f alta de implementación de l",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p78_1": {
+      "page": 78,
+      "text": "CAPÍTULO III: MARCO METODOLÓGICO 3.1 HIPÓTESIS 3.1.1 Hipótesis general La f alta de implementación del sistema de juicios por jurados en los procesos penales vulnera el derecho de participación ciudadana en la administración de justicia en el Distrito Judicial de Tacna, año 2025. 3.1.2 Hipótesis específicas a. La f alta de implementación de l",
+      "section": "methodology"
+    },
+    "p78_2": {
+      "page": 78,
+      "text": "sistema de juicios por jurados en los procesos penales limita el acceso de los ciudadanos de incidir en el espacio público estatal en la administración de justicia en el Distrito Judicial de Tacna, año 2025. b. La f alta de implementación de l sistema de juicios por jurados en los procesos penales evita la innovación ciudadana en la administración",
+      "section": "methodology"
+    },
+    "p78_3": {
+      "page": 78,
+      "text": "de justicia en el Distrito Judicial de Tacna, año 2025. c. La f alta de implementación de l sistema de juicios por jurados en los procesos penales restringe el fortalecimiento dem",
+      "section": "methodology"
+    },
+    "p215_1": {
+      "page": 215,
+      "text": "CONCLUSIONES 1. La falta de implementación del sistema de juicios por jurados en los procesos penales se rela ciona directamente y con una intensidad muy fuerte con el derecho de participación ciudadana en la administración de justicia. A nivel descriptivo, se halló que una proporción mayoritaria de los abogados constitucionalistas encuestados",
+      "section": "conclusions"
+    },
+    "p215_2": {
+      "page": 215,
+      "text": "percibe la ausencia de este sistema como una limitación concreta para la participación ciudadana, concentrándose las respuestas en las categorías de acuerdo y totalmente de acuerdo. La prueba de correlación de Spearman halló un p = 0,000 y un rs = 0,775, lo que permitió rechazar la hipótesis nula y confirmar que existe una relación positiva,",
+      "section": "conclusions"
+    },
+    "p215_3": {
+      "page": 215,
+      "text": "significativa y consistente entre ambas variables. 2. La falta de implementación del sistema de juicios por jurados en los procesos penales se relaciona directamente y con una intensidad considerabl",
+      "section": "conclusions"
+    },
+    "p209_1": {
+      "page": 209,
+      "text": "209 4.6 DISCUSIÓN DE RESULTADOS Al abordar el objetivo general de la investigación, orientado a determinar si la falta de implementación del sistema de juicios por jurados en los procesos penales vulnera el derecho de participación ciudadana en la administración de justicia en el Distrito Judicial de Tacna durante el año 2025, los resultados",
+      "section": "results"
+    },
+    "p209_2": {
+      "page": 209,
+      "text": "descriptivos muestran una tendencia clara hacia la percepción de exclusión ciudadana dentro del sistema penal. En la Tabla 1 se aprecia que el 34,55 % de los abogados encuestados manifestó estar de acuerdo y el 16,36 % totalmente de acuerdo con que existe una falta de implementación del sistema de juicios por jurados, lo que representa un 50,91 %",
+      "section": "results"
+    },
+    "p209_3": {
+      "page": 209,
+      "text": "que reconoce esta carencia como una realidad concreta. Este resultado se complementa con lo observado en la Tabla 7, donde una proporción significativa de los participant es también se concentra",
+      "section": "results"
+    },
+    "p191_1": {
+      "page": 191,
+      "text": "nistración de justicia. De esta forma, la ausencia de mecanismos que permitan la i ntervención directa de la ciudadanía en el juzgamiento penal incide negativamente en el ejercicio efectivo de dicho derecho, reforzando la percepción de exclusión ciudadana dentro del sistema judicial.",
+      "section": "results"
+    },
+    "p196_1": {
+      "page": 196,
+      "text": "rpretativos, esto significa que a mayor falta de implementación del sistema de juicios por jurados, mayor es la limitación en el acceso de los ciudadanos a incidir en el espacio público estatal dentro de la administración de justicia. De esta forma, la carencia de mecanismos que integren activamente a la ciudadanía en el proceso penal se traduce en",
+      "section": "results"
+    },
+    "p196_2": {
+      "page": 196,
+      "text": "una reducción concreta de sus posibilidades de participación en el ámbito público judicial, reforzando la validez empírica de la primera hipótesis específica planteada.",
+      "section": "results"
+    },
+    "p78_4": {
+      "page": 78,
+      "text": "ocráti co en la administración de justicia en el Distrito Judicial de Tacna, año 2025. d. La f alta de implementación de l sistema de juicios por jurados en los procesos penales limita la construcción ciudadana de la gobernanza en la administración de justicia en el Distrito Judicial de Tacna, año 2025. 3.2 OPERACIONALIZACIÓN DE VARIABLES 3.2.1",
+      "section": "methodology"
+    },
+    "p78_5": {
+      "page": 78,
+      "text": "Identificación de la variable independiente Falta de implementación de juicios por jurados en los procesos penales.",
+      "section": "methodology"
+    },
+    "p211_1": {
+      "page": 211,
+      "text": "juicios por jurados y la ausencia de innovación ciudadana en la administración de justicia. Desde esa perspectiva, los datos sugieren que la innovación no puede desarrollarse plenamente en un sistema que excluye estructuralmente a la ciudadanía del proceso jurisdiccional.",
+      "section": "results"
+    }
+  },
+  "stage_candidate": "observational_study",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/5164",
+  "pdf_sha256": "d71a65bdf413569ed2469fdef3eb0eb672d9c5727de64f3d93f6fad2317188ef",
+  "pdf_pages": 240,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 521,
+    "indexed_pages": 240,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4269,
+    "retrieved_pages": [
+      78,
+      191,
+      196,
+      209,
+      211,
+      215
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:28:55.607267+00:00",
+  "packet_pages": [
+    80,
+    89,
+    215
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 68.4
+}

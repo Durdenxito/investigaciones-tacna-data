@@ -1,0 +1,81 @@
+{
+  "application_status": "existing_intervention_evaluated",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p69_1",
+      "execution": "p69_3",
+      "context": "p73_1",
+      "outcome": "p153_1",
+      "operation": "p153_3",
+      "contradiction": "p153_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 69,
+      "quote": "53 Según su alcance El alcance de la presente investigación es Descriptivo - Propositivo, dado que el objetivo es desarrollar una propuesta de un modelo de gestión alineado a la metodología BIM para mejorar la gestión de compatibilidad en expedientes técnicos de obras viales, se pretende identificar características específicas, analizarlas,",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "existing_intervention_evaluated",
+      "page": 69,
+      "quote": "alternativas para funcionar adecuadamente. En concordancia con esta definición, la presente investigación se enmarca en un nivel propositivo debido a que, a partir de un diagnóstico de la situación actual de los expedientes técnicos viales, se diseñara un modelo de gestión basado en BIM como solución técnica a los problemas identificados en el",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 73,
+      "quote": "57 CAPITULO IV: RESULTADOS 4.1 DISEÑO DE LA PRESENTACIÓN DE RESULTADOS 4.1.1 Estudio estadístico de la información proporcionada por los encuestados En esta sección se presentarán los datos recopilados mediante encuestas, los cuales serán objeto de un tratamiento estadístico para su posterior análisis e interpretación. 4.1.2 Análisis estadístico",
+      "section": "results",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 153,
+      "quote": "137 CONCLUSIONES El análisis diagnóstico permitió evidenciar que la gestión de compatibilidad en la formulación de expedientes técnicos presenta deficiencias relevantes, principalmente en la coordinación entre especialidades, lo que genera superposiciones y errores de diseño. Aunque los profesionales poseen nociones generales sobre la metodología",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 153,
+      "quote": "la metodología BIM como estrategia central para optimizar la compatibilidad de los expedientes técnicos. Este diseño propone lineamientos que refuerzan la coordinación interdisciplinaria desde etapas iniciales, favoreciendo la detección oportuna de conflictos y la mejora en la calidad de la planificación. La validación de especialistas confirmó que",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 153,
+      "quote": "BIM, se constató que su aplicación aún es limitada y requiere procesos de capacitación más sólidos y uniformes. Asimismo, se destacó que la interacción temprana y colaborativa entre disciplinas constituye un elemento indispensable para reducir inconsistencias y retrasos en la ejecución de proyectos viales. El modelo de gestión elaborado incorpora",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "pdf_sha256": "0541c2881fc0c48e77f58cc6f7e263a9a5c943e79399da164878607b2c4a5542",
+  "pdf_pages": 158,
+  "packet_pages": [
+    69,
+    73,
+    153
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12969/4853",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 8.77
+}

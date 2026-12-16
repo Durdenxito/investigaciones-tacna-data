@@ -1,0 +1,187 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p36_1",
+      "execution": "p37_1",
+      "context": "p44_1",
+      "outcome": "p67_1",
+      "operation": null,
+      "contradiction": null
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 36,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 4.1. Diseño de la investigación El presente estudio se trató de un diseño experimental porque se utilizar on técnicas de cultivo en inoculados con cepas de Cándida albicans , a los que se les aplicó discos embebidos a diferentes concentraciones de la Caesalpinia spinosa para ambos estados “acuoso y etanólico”. 4.2.",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 37,
+      "quote": "37 4.3. Ámbito de estudio El proyecto de investigación se desarrolló en la Universidad Privada de Tacna, en la Facultad de Ciencias de la Salud , en el laboratorio de Microbiología. 4.4. Población y muestra Para la ejecución del estudio experimental, se utilizó distintas concentraciones de los extractos acuoso y etanólico de la Caesalpinia spinosa",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 44,
+      "quote": "44 5.4. Obtención de la Cepa Microbiana La cepa microbiana Cándida albicans ATCC 10231 fue obtenida de un distribuidor de cepas bacterianas (GenLab). 5.5. Determinación de sensibilidad antibacteriana por el método difusión de disco a. Preparación de los medios Se inició con la preparación del medio de cultivo Tryptic Soy Agar de 500 gr fue",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 67,
+      "quote": "CONCLUSIONES  El mayor efecto corresponde al extracto etanólico de Caesalpinia spinosa (tara) a una concentración del 25% (p>0,001) siendo muy sensible.  Existe mayor efectividad en la concentración del extracto etanólico sobre el extracto acuoso de la Caesalpinia spinosa (tara), en la concentración al 25% ( 17.535 ± 3.620 mm), 50% (11.805 ±",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p36_1": {
+      "page": 36,
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN 4.1. Diseño de la investigación El presente estudio se trató de un diseño experimental porque se utilizar on técnicas de cultivo en inoculados con cepas de Cándida albicans , a los que se les aplicó discos embebidos a diferentes concentraciones de la Caesalpinia spinosa para ambos estados “acuoso y etanólico”. 4.2.",
+      "section": "methodology"
+    },
+    "p36_2": {
+      "page": 36,
+      "text": "Tipo de investigación La investigación es de tipo:  Experimental porque se trabajó en dos estados acuoso y etanó lico de la Caesalpinia s pinosa (Tara) en distintas concentraciones sobre cepa de Cándida albicans.  Prospectivo ya que los datos se examinarán transcurrido un determinado período.  Transversal debido a que las variables serán",
+      "section": "methodology"
+    },
+    "p36_3": {
+      "page": 36,
+      "text": "observadas en un solo tiempo determinado , lo que se realizó una comparación entre las distintas concentraciones de la Caesalpinia s pinosa.  Analítico porque permitirá conocer e",
+      "section": "methodology"
+    },
+    "p67_1": {
+      "page": 67,
+      "text": "CONCLUSIONES  El mayor efecto corresponde al extracto etanólico de Caesalpinia spinosa (tara) a una concentración del 25% (p>0,001) siendo muy sensible.  Existe mayor efectividad en la concentración del extracto etanólico sobre el extracto acuoso de la Caesalpinia spinosa (tara), en la concentración al 25% ( 17.535 ± 3.620 mm), 50% (11.805 ±",
+      "section": "conclusions"
+    },
+    "p67_2": {
+      "page": 67,
+      "text": "1.638 mm), 75% (10.886 ± 2.024 mm) y 100% (9.996 ± 3.125 mm) a través de la medición de los halos de inhibición en el cultivo de Cándida albicans (p<0,001).  La capacidad antimicótica de la tara (p<0,05) difiere del actuado por la acción antimicótica de la Nistatina (control positivo) (p: 0,149) sobre cepas de la Cándida albicans.  El efecto",
+      "section": "conclusions"
+    },
+    "p67_3": {
+      "page": 67,
+      "text": "antimicótico del extracto acuoso difiere del actuado por el extracto etanólico de la Caesalpinia spinosa (tara) (p<0,05).",
+      "section": "conclusions"
+    },
+    "p37_1": {
+      "page": 37,
+      "text": "37 4.3. Ámbito de estudio El proyecto de investigación se desarrolló en la Universidad Privada de Tacna, en la Facultad de Ciencias de la Salud , en el laboratorio de Microbiología. 4.4. Población y muestra Para la ejecución del estudio experimental, se utilizó distintas concentraciones de los extractos acuoso y etanólico de la Caesalpinia spinosa",
+      "section": "methodology"
+    },
+    "p37_2": {
+      "page": 37,
+      "text": "(Tara) analizando su efecto antimicótico. Población: Cándida albicans ATCC 10231 Muestra: Tamaño de la muestra Donde: Zα/2 = Coeficiente de confiabilidad al 95% (1,96) Zß = Potencia de la prueba al 80% (0,84) σ² δ/δ² = 1 = Variación relativa de los halos 1 n= 8 repeticiones para cada concentración. *Variación relativa de los halos toma valores entre 1 a 3.",
+      "section": "methodology"
+    },
+    "p44_1": {
+      "page": 44,
+      "text": "44 5.4. Obtención de la Cepa Microbiana La cepa microbiana Cándida albicans ATCC 10231 fue obtenida de un distribuidor de cepas bacterianas (GenLab). 5.5. Determinación de sensibilidad antibacteriana por el método difusión de disco a. Preparación de los medios Se inició con la preparación del medio de cultivo Tryptic Soy Agar de 500 gr fue",
+      "section": "methodology"
+    },
+    "p44_2": {
+      "page": 44,
+      "text": "preparado según las instrucciones del fabricante (40 gr por cada 1000 ml) con agua destilada en un frasco, se llevó al autoclave por 1 h, luego el medio se repartió en 17 placas Petri (100 mm x 15 mm), 8 placas Petri para el extracto acuoso, 8 placas Petri para el extracto etanólico y una placa Petri para el control positivo y negativo, se esperó 5",
+      "section": "methodology"
+    },
+    "p44_3": {
+      "page": 44,
+      "text": "min hasta que tome su consistencia gelatinosa, se rotularon las placas Petri en la parte superior con el nombre de cada extracto y c oncentración, se colocaron a la incubadora por 2",
+      "section": "methodology"
+    },
+    "p36_4": {
+      "page": 36,
+      "text": "l efecto antimicótico, ya que se pone a prueba las diferentes hipótesis de la investigación.",
+      "section": "methodology"
+    },
+    "p41_1": {
+      "page": 41,
+      "text": "41 CAPÍTULO V PROCEDIMIENTOS DE ANÁLISIS DE DATOS 5.1. Obtención de especie de Caesalpinia spinosa: a. Recolección: Se obtuvo de una empresa comercializadora de especies de la cuidad de Tacna, examinando que se encuentre en buen estado y transportando en bolsas de papel kraft para preservar su integridad. Se solicitó la identificación taxonómica de",
+      "section": "methodology"
+    },
+    "p41_2": {
+      "page": 41,
+      "text": "esta especie botánica a la Facultad de Ciencias Agropecuarias de la Universidad Nacional Jorge Basadre Grohmann, anexando dicha especie en un sobre manila. (ANEXO 02) b. Lavado: La muestra recaudada fue llevada al “Laboratorio de Microbiología” en el cual se realizó la exclusión de ciertas sustancias raras que presentaban las vainas , para luego",
+      "section": "methodology"
+    },
+    "p41_3": {
+      "page": 41,
+      "text": "continuar con el lavado de la muestra con agua destilada y poder desinfectarla con NaOCl. c. Secado: Las vainas de la Caesalpinia spinosa se colocaron sobre un papel kraft",
+      "section": "methodology"
+    },
+    "p42_1": {
+      "page": 42,
+      "text": "raciones: 30 μL de extracto con 10 μL de agua destilada para la obtención de una concentración al 75%, 20 μL de extracto con 20 μL de agua destilada para la ob tención de una concentración al 50%, 10 μL de extracto con 30 μL de agua destilada para la obtención de una concentración al 25% en frascos ámbar estériles. Luego de la obtención d e las",
+      "section": "methodology"
+    },
+    "p42_2": {
+      "page": 42,
+      "text": "concentraciones se llevó al Vórtex por 30 seg para su homogenización. Se colocó a la refrigeradora para su conservación hasta su posterior utilización.",
+      "section": "methodology"
+    }
+  },
+  "stage_candidate": "lab_or_simulation",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/1466",
+  "pdf_sha256": "11be97205fe980fd1a8bbde1dfb49891b76f20fd5c904bafc95f4a74c88f5290",
+  "pdf_pages": 97,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 161,
+    "indexed_pages": 97,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4939,
+    "retrieved_pages": [
+      36,
+      37,
+      41,
+      42,
+      44,
+      67
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:26:55.158383+00:00",
+  "packet_pages": [
+    36,
+    52,
+    67
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 63.95
+}

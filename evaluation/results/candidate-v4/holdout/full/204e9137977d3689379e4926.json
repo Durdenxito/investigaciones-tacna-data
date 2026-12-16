@@ -1,0 +1,188 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p85_1",
+      "execution": "p133_1",
+      "context": "p104_1",
+      "outcome": "p113_1",
+      "operation": null,
+      "contradiction": "p85_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 85,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. ENFOQUE DE LA INVESTIGACIÓN El presente estudio de investigación es un enfoque cuantitativo, porque los datos recabados son numéricos y permiten utilizar la estadística descriptiva (47). 3.2. TIPO DE INVESTIGACIÓN De acuerdo a las características de la investigación es de tipo descriptivo - correlacional, porque",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "no_real_application_documented",
+      "page": 133,
+      "quote": "CONCLUSIONES Y RECOMENDACIONES 5.1. CONCLUSIONES • Las características generales identificadas fueron: en grupo de edad Adulto mayor de 66 a más (73,17%), el sexo predominante es femenino (53,66%), el grado de instrucción es superior (39,02%), ocupación Pensionado: Jubilado (50,00%), a ntecedente familiar diabético no refieren (45,73%), con quien",
+      "section": "conclusions",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 104,
+      "quote": "93 TABLA N° 03 DIMENSIONES DEL NIVEL DE CONOCIMIENTO DE DIABETES MELLITUSTIPO 2 EN PACIENTES QUE ACUDEN AL PROGRAMA DE DIABETES DEL CAP III METROPOLITANO ESSALUD - TACNA, 2018. DIMENSIONES NIVEL DE CONOCIMIENTO BAJO REGULAR BUENO TOTAL N % N % N % N % C. Básicos C. Tratamiento C. Complicaciones 37 3 22,56 1,83 71 27 43,29 16,46 56 134 34,15 81,71",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 113,
+      "quote": "% estilo de vida favorable. Estadísticamente se evidencia una relación significativa entre el nivel de conocimiento de diabetes mellitus tipo 2 y la práct ica de estilo de vida entre los pacientes que acuden al programa de Diabetes del CAP Metropolitano EsSalud, según la prueba estadística no paramétrica Chi cuadrada (X2: 40,295 – P valor: 0,000 –",
+      "section": "methodology",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 85,
+      "quote": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. ENFOQUE DE LA INVESTIGACIÓN El presente estudio de investigación es un enfoque cuantitativo, porque los datos recabados son numéricos y permiten utilizar la estadística descriptiva (47). 3.2. TIPO DE INVESTIGACIÓN De acuerdo a las características de la investigación es de tipo descriptivo - correlacional, porque",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p85_1": {
+      "page": 85,
+      "text": "METODOLOGÍA DE LA INVESTIGACIÓN 3.1. ENFOQUE DE LA INVESTIGACIÓN El presente estudio de investigación es un enfoque cuantitativo, porque los datos recabados son numéricos y permiten utilizar la estadística descriptiva (47). 3.2. TIPO DE INVESTIGACIÓN De acuerdo a las características de la investigación es de tipo descriptivo - correlacional, porque",
+      "section": "methodology"
+    },
+    "p85_2": {
+      "page": 85,
+      "text": "por medio de ella se describen, explican y miden el grado de relación o asociación causal que existe entre el ni vel de conocimiento y la práctica de estilos de v ida en pacientes con diabetes mellitus tipo 2 (47). 3.3. MÉTODO DE INVESTIGACIÓN El presente estudio es deductivo - analítico. Método deductivo, ya que uno de los objetivos fundamentales",
+      "section": "methodology"
+    },
+    "p85_3": {
+      "page": 85,
+      "text": "de la elaboración y contrastación de hipótesis, leyes y teorías, es la explicación de hechos y de sus pautas. Establecemos relaciones entre variables, intentando descubr",
+      "section": "methodology"
+    },
+    "p133_1": {
+      "page": 133,
+      "text": "CONCLUSIONES Y RECOMENDACIONES 5.1. CONCLUSIONES • Las características generales identificadas fueron: en grupo de edad Adulto mayor de 66 a más (73,17%), el sexo predominante es femenino (53,66%), el grado de instrucción es superior (39,02%), ocupación Pensionado: Jubilado (50,00%), a ntecedente familiar diabético no refieren (45,73%), con quien",
+      "section": "conclusions"
+    },
+    "p133_2": {
+      "page": 133,
+      "text": "vive fue de acompañado (93,29%), el tiempo de enfermedad fue de más de 9 años (55,49%) y respecto a qué otras enfermedades tiene además de diabetes , fue hipertensión arterial (42,41%). • El nivel de conocimiento sobre diabetes mellitus tipo 2 que tienen los pacientes, en su mayoría tienen un nivel de conocimiento regular (53,05%). • La práctica de",
+      "section": "conclusions"
+    },
+    "p133_3": {
+      "page": 133,
+      "text": "estilos de vida de los pacientes, en la mayoría es poco favorable (53,05 %). • Se concluye que si existe una relación significativa entre el nivel de conocimiento de dia",
+      "section": "conclusions"
+    },
+    "p130_1": {
+      "page": 130,
+      "text": "vel de conocimiento y la práctica de los estilos de vida en pacientes diabéticos.",
+      "section": "results"
+    },
+    "p104_1": {
+      "page": 104,
+      "text": "93 TABLA N° 03 DIMENSIONES DEL NIVEL DE CONOCIMIENTO DE DIABETES MELLITUSTIPO 2 EN PACIENTES QUE ACUDEN AL PROGRAMA DE DIABETES DEL CAP III METROPOLITANO ESSALUD - TACNA, 2018. DIMENSIONES NIVEL DE CONOCIMIENTO BAJO REGULAR BUENO TOTAL N % N % N % N % C. Básicos C. Tratamiento C. Complicaciones 37 3 22,56 1,83 71 27 43,29 16,46 56 134 34,15 81,71",
+      "section": "methodology"
+    },
+    "p104_2": {
+      "page": 104,
+      "text": "164 164 100,00 100,00 38 23,17 100 60,98 26 15,85 164 100,00 Fuente: Cuestionario aplicado en el programa de diabetes del CAP III Metropolitano EsSalud - Tacna, 2018. Elaborado por: Laime P., Modificado por: Huaychani B.",
+      "section": "methodology"
+    },
+    "p114_1": {
+      "page": 114,
+      "text": "103 GRÁFICO N° 06 RELACIÓN ENTRE EL NIVEL DE CONOCIMIENTO DE DIABETES MELLITUS TIPO 2 Y LA PRÁCTICA DE ESTILOS DE VIDA EN PACIENTES QUE ACUDEN AL PROGRAMA DE DIABETES DEL CAP III METROPOLITANO ESSALUD -TACNA, 2018. Fuente: Tabla N° 06 3,66 1,22 1,832,44 31,10 19,51 1,22 20,73 18,29 0,00 5,00 10,00 15,00 20,00 25,00 30,00 35,00 Deficiente Regular",
+      "section": "methodology"
+    },
+    "p114_2": {
+      "page": 114,
+      "text": "Bueno Práctica estilo de vida (%) Nivel de conocimiento Desfavorable Poco favorable Favorable",
+      "section": "methodology"
+    },
+    "p112_1": {
+      "page": 112,
+      "text": "101 TABLA N° 06 RELACIÓN ENTRE EL NIVEL DE CONOCIMIENTO DE DIABETES MELLITUS TIPO 2 Y LA PRÁCTICA DE ESTILOS DE VIDA EN PACIENTES QUE ACUDEN AL PROGRAMA DE DIABETES DEL CAP III METROPOLITANO ESSALUD -TACNA, 2018. NIVEL DE CONOCIMIENTO PRÁCTICA DE ESTILO DE VIDA TOTAL DESFAVORABLE POCO FAVORABLE FAVORABLE N % N % N % N % DEFICIENTE 6 3,66 4 2,44 2",
+      "section": "methodology"
+    },
+    "p112_2": {
+      "page": 112,
+      "text": "1,22 12 7,32 REGULAR 2 1,22 51 31,10 34 20,73 87 53,05 BUENO 3 1,83 32 19,51 30 18,29 65 39,63 TOTAL 11 6,71 87 53,05 66 40,24 164 100,00 Fuente: Cuestionario aplicado en el programa de Diabetes del CAP III Metropolitano EsSalud – Tacna, 2018. Elaboración por: López Carmona, Instrumento IMEVID P<0,05",
+      "section": "methodology"
+    },
+    "p113_1": {
+      "page": 113,
+      "text": "% estilo de vida favorable. Estadísticamente se evidencia una relación significativa entre el nivel de conocimiento de diabetes mellitus tipo 2 y la práct ica de estilo de vida entre los pacientes que acuden al programa de Diabetes del CAP Metropolitano EsSalud, según la prueba estadística no paramétrica Chi cuadrada (X2: 40,295 – P valor: 0,000 –",
+      "section": "methodology"
+    },
+    "p113_2": {
+      "page": 113,
+      "text": "P<0,05), que acepta la hipótesis de la investigación.",
+      "section": "methodology"
+    }
+  },
+  "stage_candidate": "observational_study",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/709",
+  "pdf_sha256": "90eb7dc3d4486c1cdce042046a656c4886a78c037e7c88778d0fac77f9a2b93e",
+  "pdf_pages": 198,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 382,
+    "indexed_pages": 198,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4288,
+    "retrieved_pages": [
+      85,
+      104,
+      112,
+      113,
+      114,
+      130,
+      133
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:33:25.406091+00:00",
+  "packet_pages": [
+    85,
+    86,
+    133
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 64.87
+}

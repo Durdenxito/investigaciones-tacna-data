@@ -1,0 +1,135 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the effects of IGF-I and beta-mercaptoethanol on in vitro maturation of porcine oocytes. The research was conducted in Tacna, Peru, in 2024. Ovaries were randomly divided into four treatments, and oocytes were cultured in a specific medium. The treatments included: T1 (TCM + 100 ng IGF-1), T2 (TCM + 50 μM β-ME), T3 (TCM + 100 ng IGF-1 + 50 μM β-ME), and T4 (TCM without addition, control). The maturation process was carried out for 46 hours under controlled conditions. The study used an ANOVA to analyze the differences between treatments. The results showed that IGF-I reduced germinal vesicles and increased metaphase I, but did not improve metaphase II and increased degeneration. Beta-mercaptoethanol decreased immature oocytes and increased metaphase I and II, reducing degeneration. The combination of beta-mercaptoethanol and IGF-1 increased metaphase I but did not improve metaphase II or degeneration, showing no superior effect compared to beta-mercaptoethanol alone.",
+    "delivery": "real_world",
+    "execution": "s3",
+    "context": "s4",
+    "outcome": "s2",
+    "limitation": "s6"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 45,
+      "quote": "34 \nDiseño experimental  \nLos ovarios seleccionados fueron distribuidos aleat oriamente en \ncuatro tratamientos, correspondiendo ovarios de 19 gorrinas para cada uno. \nLos ovocitos fueron cultivados en medio específico para su maduración; en \nel tratamiento 01 se adicionó IGF-1, en el tratamie nto 02 se incorporó β-\nME, en el tratamiento 03 se empleó TCM suplementado con IGF-1 y β-ME, \nfinalmente, el tratamiento sin adición fue consider ado como control. En \ntodos los tratamientos se determinó el promedio y e l error estándar. La \netapa de desarrollo de los ovocitos se evaluó mediante tinción con Hoechst \n33342, considerando como ovocitos madurados aquello s que alcanzaron \nla metafase II. Los resultados obtenidos se present aron en forma de \nporcentajes y error estándar. El diseño metodológic o correspondió a un \nestudio experimental, en el que se analizaron cuatr o tratamientos con el ",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 46,
+      "quote": ", LH (5 μg/mL) y \nantibiótico, conforme al tratamiento establecido.: \n T1: TCM + 100 ng IGF-1 \n T2: TCM + 50 μM β-ME \n T3: TCM + 100 ng IGF-1 + 50 μM β-ME \n T4: TCM sin adición (control) \n.  \nLa maduración se llevó a cabo durante un periodo de  46 horas en \nuna incubadora bajo condiciones controladas de 5 % de CO ₂, temperatura \nde 39,0 °C y 99 % de humedad relativa. Los ovocitos  fueron registrados \nsegún tratamiento, número de pocillo, número de COC s, hora de inicio de ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 71,
+      "quote": "CONCLUSIONES \n1. IGF-1 redujo los ovocitos en vesícula germinal y  aumentó Metafase \nI, pero no mejoró Metafase II y elevó la degeneraci ón. Por tanto, no \nresultó eficaz para completar la maduración nuclear  bajo las \ncondiciones evaluadas. \n \n2. Beta-mercaptoethanol disminuyó los ovocitos inma duros y aumentó \nMetafase I y II, reduciendo además la degeneración.  Se considera \nun suplemento favorable para mejorar la maduración nuclear in vitro. \n \n3. La combinación Beta-mercaptoethanol + IGF-1 incr ementó Metafase \nI y redujo inmaduros, pero no mejoró Metafase II ni la degeneración, \npor lo que no mostró un efecto superior al Beta-mer captoethanol \nsolo. \n \n ",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 56,
+      "quote": "nol en la maduración in \nvitro  en ovocito de porcino, Tacna - 2024. \n Hipótesis nula (H ₀):  La incorporación de IGF-1 y/o β-\nmercaptoetanol no tiene un efecto significativo sob re la maduración \nnuclear in vitro de ovocitos porcinos. \n Hipótesis alternativa (H ₁):  La inclusión de IGF-1 y/o β-\nmercaptoetanol afecta de manera significativa la maduración nuclear \nin vitro de ovocitos porcinos. ",
+      "section": "results",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 42,
+      "section": "methodology",
+      "text": "31 \nvalor buscó asegurar la sensibilidad del análisis p ara detectar diferencias \nde magnitud intermedia. Además, se definió un poder  estadístico de 0,8, \nestándar en la investigación científica, que otorga un 80 % de probabilidad \nde identificar diferencias verdaderas entre tratami entos y reduce la \nposibilidad de cometer un error tipo II. \nA partir de estos parámetros, y considerando la pob lación finita, se \ndeterminó que un tamaño de total de 76 gorrinas, di stribuidas en 19 \nanimales por tratamiento, era suficiente para detec tar diferencias \nsignificativas. El tamaño de la muestra se calculó mediante la función \npwr.anova.test en el software R, versión 4.3.1. \nPara evaluar las diferencias entre tratamientos en los parámetros \nanalizados, se empleó un ANOVA de una vía. Dado que  los datos no \nseguían una distribución normal y presentaban heter ocedasticidad \n(varianza no constante"
+    },
+    "s2": {
+      "page": 71,
+      "section": "conclusions",
+      "text": "CONCLUSIONES \n1. IGF-1 redujo los ovocitos en vesícula germinal y  aumentó Metafase \nI, pero no mejoró Metafase II y elevó la degeneraci ón. Por tanto, no \nresultó eficaz para completar la maduración nuclear  bajo las \ncondiciones evaluadas. \n \n2. Beta-mercaptoethanol disminuyó los ovocitos inma duros y aumentó \nMetafase I y II, reduciendo además la degeneración.  Se considera \nun suplemento favorable para mejorar la maduración nuclear in vitro. \n \n3. La combinación Beta-mercaptoethanol + IGF-1 incr ementó Metafase \nI y redujo inmaduros, pero no mejoró Metafase II ni la degeneración, \npor lo que no mostró un efecto superior al Beta-mer captoethanol \nsolo. \n \n "
+    },
+    "s3": {
+      "page": 45,
+      "section": "methodology",
+      "text": "34 \nDiseño experimental  \nLos ovarios seleccionados fueron distribuidos aleat oriamente en \ncuatro tratamientos, correspondiendo ovarios de 19 gorrinas para cada uno. \nLos ovocitos fueron cultivados en medio específico para su maduración; en \nel tratamiento 01 se adicionó IGF-1, en el tratamie nto 02 se incorporó β-\nME, en el tratamiento 03 se empleó TCM suplementado con IGF-1 y β-ME, \nfinalmente, el tratamiento sin adición fue consider ado como control. En \ntodos los tratamientos se determinó el promedio y e l error estándar. La \netapa de desarrollo de los ovocitos se evaluó mediante tinción con Hoechst \n33342, considerando como ovocitos madurados aquello s que alcanzaron \nla metafase II. Los resultados obtenidos se present aron en forma de \nporcentajes y error estándar. El diseño metodológic o correspondió a un \nestudio experimental, en el que se analizaron cuatr o tratamientos con el "
+    },
+    "s4": {
+      "page": 46,
+      "section": "methodology",
+      "text": ", LH (5 μg/mL) y \nantibiótico, conforme al tratamiento establecido.: \n T1: TCM + 100 ng IGF-1 \n T2: TCM + 50 μM β-ME \n T3: TCM + 100 ng IGF-1 + 50 μM β-ME \n T4: TCM sin adición (control) \n.  \nLa maduración se llevó a cabo durante un periodo de  46 horas en \nuna incubadora bajo condiciones controladas de 5 % de CO ₂, temperatura \nde 39,0 °C y 99 % de humedad relativa. Los ovocitos  fueron registrados \nsegún tratamiento, número de pocillo, número de COC s, hora de inicio de "
+    },
+    "s5": {
+      "page": 49,
+      "section": "results",
+      "text": "RESULTADOS  \n4.1. Resultados según los objetivos: \nEvaluar el efecto del IGF-I y beta-mercaptoethanol en la maduración \nin vitro  en ovocito de porcino, Tacna – 2024. \n \nTabla 1: Resultados de estadíos de maduración según tratamie ntos \nexpresados en % (media ± error estándar).  \nTratamiento  n \nVesícula \ngerminal \nAnafase Metafase I Metafase II Degenerados  \nControl 145  25,95±1,09 8,78±1,27  21,71±0,54  18,20±14,15  25,37±0,88  \nBeta 133  19,64±1,10 5,43±0,72 30,58±1,72 24,67±0,79 19,68±1, 05 \nIGF-1 149  14,09±0,62 5,51±0,38  33,53±1,34  17,30±1,16  29,57±1,11  \nB+IGF-1 148  13,87±0,52 8,93±11,91  34,94±1,12 13,27±0,35 28,98±0,32 \n \nEn la Tabla 1 los resultados están expresados como porcentaje \nmedio ± error, se presentan los siguientes tratamie ntos: grupo control, β-\nmercaptoetanol (Beta), IGF-1, y la combinación de β-mercaptoetanol + IGF-\n1 (B+IGF-1) donde se comparan los porcentaje"
+    },
+    "s6": {
+      "page": 56,
+      "section": "results",
+      "text": "nol en la maduración in \nvitro  en ovocito de porcino, Tacna - 2024. \n Hipótesis nula (H ₀):  La incorporación de IGF-1 y/o β-\nmercaptoetanol no tiene un efecto significativo sob re la maduración \nnuclear in vitro de ovocitos porcinos. \n Hipótesis alternativa (H ₁):  La inclusión de IGF-1 y/o β-\nmercaptoetanol afecta de manera significativa la maduración nuclear \nin vitro de ovocitos porcinos. "
+    },
+    "s7": {
+      "page": 51,
+      "section": "results",
+      "text": "del medio de cultivo. \nDeterminación del efecto del IGF- 1 en la maduració n nuclear in vitro \nen ovocitos de porcinos, Tacna – 2024. \n \nTabla 2 : Resultados de estadios de maduración nuclear de Control vs \nIGF-1 expresados en % (media ± error estándar).  \nTratamiento n \nVesícula \ngerminal \nAnafase  Metafase I Metafase II Degenerados \nControl 145 25,95±1,09 8,78±1.27  21,71±0,54  18,20±14,15  25,37±0,88  \nIGF-1 149 14,09±0,62 5,51±0,38  33,53±1.34  17,30±1,16  29,57±1,11  \n "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2548,
+    "eval_count": 310,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/6183",
+  "pdf_sha256": "d661b094e5263bbef9d70e1348e7787cff1eb3dfe19a0da5f2b845afa2f9a251",
+  "pdf_pages": 129,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 239,
+    "indexed_pages": 128,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4727,
+    "retrieved_pages": [
+      42,
+      45,
+      46,
+      49,
+      51,
+      56,
+      71
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:06:32.629225+00:00",
+  "packet_pages": [
+    43,
+    45,
+    71
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 151.13
+}

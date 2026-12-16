@@ -1,0 +1,34 @@
+@startuml srs_objetos
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+boundary "Panel de consulta" as P
+boundary "Fuente universitaria" as F
+control "Organizar investigaciones" as O
+control "Preparar consulta" as C
+entity Investigación as I
+entity Revisión as R
+entity Evidencia as E
+F --> O : entrega referencias
+O --> I : reúne y comprueba
+P --> C : comunica criterios
+C --> I : selecciona
+I --> R : dispone de resultados
+R --> E : conserva sustento
+@enduml

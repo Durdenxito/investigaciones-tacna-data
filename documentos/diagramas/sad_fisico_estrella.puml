@@ -1,0 +1,59 @@
+@startuml sad_fisico_estrella
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+hide methods
+hide circle
+entity "anios" as anios {
+  anio_id : INTEGER <<PK>>
+  nombre : TEXT
+}
+entity "hechos" as hechos {
+  registro_id : TEXT <<PK>>
+  universidad_id : TEXT
+  anio_id : INTEGER
+  madurez_id : TEXT
+  menciona_tacna : INTEGER
+  coincide_titulo : INTEGER
+  coincide_resumen : INTEGER
+  coincide_materias : INTEGER
+}
+entity "madurez" as madurez {
+  madurez_id : TEXT <<PK>>
+  nombre : TEXT
+  orden : INTEGER
+}
+entity "registros" as registros {
+  registro_id : TEXT <<PK>>
+  repositorio_id : TEXT
+  titulo : TEXT
+  fecha_publicacion : TEXT
+  precision_fecha : TEXT
+  .. resto de campos: anexo SQL ..
+}
+entity "universidades" as universidades {
+  universidad_id : TEXT <<PK>>
+  sigla : TEXT
+  nombre : TEXT
+}
+hechos --> madurez : madurez_id
+hechos --> anios : anio_id
+hechos --> universidades : universidad_id
+hechos --> registros : registro_id
+@enduml

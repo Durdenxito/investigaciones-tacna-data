@@ -1,0 +1,72 @@
+{
+  "application_status": "development_documented",
+  "claims": [
+    {
+      "label": "basic",
+      "section": "introduction",
+      "dimension": "purpose",
+      "page": 17,
+      "quote": "5 1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix."
+    },
+    {
+      "label": "quantitative",
+      "section": "methodology",
+      "dimension": "approach",
+      "page": 17,
+      "quote": "1.7.2 Diseño de la Investigación Según su propósito Tecnológica Según la naturaleza de la fuente Experimental, Empírica Según el tipo de información Cuantitativa Según el nivel de conocimiento Explicativa 1.7.3 Clase de diseño de investigación La clase de diseño de investigación por la forma en que se realiza la investigación será del tipo"
+    },
+    {
+      "label": "software",
+      "section": "methodology",
+      "dimension": "contribution",
+      "page": 18,
+      "quote": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con"
+    },
+    {
+      "label": "engineering_and_technology",
+      "section": "introduction",
+      "dimension": "topic",
+      "page": 17,
+      "quote": "5 1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix."
+    },
+    {
+      "label": "development_documented",
+      "section": "methodology",
+      "dimension": "application_stage",
+      "page": 17,
+      "quote": "experimental. La tarea seguida en esta investigación presenta las siguientes etapas: 1. Reconocimiento y definición del problema. 2. Obtención y análisis de información 3. Evaluación de las alternativas y síntesis de una solución 4. Implementación de la solución 1.8 ALCANCES Y LIMITACIONES 1.8.1 Alcances Con este proyecto los alcances que se pueden"
+    },
+    {
+      "label": "context_documented",
+      "section": "methodology",
+      "dimension": "context",
+      "page": 18,
+      "quote": "realizar un proceso óptimo de nuestra aplicación. Para aplicaciones más complejas donde se desea utilizar más de un controlador o desarrollar soluciones integradas, el Com"
+    },
+    {
+      "label": "procedure_documented",
+      "section": "methodology",
+      "dimension": "procedure",
+      "page": 17,
+      "quote": "experimental. La tarea seguida en esta investigación presenta las siguientes etapas: 1. Reconocimiento y definición del problema. 2. Obtención y análisis de información 3. Evaluación de las alternativas y síntesis de una solución 4. Implementación de la solución 1.8 ALCANCES Y LIMITACIONES 1.8.1 Alcances Con este proyecto los alcances que se pueden"
+    },
+    {
+      "label": "outcome_documented",
+      "section": "conclusions",
+      "dimension": "outcome",
+      "page": 89,
+      "quote": "77 CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la"
+    }
+  ],
+  "pdf_sha256": "7c1bc428e357333651972412ae381257577e13be90e3246f8b1bc67bb50d79a4",
+  "pdf_pages": 93,
+  "packet_pages": [
+    17,
+    18,
+    89
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12969/348",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 27.81
+}

@@ -1,0 +1,89 @@
+{
+  "application_status": "no_real_application_documented",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "laboratory",
+    "target_matches_primary": false,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p91_1",
+      "execution": "p147_1",
+      "context": "p117_1",
+      "outcome": "p158_1",
+      "operation": null,
+      "contradiction": "p91_1"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 91,
+      "quote": "3. MARCO METODOLOGICO 3.1 Hipótesis 3.1.1 Hipótesis general Si el manejo adecuado del agua es necesario en zonas de escasez hídrica y el desarrollo económico requiere el manejo y distribución racional de todos sus recursos, entonces en la ciudad de Tacna existe una relación significativa entre entre variables de in fluencia y variables de resultado",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 147,
+      "quote": "do por el ejecutor Se concluye entonces, que las variables biológicas, sociales y comerciales son las variables que influyen en el consumo de agua, con lo que se demuestra la sub hipótesis 1.",
+      "section": "results",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 117,
+      "quote": "tenencia a organización del agua -22,063 (0,000) -10,775 (0,040) Pertenencia a otra organización 24,829 (0,000) Estrato social -3,589 (0,016) -4,706 (0,003) R cuadrado 0,174 0,045 R cuadrado ajustado 0,162 0,038 Fc 14,245 6,483 Valor p 0,000 0,002 Grados de libertad del error 271 273 Fuente: Encuesta aplicada",
+      "section": "results",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 158,
+      "quote": "5.1 Conclusiones 1. Al analizar las características de las variables de influencia se aprecia que existe correlación entre las variables biológicas Edad del padre, Edad de la Madre y Hogares con miembros de un solo género con el Consumo de agua potable en la ciudad de Tacna. Solamente se ha podido establecer una regresión entre el Consumo y la Edad",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 91,
+      "quote": "3. MARCO METODOLOGICO 3.1 Hipótesis 3.1.1 Hipótesis general Si el manejo adecuado del agua es necesario en zonas de escasez hídrica y el desarrollo económico requiere el manejo y distribución racional de todos sus recursos, entonces en la ciudad de Tacna existe una relación significativa entre entre variables de in fluencia y variables de resultado",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": false,
+  "source_passages": {
+    "p91_1": {
+      "page": 91,
+      "section": "methodology",
+      "text": "3. MARCO METODOLOGICO 3.1 Hipótesis 3.1.1 Hipótesis general Si el manejo adecuado del agua es necesario en zonas de escasez hídrica y el desarrollo económico requiere el manejo y distribución racional de todos sus recursos, entonces en la ciudad de Tacna existe una relación significativa entre entre variables de in fluencia y variables de resultado"
+    },
+    "p147_1": {
+      "page": 147,
+      "section": "results",
+      "text": "do por el ejecutor Se concluye entonces, que las variables biológicas, sociales y comerciales son las variables que influyen en el consumo de agua, con lo que se demuestra la sub hipótesis 1."
+    },
+    "p117_1": {
+      "page": 117,
+      "section": "results",
+      "text": "tenencia a organización del agua -22,063 (0,000) -10,775 (0,040) Pertenencia a otra organización 24,829 (0,000) Estrato social -3,589 (0,016) -4,706 (0,003) R cuadrado 0,174 0,045 R cuadrado ajustado 0,162 0,038 Fc 14,245 6,483 Valor p 0,000 0,002 Grados de libertad del error 271 273 Fuente: Encuesta aplicada"
+    },
+    "p158_1": {
+      "page": 158,
+      "section": "conclusions",
+      "text": "5.1 Conclusiones 1. Al analizar las características de las variables de influencia se aprecia que existe correlación entre las variables biológicas Edad del padre, Edad de la Madre y Hogares con miembros de un solo género con el Consumo de agua potable en la ciudad de Tacna. Solamente se ha podido establecer una regresión entre el Consumo y la Edad"
+    }
+  },
+  "stage_candidate": "observational_study",
+  "record_id": "hdl:20.500.12969/48",
+  "scope": "full_document_pipeline",
+  "calibration_method": "reconciliation_of_frozen_candidate_v3_model_outputs_with_focused_setting_check"
+}

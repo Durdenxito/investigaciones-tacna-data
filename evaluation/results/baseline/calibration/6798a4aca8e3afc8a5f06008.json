@@ -1,0 +1,72 @@
+{
+  "application_status": "development_documented",
+  "claims": [
+    {
+      "label": "applied",
+      "section": "methodology",
+      "dimension": "purpose",
+      "page": 53,
+      "quote": "41 CAPÍTULO III MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN El presente estudio es de tipo descriptivo, correlacional, retrospectivo. 3.2 POBLACIÓN El n úmero de l as unidades sujetas de estudio fue de 752 y aplicándose los criterios de selección, se excluyeron 28 sujetos de estudio, quedando con una población de 724 unidades de"
+    },
+    {
+      "label": "quantitative",
+      "section": "methodology",
+      "dimension": "approach",
+      "page": 53,
+      "quote": "estudio que fue considerada en su totalidad para la realización de la presente investigación. 3.3 CRITERIOS DE SELECCIÓN CRITERIOS DE INCLUSIÓN: a) Madre que cuenta con registro en la historia clínica perinatal con diagnóstico de preeclampsia. b) Parto atendido en el Hospital Hipólito Unanue de Tacna durante los años 2010 a 2019. c) Partos con edad"
+    },
+    {
+      "label": "diagnosis",
+      "section": "conclusions",
+      "dimension": "contribution",
+      "page": 124,
+      "quote": "112 CONCLUSIONES PRIMERA. La frecuencia de la preeclampsia de inicio temprano e inicio tardío en gestantes atendidas en el Hospital Hipólito Unanue de Tacna durante el periodo 2010-2019 fue de 0,37% y 2,21% respectivamente. SEGUNDA. Las características maternas de las gestantes preeclampsia de inicio temprano e inicio tardío fueron: edad materna"
+    },
+    {
+      "label": "medical_and_health_sciences",
+      "section": "conclusions",
+      "dimension": "topic",
+      "page": 124,
+      "quote": "fértil (20 -34 años), seguida de las mujeres con 35 años a más, grado de instrucción secundaria y superior, estado civil conviviente, ocupación no trabajan y la vía terminación de parto por cesárea. En inicio temprano se encontró que no tenían controles adecuados en comparación con preeclampsia de inicio tardío. TERCERA. Las características del"
+    },
+    {
+      "label": "development_documented",
+      "section": "methodology",
+      "dimension": "application_stage",
+      "page": 53,
+      "quote": "gestacional de 22 semanas a más o peso al nacer de 500 gramos a más. d) Historia clínica ingresada al Sistema Informático Perinatal."
+    },
+    {
+      "label": "context_documented",
+      "section": "methodology",
+      "dimension": "context",
+      "page": 53,
+      "quote": "41 CAPÍTULO III MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN El presente estudio es de tipo descriptivo, correlacional, retrospectivo. 3.2 POBLACIÓN El n úmero de l as unidades sujetas de estudio fue de 752 y aplicándose los criterios de selección, se excluyeron 28 sujetos de estudio, quedando con una población de 724 unidades de"
+    },
+    {
+      "label": "procedure_documented",
+      "section": "results",
+      "dimension": "procedure",
+      "page": 59,
+      "quote": "47 CAPÍTULO IV DE LOS RESULTADOS 4.1. RESULTADOS En el Hospital Hipólito Unanue de Tacna se encontró durante el periodo 2010 al 2019 un total de 752 unidades de estudio, aplicando los criterios selección, se trabajó con un total 724 unidades estudio, la cual se dividió en 2 grupos: I. 103 con preeclampsia de inicio temprano (EOPE). II. 621 con"
+    },
+    {
+      "label": "outcome_documented",
+      "section": "conclusions",
+      "dimension": "outcome",
+      "page": 124,
+      "quote": "112 CONCLUSIONES PRIMERA. La frecuencia de la preeclampsia de inicio temprano e inicio tardío en gestantes atendidas en el Hospital Hipólito Unanue de Tacna durante el periodo 2010-2019 fue de 0,37% y 2,21% respectivamente. SEGUNDA. Las características maternas de las gestantes preeclampsia de inicio temprano e inicio tardío fueron: edad materna"
+    }
+  ],
+  "pdf_sha256": "cbde8e1ae350cf246a0db48251a15eff8b79b90e8eefaafaf1a7547905867603",
+  "pdf_pages": 142,
+  "packet_pages": [
+    53,
+    59,
+    124
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/296",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 14.78
+}

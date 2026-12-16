@@ -18,7 +18,7 @@ from PIL import Image
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
 META = json.loads((BASE / 'datos_portada.json').read_text(encoding='utf-8'))
-if (ROOT / 'data/manifest.json').exists():
+if META.get('version') != '3.0' and (ROOT / 'data/manifest.json').exists():
     stamp = json.loads((ROOT / 'data/manifest.json').read_text(encoding='utf-8'))['generated_at']
     META['fecha'] = datetime.fromisoformat(stamp).astimezone(timezone(timedelta(hours=-5))).strftime('%d/%m/%Y')
 TITLES = {
@@ -84,7 +84,10 @@ def tex_table(rows):
 
 
 def write_latex(code, title, content):
-    version = [['Versión', 'Hecha por', 'Revisada por', 'Aprobada por', 'Fecha', 'Motivo'], [META.get('version', '1.0'), 'E. L. Laqui Luyo', 'Pendiente', 'Pendiente', META['fecha'], 'Modelo compartido web y Power BI']]
+    reasons = {'FD01': 'Factibilidad actualizada', 'FD02': 'Visión actualizada', 'FD03': 'Requisitos y comportamiento',
+               'FD04': 'Arquitectura implementada', 'FD05': 'Informe y evidencias', 'FD06': 'Propuesta actualizada'}
+    reason = reasons.get(code, title)
+    version = [['Versión', 'Hecha por', 'Revisada por', 'Aprobada por', 'Fecha', 'Motivo'], [META.get('version', '1.0'), 'E. Laqui / R. Podesta', 'Pendiente', 'Pendiente', META['fecha'], reason]]
     cover = r'''\documentclass[12pt,a4paper]{article}
 \usepackage{fontspec}
 \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
@@ -103,7 +106,7 @@ def write_latex(code, title, content):
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
-\hypersetup{pdftitle={PROJECT — TITLE},pdfauthor={Enzo Leonel Laqui Luyo}}
+\hypersetup{pdftitle={PROJECT — TITLE},pdfauthor={AUTHORS}}
 \begin{document}
 \begin{titlepage}\centering
 \includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
@@ -147,7 +150,7 @@ Documento académico basado en la versión implementada al DATE. La revisión y 
 {\small\setlength{\parskip}{0pt}\tableofcontents}
 \clearpage
 '''
-    values = {'CODE': code, 'PROJECT': tex(META['proyecto']), 'TITLE': tex(title), 'COURSE': tex(META['curso']), 'TEACHER': tex(META['docente']), 'STUDENT': tex(META['integrante']), 'YEAR': META['anio'], 'VERSIONTABLE': tex_table(version), 'DATE': META['fecha']}
+    values = {'CODE': code, 'PROJECT': tex(META['proyecto']), 'TITLE': tex(title), 'COURSE': tex(META['curso']), 'TEACHER': tex(META['docente']), 'STUDENT': r'\par '.join(tex(name) for name in META['integrante'].splitlines()), 'AUTHORS': tex('; '.join(META.get('integrantes', [META['integrante']]))), 'YEAR': META['anio'], 'VERSIONTABLE': tex_table(version), 'DATE': META['fecha']}
     values['DOCVERSION'] = tex(META.get('version', '1.0'))
     for key, value in values.items():
         cover = cover.replace(key, value)
@@ -277,14 +280,24 @@ def main():
     assert blocks('# Título\nTexto\n- punto')[0] == ('heading', (1, 'Título'))
     (BASE / 'pdf').mkdir(exist_ok=True)
     for code, title in TITLES.items():
-        source = (BASE / 'contenido' / f'{code}.md').read_text(encoding='utf-8')
+        source_name = {'FD01': 'Factibilidad', 'FD02': 'Vision', 'FD03': 'SRS', 'FD04': 'SAD',
+                       'FD05': 'Informe_proyecto', 'FD06': 'Propuesta'}.get(code, code)
+        source = (BASE / 'contenido' / f'{source_name}.md').read_text(encoding='utf-8')
         source = source.replace('{{MODELO_DATOS}}', (BASE / 'contenido/modelo_datos.md').read_text(encoding='utf-8'))
         source = source.replace('{{MODELO_RESUMEN}}', (BASE / 'contenido/resumen_modelo.md').read_text(encoding='utf-8'))
         if '{{REPORTES_WEB}}' in source:
             source = source.replace('{{REPORTES_WEB}}', (BASE / 'contenido/reportes_web.md').read_text(encoding='utf-8'))
+        for marker, name in (('{{CORTE_ENTREGA}}', 'corte_entrega'), ('{{VERIFICACION_ENTREGA}}', 'verificacion_entrega')):
+            if marker in source:
+                source = source.replace(marker, (BASE / 'contenido' / (name + '.md')).read_text(encoding='utf-8'))
         content = blocks(source)
+        saved_meta = dict(META)
+        META.update(version='3.0', fecha=datetime.now().strftime('%d/%m/%Y'))
         write_latex(code, title, content)
-        write_word(next(ROOT.glob(f'{code}*.docx')), title, content)
+        from generar_srs_sad import write_word as write_template_word
+        write_template_word(next(ROOT.glob(f'{code}*.docx')), title, content)
+        META.clear()
+        META.update(saved_meta)
         for _ in range(2):
             run = subprocess.run(['xelatex'] + (['--disable-installer'] if os.name == 'nt' else []) + ['-interaction=nonstopmode', '-halt-on-error', '-output-directory=../pdf', f'{code}.tex'], cwd=BASE / 'latex', capture_output=True)
             if run.returncode:

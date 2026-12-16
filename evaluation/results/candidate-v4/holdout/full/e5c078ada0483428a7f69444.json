@@ -1,0 +1,181 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p62_1",
+      "execution": "p110_1",
+      "context": "p110_2",
+      "outcome": "p110_3",
+      "operation": null,
+      "contradiction": "p62_4"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 62,
+      "quote": "CAPÍTULO III: MARCO METODOLÓGICO 3.1. Diseño de la Investigación El diseño de la presente investigación es experimental por cumplir las características que se mencionan en los puntos a continuación. Adicionalmente, el tipo de investigación es aplicada, ya que se centra en implementar una solución que permita alcanzar un objetivo en concreto de un",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 110,
+      "quote": "CONCLUSIONES Con relación al objetivo general, se ha establecido que el desarrollo del Aplicativo móvil “Route – Tacna” permitió mejorar el conocimiento y nivel de acceso a la información del transporte público en la población – muestra, poniendo a libre disposición del usuario dicha información, mediante un fácil y rápido acceso, facilidad de uso,",
+      "section": "conclusions",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 110,
+      "quote": "siempre estar a disposición en horarios de servicio y portabilidad entre dispositivos Android , lo que se comprueba con la media general de los resultados de las encuestas, pasando de 2 ,78 a 4,06. Además, por el rechazo de la hipótesis nula en la contratación de hipótesis, siendo el p-valor (0,00) menor al nivel de significación (0,05). Con",
+      "section": "conclusions",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 110,
+      "quote": "relación al objetivo específico 1, se ha establecido que el desarrollo del Aplicativo móvil “Route – Tacna” permitió que la población – muestra, aumente su conocimiento sobre la cantidad",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 62,
+      "quote": "ción de las líneas, horarios de servicio, tarifa de pago y recorridos acerca del transporte público, luego se elaboró una encuesta para medir el conocimiento y el nivel de acceso a la información que tenía el ciudadano acerca de los buses, recorridos, horarios de servicio y tarifas de pago del transporte público en la provincia de Tacna, la",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "stage_reconciled_from_execution_facts": true,
+  "source_passages": {
+    "p62_1": {
+      "page": 62,
+      "text": "CAPÍTULO III: MARCO METODOLÓGICO 3.1. Diseño de la Investigación El diseño de la presente investigación es experimental por cumplir las características que se mencionan en los puntos a continuación. Adicionalmente, el tipo de investigación es aplicada, ya que se centra en implementar una solución que permita alcanzar un objetivo en concreto de un",
+      "section": "methodology"
+    },
+    "p62_2": {
+      "page": 62,
+      "text": "problema en específico, y el nivel de investigación es aplicable por que conlleva a intervenir sobre un fenómeno problemático, aunque no de manera intencional como en los experimentos, sino más bien una intervención respecto de las necesidades de la población a la que se dirige. a. De acuerdo con la intervención del investigador : La investigación",
+      "section": "methodology"
+    },
+    "p62_3": {
+      "page": 62,
+      "text": "es experimental porque el investigador manipula la variable. b. De acuerdo c on la planificación de la toma de datos : La investigación es prospectiva porque los datos requeridos para",
+      "section": "methodology"
+    },
+    "p110_1": {
+      "page": 110,
+      "text": "CONCLUSIONES Con relación al objetivo general, se ha establecido que el desarrollo del Aplicativo móvil “Route – Tacna” permitió mejorar el conocimiento y nivel de acceso a la información del transporte público en la población – muestra, poniendo a libre disposición del usuario dicha información, mediante un fácil y rápido acceso, facilidad de uso,",
+      "section": "conclusions"
+    },
+    "p110_2": {
+      "page": 110,
+      "text": "siempre estar a disposición en horarios de servicio y portabilidad entre dispositivos Android , lo que se comprueba con la media general de los resultados de las encuestas, pasando de 2 ,78 a 4,06. Además, por el rechazo de la hipótesis nula en la contratación de hipótesis, siendo el p-valor (0,00) menor al nivel de significación (0,05). Con",
+      "section": "conclusions"
+    },
+    "p110_3": {
+      "page": 110,
+      "text": "relación al objetivo específico 1, se ha establecido que el desarrollo del Aplicativo móvil “Route – Tacna” permitió que la población – muestra, aumente su conocimiento sobre la cantidad",
+      "section": "conclusions"
+    },
+    "p62_4": {
+      "page": 62,
+      "text": "ción de las líneas, horarios de servicio, tarifa de pago y recorridos acerca del transporte público, luego se elaboró una encuesta para medir el conocimiento y el nivel de acceso a la información que tenía el ciudadano acerca de los buses, recorridos, horarios de servicio y tarifas de pago del transporte público en la provincia de Tacna, la",
+      "section": "methodology"
+    },
+    "p111_1": {
+      "page": 111,
+      "text": "el recorrido sobre las líneas de transporte que logró el aplicativo móvil poniendo a libre",
+      "section": "conclusions"
+    },
+    "p110_4": {
+      "page": 110,
+      "text": "de líneas de transporte público existentes en nuestra ciudad , lo que se comprueba con la media general de los resultados de las encuestas pasando de una media general de 2,92 a 3,93 y por el rechazo de la hipótesis nula en la contratación de hipótesis, siendo el p-valor (0,00) menor al nivel de significación (0,05), poniendo a libre disposición",
+      "section": "conclusions"
+    },
+    "p110_5": {
+      "page": 110,
+      "text": "del usuario dicha información, mediante un fácil y rápido acceso, facilidad de uso, siempre estar a disposición en horarios de servicio y portabilidad entre dispositivos Android. Facilitando así su desplazamiento, reflejado en el resultado comparativo de la pregunta dos de un 2,68 de media a un 3,93 y la pregunta tres de un 2,47 de media a un 4,08",
+      "section": "conclusions"
+    },
+    "p110_6": {
+      "page": 110,
+      "text": "de la encuesta previa y posterior al despliegue del aplicativo móvil, demostrando la mejora en el nivel de acceso a la información con respecto a líneas de transporte. Este mayor conocimient",
+      "section": "conclusions"
+    },
+    "p100_1": {
+      "page": 100,
+      "text": "servicio de los buses del transporte público de la provincia de Tacna, poniendo a libre disposición del usuario dicha información, mediante un fácil y rápido acceso, facilidad de uso, siempre estar a disposición en horarios de servicio y portabilidad entre dispositivos Android. 4.3.4. Tercera hipótesis específica El aplicativo móvil mejora el nivel",
+      "section": "results"
+    },
+    "p100_2": {
+      "page": 100,
+      "text": "de acceso a la información de las tarifas de pago de los buses del transporte público de la provincia de Tacna, poniendo a libre disposición del usuario dicha información, mediante un fácil y rápido acceso, facilidad de uso, siempre estar a dispos ición en horarios de servicio y portabilidad entre dispositivos Android.",
+      "section": "results"
+    },
+    "p106_1": {
+      "page": 106,
+      "text": "izan los buses del transporte público de la provincia de Tacna, poniendo a libre disposición del usuario dicha información, me diante un fácil y rápido acceso, facilidad de uso, siempre estar a disposición en horarios de servicio y portabilidad entre dispositivos Android.",
+      "section": "results"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/3576",
+  "pdf_sha256": "43aea072c36a7813e8c2122c4f7f167c44bee639ace74c3f04202aa426ba70cd",
+  "pdf_pages": 194,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "4eadd25bc3e5c9c5f354ea9f66a75558c5fb2710b2c2265e2b5b963473f472ba",
+  "retrieval": {
+    "indexed_chunks": 431,
+    "indexed_pages": 194,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4104,
+    "retrieved_pages": [
+      62,
+      100,
+      106,
+      110,
+      111
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:27:47.199832+00:00",
+  "packet_pages": [
+    62,
+    68,
+    110
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 52.04
+}

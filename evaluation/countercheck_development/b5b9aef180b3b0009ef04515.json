@@ -1,0 +1,98 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study applied the Flipped Learning model to secondary students in a private educational institution in Tacna, Peru, in 2018. It involved pre- and post-tests to measure critical thinking skills, argumentation, problem-solving, and evaluation. The results showed significant improvements in these skills, indicating the model's effectiveness. However, no direct evidence of the actual delivery of lessons to students is provided, only research outcomes.",
+    "delivery": "real_world",
+    "execution": "s3",
+    "context": "s1",
+    "outcome": "s2",
+    "limitation": "s6"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 142,
+      "quote": "os obtenidos en nuestra experimentación ante el problema presentado ¿Cómo \nincide el modelo Flipped Learning  en el desarrollo del pensamiento crítico en \nestudiantes de una Institución Educativa Privada del nivel secundario de Tacna en \nel año 2018? \nEsta investigación tuvo como propósito determinar la incidencia del modelo \nFlipped Learning (MFL) en el desarrollo del pensamiento crítico en estudiantes de \nuna Institución Educativa Privada del nivel secundario de Tacna en el año 2018. \nPara dar respuesta a este objetivo se seleccionó una muestra de 73 estudiantes de \nuna población de 429 estudiantes del nivel secundario. \nSegún los resultados obtenidos en la presente investigación cuyo objetivo era \ndeterminar la incidencia del modelo Flipped Learning  en el desarrollo del \npensamiento crítico en estudiantes de una Institución Educativa Privada del nivel \nsecundario de Tacna en el año 2",
+      "section": "results",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 95,
+      "quote": "MARCO METODOLÓGICO \n \n3.1 HIPÓTESIS \n \n3.1.1 Hipótesis general \nSi se aplica el modelo Flipped Learning entonces mejora el desarrollo del pensamiento \ncrítico en estudiantes de una Institución Educativa Privada del nivel secundario de \nTacna en el año 2018. \n \n3.1.2 Hipótesis específicas \na) Si se emplea el modelo Flipped Learning provocará mejora el desarrollo de la \nhabilidad de argumentación en los estudiantes de una Institución Educativa Privada del \nnivel secundario de Tacna en el año 2018. ",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 147,
+      "quote": "CONCLUSIONES Y RECOMENDACIONES \n5.1 CONCLUSIONES \nTeniendo en cuenta los objetivos planteados que orientaron el proceso \ninvestigativo, se reflexiona con los resultados obtenidos en los distintos momentos \nde la aplicación del modelo Flipped Learning, para la comprobación de la hipótesis, \na continuación, se expondrá conclusiones de este estudio basados en los objetivos \nespecíficos propuestos con la finalidad de ver el grado de incidencia del Flipped \nLearning en el pensamiento crítico. \nPrimera \nSe determinó la incidencia del modelo Flipped Learning  en el desarrollo del \npensamiento crítico en estudiantes de una Institución Educativa Privada del nivel \nsecundario de Tacna en el año 2018 , ya que se incrementa las  destrezas para \nargumentar, analizar, solución de problemas y de evaluación ( p<0,05).  ",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 145,
+      "quote": "ndagación en casa y en segundo respetó las diferentes formas de \naprender respetando sus ritmos y estilos, pero sobre todo mayor acompañamient o \ndel docente, reflexionando sobre su práctica para brindar mayores oportunidades de \naprendizaje. \nPor medio de la presente investigación se sugiere y anima a los diferentes \ninvestigadores y educadores a poner en práctica este modelo y reflejar sus \nresultados a través de estudios sobre las ventajas del Flipped Learning  para el \ndesarrollo del pensamiento crítico.  \nUna de las desventajas o inconvenientes fue que no había un instrumento se ajuste \na la ejecución de la investigación, durante el proceso se hizo un a adaptación de un \ninstrumento y se aplicó la rúbrica debido a que entre todos los instrumentos de \nevaluación es la más completa y objetiva para medir por habilidades, así mismo, el \nensayo es una evidencia de aprendizaje más apropia",
+      "section": "results",
+      "evidence_role": "limitation"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 95,
+      "section": "methodology",
+      "text": "MARCO METODOLÓGICO \n \n3.1 HIPÓTESIS \n \n3.1.1 Hipótesis general \nSi se aplica el modelo Flipped Learning entonces mejora el desarrollo del pensamiento \ncrítico en estudiantes de una Institución Educativa Privada del nivel secundario de \nTacna en el año 2018. \n \n3.1.2 Hipótesis específicas \na) Si se emplea el modelo Flipped Learning provocará mejora el desarrollo de la \nhabilidad de argumentación en los estudiantes de una Institución Educativa Privada del \nnivel secundario de Tacna en el año 2018. "
+    },
+    "s2": {
+      "page": 147,
+      "section": "conclusions",
+      "text": "CONCLUSIONES Y RECOMENDACIONES \n5.1 CONCLUSIONES \nTeniendo en cuenta los objetivos planteados que orientaron el proceso \ninvestigativo, se reflexiona con los resultados obtenidos en los distintos momentos \nde la aplicación del modelo Flipped Learning, para la comprobación de la hipótesis, \na continuación, se expondrá conclusiones de este estudio basados en los objetivos \nespecíficos propuestos con la finalidad de ver el grado de incidencia del Flipped \nLearning en el pensamiento crítico. \nPrimera \nSe determinó la incidencia del modelo Flipped Learning  en el desarrollo del \npensamiento crítico en estudiantes de una Institución Educativa Privada del nivel \nsecundario de Tacna en el año 2018 , ya que se incrementa las  destrezas para \nargumentar, analizar, solución de problemas y de evaluación ( p<0,05).  "
+    },
+    "s3": {
+      "page": 142,
+      "section": "results",
+      "text": "os obtenidos en nuestra experimentación ante el problema presentado ¿Cómo \nincide el modelo Flipped Learning  en el desarrollo del pensamiento crítico en \nestudiantes de una Institución Educativa Privada del nivel secundario de Tacna en \nel año 2018? \nEsta investigación tuvo como propósito determinar la incidencia del modelo \nFlipped Learning (MFL) en el desarrollo del pensamiento crítico en estudiantes de \nuna Institución Educativa Privada del nivel secundario de Tacna en el año 2018. \nPara dar respuesta a este objetivo se seleccionó una muestra de 73 estudiantes de \nuna población de 429 estudiantes del nivel secundario. \nSegún los resultados obtenidos en la presente investigación cuyo objetivo era \ndeterminar la incidencia del modelo Flipped Learning  en el desarrollo del \npensamiento crítico en estudiantes de una Institución Educativa Privada del nivel \nsecundario de Tacna en el año 2"
+    },
+    "s4": {
+      "page": 150,
+      "section": "conclusions",
+      "text": "134 \n \naprendizajes, la participación del docente está en todo momento guiando el proceso \ny esclareciendo dudas. \nAsí, el cuarto objetivo que se plantea es determinar la incidencia del modelo Flipped \nLearning en el desarrollo de la habilidad de solución de problemas  en los \nestudiantes de una Institución Educativa Privada del nivel secundario de Tacna en \nel año 2018. Se ha demostrado que existe relación en el desarrollo del pensamiento \ncrítico porque el docente contextualiza las clases, acercando a los estudiantes a su \nrealidad para ayudar a formar estudiantes reflexivos, con capacidad de solucionar \nproblemas cotidianos a través de la resolución de casos y el trabajo colaborativo, ya \nque les permitió hacer uso de la teoría indagada previamente en el periodo virtual \npara luego compartirlo en clase con sus pares . En la práctica, la aplicación del \nmodelo Flipped Learning determin"
+    },
+    "s5": {
+      "page": 106,
+      "section": "results",
+      "text": "ados obtenidos de la aplicación de los \ninstrumentos de valoración de las habilidades de pensamiento crítico. \nLa información se presenta en el siguiente orden:  \n Información sobre el desarrollo de habilidades del pensamiento crítico que \npresentan los estudiantes del octavo grado de secundaria de una institución \neducativa privada del nivel secundario de Tacna, en el año 2018, antes de la \naplicación de la unidad de aprendizaje con Flipped Learning.  \n Información sobre  el desarrollo de habilidades del pensamiento crítico que \npresentan los estudiantes octavo grado de secundaria de una institución \neducativa privada del nivel secundario de Tacna, en el año 2018, después de la \naplicación de la unidad de aprendizaje con Flipped Learning.  "
+    },
+    "s6": {
+      "page": 145,
+      "section": "results",
+      "text": "ndagación en casa y en segundo respetó las diferentes formas de \naprender respetando sus ritmos y estilos, pero sobre todo mayor acompañamient o \ndel docente, reflexionando sobre su práctica para brindar mayores oportunidades de \naprendizaje. \nPor medio de la presente investigación se sugiere y anima a los diferentes \ninvestigadores y educadores a poner en práctica este modelo y reflejar sus \nresultados a través de estudios sobre las ventajas del Flipped Learning  para el \ndesarrollo del pensamiento crítico.  \nUna de las desventajas o inconvenientes fue que no había un instrumento se ajuste \na la ejecución de la investigación, durante el proceso se hizo un a adaptación de un \ninstrumento y se aplicó la rúbrica debido a que entre todos los instrumentos de \nevaluación es la más completa y objetiva para medir por habilidades, así mismo, el \nensayo es una evidencia de aprendizaje más apropia"
+    },
+    "s7": {
+      "page": 150,
+      "section": "conclusions",
+      "text": "a un incremento muy adecuado de 80,8%; 74%; \n57,5%, en sus respectivas variables, en el desarrollo de la habilidad de solución de \nproblemas como parte del pensamiento crítico.  \nFinalmente, el último objetivo era determinar la incidencia del modelo Flipped \nLearning en el desarrollo de la habilidad de evaluación en los estudiantes de una \nInstitución Educativa Privada del nivel secundario de Tacna en el año 2018. Los \nresultados obtenidos del post-test, el  20,5%; 54%  obtienen un nivel muy adecuado, \ndebido a que en aula se foment aron espacios para el diálogo y la concertación por \nmedio del trabajo colaborativo evaluando los discursos acompañados de \nargumentos fundados en el trabajo de forma autónoma, también ayuda a desarrollar \nla metacognición, estudiantes reflexivos de cómo aprenden, para qué y cómo usarlo \nen su vida diaria. \n \n \n "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "end_use_review": {
+    "explanation": "The study applied the Flipped Learning model to secondary students in a private educational institution in Tacna, Peru, in 2018. It involved pre- and post-tests to measure critical thinking skills, argumentation, problem-solving, and evaluation. The results showed significant improvements in these skills, indicating the model's effectiveness. However, no direct evidence of the actual delivery of lessons to students is provided, only research outcomes.",
+    "verdict": "end_use_documented",
+    "execution": "s3",
+    "context": "s1",
+    "outcome": "s2",
+    "limitation": "s6"
+  },
+  "inference": {
+    "prompt_eval_count": 2015,
+    "eval_count": 135,
+    "done_reason": "stop"
+  }
+}

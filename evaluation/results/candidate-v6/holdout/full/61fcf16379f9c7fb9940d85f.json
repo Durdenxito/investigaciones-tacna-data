@@ -1,0 +1,145 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study involved the development and implementation of a web application based on the Model-View-Controller (MVC) pattern to improve inventory management in a hardware store. The application was implemented in a real-world setting at Ferretería Brenis E.I.R.L. in Tacna, Peru. The primary solution was a web-based inventory management system that was used by the company's administrative staff. The study measured the time taken to generate stock balance reports before and after the implementation of the system. The results showed a significant reduction in the time required to generate these reports, from 261,174 seconds to 3,391 seconds. Additionally, the study included a survey to assess the satisfaction of the administrative staff with the new system, which indicated a high level of satisfaction with the search procedure, material registration, and report generation time.",
+    "delivery": "real_world",
+    "execution": "s5",
+    "context": "s2",
+    "outcome": "s6",
+    "limitation": "s1"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 74,
+      "quote": "74 \n5. CAPÍTULO V: DISCUSIÓN \n \nCon respecto al objetivo general, se pudo analizar y se pudo comprobar la \nmejora de la gestión de almacén en la empresa Brenis S.A., mediante el uso de una \naplicación web basada en el patrón modelo -vista-controlador. Estos resultados \ntambién son corroborados por Velásquez (2018) quien concluyó que la \nimplementación de la aplicación web, basada en MVC mejoró la gestión de almacén \nde la empresa donde aplicó su estudio. \nCon respecto al primer objetivo específico, los resultados de la investigación \nreportan una diferencia a favor del grupo experimental, con un nivel de significancia \nde 95%, se evidencia una disminución en el tiempo para generar el reporte de saldos \nde stock, siendo el tiempo promedio de elaboración del reporte de stock  de 3,391 \nsegundos. Algo muy similar sucede en el estudio realizado por Velásquez (2018), \nquien obtuvo un tiempo p",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 75,
+      "quote": "6. CONCLUSIONES \n \nSe puede afirmar que al desarrollar el sistema de software utilizando el patrón \nvista-modelo-controlador y utilizando la metodología de programación extrema (XP), \nfueron muy importantes para permitir cumplir con cada una de las tare as en forma \nordenada, y a la vez ser entregada en el tiempo correspondiente, para así brindar al \ncliente un sistema de acuerdo a sus necesidades. \nCon la implementación del sistema de gestión de almacén, se obtuvo un mejor \nrendimiento y se pudo disminuir el tiempo para generar el reporte de saldos de stock, \nya que el tiempo promedio de elaboración del reporte de stock antes de la \nimplementación del sistema era de 2 61,174 segundos, y el tiempo promedio de \nelaboración del reporte de stock después de la impleme ntación del sistema es de \n3.391 segundos. \nCon la implementación del sistema de gestión de almacén, se logró disminuir \nel t",
+      "section": "conclusions",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 64,
+      "quote": " \npropuesto.\n    PESO     \nNro.   TD ED NAND DA TA Puntaje Puntaje \nPregunta Pregunta      total promedio \n    1 2 3 4 5     \n1 \n¿Considera usted que se \nencuentra conforme con el \nprocedimiento de búsqueda \nde materiales en el \nalmacén? \n4 8 4 4 0 48 2,4 \n2 \n¿Considera usted que el \ntiempo para registrar los \nmateriales en el almacén es \nel adecuado? \n0 8 8 4 0 56 2,8 \n3 \n¿Considera usted que el \ntiempo es el adecuado en la \nbúsqueda de materiales? \n0 8 8 4 0 56 2,8 \n4 \n¿Considera usted que el \ntiempo es el adecuado para \ngenerar reportes de stock? \n0 8 8 4 0 56 2,8 \n5 \n¿Considera usted que se \nencuentra conforme con la \ncalidad de información que \nse obtiene de la gestión de \nalmacén? \n0 8 4 8 0 60 3 \n6 \n¿Considera usted que se \nencuentra conforme con la \ninformación obtenida de los \nreportes? \n0 4 8 8 0 64 3,2 ",
+      "section": "results",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 45,
+      "quote": "3. CAPÍTULO III: MARCO METODOLÓGICO \n \n3.1 Tipo y diseño de la Investigación \n3.1.1 Tipo de investigación \nLa investigación es de tipo aplicada y explicativo. El nivel de investigación es de \nnivel explicativo , ya que  según Hernández  et al.  (2014), los estudios explicativos  \nresponden por las causas de los eventos y explican por qué ocurre un fenómeno y en \nqué condiciones se manifiesta.  También se puede decir que es de nivel comprensivo, \nya que según Hurtado  (2006) este nivel de investigac ión corresponde a  una \ninvestigación cuyos objetivos implican “explicar, predecir o proponer”. \nHernández et al. (2014), definen que la investigación de tipo aplicada, tiene como \nfinalidad solucionar un determinado asunto o proyecto específico, encaminándose en la \nbúsqueda y resultado del conocimiento para su práctica, por ende, para su beneficio del \ndesarrollo cultural y científico  \nSe i",
+      "section": "methodology",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 45,
+      "section": "methodology",
+      "text": "3. CAPÍTULO III: MARCO METODOLÓGICO \n \n3.1 Tipo y diseño de la Investigación \n3.1.1 Tipo de investigación \nLa investigación es de tipo aplicada y explicativo. El nivel de investigación es de \nnivel explicativo , ya que  según Hernández  et al.  (2014), los estudios explicativos  \nresponden por las causas de los eventos y explican por qué ocurre un fenómeno y en \nqué condiciones se manifiesta.  También se puede decir que es de nivel comprensivo, \nya que según Hurtado  (2006) este nivel de investigac ión corresponde a  una \ninvestigación cuyos objetivos implican “explicar, predecir o proponer”. \nHernández et al. (2014), definen que la investigación de tipo aplicada, tiene como \nfinalidad solucionar un determinado asunto o proyecto específico, encaminándose en la \nbúsqueda y resultado del conocimiento para su práctica, por ende, para su beneficio del \ndesarrollo cultural y científico  \nSe i"
+    },
+    "s2": {
+      "page": 75,
+      "section": "conclusions",
+      "text": "6. CONCLUSIONES \n \nSe puede afirmar que al desarrollar el sistema de software utilizando el patrón \nvista-modelo-controlador y utilizando la metodología de programación extrema (XP), \nfueron muy importantes para permitir cumplir con cada una de las tare as en forma \nordenada, y a la vez ser entregada en el tiempo correspondiente, para así brindar al \ncliente un sistema de acuerdo a sus necesidades. \nCon la implementación del sistema de gestión de almacén, se obtuvo un mejor \nrendimiento y se pudo disminuir el tiempo para generar el reporte de saldos de stock, \nya que el tiempo promedio de elaboración del reporte de stock antes de la \nimplementación del sistema era de 2 61,174 segundos, y el tiempo promedio de \nelaboración del reporte de stock después de la impleme ntación del sistema es de \n3.391 segundos. \nCon la implementación del sistema de gestión de almacén, se logró disminuir \nel t"
+    },
+    "s3": {
+      "page": 63,
+      "section": "results",
+      "text": "stionario que \nse han realizado al personal administrativo, antes de aplicar el sistema propuesto."
+    },
+    "s4": {
+      "page": 50,
+      "section": "methodology",
+      "text": "ona que la gestión de almacén coordina el flujo de materiales \ny la utilización de los recursos para satisfacer requisitos como el tiempo, el contenido y \nlos servicios requeridos de los pedidos de los clientes. Los almacenes a menudo son "
+    },
+    "s5": {
+      "page": 74,
+      "section": "results",
+      "text": "74 \n5. CAPÍTULO V: DISCUSIÓN \n \nCon respecto al objetivo general, se pudo analizar y se pudo comprobar la \nmejora de la gestión de almacén en la empresa Brenis S.A., mediante el uso de una \naplicación web basada en el patrón modelo -vista-controlador. Estos resultados \ntambién son corroborados por Velásquez (2018) quien concluyó que la \nimplementación de la aplicación web, basada en MVC mejoró la gestión de almacén \nde la empresa donde aplicó su estudio. \nCon respecto al primer objetivo específico, los resultados de la investigación \nreportan una diferencia a favor del grupo experimental, con un nivel de significancia \nde 95%, se evidencia una disminución en el tiempo para generar el reporte de saldos \nde stock, siendo el tiempo promedio de elaboración del reporte de stock  de 3,391 \nsegundos. Algo muy similar sucede en el estudio realizado por Velásquez (2018), \nquien obtuvo un tiempo p"
+    },
+    "s6": {
+      "page": 64,
+      "section": "results",
+      "text": " \npropuesto.\n    PESO     \nNro.   TD ED NAND DA TA Puntaje Puntaje \nPregunta Pregunta      total promedio \n    1 2 3 4 5     \n1 \n¿Considera usted que se \nencuentra conforme con el \nprocedimiento de búsqueda \nde materiales en el \nalmacén? \n4 8 4 4 0 48 2,4 \n2 \n¿Considera usted que el \ntiempo para registrar los \nmateriales en el almacén es \nel adecuado? \n0 8 8 4 0 56 2,8 \n3 \n¿Considera usted que el \ntiempo es el adecuado en la \nbúsqueda de materiales? \n0 8 8 4 0 56 2,8 \n4 \n¿Considera usted que el \ntiempo es el adecuado para \ngenerar reportes de stock? \n0 8 8 4 0 56 2,8 \n5 \n¿Considera usted que se \nencuentra conforme con la \ncalidad de información que \nse obtiene de la gestión de \nalmacén? \n0 8 4 8 0 60 3 \n6 \n¿Considera usted que se \nencuentra conforme con la \ninformación obtenida de los \nreportes? \n0 4 8 8 0 64 3,2 "
+    },
+    "s7": {
+      "page": 57,
+      "section": "results",
+      "text": "ción de reporte de stock antes de la \nimplementación, TPERSD: Tiempo promedio de elaboración de reporte de stock \ndespués de la implementación "
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 1952,
+    "eval_count": 220,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/2509",
+  "pdf_sha256": "70d62b4501c90687094107376b87198101a5e15b222421044ce7c8c3006982b0",
+  "pdf_pages": 170,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 308,
+    "indexed_pages": 170,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4005,
+    "retrieved_pages": [
+      45,
+      50,
+      57,
+      63,
+      64,
+      74,
+      75
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "partial_ocr",
+  "unresolved_ocr_pages": [
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    166,
+    168,
+    170
+  ],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:59:10.062978+00:00",
+  "packet_pages": [
+    45,
+    56,
+    75
+  ],
+  "extraction_flagged_ocr": true,
+  "elapsed_seconds": 67.15
+}

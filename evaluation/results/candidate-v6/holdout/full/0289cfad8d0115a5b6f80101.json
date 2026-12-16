@@ -1,0 +1,137 @@
+{
+  "application_status": "real_application_documented",
+  "decision": {
+    "assessment": "The study evaluated the relationship between motivation and productivity among workers at the Boutique Celular SRL company in Tacna, Peru, in 2019. The research involved a survey administered to the company's staff, focusing on dimensions such as emotional salary, economic benefits, training, and work environment. The survey results showed a significant positive correlation between motivation and productivity, with a Spearman's rho of 0.452 and a Cox regression of 0.016. The study concluded that the absence of motivation negatively impacts productivity, and that emotional salary and economic benefits are significant factors in productivity. The study also provided insights into workers' preferences for incentives and their job satisfaction levels.",
+    "delivery": "real_world",
+    "execution": "s4",
+    "context": "s1",
+    "outcome": "s3",
+    "limitation": "s7"
+  },
+  "claims": [
+    {
+      "dimension": "application_stage",
+      "label": "real_application_documented",
+      "page": 65,
+      "quote": " CAPITULO IV: RESULTADOS \n \n4.1 DESCRIPCIÓN DEL TRABAJO DE CAMPO \n \nPara la recolección de la información, se procedió a contactarse y realizar \nlas coordinaciones  con el Jefe Zonal del Sur de la Empresa Boutique \nCelular SRL, quien brindo todas las facilidades del caso para la aplicación \ndel instrumento a todo el personal de la empresa, la cual se desarrolló \ndentro de sus instalaciones en horarios pactados.  \nLa aplicación del instrumento se realizó en pequeños grupos de \ntrabajadores, a quienes se les brindó  las indicaciones respectivas para el \ncorrecto llenado del cuestionario. \nNª DIMENSION ITEMS\n1 Incentivos / Salario emocional 1.1,1.2,1.3,1.4,1.5\n2 Salario / Beneficios Económicos 2.1,2.2,2.3,2.4\n3 Capacitaciones / Entrenamiento 3.1,3.2,3.3,3.4\n4 Ambiente Laboral 4.1,4.2,4.3,4.4,4.5\n5 Relaciones Interpersonales 5.1,5.2,5.3,5.4,5.5\n6 Productividad 6.1,6.2,6.3,6.4,6.5,6.6\n7 Rendi",
+      "section": "results",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 58,
+      "quote": "CAPITULO III: MARCO METODOLÓGICO \n \n3.1 HIPÓTESIS \n \n3.1.1 Hipótesis General \n \nLa ausencia de  motivación se relaciona  de manera negativa en la \nproductividad de los trabajadores de la empresa Boutique Celular \nSRL, sede Tacna. \n  \n3.1.2 Hipótesis Específica \n \na) La dimensión salario emocional se  relaciona significativamente \ncon la productividad de  los trabajadores de la emp resa Boutique \nCelular Tacna 2019. \nb) La dimensión beneficio económicos se  relaciona \nsignificativamente con la productividad de  los trabajadores de la \nempresa Boutique Celular Tacna 2019. ",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 133,
+      "quote": "l  planteada, demostrando la relación \nque existe entre la  productividad y motivación en los trabajadores \nde la empresa Boutique Celular Tacna , con un coeficiente de Rho \nde Spearman de 0.452 y regresión Cox  de 0.016, obteniendo una \ncorrelación positiva moderada entre las variables planteadas, siendo \nsu n ivel de significancia menor a 0. 05, rechazando la hipótesis \nnula. La investigación demuestra que contar con elementos como: \nsalario emocional, beneficios eco nómicos, capacitaciones y un \ngrato ambiente laboral refuerzan la motivación en un equipo de ",
+      "section": "results",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_limitation",
+      "label": "limitation_documented",
+      "page": 136,
+      "quote": "137 \n \nempresa Boutique Celular Tacna 2019 , el contar con personal que se \nencuentre capacitado y conozca sus  procedimientos, normativas y cómo \nactuar ante situaciones difíciles, es fundamental para la confianza y \nseguridad al ate nder clientes y ofrecer los servicios o productos de la \nempresa.  \n \nQuinto \nSe concluye que el 72.7% de trabajadores tienen como preferencia los días \nlibres remunerados como un incentivo no económico, seguido del \nreconocimiento po r escrito o verbal  con un 21.8% . En el caso de \nincentivos económicos, el 41.8%  de trabajadores desea   un incremento en \nel porcentaje de comisiones por los productos y servicios vendidos , y el \n40% opta por vales de consumo mensuales. \n \nSexto \nSe concluye que el 30.9% de trabajadores indican que no se ven trabajando \nlos próximos 6 meses en la empresa Boutique Celular, lo que significaría \nla renuncia de 16 trabajadores",
+      "section": "conclusions",
+      "evidence_role": "limitation",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "source_passages": {
+    "s1": {
+      "page": 58,
+      "section": "methodology",
+      "text": "CAPITULO III: MARCO METODOLÓGICO \n \n3.1 HIPÓTESIS \n \n3.1.1 Hipótesis General \n \nLa ausencia de  motivación se relaciona  de manera negativa en la \nproductividad de los trabajadores de la empresa Boutique Celular \nSRL, sede Tacna. \n  \n3.1.2 Hipótesis Específica \n \na) La dimensión salario emocional se  relaciona significativamente \ncon la productividad de  los trabajadores de la emp resa Boutique \nCelular Tacna 2019. \nb) La dimensión beneficio económicos se  relaciona \nsignificativamente con la productividad de  los trabajadores de la \nempresa Boutique Celular Tacna 2019. "
+    },
+    "s2": {
+      "page": 135,
+      "section": "conclusions",
+      "text": "CAPITULO V: CONCLUSIONES Y RECOMENDACIONES \n \n5.1 CONCLUSIONES \n \nPrimera \nSe confirmó la hipótesis planteada: La ausencia de motivación se relaciona \nde manera negativa en la productividad de los trabajadores de la empresa \nBoutique Celular SRL, sede Tacna.  Con un coeficiente de Rho de \nSpearman de 0, 452 y una regresión Cox de 0.016. \n  \nSegundo \nExiste relación entre la dimensión salario emocional y productividad en los \ntrabajadores de la empresa Boutique Celular SRL, sede Tacna , lo cual \nevidencia la baja productividad debido a la carencia de acciones que \nfomenten el salario emocional por parte de la empresa. \n \nTercero \nLa investigació n permitió determinar que si existe  relación entre las \ndimensiones beneficio económicos y productividad en los trabajadores de \nla empresa Boutique Celular Tacna 2019 , quienes en su mayoría   con un \n72.8%  indico no es tar  satisfechos con su "
+    },
+    "s3": {
+      "page": 133,
+      "section": "results",
+      "text": "l  planteada, demostrando la relación \nque existe entre la  productividad y motivación en los trabajadores \nde la empresa Boutique Celular Tacna , con un coeficiente de Rho \nde Spearman de 0.452 y regresión Cox  de 0.016, obteniendo una \ncorrelación positiva moderada entre las variables planteadas, siendo \nsu n ivel de significancia menor a 0. 05, rechazando la hipótesis \nnula. La investigación demuestra que contar con elementos como: \nsalario emocional, beneficios eco nómicos, capacitaciones y un \ngrato ambiente laboral refuerzan la motivación en un equipo de "
+    },
+    "s4": {
+      "page": 65,
+      "section": "results",
+      "text": " CAPITULO IV: RESULTADOS \n \n4.1 DESCRIPCIÓN DEL TRABAJO DE CAMPO \n \nPara la recolección de la información, se procedió a contactarse y realizar \nlas coordinaciones  con el Jefe Zonal del Sur de la Empresa Boutique \nCelular SRL, quien brindo todas las facilidades del caso para la aplicación \ndel instrumento a todo el personal de la empresa, la cual se desarrolló \ndentro de sus instalaciones en horarios pactados.  \nLa aplicación del instrumento se realizó en pequeños grupos de \ntrabajadores, a quienes se les brindó  las indicaciones respectivas para el \ncorrecto llenado del cuestionario. \nNª DIMENSION ITEMS\n1 Incentivos / Salario emocional 1.1,1.2,1.3,1.4,1.5\n2 Salario / Beneficios Económicos 2.1,2.2,2.3,2.4\n3 Capacitaciones / Entrenamiento 3.1,3.2,3.3,3.4\n4 Ambiente Laboral 4.1,4.2,4.3,4.4,4.5\n5 Relaciones Interpersonales 5.1,5.2,5.3,5.4,5.5\n6 Productividad 6.1,6.2,6.3,6.4,6.5,6.6\n7 Rendi"
+    },
+    "s5": {
+      "page": 116,
+      "section": "results",
+      "text": "25,5 25,5 \nMotivado 11 20,0 20,0 \nMuy motivado 1 1,8 1,8 \n Total 55 100,0 100,0 \n                       Fuente: Cuestionario \n"
+    },
+    "s6": {
+      "page": 135,
+      "section": "conclusions",
+      "text": "sueldo y el 87.3 % de \ntrabajadores afirman que  la empresa no cump le con el pago de horas \nextras ni sus obligaciones legales en un 60%. \n \nCuarto \nLa investigación permitió determinar que si existe relación entre las \ndimensiones capacitación y productividad en los trabajadores de la "
+    },
+    "s7": {
+      "page": 136,
+      "section": "conclusions",
+      "text": "137 \n \nempresa Boutique Celular Tacna 2019 , el contar con personal que se \nencuentre capacitado y conozca sus  procedimientos, normativas y cómo \nactuar ante situaciones difíciles, es fundamental para la confianza y \nseguridad al ate nder clientes y ofrecer los servicios o productos de la \nempresa.  \n \nQuinto \nSe concluye que el 72.7% de trabajadores tienen como preferencia los días \nlibres remunerados como un incentivo no económico, seguido del \nreconocimiento po r escrito o verbal  con un 21.8% . En el caso de \nincentivos económicos, el 41.8%  de trabajadores desea   un incremento en \nel porcentaje de comisiones por los productos y servicios vendidos , y el \n40% opta por vales de consumo mensuales. \n \nSexto \nSe concluye que el 30.9% de trabajadores indican que no se ven trabajando \nlos próximos 6 meses en la empresa Boutique Celular, lo que significaría \nla renuncia de 16 trabajadores"
+    }
+  },
+  "stage_candidate": "real_application_documented",
+  "inference": {
+    "prompt_eval_count": 2108,
+    "eval_count": 189,
+    "done_reason": "stop"
+  },
+  "detail_stage_validated": false,
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/1907",
+  "pdf_sha256": "81f044387a9acced4e8533ab8ca49eddbab9d98e6179a7e3ae66460d93745a85",
+  "pdf_pages": 154,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "e5bc9b99a8663ea791c53a63b7daa931d91288f6c95444638f59515d05a4aff8",
+  "retrieval": {
+    "indexed_chunks": 296,
+    "indexed_pages": 154,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4258,
+    "retrieved_pages": [
+      58,
+      65,
+      116,
+      133,
+      135,
+      136
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "partial_ocr",
+  "unresolved_ocr_pages": [
+    150,
+    151
+  ],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T10:00:13.694771+00:00",
+  "packet_pages": [
+    59,
+    60,
+    135
+  ],
+  "extraction_flagged_ocr": true,
+  "elapsed_seconds": 63.63
+}

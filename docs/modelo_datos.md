@@ -159,7 +159,7 @@ Las tablas puente requieren conteos distintos y recorridos de filtros definidos.
 
 ### Ejecución y automatización
 
-etl/main_oaipmh.py recolecta ambas fuentes y completa UPT con HTML. Ante fallo de una fuente no publica resultados parciales. Para reproducir el modelo sin red se usa python etl/main_oaipmh.py --desde-json data/origen.json.
+etl/research_pipeline.py recolecta ambas fuentes y completa UPT con HTML. Ante fallo de una fuente no publica resultados parciales. Para reproducir el modelo sin red se usa python etl/research_pipeline.py --desde-json data/origen.json.
 
 El workflow de documentación genera este diccionario desde manifest.json, renderiza PlantUML, produce los seis Word y PDF y ejecuta su verificador. En pull requests valida y adjunta artefactos; los commits automáticos se restringen a main.
 

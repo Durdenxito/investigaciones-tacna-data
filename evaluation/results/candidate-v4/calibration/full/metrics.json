@@ -1,0 +1,95 @@
+{
+  "tp": 2,
+  "tn": 6,
+  "fp": 0,
+  "fn": 0,
+  "abstentions": 1,
+  "abstained_positive": 0,
+  "abstained_negative": 1,
+  "errors": 0,
+  "scored": 9,
+  "ambiguous_references": 1,
+  "precision_real": 1.0,
+  "recall_real": 1.0,
+  "binary_accuracy": 0.8888888888888888,
+  "coverage": 0.8888888888888888,
+  "stage_accuracy": 0.4444444444444444,
+  "cases": [
+    {
+      "record_id": "hdl:20.500.12969/48",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/348",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/362",
+      "expected_real": true,
+      "predicted_stage": "real_application_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12969/2525",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/296",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/4475",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/2509",
+      "expected_real": false,
+      "predicted_stage": "insufficient_evidence",
+      "binary_correct": false,
+      "stage_correct": false,
+      "abstained": true
+    },
+    {
+      "record_id": "hdl:20.500.12510/3521",
+      "expected_real": true,
+      "predicted_stage": "real_application_documented",
+      "binary_correct": true,
+      "stage_correct": false,
+      "abstained": false
+    },
+    {
+      "record_id": "hdl:20.500.12510/3274",
+      "expected_real": false,
+      "predicted_stage": "no_real_application_documented",
+      "binary_correct": true,
+      "stage_correct": true,
+      "abstained": false
+    }
+  ],
+  "scope": "full_document_pipeline",
+  "completed_cases": 10,
+  "citation_validation_rate": 1.0,
+  "reference_reviewer": "assistant; no independent human reviewer"
+}

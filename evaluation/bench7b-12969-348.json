@@ -1,0 +1,64 @@
+{
+  "application_status": "development_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p17_1",
+      "execution": "p18_1",
+      "context": "p18_2",
+      "outcome": "p89_1",
+      "operation": null,
+      "contradiction": "p18_3"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 17,
+      "quote": "5 1.7 MARCO METODOLÓGICO 1.7.1 Tipo de investigación La investigación desarrollada según el objetivo que se persigue es de tipo tecnológico, porque orienta la aplicación del conocimiento científico a la solución de un problema práctico inmediato , relacionado con el desarrollo de un sistema de control de temperatura basado en el PLC Compact Logix.",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "development_documented",
+      "page": 18,
+      "quote": "6 Se implementó un entrenador con PLC Allen Bradley 1769-L23E-QBFC1B el cual nos permita controlar aplicaciones llevadas al ámbito laboral, con lo cual se debe conseguir reducir costos, horas-hombre y lo más importante el tiempo. 1.8.2 Limitaciones Debido a la gran demanda en este servicio nosotros y futuros profesionales nos encontraremos con",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 18,
+      "quote": "diferentes marcas, modelos y tipos de PLC en todo el largo camino que nos espera para el que ha decidido seguir esta rama de la electrónica, y nos tocara estud iar cada lenguaje y cada comportamiento que tienen los diferentes tipos de dispositivos. Pero no es tema de preocupación, pues la lógica no está muy alejada en todos estos tipos de PLC´s. El",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 89,
+      "quote": "77 CONCLUSIONES Se pudo verificar la operatividad del módulo de control de temperatura, y monitorear los parámetros del sistema desde la plataforma de visualización RSView 32. Además esta plataforma permitió la simulación del proceso. La integración de la plataforma de control basada en el CompactLogix, con la plataforma de red EtherNet/IP y la",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 18,
+      "quote": "CompactLogix 1769 es un controlador de gama media del fabricante Rockwell Automation que es utilizado en aplicaciones no muy complejas, como es el caso de nuestra aplicación de control de temperatura aquí desarrollado. Como todo producto, este controlador no es la última versión de la serie CompactLogix, pero tiene to do lo básico para poder",
+      "section": "methodology",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "elapsed": 62.7,
+  "record_id": "hdl:20.500.12969/348"
+}

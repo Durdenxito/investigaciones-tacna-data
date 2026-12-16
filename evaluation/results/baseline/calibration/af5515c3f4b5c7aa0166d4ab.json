@@ -1,0 +1,72 @@
+{
+  "application_status": "development_documented",
+  "claims": [
+    {
+      "label": "applied",
+      "section": "introduction",
+      "dimension": "purpose",
+      "page": 45,
+      "quote": "31 CAPITULO III: MARCO METODOLOGICO 3.1. Tipo de Estudio y Nivel de Investigación El presente trabajo se trata de una investigación explicativo y correlacional; es explicativo debido a que e ste tipo de estudio permite explicar, comprender e interpretar el por qué ocurre un fenóme no y en qué condiciones. Con este tipo de investigación se busca"
+    },
+    {
+      "label": "quantitative",
+      "section": "methodology",
+      "dimension": "approach",
+      "page": 45,
+      "quote": "encontrar las causas del problema. y es correlacional porque nos permite medir el grado de asociación entre variables dependientes. El nivel de esta investigación s erá aprehensivo puesto que pretende analizar un problema actual con la implementación de BIM en una circun stancia y lugar determinado; y también el nivel de esta investigación es"
+    },
+    {
+      "label": "software",
+      "section": "results",
+      "dimension": "contribution",
+      "page": 51,
+      "quote": "37 CAPITULO IV: RESULTADOS 4.1. Integración de Especialidades La realización del modelo arquitectónico del proyecto Mejoramiento de la Institución Educativa Capitán Samuel Alcázar que se obtuvieron de la sub gerencia de estudios, se consideraron los cortes, elevaciones y detalles del expediente teniendo en consideración las especificaciones"
+    },
+    {
+      "label": "engineering_and_technology",
+      "section": "results",
+      "dimension": "topic",
+      "page": 51,
+      "quote": "técnicas del proyecto (ver figura 13). Figura 13 Modelo de muro arquitectónico BIM Nota. Partes de los muros de arquitectura para el modelamiento BIM. Muros y Tabiques de Albañilería: Los muros según las e specificaciones son de soga e=0, 15 cm, tarrajeado interior y exterior ,aplicado con base imprimante y finalmente pintura. La información se"
+    },
+    {
+      "label": "development_documented",
+      "section": "methodology",
+      "dimension": "application_stage",
+      "page": 45,
+      "quote": "comprensivo debido a que corresponde a una investigación cuyos objetivos impl ican “explicar, predecir o proponer”. 3.2. Población y muestra de estudio La investigación a r ealizarse analizará el uso de la metodología Bim en el Expediente técnico “Mejoramiento del servicio educativo de la I.E.I. Capitán Samuel Alcázar en el Distrito Alto de la"
+    },
+    {
+      "label": "context_documented",
+      "section": "methodology",
+      "dimension": "context",
+      "page": 45,
+      "quote": "Alianza – Provincia Tacna – Departamento de Tacna” y la modalidad de ejecución es administración directa. Esta institución educativa inicial se encuentra ubicado en el P.J."
+    },
+    {
+      "label": "procedure_documented",
+      "section": "conclusions",
+      "dimension": "procedure",
+      "page": 73,
+      "quote": "59 CONCLUSIONES Se concluye que, utilizando una nueva metodología de trabajo como el BIM, mejora la elaboración de los planos y por ende del presupuesto. Las interferencias y las incompatibilidades se pudieron corregir a nivel de expediente técnico utilizando la metodología BIM ya que se verificó en el Navisworks 48 interferencias y 33"
+    },
+    {
+      "label": "outcome_documented",
+      "section": "conclusions",
+      "dimension": "outcome",
+      "page": 73,
+      "quote": "que cualquier involucrado en el proyecto puede entender la información sin complicaciones. Se realizó la comparación del presupuesto estimado en el expediente técnico vs presupuesto de Revit de las especialidades de arquitectura y estructuras del proyecto “Mejoramiento de los servicios de educativos I.E.I. Capitán Samuel Alcázar en el Distrito Alto"
+    }
+  ],
+  "pdf_sha256": "ea52244c81d934fc6258874b7de06ec47e1b5d43a93479fb7de4c7cd778e81c6",
+  "pdf_pages": 78,
+  "packet_pages": [
+    45,
+    51,
+    73
+  ],
+  "extraction_flagged_ocr": false,
+  "record_id": "hdl:20.500.12969/2525",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 26.08
+}

@@ -1,0 +1,108 @@
+{
+  "application_status": "observational_study",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p53_1",
+      "execution": "p53_2",
+      "context": "p53_3",
+      "outcome": "p124_1",
+      "operation": null,
+      "contradiction": "p124_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 53,
+      "quote": "MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN El presente estudio es de tipo descriptivo, correlacional, retrospectivo. 3.2 POBLACIÓN El n úmero de l as unidades sujetas de estudio fue de 752 y aplicándose los criterios de selección, se excluyeron 28 sujetos de estudio, quedando con una población de 724 unidades de estudio que fue",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 53,
+      "quote": "considerada en su totalidad para la realización de la presente investigación. 3.3 CRITERIOS DE SELECCIÓN CRITERIOS DE INCLUSIÓN: a) Madre que cuenta con registro en la historia clínica perinatal con diagnóstico de preeclampsia. b) Parto atendido en el Hospital Hipólito Unanue de Tacna durante los años 2010 a 2019. c) Partos con edad gestacional de",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 53,
+      "quote": "22 semanas a más o peso al nacer de 500 gramos a más. d) Historia clínica ingresada al Sistema Informático Perinatal.",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 124,
+      "quote": "CONCLUSIONES PRIMERA. La frecuencia de la preeclampsia de inicio temprano e inicio tardío en gestantes atendidas en el Hospital Hipólito Unanue de Tacna durante el periodo 2010-2019 fue de 0,37% y 2,21% respectivamente. SEGUNDA. Las características maternas de las gestantes preeclampsia de inicio temprano e inicio tardío fueron: edad materna fértil",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 124,
+      "quote": "(20 -34 años), seguida de las mujeres con 35 años a más, grado de instrucción secundaria y superior, estado civil conviviente, ocupación no trabajan y la vía terminación de parto por cesárea. En inicio temprano se encontró que no tenían controles adecuados en comparación con preeclampsia de inicio tardío. TERCERA. Las características del recién",
+      "section": "conclusions",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/296",
+  "pdf_sha256": "cbde8e1ae350cf246a0db48251a15eff8b79b90e8eefaafaf1a7547905867603",
+  "pdf_pages": 142,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 247,
+    "indexed_pages": 142,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4164,
+    "retrieved_pages": [
+      53,
+      60,
+      61,
+      63,
+      64,
+      72,
+      124
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:12:47.275470+00:00",
+  "packet_pages": [
+    53,
+    59,
+    124
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 69.26
+}

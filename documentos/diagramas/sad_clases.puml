@@ -1,0 +1,64 @@
+@startuml sad_clases
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+class ChatHandler <<frontera>> {
+ do_GET()
+ do_POST()
+}
+class ChatRuntime <<control>> {
+ worker
+ sessions
+ ask(question, session_id)
+}
+class ResearchChatService <<control>> {
+ ask(question)
+ reset()
+}
+class ResearchQueryService <<control>> {
+ execute(plan)
+}
+class ResearchDataStore <<acceso a entidades>> {
+ rows
+ connection
+ from_project(...)
+ evidence(record_id)
+}
+class RepositoryClient <<frontera>>
+class research_model <<módulo>> {
+ build_research_model(...)
+ publish_research_model(...)
+}
+class thesis_processing <<módulo de control>> {
+ process_document(...)
+}
+class Registro <<dict / entidad>>
+class Resultado <<dict / entidad>>
+class Pasaje <<dict / entidad>>
+ChatHandler --> ChatRuntime
+ChatRuntime --> ResearchChatService
+ResearchChatService --> ResearchQueryService
+ResearchQueryService --> ResearchDataStore
+ResearchDataStore --> Registro
+ResearchDataStore --> Pasaje
+research_model --> Registro : construye
+thesis_processing ..> RepositoryClient : cliente de adquisición
+thesis_processing --> Resultado : produce
+Resultado --> Pasaje : claims
+@enduml

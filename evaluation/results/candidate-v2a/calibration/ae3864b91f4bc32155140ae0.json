@@ -1,0 +1,81 @@
+{
+  "application_status": "existing_intervention_evaluated",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "real_world",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p52_1",
+      "execution": "p55_1",
+      "context": "p55_2",
+      "outcome": "p85_1",
+      "operation": "p85_2",
+      "contradiction": "p85_3"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 52,
+      "quote": "52 CAPÍTULO IV METODOLOGÍA DE LA INVESTIGACIÓN 4.1. DISEÑO DE LA INVESTIGACIÓN: a. Tipo de investigación: Por el nivel de manipulación el estudio será cuasi experimental. Por el tiempo de intervención será prospectivo Por el número de observaciones será de corte longitudinal. Según el trato de la variable será de causa y efecto. b. Nivel de",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "existing_intervention_evaluated",
+      "page": 55,
+      "quote": "55 CAPÍTULO V PROCESO DE RECOJO DE DATOS Y PROCEDIMIENTOS DE ANALISIS DE DATOS ANÁLISIS DE DATOS. Primero nos dirigimos al Hospital Militar Central y solicitamos el permiso para obtener los pacientes con EPOC, luego nos dirigimos al departamento de neumología para poder solicitar el ingreso al area de rehabilitación, una ves en el programa de",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 55,
+      "quote": "rehabilitación procedemos a seleccionar los pacientes de acuerdo a la inclusion y exclusion de la tesis, obtivimos una poblacion de 20 pacientes aceptando participar en la tesis, recalcando que sus datos y resultados seran anonimos. Estando en el programa de rehabilitación respiratoria comenzamos a evaluar a los pacientes con EPOC y entrevistarlos",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 85,
+      "quote": "85 CONCLUSIONES Despues de 7 meses en el programa de RR. Procedemos a sacar los resultados y llegamos a las conlusiones que: Tras la recolección de datos realizada en el servicio de rehabilitación del departamento de neumología en el hospital militar central en el año 2017 se puede observar que hay una diferencia significativa en la calidad de vida",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 85,
+      "quote": "que presenta los pacientes antes y después de haber recibido Terapia respiratoria. En el transcurso de la investigación se encontró que el rango de edad con más frecuencia fue de 60 años en adelante, siendo asi la mayoría hombres con un 75% de la muestra. El 70% de la población co n problemas de EPOC pertenece a Lima, el otro 30% pertenecen a",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 85,
+      "quote": "diferentes provincias de Perú. El 90% de la muestra presenta una edad de 60 en adelante y el 10% una edad de 51- 60 años, el 45% de esa muestra presenta un Grado de EPOC leve (GOLD1) y otro 35% un Grado Moderado (GOLD2), Siendo así que el 20% restante presenta un Grado de EPOC grave (GOLD3), del total de la muestra no se encontro ningun paciente",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "pdf_sha256": "c1353a6f05c577ac6b5b29036ea693d05ce98b35bf13a5775e679d2507ee7ef4",
+  "pdf_pages": 106,
+  "packet_pages": [
+    52,
+    55,
+    85
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12969/362",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 8.48
+}

@@ -1,0 +1,107 @@
+{
+  "application_status": "observational_study",
+  "decision": {
+    "stage": "observational_study",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p49_4",
+      "execution": "p50_1",
+      "context": "p45_1",
+      "outcome": "p73_1",
+      "operation": null,
+      "contradiction": "p45_2"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 49,
+      "quote": "minador, se procederá a sustentar con una presentación la investigación realizada. Los instrumentos usados o herramientas son ( Autodesk Revit, y Navisworks y Excel 2020). Para la aplicación de la metodología BIM se usará la siguiente técnica e instrumento: - Expediente técnico del proyecto: fue l utilizado para o btener información del proyecto",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "observational_study",
+      "page": 50,
+      "quote": "36 Figura 12 Etapas de la Investigación Nota. Se visualiza las fases a seguir en la presente investigación para poder alcanzar los objetivos proyectados, el cual inicia con el modelamiento del expediente técnico utilizando herramienta Bim como el Revit, para luego identificar incompatibilidades en los planos, interferencias de las distintas",
+      "section": "methodology",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 45,
+      "quote": "CAPITULO III: MARCO METODOLOGICO 3.1. Tipo de Estudio y Nivel de Investigación El presente trabajo se trata de una investigación explicativo y correlacional; es explicativo debido a que e ste tipo de estudio permite explicar, comprender e interpretar el por qué ocurre un fenóme no y en qué condiciones. Con este tipo de investigación se busca",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 73,
+      "quote": "CONCLUSIONES Se concluye que, utilizando una nueva metodología de trabajo como el BIM, mejora la elaboración de los planos y por ende del presupuesto. Las interferencias y las incompatibilidades se pudieron corregir a nivel de expediente técnico utilizando la metodología BIM ya que se verificó en el Navisworks 48 interferencias y 33",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 45,
+      "quote": "encontrar las causas del problema. y es correlacional porque nos permite medir el grado de asociación entre variables dependientes. El nivel de esta investigación s erá aprehensivo puesto que pretende analizar un problema actual con la implementación de BIM en una circun stancia y lugar determinado; y también el nivel de esta investigación es",
+      "section": "methodology",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12969/2525",
+  "pdf_sha256": "ea52244c81d934fc6258874b7de06ec47e1b5d43a93479fb7de4c7cd778e81c6",
+  "pdf_pages": 78,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 173,
+    "indexed_pages": 78,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 4743,
+    "retrieved_pages": [
+      45,
+      49,
+      50,
+      63,
+      71,
+      73
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:10:46.524622+00:00",
+  "packet_pages": [
+    45,
+    51,
+    73
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 55.24
+}

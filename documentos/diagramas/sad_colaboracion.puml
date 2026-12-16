@@ -1,0 +1,35 @@
+@startuml sad_colaboracion
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+rectangle "session_runner.py" as S
+rectangle "thesis_processing.py" as P
+rectangle "thesis_catalog.py\nthesis_ocr.py" as D
+rectangle "thesis_retrieval.py\nembeddinggemma" as R
+rectangle "application_assessment.py\nresearch_dimensions.py" as A
+rectangle "Ollama / Qwen" as O
+rectangle "Drive + GitHubPublisher" as G
+S --> P : 1: process_document
+P --> D : 2: adquirir y recuperar texto
+P --> R : 3: recuperar pasajes
+P --> A : 4: auditar y categorizar
+A --> O : 5: inferencia con esquema
+P --> S : 6: resultado compatible
+S --> G : 7: checkpoint y lote
+@enduml

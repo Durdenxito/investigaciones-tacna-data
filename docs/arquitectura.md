@@ -45,7 +45,7 @@ Desde la raiz del proyecto:
 
 ```sh
 pip install -r requirements.txt
-python etl/main_oaipmh.py
+python etl/research_pipeline.py
 ```
 
 Los endpoints academicos se configuran en `etl/config.json`. El resultado se guarda en `data/investigaciones_tacna.csv`, la misma ruta que publica el workflow y consume Power BI.

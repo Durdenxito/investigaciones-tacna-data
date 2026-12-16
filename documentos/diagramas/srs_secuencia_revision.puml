@@ -1,0 +1,30 @@
+@startuml srs_secuencia_revision
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+actor "Responsable de actualización" as R
+control "Revisar investigación" as C
+boundary "Fuente universitaria" as F
+entity "Resultado y evidencia" as E
+R -> C : Solicitar revisión pendiente
+C -> F : Obtener el documento disponible
+F --> C : Entregar material para examinar
+C -> C : Contrastar acciones, contexto y resultados
+C -> E : Conservar la conclusión sustentada o la limitación encontrada
+C --> R : Incorporar el resultado terminado
+@enduml

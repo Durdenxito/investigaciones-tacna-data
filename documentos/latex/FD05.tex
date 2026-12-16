@@ -16,7 +16,7 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries}{}{0pt}{}
-\hypersetup{pdftitle={Dashboard de investigación — Informe Final},pdfauthor={Enzo Leonel Laqui Luyo}}
+\hypersetup{pdftitle={Dashboard de investigación — Informe Final},pdfauthor={Enzo Leonel Laqui Luyo (2022073907); RICHARD ALEXIS PODESTA CONDORI (2022075743)}}
 \begin{document}
 \begin{titlepage}\centering
 \includegraphics[width=2.76cm,height=3.72cm,keepaspectratio]{imagenes/logo-upt.png}\par
@@ -31,11 +31,11 @@
 \vspace{0.8cm}
 {\fontsize{16}{20}\selectfont Curso: Inteligencia de negocios\par}
 \vspace{0.65cm}
-{\fontsize{16}{20}\selectfont Docente: Patrick Cuadros Quiroga\par}
+{\fontsize{16}{20}\selectfont Docente: Ing. PATRICK CUADROS QUIROGA\par}
 \vspace{0.65cm}
 {\fontsize{16}{20}\selectfont Integrantes:\par}
 \vspace{0.25cm}
-{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par}
+{\fontsize{14}{18}\selectfont Enzo Leonel Laqui Luyo (2022073907)\par RICHARD ALEXIS PODESTA CONDORI (2022075743)\par}
 \vfill
 {\fontsize{16}{20}\selectfont\bfseries Tacna — Perú\par 2026\par}
 \end{titlepage}
@@ -44,18 +44,18 @@
 \vspace{0.6cm}
 {\Large\bfseries Informe Final\par}
 \vspace{0.5cm}
-Versión 2.0\par
+Versión 3.0\par
 \vspace{1cm}
 \textbf{CONTROL DE VERSIONES}
 \begingroup\scriptsize\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.99cm}|>{\raggedright\arraybackslash}p{2.97cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{1.73cm}|>{\raggedright\arraybackslash}p{3.22cm}|}
 \hline
 \textbf{Versión} & \textbf{Hecha por} & \textbf{Revisada por} & \textbf{Aprobada por} & \textbf{Fecha} & \textbf{Motivo} \\ \hline\endhead
-2.0 & E. L. Laqui Luyo & Pendiente & Pendiente & 11/11/2026 & Modelo compartido web y Power BI \\ \hline
+3.0 & E. Laqui / R. Podesta & Pendiente & Pendiente & 15/12/2026 & Informe y evidencias \\ \hline
 \end{longtable}
 \endgroup
 \vspace{0.4cm}
-Documento académico basado en la versión implementada al 11/11/2026. La revisión y aprobación corresponde al docente del curso.
+Documento académico basado en la versión implementada al 15/12/2026. La revisión y aprobación corresponde al docente del curso.
 \clearpage
 \renewcommand{\contentsname}{ÍNDICE GENERAL}
 \setcounter{tocdepth}{2}
@@ -67,255 +67,273 @@ Documento académico basado en la versión implementada al 11/11/2026. La revisi
 \clearpage
 
 
-\section*{Estado de la implementación vigente}
-\addcontentsline{toc}{section}{Estado de la implementación vigente}
-
-La versión 2.0 conserva 9312 registros disponibles de UNJBG y UPT y publica 7683 menciones de Tacna. La web consume la estrella JSON, filtra por universidad y muestra indicios textuales con evidencia. Power BI dispone de las mismas tablas CSV y las consultas de migración.\par
-
-La cobertura detallada y el diccionario se generan en FD04. La captura histórica UNJBG ya estaba filtrada y no representa todo su repositorio; UPT corresponde al catálogo recolectado. La actualización en vivo debe completar ambas fuentes antes de publicar.\par
-
-Los cortes numéricos y restricciones de fuente única que se conservan a continuación describen la versión inicial. Las estimaciones económicas siguen siendo supuestos académicos; no se convierten en resultados observados. El modelo actual se describe en FD04 y docs/modelo\_datos.md.\par
-
 \section*{1. Antecedentes}
 \addcontentsline{toc}{section}{1. Antecedentes}
 
-El proyecto nace de la necesidad académica de consultar investigaciones vinculadas con Tacna mediante una vista agregada. Se adoptó el repositorio UNJBG como fuente real y se separó esa consulta de los repositorios de software usados para almacenar código.\par
+El Dashboard de investigación comenzó como una consulta de referencias vinculadas con Tacna y evolucionó hacia integración de UNJBG y UPT, categorías académicas y revisión documental. La versión anterior utilizaba señales del resumen; la actual incorpora examen de pasajes del documento para distinguir aplicaciones sustentadas de propuestas y evidencia insuficiente. GitHub se utiliza para código, datos y publicación, no como fuente de proyectos de software que sustituyan a las investigaciones.\par
 
-\section*{2. Planteamiento del problema}
-\addcontentsline{toc}{section}{2. Planteamiento del problema}
+Este informe describe la implementación y las evidencias disponibles en la entrega. No reconstruye reuniones, entrevistas, horas ni aprobaciones que no se hayan registrado. Los integrantes son Enzo Leonel Laqui Luyo (2022073907) y RICHARD ALEXIS PODESTA CONDORI (2022075743), para el curso Inteligencia de negocios del Ing. PATRICK CUADROS QUIROGA.\par
+
+\section*{2. Planteamiento del Problema}
+\addcontentsline{toc}{section}{2. Planteamiento del Problema}
 
 \subsection*{2.1. Problema}
 \addcontentsline{toc}{subsection}{2.1. Problema}
 
-La consulta individual de documentos no produce por sí sola el dataset homogéneo ni los indicadores requeridos por la entrega. La recopilación manual dificulta repetir el análisis.\par
+La información está distribuida y expresa procedencia, temas y fechas de formas diferentes. Una coincidencia con palabras como implementación o prototipo no permite concluir que una tesis se aplicó realmente. Se necesita comparar investigaciones con criterios consistentes y mostrar qué parte cuenta con revisión documental y qué sustento se conserva.\par
 
 \subsection*{2.2. Justificación}
 \addcontentsline{toc}{subsection}{2.2. Justificación}
 
-Un ETL permite conservar los mismos criterios de selección y preparar una estructura que Power BI y el sitio web consumen. El acceso al estudio original permite revisar la interpretación de los indicadores.\par
+La integración reduce el trabajo repetitivo de reunir referencias y facilita volver a la fuente. Los gráficos permiten explorar categorías y periodos; la evidencia permite contrastar el resultado de aplicación. El asistente complementa la consulta mediante comparaciones y citas sobre información ya procesada, sin sustituir la lectura crítica de las tesis.\par
 
 \subsection*{2.3. Alcance}
 \addcontentsline{toc}{subsection}{2.3. Alcance}
 
-Se conservan metadatos de UNJBG y UPT y se publica una proyección con Tacna en título, resumen o materias. El manifiesto distingue las coberturas de cada captura. No se mide impacto económico, calidad científica ni producción real comprobada. Los resultados del apartado 5.4 son el corte histórico inicial; el modelo vigente y su cobertura se generan en FD04.\par
+Se consideran menciones de Tacna en título, resumen o materias de ambas universidades. Se ofrecen seis vistas, procedencia académica, categorías temáticas y metodológicas, filtros temporales, catálogo y descarga. El chat está implementado para uso local. La revisión es progresiva; no se certifican calidad científica, impacto causal ni continuidad operativa actual. No hay despliegue Azure implementado en el código inspeccionado.\par
 
 \section*{3. Objetivos}
 \addcontentsline{toc}{section}{3. Objetivos}
 
-El objetivo general es facilitar la consulta y el análisis descriptivo de investigaciones que mencionan Tacna. Los objetivos específicos son extraer y transformar metadatos, publicar indicadores y filtros, facilitar el acceso al documento y automatizar la actualización semanal.\par
+El objetivo general es facilitar la consulta y comparación de investigaciones vinculadas con Tacna y de la evidencia sobre su aplicación. Los objetivos específicos son integrar fuentes, conservar identificación y procedencia, organizar categorías, diferenciar publicación y ejecución, revisar documentos, publicar resultados compatibles y permitir consultas visuales y asistidas con límites explícitos.\par
 
-\section*{4. Marco teórico}
-\addcontentsline{toc}{section}{4. Marco teórico}
+\section*{4. Marco Teórico}
+\addcontentsline{toc}{section}{4. Marco Teórico}
 
-La integración ETL separa obtención, preparación y exportación. OAI-PMH permite recolectar registros de metadatos mediante respuestas XML paginadas. CSV es el formato de intercambio del proyecto. La inteligencia de negocios se aplica mediante medidas agregadas y visualización interactiva. Los patrones del resumen generan señales heurísticas, no conclusiones verificadas sobre implementación.\par
+El proceso ETL separa obtención, preparación y publicación de datos. OAI-PMH permite recolectar metadatos paginados; el complemento HTML de UPT recupera referencias y campos adicionales. La normalización y los puentes de autores y materias conservan el grano de una investigación. La estrella ofrece dimensiones para comparar sin multiplicar los hechos.\par
 
-Las definiciones se aplican a una solución descriptiva. No se implementan aprendizaje automático, predicción ni minería bibliométrica avanzada.\par
+La revisión documental combina extracción de texto, OCR cuando hace falta y recuperación semántica de pasajes. Qwen examina material seleccionado para auditar acciones, contexto y resultados, además de extraer categorías metodológicas. Se utilizan modelos preentrenados mediante inferencia, sin afirmar un entrenamiento propio con estas tesis. El modelo generativo no lee necesariamente todas las páginas.\par
 
-\section*{5. Desarrollo de la solución}
-\addcontentsline{toc}{section}{5. Desarrollo de la solución}
+El chat combina planificación restringida, consultas parametrizadas y generación determinista de cifras y citas. El modelo no dispone de herramientas de ejecución ni puede sustituir los resultados guardados por afirmaciones sin fuente. La finalidad aplicada y una aplicación realizada permanecen como dimensiones diferentes.\par
 
-\subsection*{5.1. Análisis de factibilidad}
-\addcontentsline{toc}{subsection}{5.1. Análisis de factibilidad}
+\section*{5. Desarrollo de la Solución}
+\addcontentsline{toc}{section}{5. Desarrollo de la Solución}
 
-La solución es viable con equipo existente y las plataformas utilizadas. La estimación académica es S/ 820 valorizados; no representa desembolso real ni rentabilidad medida. Se describen en FD01 los límites técnicos, operativos, legales, sociales y ambientales.\par
+\subsection*{5.1. Análisis de Factibilidad (técnico, económica, operativa, social, legal, ambiental)}
+\addcontentsline{toc}{subsection}{5.1. Análisis de Factibilidad (técnico, económica, operativa, social, legal, ambiental)}
 
-\subsection*{5.2. Tecnología de desarrollo}
-\addcontentsline{toc}{subsection}{5.2. Tecnología de desarrollo}
+La solución se apoya en código y artefactos existentes, con dependencia de fuentes y recursos de análisis. FD01 desarrolla la evaluación y un presupuesto académico hipotético de S/ 820. No se presenta costo histórico total, contrato ni financiamiento de inferencia pública permanente. La publicación conserva atribución y limita afirmaciones; no se acredita una auditoría legal ni impacto ambiental medido.\par
 
-Python, requests, pandas y ElementTree realizan el ETL. Power BI Desktop contiene el PBIX, medidas DAX y consulta Power Query Web. HTML, CSS y JavaScript implementan el sitio. GitHub Actions automatiza el proceso y GitHub Pages publica la consulta pública.\par
+\subsection*{5.2. Tecnología de Desarrollo}
+\addcontentsline{toc}{subsection}{5.2. Tecnología de Desarrollo}
+
+Python implementa la captura, normalización, validación, almacenamiento y servicios locales. JSON y CSV publican el catálogo y resultados; SQLite contiene el catálogo persistente y una proyección independiente en memoria para el chat. HTML, CSS y JavaScript implementan el dashboard. Power Query y DAX permiten el consumo en Power BI. GitHub Actions programa actualizaciones; GitHub Pages sirve la interfaz pública; Colab permite procesar documentos con recursos disponibles y guardar checkpoints en Drive.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/componentes.png}
-\caption{Arquitectura de componentes entregada}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/sad_componentes.png}
+\caption{Componentes programados de la solución}\end{figure}
 
-\subsection*{5.3. Metodología de implementación}
-\addcontentsline{toc}{subsection}{5.3. Metodología de implementación}
+\subsection*{5.3. Metodología de implementación (Documento de VISION, SRS, SAD)}
+\addcontentsline{toc}{subsection}{5.3. Metodología de implementación (Documento de VISION, SRS, SAD)}
 
-Se siguieron incrementos pequeños: confirmar fuentes, extraer y corregir fechas, filtrar Tacna, preparar el modelo estrella y construir seis reportes con filtros compartidos. Se verificaron navegación, fechas parciales y resultados vacíos. La documentación FD02, FD03 y FD04 registra visión, requisitos y arquitectura. No se atribuye un proceso Scrum formal ni reuniones que no fueron documentadas.\par
+El desarrollo fue incremental: delimitar fuentes y selección, integrar catálogo y modelo, construir consultas visuales, incorporar análisis documental, publicar resultados progresivos y añadir asistencia local. No se atribuye un proceso Scrum formal ni ceremonias sin registro. Visión describe capacidades y actores; SRS expresa requisitos en lenguaje natural; SAD muestra la organización real del código, datos y despliegue.\par
 
-\subsection*{5.4. Resultados del corte inicial}
-\addcontentsline{toc}{subsection}{5.4. Resultados del corte inicial}
+La documentación adicional incluye un diccionario obtenido del esquema SQLite y contratos del código, y un estándar de programación que distingue convenciones observadas de reglas que deben mantenerse en modificaciones futuras.\par
+
+\subsubsection*{5.3.1. Captura y preparación de datos}
+\addcontentsline{toc}{subsubsection}{5.3.1. Captura y preparación de datos}
+
+research\_pipeline.py coordina la extracción de ambas universidades y research\_model.py genera catálogo, estrella y proyección Tacna. Los autores son menciones por investigación; los nombres iguales no demuestran identidad personal. El siguiente fragmento procede del código real y muestra la regla de selección y construcción del registro, no una ejecución simulada.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_codigo_modelo.png}
+\caption{Código real: selección de Tacna y construcción del registro}\end{figure}
+
+\subsubsection*{5.3.2. Revisión de tesis y categorías}
+\addcontentsline{toc}{subsubsection}{5.3.2. Revisión de tesis y categorías}
+
+thesis\_processing.py coordina adquisición, recuperación de texto y pasajes, auditoría de aplicación y categorización. Se conservan estado, modelo, fecha, páginas, huella del documento y firmas. La finalidad y el enfoque se extraen separadamente del resultado de ejecución. Una página crítica ilegible puede forzar evidencia insuficiente; una tesis pendiente no se cuenta como negativa.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_codigo_analisis.png}
+\caption{Código real: recuperación de pasajes y auditoría de aplicación}\end{figure}
+
+\subsubsection*{5.3.3. Asistente de consulta}
+\addcontentsline{toc}{subsubsection}{5.3.3. Asistente de consulta}
+
+ResearchChatService propone y valida una ruta restringida; ResearchQueryService ejecuta consultas parametrizadas. Python calcula las cifras y reconstruye las citas guardadas. Los saludos y bloqueos inmediatos pueden resolverse sin inferencia. El servidor se limita al equipo local y el chat no está desplegado en Pages.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_codigo_consulta.png}
+\caption{Código real: consulta parametrizada y de solo lectura}\end{figure}
+
+\subsection*{5.4. Resultados y cobertura de la entrega}
+\addcontentsline{toc}{subsection}{5.4. Resultados y cobertura de la entrega}
+
+La interfaz se capturó con la revisión pública guardada 5ec30a3c894c2c9d74b777a132fa2ecbcb6398d8. La fecha del manifiesto es 2026-12-15T18:08:15.728728+00:00; los datos no se consultaron en vivo durante la captura. Los archivos se fijaron a una misma revisión y se comprobó la huella del resumen.\par
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
-\begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{7.05cm}|>{\raggedright\arraybackslash}p{7.05cm}|}
 \hline
-\textbf{Indicador} & \textbf{Resultado al 10/10/2026} & \textbf{Interpretación} \\ \hline\endhead
-Registros de la extracción completa & 5.867 & Metadatos recolectados antes del filtro \\ \hline
-Investigaciones seleccionadas & 4.016 & Filas con mención de Tacna y año válido \\ \hline
-Teórico & 3.985 & Sin patrones de aplicación detectados \\ \hline
-Prototipo / Piloto & 24 & Coincidencias textuales de prototipo o piloto \\ \hline
-En producción & 7 & Coincidencias textuales de producción \\ \hline
-Señales de aplicación & 31 & Suma de prototipo y producción \\ \hline
-Porcentaje con señales & 0,77 \% & 31 dividido por 4.016 \\ \hline
+\textbf{Indicador del corte de las capturas} & \textbf{Cantidad} \\ \hline\endhead
+Investigaciones seleccionadas & 7.860 \\ \hline
+Análisis terminados & 306 \\ \hline
+Pendientes & 7.550 \\ \hline
+Errores & 4 \\ \hline
+Aplicación documentada & 19 \\ \hline
+Sin aplicación documentada & 269 \\ \hline
+Evidencia insuficiente & 18 \\ \hline
+Cobertura de revisión & 3,89\% \\ \hline
+Tasa entre resultados concluyentes & 6,60\% \\ \hline
 \end{longtable}
 \endgroup
 
-Los años del dataset abarcan 2003 a 2026. El año en curso está incompleto. Los valores cambiarán con futuras actualizaciones y no deben considerarse cobertura exhaustiva regional.\par
+El catálogo SQLite local utilizado en el diccionario pertenece a otra captura: 9.312 registros conservados y 7.683 menciones de Tacna. No se mezclan sus cantidades con la revisión pública de las imágenes. El diccionario describe el esquema local y el contrato; esta tabla describe únicamente el conjunto de las capturas.\par
 
-\subsection*{5.5. Verificación realizada}
-\addcontentsline{toc}{subsection}{5.5. Verificación realizada}
+El denominador de aplicación incluye únicamente resultados concluyentes, mientras que cobertura compara análisis terminados con el catálogo seleccionado. No se presenta la tasa como proporción del total de tesis ni como estimación regional representativa. Las categorías no identificadas permanecen visibles y no se completan por suposición.\par
 
-Las 13 pruebas Python verifican extracción y paginación, selección Tacna, fechas, normalización, claves, puentes y conservación de las salidas. Las pruebas JavaScript verifican el CSV real, campos con comillas y saltos de línea, reconstrucción de la estrella, filtros de año/mes/día, años bisiestos, agregaciones, temas sin duplicación de registros y enlaces seguros.\par
+\subsection*{5.5. Evidencia del sistema}
+\addcontentsline{toc}{subsection}{5.5. Evidencia del sistema}
 
-En el navegador se comprobaron los seis reportes, persistencia de filtros, 25 filas por página, lectura de resúmenes, resultados vacíos y recuperación tras un HTTP 503 simulado. La selección UPT del modelo revisado contiene 286 registros de 2026, 47 de mayo y 6 del 5 de mayo. También se revisó la vista de 390 px sin desbordamiento de la página. El workflow documental vuelve a comprobar filtros y captura los reportes con los datos de cada generación. No se realizó una prueba de carga masiva, estudio de usuarios ni auditoría integral de accesibilidad. El PBIX conserva su compatibilidad con el CSV y dispone de consultas para incorporar la estrella en Desktop.\par
+Las capturas siguientes se obtuvieron de la interfaz real ejecutada localmente con archivos públicos guardados de una misma revisión. No se alteró el contenido de las vistas ni se activó el modelo para obtenerlas. Las cifras y huellas de los archivos están en evidencias\_entrega.json.\par
 
-\subsection*{5.6. Publicación y operación}
-\addcontentsline{toc}{subsection}{5.6. Publicación y operación}
+\subsubsection*{5.5.1. Vista general}
+\addcontentsline{toc}{subsubsection}{5.5.1. Vista general}
 
-Dashboard: \url{https://durdenxito.github.io/investigaciones-tacna-data/}\par
-
-Datos y automatización: \url{https://github.com/Durdenxito/investigaciones-tacna-data}\par
-
-El cron es semanal, domingo 00:17 de Perú. Si falla una fuente, no se publica una actualización parcial. La web obtiene el JSON estrella al abrirse y filtra por universidad, año, mes, día, señales y búsqueda. Power BI recibe consultas para las mismas tablas y conserva el CSV compatible para el PBIX anterior. Power BI Service no está configurado. El workflow documental regenera diccionario, diagramas, capturas verificadas de los seis reportes y los seis entregables Word/PDF. FD04 incluye la arquitectura de datos, carga periódica e infraestructura Azure.\par
-
-\subsection*{5.7. Reportes y dashboards con filtros de tiempo}
-\addcontentsline{toc}{subsection}{5.7. Reportes y dashboards con filtros de tiempo}
-
-Los seis reportes comparten filtros de universidad, año, mes, día, madurez y búsqueda. Las capturas corresponden al año 2026: 513 de 7683 registros de la selección web. La presentación de las capturas se adapta al documento; los valores proceden del sitio y de su modelo JSON.\par
-
-Seleccionar año habilita meses disponibles; seleccionar mes habilita días conocidos. Los registros con solo año permanecen en el análisis anual y se excluyen al pedir precisión mensual o diaria. Cambiar año limpia mes y día; cambiar mes limpia día.\par
-
-\subsubsection*{5.7.1. Reporte 1: Panorama general}
-\addcontentsline{toc}{subsubsection}{5.7.1. Reporte 1: Panorama general}
-
-Presenta total, señales de aplicación, porcentaje con señales y señales de producción.\par
+La vista reúne volumen, cobertura y resultados de la selección. La navegación izquierda y los filtros permiten pasar a los demás análisis sin cambiar de conjunto por accidente.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_01_panorama.png}
-\caption{Reporte 1: Panorama general}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_panorama.png}
+\caption{Sistema: Vista general}\end{figure}
 
-\subsubsection*{5.7.2. Reporte 2: Evolución temporal}
-\addcontentsline{toc}{subsubsection}{5.7.2. Reporte 2: Evolución temporal}
+\subsubsection*{5.5.2. Categorías}
+\addcontentsline{toc}{subsubsection}{5.5.2. Categorías}
 
-Agrupa por mes dentro del año elegido. Informa los registros sin detalle de fecha suficiente; el usuario también puede agrupar por año o día.\par
-
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_02_tiempo.png}
-\caption{Reporte 2: Evolución temporal}\end{figure}
-
-\subsubsection*{5.7.3. Reporte 3: Investigaciones por universidad}
-\addcontentsline{toc}{subsubsection}{5.7.3. Reporte 3: Investigaciones por universidad}
-
-Muestra distribución, participación y detalle de fechas por universidad. Las coberturas de las fuentes están declaradas y no equivalen a su producción científica total.\par
+Permite comparar áreas, temas, finalidad, enfoque y contribución. La falta de clasificación no se interpreta como ausencia de metodología.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_03_universidades.png}
-\caption{Reporte 3: Investigaciones por universidad}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_temas.png}
+\caption{Sistema: Categorías}\end{figure}
 
-\subsubsection*{5.7.4. Reporte 4: Madurez y señales de aplicación}
-\addcontentsline{toc}{subsubsection}{5.7.4. Reporte 4: Madurez y señales de aplicación}
+\subsubsection*{5.5.3. Procedencia académica}
+\addcontentsline{toc}{subsubsection}{5.5.3. Procedencia académica}
 
-Cuenta coincidencias textuales del resumen. Las señales no acreditan implementación real.\par
-
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_04_madurez.png}
-\caption{Reporte 4: Madurez y señales de aplicación}\end{figure}
-
-\subsubsection*{5.7.5. Reporte 5: Temas más frecuentes}
-\addcontentsline{toc}{subsubsection}{5.7.5. Reporte 5: Temas más frecuentes}
-
-Muestra hasta diez temas en el gráfico y veinte en la tabla web. Cada registro cuenta una vez por tema y se excluyen las URI OCDE.\par
+Organiza universidad y unidades académicas cuando existen fuentes expresas o correspondencias comprobadas. El tema no se utiliza para inventar una facultad.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_05_temas.png}
-\caption{Reporte 5: Temas más frecuentes}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_universidades.png}
+\caption{Sistema: Procedencia académica}\end{figure}
 
-\subsubsection*{5.7.6. Reporte 6: Catálogo detallado de estudios}
-\addcontentsline{toc}{subsubsection}{5.7.6. Reporte 6: Catálogo detallado de estudios}
+\subsubsection*{5.5.4. Evolución temporal}
+\addcontentsline{toc}{subsubsection}{5.5.4. Evolución temporal}
 
-Extracto visual de tres estudios con fecha, universidad, clasificación y enlace. La web también muestra materias, pagina de 25 en 25 y permite abrir el resumen y la evidencia.\par
-
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_06_explorar.png}
-\caption{Reporte 6: Catálogo detallado de estudios}\end{figure}
-
-\subsubsection*{5.7.7. Evidencia del filtro de año, mes y día}
-\addcontentsline{toc}{subsubsection}{5.7.7. Evidencia del filtro de año, mes y día}
-
-En esta captura, el año 2026 contiene 513 registros; el mes 10, 13; el día 28, 1. El ejemplo se calcula y verifica al generar las imágenes.\par
+Permite examinar publicación por año y detalle conocido, conservando los periodos de ejecución como una dimensión distinta. El año en curso y las fechas parciales requieren interpretación cuidadosa.\par
 
 \begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/reporte_filtro_fecha.png}
-\caption{Filtro temporal aplicado: año, mes y día}\end{figure}
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_tiempo.png}
+\caption{Sistema: Evolución}\end{figure}
+
+\subsubsection*{5.5.5. Aplicación}
+\addcontentsline{toc}{subsubsection}{5.5.5. Aplicación}
+
+Presenta resultados documentales y cobertura por categorías. Las aplicaciones documentadas proceden del sustento revisado; no confirman que la solución continúe en uso hoy.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_madurez.png}
+\caption{Sistema: Aplicación}\end{figure}
+
+\subsubsection*{5.5.6. Catálogo}
+\addcontentsline{toc}{subsubsection}{5.5.6. Catálogo}
+
+La búsqueda conduce a fichas con metadatos, categorías, estado de revisión y acceso a la fuente. La exportación conserva las investigaciones seleccionadas.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_explorar.png}
+\caption{Sistema: Catálogo}\end{figure}
+
+\subsubsection*{5.5.7. Ejemplo de filtro por universidad}
+\addcontentsline{toc}{subsubsection}{5.5.7. Ejemplo de filtro por universidad}
+
+La captura aplica UPT sobre el mismo conjunto fijado. El generador comprueba que el total coincide con la selección de registros de esa universidad, además de verificar que solo una vista esté visible y que no existan errores de ejecución del navegador.\par
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/entrega_sistema_filtro_upt.png}
+\caption{Sistema: selección de UPT en Procedencia}\end{figure}
+
+\subsection*{5.6. Verificación y límites}
+\addcontentsline{toc}{subsection}{5.6. Verificación y límites}
+
+Como antecedente se conserva evaluation/chat\_local/results.json, iniciado el 2026-12-15T18:22:11.417237+00:00, con 10 casos y 10 aprobados. Incluye saludo, comparación temporal, ingeniería, evidencia, operación actual, metodología, conceptos, fuera de contexto, fabricación y secretos. El registro indica uso de CPU/RAM. Durante esta entrega documental no se repitió la inferencia ni se activó el modelo. Las comprobaciones ejecutadas para esta entrega verifican capturas, conteos, huellas, estructura de plantillas, portadas, índices y figuras de Word/PDF.\par
+
+Las capturas verifican carga y conteos de esta entrega; no equivalen a una prueba de carga, estudio de usuarios ni auditoría integral de accesibilidad. Las evaluaciones guardadas se identifican como antecedentes y no como pruebas repetidas durante la generación documental. Los resultados de una muestra pequeña de regresión no permiten afirmar precisión estadística del clasificador sobre todo el catálogo.\par
+
+\subsection*{5.7. Publicación y operación}
+\addcontentsline{toc}{subsection}{5.7. Publicación y operación}
+
+El workflow del catálogo programa ejecución semanal el domingo a las 00:17 de Lima y admite inicio manual. El enriquecimiento de categorías tiene su propio flujo. La revisión documental requiere una sesión de procesamiento validada y sus resultados se publican por lotes; sin credencial de publicación quedan en Drive. El navegador revisa periódicamente el manifiesto y conserva la última versión válida ante fallos.\par
+
+El sitio se aloja en GitHub Pages. El servidor local del asistente usa 127.0.0.1:8765 y consulta Ollama en 127.0.0.1:11434. No se representa un contenedor Azure inexistente ni Power BI Service como configurado. La referencia pública es \url{https://durdenxito.github.io/investigaciones-tacna-data/}\par
 
 \section*{6. Cronograma}
 \addcontentsline{toc}{section}{6. Cronograma}
 
-El cronograma siguiente es un plan referencial de cuatro semanas, no un registro retrospectivo de fechas reales.\par
+El plan referencial para una entrega acotada comprende cuatro semanas. No sustituye el historial real del repositorio ni acredita fechas de ejecución.\par
 
 \begingroup\small\setlength{\tabcolsep}{6pt}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.46cm}|>{\raggedright\arraybackslash}p{7.52cm}|>{\raggedright\arraybackslash}p{3.69cm}|}
 \hline
-\textbf{Semana} & \textbf{Actividad} & \textbf{Entregable} \\ \hline\endhead
-1 & Problema, fuente y requisitos & FD01, FD02 y criterios de selección \\ \hline
-2 & ETL y validación & Código Python y CSV \\ \hline
-3 & Visualizaciones & PBIX y dashboard de seis reportes \\ \hline
-4 & Pruebas, publicación y documentación & Sitio público y FD03 a FD06 \\ \hline
+\textbf{Semana} & \textbf{Actividad} & \textbf{Evidencia de entrega} \\ \hline\endhead
+1 & Problema, alcance y requisitos. & Factibilidad, Visión y SRS. \\ \hline
+2 & Integración y revisión de datos. & ETL, contratos, esquema y evidencia. \\ \hline
+3 & Consulta y asistencia. & Dashboard, filtros, PBIX y chat local. \\ \hline
+4 & Verificación y documentación. & SAD, informe, anexos y archivos Word/PDF. \\ \hline
 \end{longtable}
 \endgroup
-
-\begin{figure}[H]\centering
-\includegraphics[width=0.98\linewidth,height=0.55\textheight,keepaspectratio]{imagenes/cronograma.png}
-\caption{Cronograma referencial}\end{figure}
 
 \section*{7. Presupuesto}
 \addcontentsline{toc}{section}{7. Presupuesto}
 
-S/ 20 de materiales, S/ 60 de conectividad, S/ 20 de energía y 48 horas académicas valorizadas a S/ 15: total S/ 820. El componente operativo estimado es S/ 100. No se realizó un seguimiento contable de gastos reales.\par
+El presupuesto hipotético de FD01 suma S/ 820: S/ 20 de materiales, S/ 60 de conectividad, S/ 20 de electricidad y 48 horas conjuntas valorizadas a S/ 15. No acredita costos reales ni financia inferencia pública continua.\par
 
-FD01 incluye un escenario académico hipotético de tres años: ahorro conjunto de cinco horas mensuales a S/ 15 por hora (S/ 900 anuales) y mantenimiento de una hora mensual (S/ 180 anuales). Con flujo neto anual de S/ 720 y descuento supuesto del 10\%, se obtiene VAN de S/ 970,53, B/C de 1,77 y TIR económica de 69,90\%. La recuperación simple sería de aproximadamente 14 meses. Con tres horas de ahorro mensual, el VAN baja a S/ 75,27. Son resultados de una estimación de tiempo valorizado, no ingresos ni beneficios observados.\par
+Como escenario académico de tres años, cinco horas de ahorro conjunto mensual y una hora de mantenimiento a S/ 15 generan un flujo anual neto supuesto de S/ 720. Con descuento del 10\%, VAN = S/ 970,53, B/C = 1,77 y TIR económica = 69,90\%. Con tres horas de ahorro mensual el VAN baja a S/ 75,27. Son hipótesis de tiempo valorizado y no beneficios observados.\par
 
 \section*{8. Conclusiones}
 \addcontentsline{toc}{section}{8. Conclusiones}
 
-Se dispone de un proceso reproducible con catálogo normalizado, estrella y seis reportes web con filtros temporales. El corte inicial contiene 4.016 investigaciones; el resumen vigente, la cobertura y las capturas del apartado 5.7 se generan desde el modelo actual. Web y Power BI comparten las claves de la estrella. Las etiquetas de madurez requieren contrastarse con los estudios originales.\par
+La implementación integra ambas fuentes, mantiene un catálogo reproducible y permite consulta visual con categorías y periodos. La revisión documental incorpora evidencia progresiva y evita equiparar finalidad aplicada con ejecución real. El asistente consulta datos y pasajes guardados con controles de alcance; su despliegue sigue siendo local. Los cortes y capturas de este informe permiten verificar cifras sin atribuir cobertura exhaustiva ni impacto actual.\par
 
 \section*{9. Recomendaciones}
 \addcontentsline{toc}{section}{9. Recomendaciones}
 
-Revisar Actions y vigencia del dataset, mantener atribución a la fuente y evaluar manualmente las señales de producción. Incorporar otras universidades o localización estructurada solo si existe una nueva necesidad y metadatos adecuados. Evitar interpretar el año incompleto como descenso de la actividad investigadora.\par
+Continuar la revisión de tesis con checkpoints y configuración validada, ampliar los campos académicos desde fuentes verificadas y contrastar muestras de evidencia. Medir tiempos de consulta y mantenimiento antes de ampliar presupuesto. Para publicar inferencia, implementar y evaluar primero la infraestructura y las restricciones de acceso correspondientes.\par
 
 \section*{10. Bibliografía}
 \addcontentsline{toc}{section}{10. Bibliografía}
 
-\noindent\textbullet\enspace UNJBG. Repositorio institucional. \url{https://repositorio.unjbg.edu.pe/}\par
+\noindent\textbullet\enspace Plantillas académicas FD01–FD06 y documentos Visión, SRS y SAD del proyecto.\par
 
-\noindent\textbullet\enspace Open Archives Initiative. Protocolo OAI-PMH 2.0. \url{https://www.openarchives.org/OAI/openarchivesprotocol.html}\par
+\noindent\textbullet\enspace Código inspeccionado en etl/, web/, scripts/ y colab/; manifiestos y evidencias de la entrega.\par
 
-\noindent\textbullet\enspace Microsoft. Conector Texto/CSV de Power Query. \url{https://learn.microsoft.com/power-query/connectors/textcsv}\par
+\noindent\textbullet\enspace Repositorios de UNJBG y UPT: \url{https://repositorio.unjbg.edu.pe/} y \url{https://repositorio.upt.edu.pe/}\par
 
-\noindent\textbullet\enspace GitHub. Eventos que activan workflows. \url{https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows}\par
-
-\noindent\textbullet\enspace GitHub. GitHub Pages. \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}\par
-
-\noindent\textbullet\enspace PlantUML. Guía de inicio. \url{https://plantuml.com/starting}\par
+\noindent\textbullet\enspace Código y datos públicos: \url{https://github.com/Durdenxito/investigaciones-tacna-data}\par
 
 \section*{11. Anexos}
 \addcontentsline{toc}{section}{11. Anexos}
 
-\subsection*{Anexo 01. Informe de factibilidad}
-\addcontentsline{toc}{subsection}{Anexo 01. Informe de factibilidad}
+\subsection*{Anexo 01 Informe de Factibilidad}
+\addcontentsline{toc}{subsection}{Anexo 01 Informe de Factibilidad}
 
-FD01 presenta el análisis de riesgos, costos referenciales y viabilidad.\par
+FD01 desarrolla riesgos, viabilidad y el ejercicio económico hipotético.\par
 
-\subsection*{Anexo 02. Documento de visión}
-\addcontentsline{toc}{subsection}{Anexo 02. Documento de visión}
+\subsection*{Anexo 02 Documento de Visión}
+\addcontentsline{toc}{subsection}{Anexo 02 Documento de Visión}
 
-FD02 delimita usuarios, capacidades, restricciones y prioridades.\par
+FD02 delimita actores, necesidades, capacidades y restricciones.\par
 
-\subsection*{Anexo 03. Requisitos de software}
-\addcontentsline{toc}{subsection}{Anexo 03. Requisitos de software}
+\subsection*{Anexo 03 Documento SRS}
+\addcontentsline{toc}{subsection}{Anexo 03 Documento SRS}
 
-FD03 detalla RF01 a RF10, reglas de negocio y criterios de aceptación.\par
+FD03 expresa requisitos y modelos del dominio en lenguaje natural.\par
 
-\subsection*{Anexo 04. Arquitectura de software}
-\addcontentsline{toc}{subsection}{Anexo 04. Arquitectura de software}
+\subsection*{Anexo 04 Documento SAD}
+\addcontentsline{toc}{subsection}{Anexo 04 Documento SAD}
 
-FD04 presenta vistas 4+1 y diagramas PlantUML incorporados como imágenes.\par
+FD04 describe la implementación real, esquema, procesos y despliegue.\par
 
-\subsection*{Anexo 05. Manual y archivos de entrega}
-\addcontentsline{toc}{subsection}{Anexo 05. Manual y archivos de entrega}
+\subsection*{Anexo 05 Manuales y otros documentos}
+\addcontentsline{toc}{subsection}{Anexo 05 Manuales y otros documentos}
 
-Consultar docs/guia\_powerbi.md, ProyectitoIN.pbix, powerquery/, dax/, etl/ y web/. La carpeta documentos/ contiene fuentes LaTeX, contenidos, diagramas y PDF reproducibles.\par
+Se adjuntan por separado Anexo 01: Diccionario de Datos y Anexo 02: Estándar de Programación, con índices propios. Complementan las guías de operación y Power BI disponibles en docs/. La numeración de estos dos archivos independientes no reemplaza las referencias FD01–FD04 de la plantilla del informe final.\par
 
 \end{document}

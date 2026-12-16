@@ -1,0 +1,106 @@
+{
+  "application_status": "development_documented",
+  "decision": {
+    "stage": "development_documented",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": false,
+    "routine_use_documented": false,
+    "evidence": {
+      "method": "p59_1",
+      "execution": "p80_1",
+      "context": "p60_1",
+      "outcome": "p81_1",
+      "operation": null,
+      "contradiction": "p80_4"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 59,
+      "quote": "Marco metodológico Fase 1 Recopilación de Información - Elaboración de línea de base o diagnóstico inicial. - Búsqueda bibliográfica. - Obtención de: - Situación del proceso de fundición. - Normas, leyes y estándares SG-SST. Fase 2 Análisis de información recolectada - Brecha. - Identificación de riesgos y mapeo. - Medidas de control de riesgos. -",
+      "section": "methodology",
+      "evidence_role": "method",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "application_stage",
+      "label": "development_documented",
+      "page": 80,
+      "quote": "CONCLUSIONES Y RECOMENDACIONES 6.1 Conclusiones 1. Partimos de la premisa que, la presente investigación se iba realizar en una fundición amiga, que no contaba con ningún proceso ni sistema de gestión de seguridad; por lo tanto, era necesar io diseñar la e implementarla, a fin de estar acorde con las normas legales del país y de las exigencias",
+      "section": "conclusions",
+      "evidence_role": "execution",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 60,
+      "quote": "46 En esta fase detallamos los procesos de operación de la fundición “ Industrias Nieto” E.I.R.L., identificamos los insumos y materiales que se requiere para ello, los sistemas de co ntrol implementados, tipo de piezas fundidas producidas, información de la organización y del personal que la componen. Todo este trabajo es in situ, a fin de dar",
+      "section": "methodology",
+      "evidence_role": "context",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 81,
+      "quote": "67 4. Se observaron que los puntos críticos a implementar eran: - La manipulación con las arenas y otros materiales (Proceso de moldeo y desmoldeo) debido a la aspiración de los polvos. - Los trabajos de la fundición propiamente dicha y la colada del material fundido a los moldes por cercanía a altas temperaturas. - Estos hechos ameritaban, no",
+      "section": "conclusions",
+      "evidence_role": "outcome",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 80,
+      "quote": "fundición. 3. Para efecto de tener un orden para el diseño e inicio del trabajo de investigación se tenía que conocer si existía un plano de distribución y un Flujograma del proceso que se desarrollaba, documentos que no existían. Esto ameritaba desarrollarlo; porque, solo así se puede ordenar la fundición y desarrollar nuevos proyectos de desarrollo.",
+      "section": "conclusions",
+      "evidence_role": "contradiction",
+      "text_method": "pdf_text_layer",
+      "ocr_confidence": null
+    }
+  ],
+  "validation_reasons": [],
+  "review_status": "pending",
+  "schema_version": 2,
+  "rubric_version": "2.0",
+  "record_id": "hdl:20.500.12510/4475",
+  "pdf_sha256": "cd1f51977afe865679c86143f20b752e8ee734e9a897b40c7970807126530767",
+  "pdf_pages": 131,
+  "model": "qwen2.5:7b-instruct",
+  "processing_signature": "0ebe935728fc101f8b09db35456f1d7c7fab1a1e277046003e0c8287a3d7d2d3",
+  "retrieval": {
+    "indexed_chunks": 262,
+    "indexed_pages": 131,
+    "retrieved_chunks": 7,
+    "retrieved_characters": 5168,
+    "retrieved_pages": [
+      59,
+      60,
+      61,
+      80,
+      81
+    ],
+    "scope": "full_text_semantic_retrieval"
+  },
+  "analysis_status": "completed",
+  "unresolved_ocr_pages": [],
+  "critical_ocr_pages": [],
+  "scope": "full_document_pipeline",
+  "generative_model_reads_every_page": false,
+  "analyzed_at": "2026-12-03T09:13:54.346241+00:00",
+  "packet_pages": [
+    59,
+    61,
+    80
+  ],
+  "extraction_flagged_ocr": false,
+  "elapsed_seconds": 67.07
+}

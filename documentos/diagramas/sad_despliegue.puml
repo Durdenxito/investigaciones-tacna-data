@@ -1,0 +1,37 @@
+@startuml sad_despliegue
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+node "Navegador público" as N
+cloud "GitHub" {
+ node "GitHub Pages\ndocs/ del repositorio público" as P
+ artifact "Repositorio público\ncódigo y datos" as G
+ node "GitHub Actions\nETL y comprobaciones" as A
+}
+node "Google Colab\nsesión GPU iniciada por el responsable" as C
+storage "Google Drive\ncheckpoints" as D
+cloud "UNJBG / UPT\nOAI-PMH y HTML / PDF" as U
+N --> P : HTTPS
+N --> G : archivos públicos
+A --> U : HTTPS, metadatos
+A --> G : commit validado
+C --> U : documento
+C --> D : checkpoint
+C --> G : lote autorizado
+@enduml

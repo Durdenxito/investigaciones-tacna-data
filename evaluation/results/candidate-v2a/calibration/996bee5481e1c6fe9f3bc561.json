@@ -1,0 +1,85 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "laboratory",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p125_4",
+      "execution": "p132_1",
+      "context": "p132_3",
+      "outcome": "p213_2",
+      "operation": "p213_3",
+      "contradiction": "p125_3"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 125,
+      "quote": "investigación cualitativa, fase 1 Se opta por este tipo de investigación porque tiene la virtud de centrarse en la comprensión de una realidad, en este caso la aplicación de la respo",
+      "section": "background",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 132,
+      "quote": "112 de agua de Tacna y puede ser con taminado y porque está sobre roca fracturada y hay filtraciones que llegan hasta La Yarada. Sr. Daniel Paniagua Laqui (16-02-2011). Manifestó que es natural de Pallata y que se estableció en Candarave, trabajando como agricultor. Él fue capacitado por S outhern y ahora gracias a esa capacitación es capacitador",
+      "section": "background",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 132,
+      "quote": "la empresa Southern tiene bastante voluntad de apoyar a todos los pueblos de Candarave. Se desempeña como capacitador social agropecuario. Manifiesta además que la Empresa sabe valorar a las personas del lugar. Sr. Lorenzo Vargas Laura (16-02-2011) Manifiesta muy orondo que es el gobernador de Candarave y tie ne el honor de representa r al Sr,",
+      "section": "background",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 213,
+      "quote": "favorecidas en cuanto la responsabilidad social minera sea efectiva, racional y no paternalista ni mucho menos filantrópica con presencia efectiva del Estado y será mejorada en la medida que las empr esas mineras comiencen a utilizar el agua de mar en sus procesos productivos en el campo del procesamiento de minerales. 3. La responsabilidad social",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 213,
+      "quote": "empresarial (RSE) ha sido implementada de acuerdo a normas por las mineras , pero poco aceptada por las comunidades debido a que la consideran injusta, porque beneficia a unos pocos, no desarroll a proyectos de envergadura que satisfaga necesidades de las mayorías, ni tampoco compensa a los impactos que en su mayoría son negativos, generados debido a la casi nula presencia",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 125,
+      "quote": "México y entre las Cuencas Maure -Uchusuma y Caplina se encuentra en explotación la mina Pucamarca, de propiedad de MINSUR S.A. –Grupo Brescia (Hnos. Mario y Pedro Brescia Cafferata) pero a su vez se encuentra muchos petitorios que están intentando iniciar programas de exploración , tal como se ha mencionado en el capítulo I. 4.2. Ejecución de la",
+      "section": "background",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [
+    "real_context_not_supported_by_decision",
+    "missing_body_execution",
+    "missing_body_context"
+  ],
+  "review_status": "pending",
+  "pdf_sha256": "f5fa8c979c267d1bcdc238c6385ab83ee4e1e13d67a250fe81b169bc0be0f796",
+  "pdf_pages": 233,
+  "packet_pages": [
+    125,
+    132,
+    213
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/2509",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 12.72
+}

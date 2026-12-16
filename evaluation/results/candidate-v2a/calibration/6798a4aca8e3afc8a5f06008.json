@@ -1,0 +1,83 @@
+{
+  "application_status": "insufficient_evidence",
+  "decision": {
+    "stage": "existing_intervention_evaluated",
+    "setting": "unclear",
+    "target_matches_primary": true,
+    "intervention_executed": true,
+    "routine_use_documented": true,
+    "evidence": {
+      "method": "p53_1",
+      "execution": "p53_2",
+      "context": "p53_3",
+      "outcome": "p124_1",
+      "operation": "p124_2",
+      "contradiction": "p124_3"
+    }
+  },
+  "claims": [
+    {
+      "dimension": "procedure",
+      "label": "procedure_documented",
+      "page": 53,
+      "quote": "41 CAPÍTULO III MARCO METODOLÓGICO 3.1 TIPO Y DISEÑO DE LA INVESTIGACIÓN El presente estudio es de tipo descriptivo, correlacional, retrospectivo. 3.2 POBLACIÓN El n úmero de l as unidades sujetas de estudio fue de 752 y aplicándose los criterios de selección, se excluyeron 28 sujetos de estudio, quedando con una población de 724 unidades de",
+      "section": "methodology",
+      "evidence_role": "method"
+    },
+    {
+      "dimension": "application_stage",
+      "label": "insufficient_evidence",
+      "page": 53,
+      "quote": "estudio que fue considerada en su totalidad para la realización de la presente investigación. 3.3 CRITERIOS DE SELECCIÓN CRITERIOS DE INCLUSIÓN: a) Madre que cuenta con registro en la historia clínica perinatal con diagnóstico de preeclampsia. b) Parto atendido en el Hospital Hipólito Unanue de Tacna durante los años 2010 a 2019. c) Partos con edad",
+      "section": "methodology",
+      "evidence_role": "execution"
+    },
+    {
+      "dimension": "context",
+      "label": "context_documented",
+      "page": 53,
+      "quote": "gestacional de 22 semanas a más o peso al nacer de 500 gramos a más. d) Historia clínica ingresada al Sistema Informático Perinatal.",
+      "section": "methodology",
+      "evidence_role": "context"
+    },
+    {
+      "dimension": "outcome",
+      "label": "outcome_documented",
+      "page": 124,
+      "quote": "112 CONCLUSIONES PRIMERA. La frecuencia de la preeclampsia de inicio temprano e inicio tardío en gestantes atendidas en el Hospital Hipólito Unanue de Tacna durante el periodo 2010-2019 fue de 0,37% y 2,21% respectivamente. SEGUNDA. Las características maternas de las gestantes preeclampsia de inicio temprano e inicio tardío fueron: edad materna",
+      "section": "conclusions",
+      "evidence_role": "outcome"
+    },
+    {
+      "dimension": "assessment_operation",
+      "label": "operation_documented",
+      "page": 124,
+      "quote": "fértil (20 -34 años), seguida de las mujeres con 35 años a más, grado de instrucción secundaria y superior, estado civil conviviente, ocupación no trabajan y la vía terminación de parto por cesárea. En inicio temprano se encontró que no tenían controles adecuados en comparación con preeclampsia de inicio tardío. TERCERA. Las características del",
+      "section": "conclusions",
+      "evidence_role": "operation"
+    },
+    {
+      "dimension": "assessment_contradiction",
+      "label": "contradiction_documented",
+      "page": 124,
+      "quote": "recién nacido de madre con preeclampsia fueron: en inicio temprano predomino los neonatos con bajo peso y muy bajo peso, neonatos prematuros, pequeños para la edad gestacional, puntuaciones de Apgar más bajas; en la preeclampsia de inicio tardío predomino los neonatos con un peso adecuado, edad gestacional a término, adecuado para la edad",
+      "section": "conclusions",
+      "evidence_role": "contradiction"
+    }
+  ],
+  "validation_reasons": [
+    "real_context_not_supported_by_decision"
+  ],
+  "review_status": "pending",
+  "pdf_sha256": "cbde8e1ae350cf246a0db48251a15eff8b79b90e8eefaafaf1a7547905867603",
+  "pdf_pages": 142,
+  "packet_pages": [
+    53,
+    59,
+    124
+  ],
+  "extraction_flagged_ocr": true,
+  "record_id": "hdl:20.500.12510/296",
+  "scope": "review_packet_not_full_document",
+  "elapsed_seconds": 42.55
+}

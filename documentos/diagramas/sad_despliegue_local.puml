@@ -1,0 +1,38 @@
+@startuml sad_despliegue_local
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+cloud "Repositorio público\nrevisión Git fijada" as G
+node "Equipo local" {
+ node "Navegador local" as L
+ node "Servidor Python\n127.0.0.1:8765" as S
+ node "Ollama\n127.0.0.1:11434" as O
+ artifact "Disco D: pesos existentes\nRAM: inferencia CPU opcional" as M
+ artifact "chat_cache/ + SQLite :memory:" as D
+ L --> S : HTTP local
+ S --> O : HTTP local de inferencia
+ O --> M : carga de pesos
+ S --> D : datos de consulta
+}
+S --> G : descargar revisión y evidencia
+note bottom of M
+ Procesos locales separados.
+ Sin contenedor Azure implementado.
+end note
+@enduml

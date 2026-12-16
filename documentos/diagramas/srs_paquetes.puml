@@ -1,0 +1,48 @@
+@startuml srs_paquetes
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam ArrowFontSize 15
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam roundcorner 6
+skinparam nodesep 25
+skinparam ranksep 30
+skinparam dpi 160
+skinparam wrapWidth 190
+skinparam maxMessageSize 210
+skinparam sequenceMessageAlign center
+skinparam classBackgroundColor #F3F6FA
+skinparam rectangleBackgroundColor #F3F6FA
+skinparam activityBackgroundColor #F3F6FA
+top to bottom direction
+package "Módulo de consulta de investigaciones" {
+ package "Navegación y selección compartida" {
+  rectangle "Búsqueda y filtros" as F
+  rectangle "Indicadores de la selección" as I
+ }
+ package "Vistas del panel" {
+  rectangle "Vista general" as V
+  rectangle "Categorías" as C
+  rectangle "Procedencia" as P
+  rectangle "Evolución" as T
+  rectangle "Aplicación" as A
+  rectangle "Catálogo" as L
+  V -[hidden]right-> C
+  P -[hidden]right-> T
+  A -[hidden]right-> L
+  V -[hidden]down-> P
+  P -[hidden]down-> A
+ }
+ package "Consulta de detalle y ayuda" {
+  rectangle "Ficha y fuente original" as D
+  rectangle "Conversación de consulta" as H
+ }
+}
+F --> V : delimita las seis vistas
+I --> V : resume la selección
+L --> D : permite examinar
+H --> D : orienta la búsqueda
+@enduml

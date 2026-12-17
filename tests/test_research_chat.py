@@ -111,7 +111,7 @@ class ResearchChatTest(unittest.TestCase):
 
     def test_methodological_distribution_names_unknowns_without_inventing_a_method(self):
         http = Mock(); http.post.side_effect = [model_response(plan(intent='statistics', group_by='approach'))]
-        result = ResearchChatService(self.store, http=http).ask('Distribuye las tesis por enfoque')
+        result = ResearchChatService(self.store, http=http).ask('Distribuye por enfoque')
         unknown = next(row for row in result['statements'] if 'Sin identificar' in row['text'])
         self.assertIn('2 coincidencias', unknown['text'])
         self.assertIn('4 investigaciones', unknown['text'])
@@ -273,7 +273,7 @@ class ResearchChatTest(unittest.TestCase):
         http = Mock(); http.post.side_effect = [model_response(plan(group_by='DROP TABLE research'))] * 2
         chat = ResearchChatService(self.store, http=http)
         with patch.object(chat.query, 'execute') as execute, self.assertRaisesRegex(ValueError, 'consulta valida'):
-            chat.ask('Compara universidades')
+            chat.ask('Contrasta entre universidades')
         execute.assert_not_called()
 
     def test_answer_with_invented_sources_is_never_displayed(self):

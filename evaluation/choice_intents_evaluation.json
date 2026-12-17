@@ -1,0 +1,217 @@
+{
+  "training_examples": 544,
+  "heldout_examples": 30,
+  "passed": 27,
+  "results": [
+    {
+      "text": "Muéstrame el de los 3 años",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 50.925,
+      "passed": true
+    },
+    {
+      "text": "muéstrame los tres años",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 108.718,
+      "passed": true
+    },
+    {
+      "text": "quiero ver los tres",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 16.903,
+      "passed": true
+    },
+    {
+      "text": "incluye los tres años que empataron",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 145.213,
+      "passed": true
+    },
+    {
+      "text": "de ambos años por favor",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 65.55,
+      "passed": true
+    },
+    {
+      "text": "muestra los resultados de todos los años empatados",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 213.641,
+      "passed": true
+    },
+    {
+      "text": "los 3 juntos",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 67.409,
+      "passed": true
+    },
+    {
+      "text": "todas esas opciones",
+      "expected": "all",
+      "predicted": "other",
+      "margin": 24.862,
+      "passed": false
+    },
+    {
+      "text": "dame tesis de los años empatados",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 104.429,
+      "passed": true
+    },
+    {
+      "text": "me interesan los tres años",
+      "expected": "all",
+      "predicted": "all",
+      "margin": 107.283,
+      "passed": true
+    },
+    {
+      "text": "dame el más reciente",
+      "expected": "latest",
+      "predicted": "latest",
+      "margin": 87.178,
+      "passed": true
+    },
+    {
+      "text": "del último año por favor",
+      "expected": "latest",
+      "predicted": "latest",
+      "margin": 94.955,
+      "passed": true
+    },
+    {
+      "text": "me quedo con el año más nuevo",
+      "expected": "latest",
+      "predicted": "latest",
+      "margin": 72.294,
+      "passed": true
+    },
+    {
+      "text": "muestra el año más reciente",
+      "expected": "latest",
+      "predicted": "latest",
+      "margin": 86.752,
+      "passed": true
+    },
+    {
+      "text": "quiero los trabajos del último año",
+      "expected": "latest",
+      "predicted": "latest",
+      "margin": 109.691,
+      "passed": true
+    },
+    {
+      "text": "dame el más antiguo",
+      "expected": "earliest",
+      "predicted": "earliest",
+      "margin": 74.766,
+      "passed": true
+    },
+    {
+      "text": "del primer año por favor",
+      "expected": "earliest",
+      "predicted": "earliest",
+      "margin": 73.805,
+      "passed": true
+    },
+    {
+      "text": "me quedo con el año más viejo",
+      "expected": "earliest",
+      "predicted": "earliest",
+      "margin": 71.333,
+      "passed": true
+    },
+    {
+      "text": "muestra el año más antiguo",
+      "expected": "earliest",
+      "predicted": "earliest",
+      "margin": 75.193,
+      "passed": true
+    },
+    {
+      "text": "quiero los trabajos del primer año",
+      "expected": "earliest",
+      "predicted": "earliest",
+      "margin": 75.036,
+      "passed": true
+    },
+    {
+      "text": "no sé cuál elegir",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 106.334,
+      "passed": true
+    },
+    {
+      "text": "quiero cambiar a derecho",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 59.167,
+      "passed": true
+    },
+    {
+      "text": "excluye la UPT",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 70.748,
+      "passed": true
+    },
+    {
+      "text": "qué métodos utilizan",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 44.644,
+      "passed": true
+    },
+    {
+      "text": "muéstrame otro tema",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 18.276,
+      "passed": true
+    },
+    {
+      "text": "ninguno de esos años",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 27.43,
+      "passed": true
+    },
+    {
+      "text": "no incluyas todos",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 74.165,
+      "passed": true
+    },
+    {
+      "text": "omite el primero",
+      "expected": "other",
+      "predicted": "earliest",
+      "margin": 12.875,
+      "passed": false
+    },
+    {
+      "text": "quiero comparar dos tesis",
+      "expected": "other",
+      "predicted": "all",
+      "margin": 24.901,
+      "passed": false
+    },
+    {
+      "text": "busco otra investigación",
+      "expected": "other",
+      "predicted": "other",
+      "margin": 46.801,
+      "passed": true
+    }
+  ]
+}

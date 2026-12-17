@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const number=new Intl.NumberFormat('es-PE');
 const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 const localPreview=['localhost','127.0.0.1'].includes(location.hostname);
-const DATA_BASE=localPreview?'/data/':'https://raw.githubusercontent.com/Durdenxito/investigaciones-tacna-data/main/data/';
+const DATA_BASE=(localPreview||location.hostname.endsWith('.azurestaticapps.net'))?'/data/':'https://raw.githubusercontent.com/Durdenxito/investigaciones-tacna-data/main/data/';
 const PAGE_SIZE=12;
 const reports={panorama:'Vista general',temas:'Categorías',universidades:'Procedencia académica',tiempo:'Evolución',madurez:'Aplicación',explorar:'Catálogo'};
 const filterKeys=['university','area','faculty','school','subarea','program','degree_level','document_type','year','publication_from','publication_to','month','day','level','purpose','approach','contribution','execution_from','execution_to','processing_status','review_status','categorization_status','topic','search'];

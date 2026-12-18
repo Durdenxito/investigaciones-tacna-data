@@ -4,3 +4,4 @@
 /data/** -text
 /documentos/** -text
 /.github/** text eol=lf
+Video[[:space:]]de[[:space:]]presentación.mp4 filter=lfs diff=lfs merge=lfs -text

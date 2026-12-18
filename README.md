@@ -6,6 +6,8 @@ La implementación actual integra UNJBG y UPT. Conserva un catálogo normalizado
 
 Los seis formatos reemplazan los Word anteriores y se acompañan de dos anexos independientes con índice. Todos incluyen a Enzo Leonel Laqui Luyo (2022073907), RICHARD ALEXIS PODESTA CONDORI (2022075743), al docente Ing. PATRICK CUADROS QUIROGA y el curso Inteligencia de negocios.
 
+[Ver el video de presentación (MP4)](Video%20de%20presentaci%C3%B3n.mp4).
+
 | Documento | Word | PDF |
 | --- | --- | --- |
 | FD01 — Factibilidad | [Abrir](<FD01-EPIS-Informe de Factibilidad.docx>) | [Abrir](documentos/pdf/FD01.pdf) |

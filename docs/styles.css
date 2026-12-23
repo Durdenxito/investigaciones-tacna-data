@@ -356,3 +356,12 @@ dialog a { font-size: 13px; }
   .chat-form .primary-button { padding-inline: 11px; gap: 6px; }
   .chat-status { padding-inline: 14px; }
 }
+
+.chat-clarifications { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.75rem; }
+.chat-clarifications button { padding:.5rem .75rem; border:1px solid currentColor; border-radius:.5rem; background:transparent; color:inherit; cursor:pointer; }
+.chat-clarifications button:disabled { opacity:.5; cursor:default; }
+
+.chat-thesis { border:1px solid var(--border, #718096); border-radius:.6rem; padding:.8rem; margin:.7rem 0; }
+.chat-thesis h4 { margin:0 0 .4rem; }
+.chat-thesis p { margin:.4rem 0; }
+.chat-thesis a { color:inherit; text-decoration:underline; }

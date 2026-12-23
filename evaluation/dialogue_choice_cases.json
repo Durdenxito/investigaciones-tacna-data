@@ -1,0 +1,1506 @@
+[
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Muestrame el de los 3 años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Muestrame el de los 3 años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Muestrame el de los 3 años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Muestrame el de los 3 años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Todos"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Todos"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Todos"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Todos"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Los tres"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Los tres"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Los tres"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Los tres"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Quiero los tres años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Quiero los tres años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Quiero los tres años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Quiero los tres años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Incluye los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Incluye los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Incluye los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Incluye los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Las tesis de todos esos años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Las tesis de todos esos años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Las tesis de todos esos años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Las tesis de todos esos años"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Todos los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Todos los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Todos los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Todos los años empatados"
+    ],
+    "expected_years": [
+      2015,
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Los dos primeros"
+    ],
+    "expected_years": [
+      2015,
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Los dos primeros"
+    ],
+    "expected_years": [
+      2015,
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Los dos primeros"
+    ],
+    "expected_years": [
+      2015,
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Los dos primeros"
+    ],
+    "expected_years": [
+      2015,
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Los dos últimos"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Los dos últimos"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Los dos últimos"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Los dos últimos"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "El más reciente"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, El más reciente"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces El más reciente"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: El más reciente"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "El más antiguo"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, El más antiguo"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces El más antiguo"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: El más antiguo"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "El primero"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, El primero"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces El primero"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: El primero"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "La segunda opción"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, La segunda opción"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces La segunda opción"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: La segunda opción"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Todos menos 2017"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Todos menos 2017"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Todos menos 2017"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Todos menos 2017"
+    ],
+    "expected_years": [
+      2015,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Excepto 2015"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Excepto 2015"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Excepto 2015"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Excepto 2015"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entre 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Entre 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Entre 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Entre 2015 y 2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "2015–2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, 2015–2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces 2015–2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: 2015–2019"
+    ],
+    "expected_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "No incluyas 2017"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, No incluyas 2017"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces No incluyas 2017"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: No incluyas 2017"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Los dos últimos años"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Los dos últimos años"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Los dos últimos años"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Los dos últimos años"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "El más reciente de los tres años"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, El más reciente de los tres años"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces El más reciente de los tres años"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: El más reciente de los tres años"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "El más antiguo de los 3 años"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, El más antiguo de los 3 años"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces El más antiguo de los 3 años"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: El más antiguo de los 3 años"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "La segunda de las tres opciones"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, La segunda de las tres opciones"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces La segunda de las tres opciones"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: La segunda de las tres opciones"
+    ],
+    "expected_years": [
+      2017
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "La última de las 3 opciones"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, La última de las 3 opciones"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces La última de las 3 opciones"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: La última de las 3 opciones"
+    ],
+    "expected_years": [
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "El primer año de los tres"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, El primer año de los tres"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces El primer año de los tres"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: El primer año de los tres"
+    ],
+    "expected_years": [
+      2015
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Los dos más recientes"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Los dos más recientes"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Los dos más recientes"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Los dos más recientes"
+    ],
+    "expected_years": [
+      2017,
+      2019
+    ]
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Muéstrame dos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Muéstrame dos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Muéstrame dos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Muéstrame dos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "No todos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, No todos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces No todos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: No todos"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Ninguno"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Ninguno"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Ninguno"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Ninguno"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "No sé cuál elegir"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, No sé cuál elegir"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces No sé cuál elegir"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: No sé cuál elegir"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "2015 y 2025"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, 2015 y 2025"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces 2015 y 2025"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: 2015 y 2025"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "los cuatro años"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, los cuatro años"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces los cuatro años"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: los cuatro años"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Que significan las opciones"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Por favor, Que significan las opciones"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Entonces Que significan las opciones"
+    ],
+    "expected_years": null
+  },
+  {
+    "turns": [
+      "Quiero buscar por tema",
+      "riego",
+      "El año con más publicaciones",
+      "Me interesa: Que significan las opciones"
+    ],
+    "expected_years": null
+  }
+]

@@ -1,0 +1,544 @@
+{"text": "todos", "intent": "all"}
+{"text": "Por favor, todos", "intent": "all"}
+{"text": "Entonces todos", "intent": "all"}
+{"text": "Está bien, todos", "intent": "all"}
+{"text": "todos los años", "intent": "all"}
+{"text": "Por favor, todos los años", "intent": "all"}
+{"text": "Entonces todos los años", "intent": "all"}
+{"text": "Está bien, todos los años", "intent": "all"}
+{"text": "los tres años", "intent": "all"}
+{"text": "Por favor, los tres años", "intent": "all"}
+{"text": "Entonces los tres años", "intent": "all"}
+{"text": "Está bien, los tres años", "intent": "all"}
+{"text": "los 3 años", "intent": "all"}
+{"text": "Por favor, los 3 años", "intent": "all"}
+{"text": "Entonces los 3 años", "intent": "all"}
+{"text": "Está bien, los 3 años", "intent": "all"}
+{"text": "los dos años", "intent": "all"}
+{"text": "Por favor, los dos años", "intent": "all"}
+{"text": "Entonces los dos años", "intent": "all"}
+{"text": "Está bien, los dos años", "intent": "all"}
+{"text": "ambos", "intent": "all"}
+{"text": "Por favor, ambos", "intent": "all"}
+{"text": "Entonces ambos", "intent": "all"}
+{"text": "Está bien, ambos", "intent": "all"}
+{"text": "ambos años", "intent": "all"}
+{"text": "Por favor, ambos años", "intent": "all"}
+{"text": "Entonces ambos años", "intent": "all"}
+{"text": "Está bien, ambos años", "intent": "all"}
+{"text": "los años empatados", "intent": "all"}
+{"text": "Por favor, los años empatados", "intent": "all"}
+{"text": "Entonces los años empatados", "intent": "all"}
+{"text": "Está bien, los años empatados", "intent": "all"}
+{"text": "todos los que empataron", "intent": "all"}
+{"text": "Por favor, todos los que empataron", "intent": "all"}
+{"text": "Entonces todos los que empataron", "intent": "all"}
+{"text": "Está bien, todos los que empataron", "intent": "all"}
+{"text": "incluye todos", "intent": "all"}
+{"text": "Por favor, incluye todos", "intent": "all"}
+{"text": "Entonces incluye todos", "intent": "all"}
+{"text": "Está bien, incluye todos", "intent": "all"}
+{"text": "quiero los tres", "intent": "all"}
+{"text": "Por favor, quiero los tres", "intent": "all"}
+{"text": "Entonces quiero los tres", "intent": "all"}
+{"text": "Está bien, quiero los tres", "intent": "all"}
+{"text": "muestra todos", "intent": "all"}
+{"text": "Por favor, muestra todos", "intent": "all"}
+{"text": "Entonces muestra todos", "intent": "all"}
+{"text": "Está bien, muestra todos", "intent": "all"}
+{"text": "muestra tesis de todos esos años", "intent": "all"}
+{"text": "Por favor, muestra tesis de todos esos años", "intent": "all"}
+{"text": "Entonces muestra tesis de todos esos años", "intent": "all"}
+{"text": "Está bien, muestra tesis de todos esos años", "intent": "all"}
+{"text": "de los tres", "intent": "all"}
+{"text": "Por favor, de los tres", "intent": "all"}
+{"text": "Entonces de los tres", "intent": "all"}
+{"text": "Está bien, de los tres", "intent": "all"}
+{"text": "los tres juntos", "intent": "all"}
+{"text": "Por favor, los tres juntos", "intent": "all"}
+{"text": "Entonces los tres juntos", "intent": "all"}
+{"text": "Está bien, los tres juntos", "intent": "all"}
+{"text": "los tres por favor", "intent": "all"}
+{"text": "Por favor, los tres por favor", "intent": "all"}
+{"text": "Entonces los tres por favor", "intent": "all"}
+{"text": "Está bien, los tres por favor", "intent": "all"}
+{"text": "todas las opciones", "intent": "all"}
+{"text": "Por favor, todas las opciones", "intent": "all"}
+{"text": "Entonces todas las opciones", "intent": "all"}
+{"text": "Está bien, todas las opciones", "intent": "all"}
+{"text": "cualquiera de esos años pero todos", "intent": "all"}
+{"text": "Por favor, cualquiera de esos años pero todos", "intent": "all"}
+{"text": "Entonces cualquiera de esos años pero todos", "intent": "all"}
+{"text": "Está bien, cualquiera de esos años pero todos", "intent": "all"}
+{"text": "sin escoger solo uno", "intent": "all"}
+{"text": "Por favor, sin escoger solo uno", "intent": "all"}
+{"text": "Entonces sin escoger solo uno", "intent": "all"}
+{"text": "Está bien, sin escoger solo uno", "intent": "all"}
+{"text": "incluye los años que tienen el mismo máximo", "intent": "all"}
+{"text": "Por favor, incluye los años que tienen el mismo máximo", "intent": "all"}
+{"text": "Entonces incluye los años que tienen el mismo máximo", "intent": "all"}
+{"text": "Está bien, incluye los años que tienen el mismo máximo", "intent": "all"}
+{"text": "Muéstrame las tesis de todos los años", "intent": "all"}
+{"text": "Por favor, Muéstrame las tesis de todos los años", "intent": "all"}
+{"text": "Entonces Muéstrame las tesis de todos los años", "intent": "all"}
+{"text": "Está bien, Muéstrame las tesis de todos los años", "intent": "all"}
+{"text": "Muéstrame las tesis de los tres años", "intent": "all"}
+{"text": "Por favor, Muéstrame las tesis de los tres años", "intent": "all"}
+{"text": "Entonces Muéstrame las tesis de los tres años", "intent": "all"}
+{"text": "Está bien, Muéstrame las tesis de los tres años", "intent": "all"}
+{"text": "Muéstrame las tesis de los 3 años", "intent": "all"}
+{"text": "Por favor, Muéstrame las tesis de los 3 años", "intent": "all"}
+{"text": "Entonces Muéstrame las tesis de los 3 años", "intent": "all"}
+{"text": "Está bien, Muéstrame las tesis de los 3 años", "intent": "all"}
+{"text": "Muéstrame las tesis de ambos años", "intent": "all"}
+{"text": "Por favor, Muéstrame las tesis de ambos años", "intent": "all"}
+{"text": "Entonces Muéstrame las tesis de ambos años", "intent": "all"}
+{"text": "Está bien, Muéstrame las tesis de ambos años", "intent": "all"}
+{"text": "Muéstrame las tesis de los dos años", "intent": "all"}
+{"text": "Por favor, Muéstrame las tesis de los dos años", "intent": "all"}
+{"text": "Entonces Muéstrame las tesis de los dos años", "intent": "all"}
+{"text": "Está bien, Muéstrame las tesis de los dos años", "intent": "all"}
+{"text": "Muéstrame las tesis de los años empatados", "intent": "all"}
+{"text": "Por favor, Muéstrame las tesis de los años empatados", "intent": "all"}
+{"text": "Entonces Muéstrame las tesis de los años empatados", "intent": "all"}
+{"text": "Está bien, Muéstrame las tesis de los años empatados", "intent": "all"}
+{"text": "Quiero consultar los trabajos de todos los años", "intent": "all"}
+{"text": "Por favor, Quiero consultar los trabajos de todos los años", "intent": "all"}
+{"text": "Entonces Quiero consultar los trabajos de todos los años", "intent": "all"}
+{"text": "Está bien, Quiero consultar los trabajos de todos los años", "intent": "all"}
+{"text": "Quiero consultar los trabajos de los tres años", "intent": "all"}
+{"text": "Por favor, Quiero consultar los trabajos de los tres años", "intent": "all"}
+{"text": "Entonces Quiero consultar los trabajos de los tres años", "intent": "all"}
+{"text": "Está bien, Quiero consultar los trabajos de los tres años", "intent": "all"}
+{"text": "Quiero consultar los trabajos de los 3 años", "intent": "all"}
+{"text": "Por favor, Quiero consultar los trabajos de los 3 años", "intent": "all"}
+{"text": "Entonces Quiero consultar los trabajos de los 3 años", "intent": "all"}
+{"text": "Está bien, Quiero consultar los trabajos de los 3 años", "intent": "all"}
+{"text": "Quiero consultar los trabajos de ambos años", "intent": "all"}
+{"text": "Por favor, Quiero consultar los trabajos de ambos años", "intent": "all"}
+{"text": "Entonces Quiero consultar los trabajos de ambos años", "intent": "all"}
+{"text": "Está bien, Quiero consultar los trabajos de ambos años", "intent": "all"}
+{"text": "Quiero consultar los trabajos de los dos años", "intent": "all"}
+{"text": "Por favor, Quiero consultar los trabajos de los dos años", "intent": "all"}
+{"text": "Entonces Quiero consultar los trabajos de los dos años", "intent": "all"}
+{"text": "Está bien, Quiero consultar los trabajos de los dos años", "intent": "all"}
+{"text": "Quiero consultar los trabajos de los años empatados", "intent": "all"}
+{"text": "Por favor, Quiero consultar los trabajos de los años empatados", "intent": "all"}
+{"text": "Entonces Quiero consultar los trabajos de los años empatados", "intent": "all"}
+{"text": "Está bien, Quiero consultar los trabajos de los años empatados", "intent": "all"}
+{"text": "Me interesan los resultados de todos los años", "intent": "all"}
+{"text": "Por favor, Me interesan los resultados de todos los años", "intent": "all"}
+{"text": "Entonces Me interesan los resultados de todos los años", "intent": "all"}
+{"text": "Está bien, Me interesan los resultados de todos los años", "intent": "all"}
+{"text": "Me interesan los resultados de los tres años", "intent": "all"}
+{"text": "Por favor, Me interesan los resultados de los tres años", "intent": "all"}
+{"text": "Entonces Me interesan los resultados de los tres años", "intent": "all"}
+{"text": "Está bien, Me interesan los resultados de los tres años", "intent": "all"}
+{"text": "Me interesan los resultados de los 3 años", "intent": "all"}
+{"text": "Por favor, Me interesan los resultados de los 3 años", "intent": "all"}
+{"text": "Entonces Me interesan los resultados de los 3 años", "intent": "all"}
+{"text": "Está bien, Me interesan los resultados de los 3 años", "intent": "all"}
+{"text": "Me interesan los resultados de ambos años", "intent": "all"}
+{"text": "Por favor, Me interesan los resultados de ambos años", "intent": "all"}
+{"text": "Entonces Me interesan los resultados de ambos años", "intent": "all"}
+{"text": "Está bien, Me interesan los resultados de ambos años", "intent": "all"}
+{"text": "Me interesan los resultados de los dos años", "intent": "all"}
+{"text": "Por favor, Me interesan los resultados de los dos años", "intent": "all"}
+{"text": "Entonces Me interesan los resultados de los dos años", "intent": "all"}
+{"text": "Está bien, Me interesan los resultados de los dos años", "intent": "all"}
+{"text": "Me interesan los resultados de los años empatados", "intent": "all"}
+{"text": "Por favor, Me interesan los resultados de los años empatados", "intent": "all"}
+{"text": "Entonces Me interesan los resultados de los años empatados", "intent": "all"}
+{"text": "Está bien, Me interesan los resultados de los años empatados", "intent": "all"}
+{"text": "Dame investigaciones de todos los años", "intent": "all"}
+{"text": "Por favor, Dame investigaciones de todos los años", "intent": "all"}
+{"text": "Entonces Dame investigaciones de todos los años", "intent": "all"}
+{"text": "Está bien, Dame investigaciones de todos los años", "intent": "all"}
+{"text": "Dame investigaciones de los tres años", "intent": "all"}
+{"text": "Por favor, Dame investigaciones de los tres años", "intent": "all"}
+{"text": "Entonces Dame investigaciones de los tres años", "intent": "all"}
+{"text": "Está bien, Dame investigaciones de los tres años", "intent": "all"}
+{"text": "Dame investigaciones de los 3 años", "intent": "all"}
+{"text": "Por favor, Dame investigaciones de los 3 años", "intent": "all"}
+{"text": "Entonces Dame investigaciones de los 3 años", "intent": "all"}
+{"text": "Está bien, Dame investigaciones de los 3 años", "intent": "all"}
+{"text": "Dame investigaciones de ambos años", "intent": "all"}
+{"text": "Por favor, Dame investigaciones de ambos años", "intent": "all"}
+{"text": "Entonces Dame investigaciones de ambos años", "intent": "all"}
+{"text": "Está bien, Dame investigaciones de ambos años", "intent": "all"}
+{"text": "Dame investigaciones de los dos años", "intent": "all"}
+{"text": "Por favor, Dame investigaciones de los dos años", "intent": "all"}
+{"text": "Entonces Dame investigaciones de los dos años", "intent": "all"}
+{"text": "Está bien, Dame investigaciones de los dos años", "intent": "all"}
+{"text": "Dame investigaciones de los años empatados", "intent": "all"}
+{"text": "Por favor, Dame investigaciones de los años empatados", "intent": "all"}
+{"text": "Entonces Dame investigaciones de los años empatados", "intent": "all"}
+{"text": "Está bien, Dame investigaciones de los años empatados", "intent": "all"}
+{"text": "Puedes mostrar tesis de todos los años", "intent": "all"}
+{"text": "Por favor, Puedes mostrar tesis de todos los años", "intent": "all"}
+{"text": "Entonces Puedes mostrar tesis de todos los años", "intent": "all"}
+{"text": "Está bien, Puedes mostrar tesis de todos los años", "intent": "all"}
+{"text": "Puedes mostrar tesis de los tres años", "intent": "all"}
+{"text": "Por favor, Puedes mostrar tesis de los tres años", "intent": "all"}
+{"text": "Entonces Puedes mostrar tesis de los tres años", "intent": "all"}
+{"text": "Está bien, Puedes mostrar tesis de los tres años", "intent": "all"}
+{"text": "Puedes mostrar tesis de los 3 años", "intent": "all"}
+{"text": "Por favor, Puedes mostrar tesis de los 3 años", "intent": "all"}
+{"text": "Entonces Puedes mostrar tesis de los 3 años", "intent": "all"}
+{"text": "Está bien, Puedes mostrar tesis de los 3 años", "intent": "all"}
+{"text": "Puedes mostrar tesis de ambos años", "intent": "all"}
+{"text": "Por favor, Puedes mostrar tesis de ambos años", "intent": "all"}
+{"text": "Entonces Puedes mostrar tesis de ambos años", "intent": "all"}
+{"text": "Está bien, Puedes mostrar tesis de ambos años", "intent": "all"}
+{"text": "Puedes mostrar tesis de los dos años", "intent": "all"}
+{"text": "Por favor, Puedes mostrar tesis de los dos años", "intent": "all"}
+{"text": "Entonces Puedes mostrar tesis de los dos años", "intent": "all"}
+{"text": "Está bien, Puedes mostrar tesis de los dos años", "intent": "all"}
+{"text": "Puedes mostrar tesis de los años empatados", "intent": "all"}
+{"text": "Por favor, Puedes mostrar tesis de los años empatados", "intent": "all"}
+{"text": "Entonces Puedes mostrar tesis de los años empatados", "intent": "all"}
+{"text": "Está bien, Puedes mostrar tesis de los años empatados", "intent": "all"}
+{"text": "el más reciente", "intent": "latest"}
+{"text": "Por favor, el más reciente", "intent": "latest"}
+{"text": "Entonces el más reciente", "intent": "latest"}
+{"text": "Está bien, el más reciente", "intent": "latest"}
+{"text": "el último año", "intent": "latest"}
+{"text": "Por favor, el último año", "intent": "latest"}
+{"text": "Entonces el último año", "intent": "latest"}
+{"text": "Está bien, el último año", "intent": "latest"}
+{"text": "el año más nuevo", "intent": "latest"}
+{"text": "Por favor, el año más nuevo", "intent": "latest"}
+{"text": "Entonces el año más nuevo", "intent": "latest"}
+{"text": "Está bien, el año más nuevo", "intent": "latest"}
+{"text": "el más actual", "intent": "latest"}
+{"text": "Por favor, el más actual", "intent": "latest"}
+{"text": "Entonces el más actual", "intent": "latest"}
+{"text": "Está bien, el más actual", "intent": "latest"}
+{"text": "el mayor de esos años", "intent": "latest"}
+{"text": "Por favor, el mayor de esos años", "intent": "latest"}
+{"text": "Entonces el mayor de esos años", "intent": "latest"}
+{"text": "Está bien, el mayor de esos años", "intent": "latest"}
+{"text": "quiero el año reciente", "intent": "latest"}
+{"text": "Por favor, quiero el año reciente", "intent": "latest"}
+{"text": "Entonces quiero el año reciente", "intent": "latest"}
+{"text": "Está bien, quiero el año reciente", "intent": "latest"}
+{"text": "el de fecha más reciente", "intent": "latest"}
+{"text": "Por favor, el de fecha más reciente", "intent": "latest"}
+{"text": "Entonces el de fecha más reciente", "intent": "latest"}
+{"text": "Está bien, el de fecha más reciente", "intent": "latest"}
+{"text": "elige el último", "intent": "latest"}
+{"text": "Por favor, elige el último", "intent": "latest"}
+{"text": "Entonces elige el último", "intent": "latest"}
+{"text": "Está bien, elige el último", "intent": "latest"}
+{"text": "muéstrame el más nuevo", "intent": "latest"}
+{"text": "Por favor, muéstrame el más nuevo", "intent": "latest"}
+{"text": "Entonces muéstrame el más nuevo", "intent": "latest"}
+{"text": "Está bien, muéstrame el más nuevo", "intent": "latest"}
+{"text": "prefiero el último año", "intent": "latest"}
+{"text": "Por favor, prefiero el último año", "intent": "latest"}
+{"text": "Entonces prefiero el último año", "intent": "latest"}
+{"text": "Está bien, prefiero el último año", "intent": "latest"}
+{"text": "del más reciente de los empatados", "intent": "latest"}
+{"text": "Por favor, del más reciente de los empatados", "intent": "latest"}
+{"text": "Entonces del más reciente de los empatados", "intent": "latest"}
+{"text": "Está bien, del más reciente de los empatados", "intent": "latest"}
+{"text": "solo el último", "intent": "latest"}
+{"text": "Por favor, solo el último", "intent": "latest"}
+{"text": "Entonces solo el último", "intent": "latest"}
+{"text": "Está bien, solo el último", "intent": "latest"}
+{"text": "Muéstrame las tesis de el año más reciente", "intent": "latest"}
+{"text": "Por favor, Muéstrame las tesis de el año más reciente", "intent": "latest"}
+{"text": "Entonces Muéstrame las tesis de el año más reciente", "intent": "latest"}
+{"text": "Está bien, Muéstrame las tesis de el año más reciente", "intent": "latest"}
+{"text": "Muéstrame las tesis de el último año", "intent": "latest"}
+{"text": "Por favor, Muéstrame las tesis de el último año", "intent": "latest"}
+{"text": "Entonces Muéstrame las tesis de el último año", "intent": "latest"}
+{"text": "Está bien, Muéstrame las tesis de el último año", "intent": "latest"}
+{"text": "Muéstrame las tesis de el año más nuevo", "intent": "latest"}
+{"text": "Por favor, Muéstrame las tesis de el año más nuevo", "intent": "latest"}
+{"text": "Entonces Muéstrame las tesis de el año más nuevo", "intent": "latest"}
+{"text": "Está bien, Muéstrame las tesis de el año más nuevo", "intent": "latest"}
+{"text": "Quiero consultar los trabajos de el año más reciente", "intent": "latest"}
+{"text": "Por favor, Quiero consultar los trabajos de el año más reciente", "intent": "latest"}
+{"text": "Entonces Quiero consultar los trabajos de el año más reciente", "intent": "latest"}
+{"text": "Está bien, Quiero consultar los trabajos de el año más reciente", "intent": "latest"}
+{"text": "Quiero consultar los trabajos de el último año", "intent": "latest"}
+{"text": "Por favor, Quiero consultar los trabajos de el último año", "intent": "latest"}
+{"text": "Entonces Quiero consultar los trabajos de el último año", "intent": "latest"}
+{"text": "Está bien, Quiero consultar los trabajos de el último año", "intent": "latest"}
+{"text": "Quiero consultar los trabajos de el año más nuevo", "intent": "latest"}
+{"text": "Por favor, Quiero consultar los trabajos de el año más nuevo", "intent": "latest"}
+{"text": "Entonces Quiero consultar los trabajos de el año más nuevo", "intent": "latest"}
+{"text": "Está bien, Quiero consultar los trabajos de el año más nuevo", "intent": "latest"}
+{"text": "Me interesan los resultados de el año más reciente", "intent": "latest"}
+{"text": "Por favor, Me interesan los resultados de el año más reciente", "intent": "latest"}
+{"text": "Entonces Me interesan los resultados de el año más reciente", "intent": "latest"}
+{"text": "Está bien, Me interesan los resultados de el año más reciente", "intent": "latest"}
+{"text": "Me interesan los resultados de el último año", "intent": "latest"}
+{"text": "Por favor, Me interesan los resultados de el último año", "intent": "latest"}
+{"text": "Entonces Me interesan los resultados de el último año", "intent": "latest"}
+{"text": "Está bien, Me interesan los resultados de el último año", "intent": "latest"}
+{"text": "Me interesan los resultados de el año más nuevo", "intent": "latest"}
+{"text": "Por favor, Me interesan los resultados de el año más nuevo", "intent": "latest"}
+{"text": "Entonces Me interesan los resultados de el año más nuevo", "intent": "latest"}
+{"text": "Está bien, Me interesan los resultados de el año más nuevo", "intent": "latest"}
+{"text": "Dame investigaciones de el año más reciente", "intent": "latest"}
+{"text": "Por favor, Dame investigaciones de el año más reciente", "intent": "latest"}
+{"text": "Entonces Dame investigaciones de el año más reciente", "intent": "latest"}
+{"text": "Está bien, Dame investigaciones de el año más reciente", "intent": "latest"}
+{"text": "Dame investigaciones de el último año", "intent": "latest"}
+{"text": "Por favor, Dame investigaciones de el último año", "intent": "latest"}
+{"text": "Entonces Dame investigaciones de el último año", "intent": "latest"}
+{"text": "Está bien, Dame investigaciones de el último año", "intent": "latest"}
+{"text": "Dame investigaciones de el año más nuevo", "intent": "latest"}
+{"text": "Por favor, Dame investigaciones de el año más nuevo", "intent": "latest"}
+{"text": "Entonces Dame investigaciones de el año más nuevo", "intent": "latest"}
+{"text": "Está bien, Dame investigaciones de el año más nuevo", "intent": "latest"}
+{"text": "Puedes mostrar tesis de el año más reciente", "intent": "latest"}
+{"text": "Por favor, Puedes mostrar tesis de el año más reciente", "intent": "latest"}
+{"text": "Entonces Puedes mostrar tesis de el año más reciente", "intent": "latest"}
+{"text": "Está bien, Puedes mostrar tesis de el año más reciente", "intent": "latest"}
+{"text": "Puedes mostrar tesis de el último año", "intent": "latest"}
+{"text": "Por favor, Puedes mostrar tesis de el último año", "intent": "latest"}
+{"text": "Entonces Puedes mostrar tesis de el último año", "intent": "latest"}
+{"text": "Está bien, Puedes mostrar tesis de el último año", "intent": "latest"}
+{"text": "Puedes mostrar tesis de el año más nuevo", "intent": "latest"}
+{"text": "Por favor, Puedes mostrar tesis de el año más nuevo", "intent": "latest"}
+{"text": "Entonces Puedes mostrar tesis de el año más nuevo", "intent": "latest"}
+{"text": "Está bien, Puedes mostrar tesis de el año más nuevo", "intent": "latest"}
+{"text": "el más antiguo", "intent": "earliest"}
+{"text": "Por favor, el más antiguo", "intent": "earliest"}
+{"text": "Entonces el más antiguo", "intent": "earliest"}
+{"text": "Está bien, el más antiguo", "intent": "earliest"}
+{"text": "el primer año", "intent": "earliest"}
+{"text": "Por favor, el primer año", "intent": "earliest"}
+{"text": "Entonces el primer año", "intent": "earliest"}
+{"text": "Está bien, el primer año", "intent": "earliest"}
+{"text": "el año más viejo", "intent": "earliest"}
+{"text": "Por favor, el año más viejo", "intent": "earliest"}
+{"text": "Entonces el año más viejo", "intent": "earliest"}
+{"text": "Está bien, el año más viejo", "intent": "earliest"}
+{"text": "el más temprano", "intent": "earliest"}
+{"text": "Por favor, el más temprano", "intent": "earliest"}
+{"text": "Entonces el más temprano", "intent": "earliest"}
+{"text": "Está bien, el más temprano", "intent": "earliest"}
+{"text": "el menor de esos años", "intent": "earliest"}
+{"text": "Por favor, el menor de esos años", "intent": "earliest"}
+{"text": "Entonces el menor de esos años", "intent": "earliest"}
+{"text": "Está bien, el menor de esos años", "intent": "earliest"}
+{"text": "el de fecha más antigua", "intent": "earliest"}
+{"text": "Por favor, el de fecha más antigua", "intent": "earliest"}
+{"text": "Entonces el de fecha más antigua", "intent": "earliest"}
+{"text": "Está bien, el de fecha más antigua", "intent": "earliest"}
+{"text": "quiero el primero", "intent": "earliest"}
+{"text": "Por favor, quiero el primero", "intent": "earliest"}
+{"text": "Entonces quiero el primero", "intent": "earliest"}
+{"text": "Está bien, quiero el primero", "intent": "earliest"}
+{"text": "elige el primer año", "intent": "earliest"}
+{"text": "Por favor, elige el primer año", "intent": "earliest"}
+{"text": "Entonces elige el primer año", "intent": "earliest"}
+{"text": "Está bien, elige el primer año", "intent": "earliest"}
+{"text": "prefiero el más antiguo", "intent": "earliest"}
+{"text": "Por favor, prefiero el más antiguo", "intent": "earliest"}
+{"text": "Entonces prefiero el más antiguo", "intent": "earliest"}
+{"text": "Está bien, prefiero el más antiguo", "intent": "earliest"}
+{"text": "solo el primero", "intent": "earliest"}
+{"text": "Por favor, solo el primero", "intent": "earliest"}
+{"text": "Entonces solo el primero", "intent": "earliest"}
+{"text": "Está bien, solo el primero", "intent": "earliest"}
+{"text": "el primero de los empatados", "intent": "earliest"}
+{"text": "Por favor, el primero de los empatados", "intent": "earliest"}
+{"text": "Entonces el primero de los empatados", "intent": "earliest"}
+{"text": "Está bien, el primero de los empatados", "intent": "earliest"}
+{"text": "el de menor fecha", "intent": "earliest"}
+{"text": "Por favor, el de menor fecha", "intent": "earliest"}
+{"text": "Entonces el de menor fecha", "intent": "earliest"}
+{"text": "Está bien, el de menor fecha", "intent": "earliest"}
+{"text": "Muéstrame las tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Por favor, Muéstrame las tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Entonces Muéstrame las tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Está bien, Muéstrame las tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Muéstrame las tesis de el primer año", "intent": "earliest"}
+{"text": "Por favor, Muéstrame las tesis de el primer año", "intent": "earliest"}
+{"text": "Entonces Muéstrame las tesis de el primer año", "intent": "earliest"}
+{"text": "Está bien, Muéstrame las tesis de el primer año", "intent": "earliest"}
+{"text": "Muéstrame las tesis de el año más viejo", "intent": "earliest"}
+{"text": "Por favor, Muéstrame las tesis de el año más viejo", "intent": "earliest"}
+{"text": "Entonces Muéstrame las tesis de el año más viejo", "intent": "earliest"}
+{"text": "Está bien, Muéstrame las tesis de el año más viejo", "intent": "earliest"}
+{"text": "Quiero consultar los trabajos de el año más antiguo", "intent": "earliest"}
+{"text": "Por favor, Quiero consultar los trabajos de el año más antiguo", "intent": "earliest"}
+{"text": "Entonces Quiero consultar los trabajos de el año más antiguo", "intent": "earliest"}
+{"text": "Está bien, Quiero consultar los trabajos de el año más antiguo", "intent": "earliest"}
+{"text": "Quiero consultar los trabajos de el primer año", "intent": "earliest"}
+{"text": "Por favor, Quiero consultar los trabajos de el primer año", "intent": "earliest"}
+{"text": "Entonces Quiero consultar los trabajos de el primer año", "intent": "earliest"}
+{"text": "Está bien, Quiero consultar los trabajos de el primer año", "intent": "earliest"}
+{"text": "Quiero consultar los trabajos de el año más viejo", "intent": "earliest"}
+{"text": "Por favor, Quiero consultar los trabajos de el año más viejo", "intent": "earliest"}
+{"text": "Entonces Quiero consultar los trabajos de el año más viejo", "intent": "earliest"}
+{"text": "Está bien, Quiero consultar los trabajos de el año más viejo", "intent": "earliest"}
+{"text": "Me interesan los resultados de el año más antiguo", "intent": "earliest"}
+{"text": "Por favor, Me interesan los resultados de el año más antiguo", "intent": "earliest"}
+{"text": "Entonces Me interesan los resultados de el año más antiguo", "intent": "earliest"}
+{"text": "Está bien, Me interesan los resultados de el año más antiguo", "intent": "earliest"}
+{"text": "Me interesan los resultados de el primer año", "intent": "earliest"}
+{"text": "Por favor, Me interesan los resultados de el primer año", "intent": "earliest"}
+{"text": "Entonces Me interesan los resultados de el primer año", "intent": "earliest"}
+{"text": "Está bien, Me interesan los resultados de el primer año", "intent": "earliest"}
+{"text": "Me interesan los resultados de el año más viejo", "intent": "earliest"}
+{"text": "Por favor, Me interesan los resultados de el año más viejo", "intent": "earliest"}
+{"text": "Entonces Me interesan los resultados de el año más viejo", "intent": "earliest"}
+{"text": "Está bien, Me interesan los resultados de el año más viejo", "intent": "earliest"}
+{"text": "Dame investigaciones de el año más antiguo", "intent": "earliest"}
+{"text": "Por favor, Dame investigaciones de el año más antiguo", "intent": "earliest"}
+{"text": "Entonces Dame investigaciones de el año más antiguo", "intent": "earliest"}
+{"text": "Está bien, Dame investigaciones de el año más antiguo", "intent": "earliest"}
+{"text": "Dame investigaciones de el primer año", "intent": "earliest"}
+{"text": "Por favor, Dame investigaciones de el primer año", "intent": "earliest"}
+{"text": "Entonces Dame investigaciones de el primer año", "intent": "earliest"}
+{"text": "Está bien, Dame investigaciones de el primer año", "intent": "earliest"}
+{"text": "Dame investigaciones de el año más viejo", "intent": "earliest"}
+{"text": "Por favor, Dame investigaciones de el año más viejo", "intent": "earliest"}
+{"text": "Entonces Dame investigaciones de el año más viejo", "intent": "earliest"}
+{"text": "Está bien, Dame investigaciones de el año más viejo", "intent": "earliest"}
+{"text": "Puedes mostrar tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Por favor, Puedes mostrar tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Entonces Puedes mostrar tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Está bien, Puedes mostrar tesis de el año más antiguo", "intent": "earliest"}
+{"text": "Puedes mostrar tesis de el primer año", "intent": "earliest"}
+{"text": "Por favor, Puedes mostrar tesis de el primer año", "intent": "earliest"}
+{"text": "Entonces Puedes mostrar tesis de el primer año", "intent": "earliest"}
+{"text": "Está bien, Puedes mostrar tesis de el primer año", "intent": "earliest"}
+{"text": "Puedes mostrar tesis de el año más viejo", "intent": "earliest"}
+{"text": "Por favor, Puedes mostrar tesis de el año más viejo", "intent": "earliest"}
+{"text": "Entonces Puedes mostrar tesis de el año más viejo", "intent": "earliest"}
+{"text": "Está bien, Puedes mostrar tesis de el año más viejo", "intent": "earliest"}
+{"text": "quiero cambiar de tema", "intent": "other"}
+{"text": "Por favor, quiero cambiar de tema", "intent": "other"}
+{"text": "Entonces quiero cambiar de tema", "intent": "other"}
+{"text": "Está bien, quiero cambiar de tema", "intent": "other"}
+{"text": "busco odontología", "intent": "other"}
+{"text": "Por favor, busco odontología", "intent": "other"}
+{"text": "Entonces busco odontología", "intent": "other"}
+{"text": "Está bien, busco odontología", "intent": "other"}
+{"text": "qué significa eso", "intent": "other"}
+{"text": "Por favor, qué significa eso", "intent": "other"}
+{"text": "Entonces qué significa eso", "intent": "other"}
+{"text": "Está bien, qué significa eso", "intent": "other"}
+{"text": "por qué hay empate", "intent": "other"}
+{"text": "Por favor, por qué hay empate", "intent": "other"}
+{"text": "Entonces por qué hay empate", "intent": "other"}
+{"text": "Está bien, por qué hay empate", "intent": "other"}
+{"text": "no entendí la pregunta", "intent": "other"}
+{"text": "Por favor, no entendí la pregunta", "intent": "other"}
+{"text": "Entonces no entendí la pregunta", "intent": "other"}
+{"text": "Está bien, no entendí la pregunta", "intent": "other"}
+{"text": "prefiero otra carrera", "intent": "other"}
+{"text": "Por favor, prefiero otra carrera", "intent": "other"}
+{"text": "Entonces prefiero otra carrera", "intent": "other"}
+{"text": "Está bien, prefiero otra carrera", "intent": "other"}
+{"text": "no quiero esos años", "intent": "other"}
+{"text": "Por favor, no quiero esos años", "intent": "other"}
+{"text": "Entonces no quiero esos años", "intent": "other"}
+{"text": "Está bien, no quiero esos años", "intent": "other"}
+{"text": "ninguno", "intent": "other"}
+{"text": "Por favor, ninguno", "intent": "other"}
+{"text": "Entonces ninguno", "intent": "other"}
+{"text": "Está bien, ninguno", "intent": "other"}
+{"text": "busca otra cosa", "intent": "other"}
+{"text": "Por favor, busca otra cosa", "intent": "other"}
+{"text": "Entonces busca otra cosa", "intent": "other"}
+{"text": "Está bien, busca otra cosa", "intent": "other"}
+{"text": "muéstrame software", "intent": "other"}
+{"text": "Por favor, muéstrame software", "intent": "other"}
+{"text": "Entonces muéstrame software", "intent": "other"}
+{"text": "Está bien, muéstrame software", "intent": "other"}
+{"text": "cuántos resultados hay", "intent": "other"}
+{"text": "Por favor, cuántos resultados hay", "intent": "other"}
+{"text": "Entonces cuántos resultados hay", "intent": "other"}
+{"text": "Está bien, cuántos resultados hay", "intent": "other"}
+{"text": "quiero filtrar por universidad", "intent": "other"}
+{"text": "Por favor, quiero filtrar por universidad", "intent": "other"}
+{"text": "Entonces quiero filtrar por universidad", "intent": "other"}
+{"text": "Está bien, quiero filtrar por universidad", "intent": "other"}
+{"text": "no todos", "intent": "other"}
+{"text": "Por favor, no todos", "intent": "other"}
+{"text": "Entonces no todos", "intent": "other"}
+{"text": "Está bien, no todos", "intent": "other"}
+{"text": "no ambos", "intent": "other"}
+{"text": "Por favor, no ambos", "intent": "other"}
+{"text": "Entonces no ambos", "intent": "other"}
+{"text": "Está bien, no ambos", "intent": "other"}
+{"text": "solo tesis aplicadas", "intent": "other"}
+{"text": "Por favor, solo tesis aplicadas", "intent": "other"}
+{"text": "Entonces solo tesis aplicadas", "intent": "other"}
+{"text": "Está bien, solo tesis aplicadas", "intent": "other"}
+{"text": "sin medicina", "intent": "other"}
+{"text": "Por favor, sin medicina", "intent": "other"}
+{"text": "Entonces sin medicina", "intent": "other"}
+{"text": "Está bien, sin medicina", "intent": "other"}
+{"text": "cambia el intervalo", "intent": "other"}
+{"text": "Por favor, cambia el intervalo", "intent": "other"}
+{"text": "Entonces cambia el intervalo", "intent": "other"}
+{"text": "Está bien, cambia el intervalo", "intent": "other"}
+{"text": "ahora quiero Ingeniería Civil", "intent": "other"}
+{"text": "Por favor, ahora quiero Ingeniería Civil", "intent": "other"}
+{"text": "Entonces ahora quiero Ingeniería Civil", "intent": "other"}
+{"text": "Está bien, ahora quiero Ingeniería Civil", "intent": "other"}
+{"text": "no el último", "intent": "other"}
+{"text": "Por favor, no el último", "intent": "other"}
+{"text": "Entonces no el último", "intent": "other"}
+{"text": "Está bien, no el último", "intent": "other"}
+{"text": "no el primero", "intent": "other"}
+{"text": "Por favor, no el primero", "intent": "other"}
+{"text": "Entonces no el primero", "intent": "other"}
+{"text": "Está bien, no el primero", "intent": "other"}
+{"text": "entre 2020 y 2024", "intent": "other"}
+{"text": "Por favor, entre 2020 y 2024", "intent": "other"}
+{"text": "Entonces entre 2020 y 2024", "intent": "other"}
+{"text": "Está bien, entre 2020 y 2024", "intent": "other"}
+{"text": "quiero ver los resúmenes", "intent": "other"}
+{"text": "Por favor, quiero ver los resúmenes", "intent": "other"}
+{"text": "Entonces quiero ver los resúmenes", "intent": "other"}
+{"text": "Está bien, quiero ver los resúmenes", "intent": "other"}
+{"text": "No sé qué opción elegir", "intent": "other"}
+{"text": "Por favor, No sé qué opción elegir", "intent": "other"}
+{"text": "Entonces No sé qué opción elegir", "intent": "other"}
+{"text": "Está bien, No sé qué opción elegir", "intent": "other"}
+{"text": "Excluye una universidad", "intent": "other"}
+{"text": "Por favor, Excluye una universidad", "intent": "other"}
+{"text": "Entonces Excluye una universidad", "intent": "other"}
+{"text": "Está bien, Excluye una universidad", "intent": "other"}
+{"text": "Qué metodología emplearon", "intent": "other"}
+{"text": "Por favor, Qué metodología emplearon", "intent": "other"}
+{"text": "Entonces Qué metodología emplearon", "intent": "other"}
+{"text": "Está bien, Qué metodología emplearon", "intent": "other"}
+{"text": "Ninguno de los años indicados", "intent": "other"}
+{"text": "Por favor, Ninguno de los años indicados", "intent": "other"}
+{"text": "Entonces Ninguno de los años indicados", "intent": "other"}
+{"text": "Está bien, Ninguno de los años indicados", "intent": "other"}
+{"text": "No incluyas todas las opciones", "intent": "other"}
+{"text": "Por favor, No incluyas todas las opciones", "intent": "other"}
+{"text": "Entonces No incluyas todas las opciones", "intent": "other"}
+{"text": "Está bien, No incluyas todas las opciones", "intent": "other"}
+{"text": "Omite la primera opción", "intent": "other"}
+{"text": "Por favor, Omite la primera opción", "intent": "other"}
+{"text": "Entonces Omite la primera opción", "intent": "other"}
+{"text": "Está bien, Omite la primera opción", "intent": "other"}
+{"text": "No quiero consultar todos", "intent": "other"}
+{"text": "Por favor, No quiero consultar todos", "intent": "other"}
+{"text": "Entonces No quiero consultar todos", "intent": "other"}
+{"text": "Está bien, No quiero consultar todos", "intent": "other"}
+{"text": "Busca solo de una universidad", "intent": "other"}
+{"text": "Por favor, Busca solo de una universidad", "intent": "other"}
+{"text": "Entonces Busca solo de una universidad", "intent": "other"}
+{"text": "Está bien, Busca solo de una universidad", "intent": "other"}
+{"text": "Cómo seleccionaste los años", "intent": "other"}
+{"text": "Por favor, Cómo seleccionaste los años", "intent": "other"}
+{"text": "Entonces Cómo seleccionaste los años", "intent": "other"}
+{"text": "Está bien, Cómo seleccionaste los años", "intent": "other"}
+{"text": "Necesito más información para decidir", "intent": "other"}
+{"text": "Por favor, Necesito más información para decidir", "intent": "other"}
+{"text": "Entonces Necesito más información para decidir", "intent": "other"}
+{"text": "Está bien, Necesito más información para decidir", "intent": "other"}

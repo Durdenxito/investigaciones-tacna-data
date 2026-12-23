@@ -20,7 +20,7 @@ EXACT_FILTERS = {
 TEXT_FILTERS = {'faculty_contains': 'faculty', 'school_contains': 'school', 'program_contains': 'program'}
 YEAR_FILTERS = {'publication_from': ('publication_year', '>='), 'publication_to': ('publication_year', '<='),
                 'execution_from': ('execution_start_year', '>='), 'execution_to': ('execution_end_year', '<=')}
-FILTER_NAMES = set(EXACT_FILTERS) | set(TEXT_FILTERS) | set(YEAR_FILTERS) | {'record_ids'}
+FILTER_NAMES = set(EXACT_FILTERS) | set(TEXT_FILTERS) | set(YEAR_FILTERS) | {'record_ids','program_names','publication_years'}
 
 
 def validate_plan(plan):
@@ -41,6 +41,12 @@ def validate_plan(plan):
         if key in EXACT_FILTERS:
             if not isinstance(value, list) or not value or any(v not in EXACT_FILTERS[key] for v in value):
                 raise ValueError('Valores invalidos en ' + key)
+        elif key == 'publication_years':
+            if not isinstance(value,list) or not 1<=len(value)<=60 or any(type(v) is not int or not 1900<=v<=2100 for v in value):
+                raise ValueError('Años de publicación inválidos')
+        elif key == 'program_names':
+            if not isinstance(value,list) or not 1<=len(value)<=100 or any(not isinstance(v,str) or not 1<=len(v.strip())<=160 for v in value):
+                raise ValueError('Programas académicos inválidos')
         elif key == 'record_ids':
             if not isinstance(value, list) or not 1 <= len(value) <= 12 or any(
                     not isinstance(v, str) or not re.fullmatch(r'hdl:20\.500\.(?:12510|12969)/\d+', v) for v in value):
@@ -104,14 +110,22 @@ class ResearchQueryService:
     def __init__(self, store):
         self.store = store
 
-    def execute(self, plan):
+    def execute(self, plan, offset=0):
         validate_plan(plan)
+        if type(offset) is not int or not 0 <= offset <= 100000:
+            raise ValueError('Página no válida')
         clauses, values = [], []
         # Coverage and rates describe the metadata-filtered population, before an outcome/scope selection.
         selection_filters = {}
         for key, value in plan['filters'].items():
             if key in ('application_status', 'processing_status'):
                 selection_filters[key] = value
+            elif key == 'publication_years':
+                clauses.append('publication_year IN ('+', '.join('?' for _ in value)+')')
+                values.extend(value)
+            elif key == 'program_names':
+                clauses.append('normalized(program) IN ('+', '.join('?' for _ in value)+')')
+                values.extend(normalize(v) for v in value)
             elif key in EXACT_FILTERS or key == 'record_ids':
                 column = 'record_id' if key == 'record_ids' else key
                 clauses.append(column + ' IN (' + ','.join('?' for _ in value) + ')')
@@ -123,10 +137,12 @@ class ResearchQueryService:
             else:
                 clauses.append('instr(normalized(' + TEXT_FILTERS[key] + '), ?) > 0')
                 values.append(normalize(value))
-        terms = list(dict.fromkeys(re.findall(r'\w+', normalize(plan['text_query']))))[:20]
+        terms = meaningful_terms(plan['text_query'])
         if terms:
-            clauses.append('(' + ' OR '.join("instr(normalized(title || ' ' || COALESCE(abstract,'') || ' ' || COALESCE(subjects,'')), ?) > 0" for _ in terms) + ')')
+            clauses.append('(' + ' AND '.join("instr(normalized(title || ' ' || COALESCE(abstract,'') || ' ' || COALESCE(subjects,'')), ?) > 0" for _ in terms) + ')')
             values.extend(terms)
+        elif plan['text_query'].strip():
+            clauses.append('0')
         sql = 'SELECT * FROM research' + (' WHERE ' + ' AND '.join(clauses) if clauses else '')
         population = [dict(row) for row in self.store.connection.execute(sql, values)]
         selected = [row for row in population if (plan['scope'] == 'catalog' or row['application_status'] in APPLICATION_STATES)
@@ -143,7 +159,7 @@ class ResearchQueryService:
                                'selected_count': sum(row['record_id'] in selected_ids for row in rows)})
         selected.sort(key=lambda row: (-sum(normalize(row['title']).count(term) for term in terms),
                                        -(row['publication_year'] or 0), row['record_id']))
-        documents = [] if plan['intent'] in ('statistics', 'compare') else selected[:plan['limit']]
+        documents = [] if plan['intent'] in ('statistics', 'compare') else selected[offset:offset+plan['limit']]
         sources = {}
         for row in documents:
             proof = self.store.evidence(row['record_id'])
@@ -167,13 +183,20 @@ class ResearchQueryService:
         if any(key in plan['filters'] for key in ('purpose', 'approach', 'contribution')):
             warnings.append('Los filtros metodologicos excluyen registros sin esa etiqueta; la cobertura mostrada corresponde al subconjunto filtrado.')
         if terms:
-            warnings.append('Busqueda por palabras en titulo, resumen y materias; no es una revision exhaustiva del texto completo.')
+            warnings.append('La búsqueda exige todos los términos significativos en título, resumen o materias; omite conectores y no es una revision exhaustiva del texto completo.')
         if plan['intent'] not in ('statistics', 'compare') and len(selected) > len(documents):
             warnings.append(f'Los ejemplos cubren {len(documents)} de {len(selected)} coincidencias; las estadisticas usan toda la poblacion filtrada.')
         if documents and not sources:
             warnings.append('No se recuperaron citas verificables para los ejemplos; no se pueden justificar detalles del PDF.')
-        return {'plan': plan, 'updated_at': self.store.updated_at, 'statistics': stats, 'groups': groups,
+        return {'execution_coverage': {'documented':sum(bool(row['execution_start_year'] and row['execution_end_year']) for row in population), 'population':len(population)}, 'page':{'offset':offset,'limit':plan['limit'],'returned':len(documents),'has_more':offset+len(documents)<len(selected)}, 'plan': plan, 'updated_at': self.store.updated_at, 'statistics': stats, 'groups': groups,
                 'selected_count': len(selected), 'documents': [{key: row[key] for key in (
                     'record_id', 'title', 'university', 'publication_year', 'url', 'application_status',
                     'purpose', 'approach', 'contribution', 'categorization_status')} for row in documents],
-                'evidence': sources, 'warnings': warnings}
+                'search':{'mode':'all_meaningful_terms','terms':terms}, 'evidence': sources, 'warnings': warnings}
+
+
+SEARCH_STOPWORDS=set('a al algo alguna algunas alguno algunos ante aquel aquella aquellas aquellos aqui asi aun aunque bajo cada como con contra cual cuales cuando de del desde donde durante e el ella ellas ellos en entre era eran es esa esas ese esos esta estas este estos fue fueron ha han hasta hay la las le les lo los mas mediante mi mis muy nos o para pero por porque que quien quienes se segun ser si sobre su sus te tiene tienen todo todos toda todas tu tus un una unas unos y ya'.split())
+
+
+def meaningful_terms(value):
+    return list(dict.fromkeys(term for term in re.findall(r'\w+',normalize(value)) if term not in SEARCH_STOPWORDS))

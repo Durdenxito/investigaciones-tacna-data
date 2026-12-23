@@ -48,7 +48,7 @@ class ChatRuntime:
     def progress(self, phase):
         self.status['phase'] = phase
 
-    def ask(self, question, session_id=None):
+    def ask(self, question, session_id=None, direct_only=False):
         now = time.monotonic()
         for key in list(self.sessions):
             if now - self.sessions[key]['used'] > 1800:
@@ -62,7 +62,10 @@ class ChatRuntime:
         session['chat'].on_progress = self.progress
         session['used'] = now
         self.sessions.move_to_end(session_id)
-        answer = session['chat'].ask(question)
+        answer = session['chat'].try_direct(question) if direct_only else session['chat'].ask(question)
+        if answer is None:
+            # Preserve confirmed criteria when a model request returns to guided discovery.
+            return None
         return {'session_id': session_id, **answer}
 
     def shard(self, key):

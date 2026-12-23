@@ -4,10 +4,15 @@ import json
 import logging
 import os
 import re
+import time
 
 import requests
 
 from research_query_service import ResearchQueryService
+from research_direct_statistics import interpret, clean, academic_request
+from copy import deepcopy
+from research_guided_discovery import guided_request, question_for
+from research_academic_facets import begin_specialties
 from research_data_store import normalize
 from research_chat_policy import (GENERAL_ANSWERS, OUTSIDE_CONTEXT, UNSUPPORTED, REJECTED,
                                   blocked_request, route_schema, validate_route, text_reply)
@@ -45,7 +50,7 @@ soluciones o aportes; esas comparaciones requieren citas del PDF.
 Filtros academicos *_contains usan nombres institucionales, no el tema ni el titulo para inferir facultad.
 Usa los nombres de facultad disponibles. No confundas grado masters con undergraduate.
 publication_from/to son publicacion; execution_from/to son ejecucion expresamente documentada.
-text_query busca PALABRAS alternativas en titulo, resumen y materias, no toda la tesis.
+text_query exige TODOS los términos significativos en titulo, resumen o materias; no evalúa toda la tesis ni aplica alternativas OR.
 Deja text_query vacio en consultas estadisticas generales. Usa palabras tematicas concretas sin conectores.
 No uses busqueda textual para reemplazar filtros de universidad, facultad, fechas o aplicacion.
 Los filtros omitidos no se aplican. Conserva filtros de la ultima consulta si el usuario hace un seguimiento,
@@ -74,13 +79,26 @@ class ResearchChatService:
         self.last_plan = None
         self.last_ids = []
         self.on_progress = lambda phase: None
+        self.pending_clarification = None
+        self.last_direct_options = None
+        self.last_year_selection = None
+        self.followup_actions = {}
+        self.guide_state = None
 
     def reset(self):
+        self.pending_clarification = None
+        self.last_direct_options = None
+        self.last_year_selection = None
+        self.followup_actions = {}
+        self.guide_state = None
         self.history.clear()
         self.last_plan = None
         self.last_ids = []
 
     def _generate(self, system, payload, schema):
+        remaining = getattr(self, 'model_deadline', time.monotonic()+6)-time.monotonic()
+        if remaining <= .15:
+            raise RuntimeError('No se completó el análisis dentro del tiempo disponible.')
         try:
             response = self.http.post('http://127.0.0.1:11434/api/chat', json={
                 'model': self.model, 'stream': False, 'format': schema,
@@ -89,7 +107,7 @@ class ResearchChatService:
                             'num_gpu': int(os.environ.get('THESIS_NUM_GPU', '0')),
                             'num_thread': int(os.environ.get('THESIS_NUM_THREADS', '6'))},
                 'messages': [{'role': 'system', 'content': system},
-                             {'role': 'user', 'content': json.dumps(payload, ensure_ascii=False)}]}, timeout=(10, 300))
+                             {'role': 'user', 'content': json.dumps(payload, ensure_ascii=False)}]}, timeout=(min(1,remaining),max(.1,remaining-1)))
             response.raise_for_status()
         except requests.ConnectionError as error:
             raise RuntimeError('Ollama no esta disponible. Inicia el servicio de Ollama y vuelve a intentarlo.') from error
@@ -101,11 +119,15 @@ class ResearchChatService:
         return json.loads(result['message']['content'])
 
     def ask(self, question):
+        self.model_deadline = time.monotonic()+6
         if not isinstance(question, str) or not 1 <= len(question.strip()) <= 2000:
             raise ValueError('Escribe una pregunta de entre 1 y 2000 caracteres.')
         conversation = self.quick_answer(question)
         if conversation is not None:
             return conversation
+        direct = self.try_direct(question)
+        if direct is not None:
+            return direct
         self.on_progress('planning')
         context = {'question': question.strip(), 'last_plan': self.last_plan,
                    'previous_record_ids': self.last_ids, 'conversation': self.history[-4:],
@@ -123,6 +145,35 @@ class ResearchChatService:
             publication_years = set()
         require_evidence = bool(re.search(r'\b(?:muestra\w*|mostra\w*|dame|cita|extrae|contrasta|presenta|revisa)\b.{0,180}\b(?:fragmentos?|citas?|pasajes?|paginas?)\b|\bcon sus evidencias\b', normalized_question))
         schema = route_schema(allowed_ids, execution_requested, publication_years, require_evidence)
+        # Do not offer institutional filters to the model for a question without institutional context.
+        institution_context = bool(re.search(r'\b(?:facultad|escuela|carrera|programa)\w*', normalized_question))
+        for faculty in context['available_categories'].get('faculty', []):
+            name = re.sub(r'^facultad (?:de |del |de la |de las |de los )*', '', normalize(faculty)).strip()
+            if len(name) >= 5 and name in normalized_question:
+                institution_context = True
+        institution_context = institution_context or any(k in (self.last_plan or {}).get('filters', {}) for k in ('faculty_contains', 'school_contains', 'program_contains'))
+        if not institution_context:
+            for candidate_schema in schema['properties']['query']['anyOf']:
+                properties = candidate_schema.get('properties', {}).get('filters', {}).get('properties', {})
+                for name in ('faculty_contains', 'school_contains', 'program_contains'):
+                    properties.pop(name, None)
+        # Restrict optional filters to dimensions actually mentioned; unknown values stay in global totals.
+        filter_contexts = {
+            'university': r'\b(?:upt|unjbg|jorge basadre|privada de tacna)\b',
+            'degree_level': r'grado|maestr|doctor|licenc|pregrado|posgrado|especiali',
+            'purpose': r'finalidad|proposito|aplicad|basica|basico',
+            'approach': r'enfoque|cuantit|cualit|mixto|mixta',
+            'contribution': r'aporte|contribuc|software|prototipo|predictiv|intervencion|diagnostico|propuesta',
+            'application_status': r'aplicacion|implement|ejecutad|aplicad',
+            'processing_status': r'analizad|pendiente|error|procesad',
+            'categorization_status': r'categoriz|metodolog|clasific',
+        }
+        prior_filters = (self.last_plan or {}).get('filters', {})
+        for candidate_schema in schema['properties']['query']['anyOf']:
+            properties = candidate_schema.get('properties', {}).get('filters', {}).get('properties', {})
+            for name, pattern in filter_contexts.items():
+                if name not in prior_filters and not re.search(pattern, normalized_question):
+                    properties.pop(name, None)
         for attempt in range(2):
             candidate = None
             try:
@@ -132,6 +183,12 @@ class ResearchChatService:
                     raise ValueError('Se pidieron fragmentos concretos; utiliza research con intent explain')
                 if route['decision'] == 'research':
                     filters = route['query']['filters']
+                    # Institutional text filters must be grounded in this question or the prior plan.
+                    for field in ('faculty_contains', 'program_contains'):
+                        value = filters.get(field)
+                        prior = (self.last_plan or {}).get('filters', {}).get(field)
+                        if value and value != prior and normalize(value) not in normalized_question:
+                            raise ValueError(f'El filtro {field} no fue solicitado; omítelo')
                     if not set(filters.get('record_ids', [])) <= allowed_ids:
                         raise ValueError('Solo puedes seleccionar identificadores presentes en esta conversación')
                     if not execution_requested and any(key.startswith('execution_') for key in filters):
@@ -233,6 +290,162 @@ class ResearchChatService:
         result = self.complete_answer(question, plan, report, statements, evidence)
         result['kind'] = 'evidence'
         return result
+
+    def try_direct(self, question):
+        quick = self.quick_answer(question)
+        if quick is not None: return quick
+        action = deepcopy(self.followup_actions.get(clean(question)))
+        if action is None and clean(question) in {'ver mas','mas tesis','muestra mas','solo analizadas','solo con aplicacion documentada'}:
+            prefix={'ver mas':'ver mas tesis','mas tesis':'ver mas tesis','muestra mas':'ver mas tesis','solo analizadas':'ver tesis analizadas','solo con aplicacion documentada':'ver tesis con aplicacion documentada'}[clean(question)]
+            action=deepcopy(next((value for key,value in self.followup_actions.items() if key.startswith(prefix)),None))
+        guide_previous=self.last_plan
+        changing_topic=clean(question) in {'refinar tema','refinar tema de esta seleccion','quiero buscar por tema','quiero buscar por carrera','buscar por tema'} or clean(question).startswith('guiar por tema ')
+        ranking_year=bool(re.search(r'\banos?\b',clean(question)) and re.search(r'\b(?:mas|mayor|maximo|maxima)\b',clean(question)))
+        if self.last_year_selection and (changing_topic or ranking_year):
+            def restore_comparison_period(chosen):
+                if not chosen:return chosen
+                chosen=deepcopy(chosen)
+                if (self.last_year_selection.get('chosen_year') is not None and chosen['filters'].get('publication_from')==self.last_year_selection['chosen_year'] and chosen['filters'].get('publication_to')==self.last_year_selection['chosen_year']) or chosen['filters'].get('publication_years')==self.last_year_selection.get('chosen_years'):
+                    for key in ('publication_from','publication_to','publication_years'):
+                        chosen['filters'].pop(key,None)
+                        if key in self.last_year_selection['base_filters']:chosen['filters'][key]=self.last_year_selection['base_filters'][key]
+                return chosen
+            guide_previous=restore_comparison_period(guide_previous)
+            if ranking_year and self.guide_state and self.guide_state['stage']=='year':
+                self.guide_state=deepcopy(self.guide_state);self.guide_state['plan']=restore_comparison_period(self.guide_state['plan'])
+        if action is None:
+            action, self.guide_state = guided_request(question,self.store,guide_previous,self.guide_state)
+        if action is None:
+            action = interpret(question, self.last_plan, self.pending_clarification)
+        if action is None:
+            action = academic_request(question, self.store)
+        if action is None and re.search(r'\b(?:tesis|investigacion|investigaciones|aportes|metodologia|antecedentes|busco|buscar)\b',clean(question)):
+            action,self.guide_state=guided_request(question,self.store,self.last_plan,force=True)
+        self.pending_clarification = None
+        if action is None:
+            return None
+        if action['kind'] == 'model':
+            return None
+        if action['kind']=='guide_specialty':
+            action,self.guide_state=begin_specialties(self.store,action['plan'],action['area'])
+        if action['kind']=='guide_year':
+            self.guide_state={'plan':action['plan'],'stage':'year'}
+            action=question_for('year',self.guide_state,self.store)
+        if action['kind'] == 'clarification':
+            execution_choices=[c for c in action['choices'] if any(k.startswith('execution_') for k in c['action'].get('plan',{}).get('filters',{}))]
+            if execution_choices:
+                coverage_plan=deepcopy(execution_choices[0]['action']['plan'])
+                coverage_plan['filters']={k:v for k,v in coverage_plan['filters'].items() if not k.startswith('execution_')}
+                coverage=self.query.execute(coverage_plan)['execution_coverage']
+                if not coverage['documented']:
+                    action['choices']=[c for c in action['choices'] if c not in execution_choices]
+                    action['message']='Puedo buscar por año de publicación. No hay periodos completos de ejecución identificados en esta población; no significa que las tesis no se ejecutaran. Confirma la búsqueda por publicación.'
+            self.pending_clarification = action
+            answer = text_reply(question, action['message'], 'clarification')
+            answer['choices'] = action.get('guided_choices', [{'label':c['label'],'question':c['question']} for c in action['choices']])
+            answer['execution'] = 'direct'
+            if action.get('choice_limit'):answer['choice_limit']=action['choice_limit']
+            return answer
+        if action['metric']=='selection' and self.last_direct_options:
+            action.update(self.last_direct_options)
+        self.last_direct_options = {key:action[key] for key in ('metric','percentage') if key in action}
+        plan = action['plan']
+        if action.get('year_ranking'):
+            years=action.get('selected_years') or plan['filters'].get('publication_years') or [plan['filters']['publication_from']]
+            self.last_year_selection={'chosen_year':years[0] if len(years)==1 else None,'chosen_years':years,'base_filters':deepcopy(action['year_ranking']['filters'])}
+        elif not action.get('offset'):
+            self.last_year_selection=None
+        report = self.query.execute(plan, offset=action.get('offset',0))
+        stats = report['statistics']
+        sources = {'S0': {'kind':'statistics', **stats, 'selected_count':report['selected_count']}}
+        statements = [{'text': f"La consulta devuelve {report['selected_count']} investigaciones. "
+                       f"La población consultada contiene {stats['total_catalog']} registros: "
+                       f"{stats['analyzed']} analizados, {stats['pending']} pendientes y {stats['errors']} con error.", 'source_ids':['S0']}]
+        if action.get('year_ranking'):
+            ranking=action['year_ranking'];years=action.get('selected_years') or plan['filters'].get('publication_years') or [plan['filters']['publication_from']];chosen=years[0]
+            sources['Y0']={'kind':'year_distribution','total_catalog':ranking['selection_count'],**ranking}
+            message=(f"El año {chosen} tiene la mayor cantidad de publicaciones de tu selección: {ranking['maximum']}. "
+                     + ('Comparte el máximo con otros años; apliqué el que elegiste. ' if len(ranking['winners'])>1 else '')
+                     + 'Conservé el tema y los demás filtros; aquí tienes las tesis de ese año.')
+            if len(years)>1:
+                message='Los años '+', '.join(map(str,years))+f" comparten el máximo de {ranking['maximum']} publicaciones cada uno. Te muestro las tesis de esos años, sin incluir los años intermedios; conservé el tema y los demás filtros."
+            statements.insert(0,{'text':message,'source_ids':['Y0']})
+            if ranking['unknown_year_count']:report['warnings'].append(f"{ranking['unknown_year_count']} registros sin año identificado no participan en la comparación por año.")
+        if action.get('percentage'):
+            if action['metric'] == 'application':
+                value=stats['application_rate_pct']
+                message=f"La tasa de aplicación documentada es {value} % entre {stats['conclusive']} análisis concluyentes; excluye pendientes, errores y evidencia insuficiente." if value is not None else 'No hay análisis concluyentes para calcular la tasa de aplicación.'
+            elif 'purpose' in plan['filters']:
+                denominator_plan=deepcopy(plan);denominator_plan['filters'].pop('purpose')
+                denominator=self.query.execute(denominator_plan)['statistics']
+                sources['S1']={'kind':'statistics',**denominator}
+                value=round(report['selected_count']*100/denominator['total_catalog'],2) if denominator['total_catalog'] else None
+                message=f"Finalidad aplicada: {value} % del catálogo consultado ({report['selected_count']} de {denominator['total_catalog']}); incluye registros aún sin finalidad identificada en el denominador. No es una tasa de implementación." if value is not None else 'No hay registros para calcular el porcentaje.'
+            else:
+                numerator=report['selected_count'] if 'processing_status' in plan['filters'] else stats['analyzed']
+                value=round(numerator*100/stats['total_catalog'],2) if stats['total_catalog'] else None
+                message=f"El porcentaje es {value} % ({numerator} de {stats['total_catalog']} registros de la población consultada)." if value is not None else 'No hay registros para calcular el porcentaje.'
+            statements.append({'text':message,'source_ids':['S0','S1'] if 'S1' in sources else ['S0']})
+        for i, group in enumerate(report['groups'][:2],1):
+            key='G'+str(i); sources[key]={'kind':'group',**group}
+            statements.append({'text':f"{group['label']}: {group['selected_count']} investigaciones en la selección; "
+                               f"{group['analyzed']} analizadas de {group['total_catalog']} en su población.",'source_ids':[key]})
+        if len(report['groups'])>2: report['warnings'].append('El resumen muestra dos grupos; el resultado conserva todos los grupos calculados.')
+        if action['metric']=='application':
+            report['warnings'].append('Aplicación real documentada es distinta de finalidad aplicada y no certifica uso vigente.')
+        browse_plan=deepcopy(plan);browse_plan.update(intent='search',group_by=None,limit=5)
+        page_report=self.query.execute(browse_plan,offset=action.get('offset',0))
+        report['documents']=page_report['documents']
+        report['page']=page_report['page']
+        for document in report['documents']:
+            row=self.store.rows[document['record_id']]
+            document.update(abstract=str(row.get('abstract') or '')[:480],faculty=row.get('faculty') or '',program=row.get('program') or '')
+        report['evidence']=page_report['evidence']
+        if not report['selected_count']:
+            statements[0]['text']='No encontré tesis que coincidan con los filtros disponibles. Puedes ampliar la búsqueda con las opciones siguientes.'
+            if any(k.startswith('execution_') for k in plan['filters']):
+                report['warnings'].append('El filtro exige que el periodo documentado esté completamente dentro del intervalo; las fechas faltantes no se incluyen. Un resultado vacío no demuestra ausencia de ejecución.')
+                statements[0]['text']+=' No hay coincidencias con periodo de ejecución documentado en ese intervalo; esto no prueba que no se ejecutaran investigaciones.'
+        elif stats['analyzed']<stats['total_catalog']:
+            next(statement for statement in statements if 'S0' in statement['source_ids'])['text']+=f" Los resultados de implementación cubren los {stats['analyzed']} trabajos analizados, no todo el catálogo. Aquí puedes abrir tesis de la selección."
+        answer = self.complete_answer(question,plan,report,statements,sources)
+        answer.update(kind='research_results' if plan['intent']=='search' else 'statistics',execution='direct')
+        self.followup_actions={}
+        suggestions=[]
+        def offer(label,chosen,offset=0):
+            prompt=label+' de esta selección'
+            self.followup_actions[clean(prompt)]={'kind':'plan','plan':chosen,'metric':'total','offset':offset}
+            suggestions.append({'label':label,'question':prompt})
+        if report['page']['has_more']:
+            offer('Ver más tesis',browse_plan,report['page']['offset']+report['page']['returned'])
+        if stats['analyzed'] and plan['filters'].get('processing_status')!=['completed']:
+            chosen=deepcopy(browse_plan);chosen['filters']['processing_status']=['completed']
+            offer('Ver tesis analizadas',chosen)
+        if stats['real_application'] and plan['filters'].get('application_status')!=['real_application_documented']:
+            chosen=deepcopy(browse_plan);chosen['filters']['application_status']=['real_application_documented'];chosen['filters'].pop('processing_status',None)
+            offer('Ver tesis con aplicación documentada',chosen)
+        if not report['selected_count']:
+            chosen=deepcopy(browse_plan)
+            if any(k.startswith('execution_') for k in chosen['filters']):
+                lo=chosen['filters'].pop('execution_from',None);hi=chosen['filters'].pop('execution_to',None)
+                if lo is not None: chosen['filters']['publication_from']=lo
+                if hi is not None: chosen['filters']['publication_to']=hi
+                offer('Buscar por publicación',chosen)
+            chosen=deepcopy(browse_plan);chosen['filters']={k:v for k,v in chosen['filters'].items() if not k.startswith(('execution_','publication_'))}
+            if any(k.startswith(('execution_','publication_')) for k in browse_plan['filters']):
+                offer('Ampliar años de búsqueda',chosen)
+            else:
+                chosen=deepcopy(browse_plan);chosen['filters']={k:v for k,v in chosen['filters'].items() if k=='university'};chosen['text_query']=''
+                offer('Ampliar búsqueda de tesis',chosen)
+
+        navigation=[c for c in suggestions if c['label'] in ('Ver más tesis','Buscar por publicación','Ampliar años de búsqueda','Ampliar búsqueda de tesis')]
+        answer['suggestions']=(navigation[:1]+[
+            {'label':'Refinar tema o carrera','question':'Refinar tema'},
+            {'label':'Acotar por año de publicación','question':'Acotar por año de publicación'},
+            {'label':'Elegir tipo de aporte','question':'Elegir tipo de aporte'}])[:4]
+        if report['evidence']:
+            answer['evidence_available']=True
+        return answer
 
     @staticmethod
     def validate_selection(answer, evidence):

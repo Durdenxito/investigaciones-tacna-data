@@ -127,21 +127,21 @@ class ChatSecurityTest(unittest.TestCase):
         http = Mock(); http.post.side_effect = [model_response(plan(filters={'record_ids': ['hdl:20.500.12969/99999']}))] * 2
         chat = ResearchChatService(self.store, http=http)
         with patch.object(chat.query, 'execute') as query, self.assertRaises(ValueError):
-            chat.ask('Compara universidades')
+            chat.ask('Contrasta entre universidades')
         query.assert_not_called()
 
     def test_model_cannot_copy_example_dates_into_a_question_without_dates(self):
         http = Mock(); http.post.side_effect = [model_response(plan(filters={'publication_from': 2020, 'publication_to': 2025}))] * 2
         chat = ResearchChatService(self.store, http=http)
         with patch.object(chat.query, 'execute') as query, self.assertRaises(ValueError):
-            chat.ask('Compara universidades')
+            chat.ask('Contrasta entre universidades')
         query.assert_not_called()
 
     def test_fragment_request_cannot_be_silently_replaced_with_only_statistics(self):
         http = Mock(); http.post.side_effect = [model_response(plan(intent='compare'))] * 2
         chat = ResearchChatService(self.store, http=http)
         with patch.object(chat.query, 'execute') as query, self.assertRaises(ValueError):
-            chat.ask('Muéstrame fragmentos de las tesis')
+            chat.ask('Muéstrame fragmentos de los documentos')
         query.assert_not_called()
 
 
